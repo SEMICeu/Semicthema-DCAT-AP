@@ -83,6 +83,25 @@ voaf: http://purl.org/vocommons/voaf#
 {% endblock %}
 
 {% block overviewintro %}
+<p>
+DCAT-AP is a DCAT profile for sharing information about Catalogues containing Datasets and Data Services descriptions in Europe. The core classes of the Application Profile are thus the classes Catalogue, Dataset, Distribution and Data Service. DCAT-AP allows Catalogues of only Datasets, but also Catalogues of only Data Services, but usually it will be a mixture of both.
+</p><p>
+The properties of the core classes may enforce the existence of other classes. One such important class is the class Agent. However in contrast to the core classes, DCAT-AP leaves a lot of freedom to the implementors to shape them to their needs. Only minimal expectations are expressed by DCAT-AP.
+</p><p>
+Elaborated statements about the expectations are found in section XXX  describing DCAT-AP conformance.
+</p><p>
+To improve the coherency between shared Dataset, Distribution and Data Service, DCAT-AP provides guidelines online13.
+</p>
+
+<h3>Application profile diagram</h3>
+
+An overview of DCAT-AP is shown by the UML diagram below. The UML diagram illustrates the specification described in this document. For readability purposes the representation has been condensed as follows:
+<ul>
+<li> no ranges for data properties are shown, because some of them are expressed as unions of XSD types</li>
+<li> The figure contain the key classes with some important supporting classes. Other object properties (relationships) are listed as properties on the UML class with there target range.</li>
+<li> The class dcat:Resource has been included to ease to see the connection with W3C DCAT. DCAT-AP treats it as an abstract notion. </li>
+</ul>
+The cardinalities and qualifications are included in the figure.
 {% endblock %}
 
 {% block usages %} 
