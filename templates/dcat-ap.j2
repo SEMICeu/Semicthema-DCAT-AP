@@ -107,6 +107,33 @@ An overview of DCAT-AP is shown by the UML diagram below. The UML diagram illust
 The cardinalities and qualifications are included in the figure.
 {% endblock %}
 
+
+{% block status %}
+<section id="specstatus">
+   <!-- should support 
+    <h2>Status</h2>
+        <p>
+            This application profile has the status <a href="{{ metadata.status }}">Working Draft</a> published at {{ metadata.issued }}.
+        </p>
+        <p>
+            Information about the process and the decisions involved in the creation of this specification are consultable at the <a href="{{ metadata.standaardregisterurl }}">Changelog</a>.
+        </p>
+</section>
+{% endblock %}
+
+{% block conformance %}
+<section>
+    <h2>
+        Conformance
+    </h2>
+  <p class="ednote" title="To Be investigated">
+  The next section is from the original document. It would be good to position the content in an agreed structure.
+  </p>
+  {% include "dcatap-conformance.j2" ignore missing %}
+</section>
+{% endblock %}
+
+
 {% block usages %} 
   {% include "dcatap-cv.j2" ignore missing %}
   {% include "dcatap-legal.j2" ignore missing %}

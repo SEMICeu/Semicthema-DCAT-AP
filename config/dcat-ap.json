@@ -5,13 +5,13 @@
   "eap": "DCAT-AP.eap",
   "diagram": "DCAT-AP",
   "publication-state": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
-  "publication-date": "2022-09-13",
+  "publication-date": "2023-02-22",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "contributors-file": "stakeholders.csv",
   "contributors-column": "DCAT-AP",
   "site": "site-skeleton/dcat-ap",
   "feedbackurl": "https://github.com/SEMICeu/DCAT-AP/issues",
-  "standaardregisterurl": "",
+  "standaardregisterurl": "https://github.com/SEMICeu/DCAT-AP",
   "translation": [
     {
       "language":"en",

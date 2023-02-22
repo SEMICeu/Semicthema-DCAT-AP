@@ -225,17 +225,18 @@
     {% endblock %}
 </section>
 
+{% block status %}
+<!--  should support https://www.w3.org/2021/Process-20211102/, mostly like https://www.w3.org/2021/Process-20211102/#maturity-levels -->
 <section id="specstatus">
-    {% block status %}
     <h2>Status</h2>
         <p>
-            This application profile has the status <a href="{{ metadata.status }}">{{ metadata.statuslabel }}</a> publised at {{ metadata.issued }}.
+            This application profile has the status <a href="{{ metadata.status }}">{{ metadata.statuslabel }}</a> published at {{ metadata.issued }}.
         </p>
         <p>
             Information about the process and the decisions involved in the creation of this specification are consultable at the <a href="{{ metadata.standaardregisterurl }}">registry of standards</a>.
         </p>
-    {% endblock %}
 </section>
+{% endblock %}
 
 
 
@@ -258,16 +259,16 @@
     {% endblock %}
 </section>
 
+{% block conformance %}
 <section>
     <h2>
         Conformance
     </h2>
-    {% block conformance %}
         <p>
             An implementation is conformant with this application profile if it satisfies <a href="/doc/conformance">these rules</a>.
         </p>
-    {% endblock %}
 </section>
+{% endblock %}
 
 {% block terminology %}
 <section id="specterminology">
