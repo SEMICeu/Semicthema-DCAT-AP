@@ -409,6 +409,9 @@
                             <th class="data-table__header-title--sortable">
                                 Codelist
                             </th>
+                            <th class="data-table__header-title--sortable">
+                                DCAT
+                            </th>
                         </tr>
                     </thead>
                     <tbody class="supertype">
@@ -454,6 +457,9 @@
                                 </td>
                                 <td>
                                     {% if prop['codelist_uri'] %}<a href="{{ prop['codelist_uri'] }}">Link</a>{% endif %}
+                                </td>
+                                <td>
+                                    {% if prop.rawTags['DCAT'] %}<a href="{{ prop.rawTags['DCAT'] }}">Link</a>{% endif %}
                                 </td>
                             </tr>
                         {% endfor %}
@@ -711,7 +717,9 @@
 	   <tr><td>
 	        <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | urlencode }}">{{ prop.label[language] }} </a>
 	     </td><td>
-	       {{ prop.uri }}
+	       {{ prop.uri }} 
+               prop.rawTags.property-usage-scope
+               prop.rawTags
 	   </td></tr>
            {% endif %}
         {% endfor %}
