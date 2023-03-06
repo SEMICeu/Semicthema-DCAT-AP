@@ -1,2 +1,7 @@
 13-09-2022 
  - initialise DCAT-AP profile
+06-03-2023
+ - transform the usage definitions into definitions and usage notes, remove the words "this property refers to" from the definition.
+ - update the sections to perform proper cross-references.
+
+ 
