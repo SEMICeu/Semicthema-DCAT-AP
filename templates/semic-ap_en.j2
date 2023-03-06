@@ -693,7 +693,7 @@
 	<tbody>
         <tr> <td colspan="2">Mandatory </td> </tr>
         {% for prop in entity['properties'] | sort(attribute=sortattr) %}
-	   {% if prop.rawTags.property-usage-scope == "mandatory" %}
+	   {% if prop.rawTags['property-usage-scope'] == "mandatory" %}
 	   <tr><td>
 	        <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | urlencode }}">{{ prop.label[language] }} </a>
 	     </td><td>
@@ -703,7 +703,7 @@
         {% endfor %}
         <tr> <td colspan="2">Recommended</td> </tr>
         {% for prop in entity['properties'] | sort(attribute=sortattr) %}
-	   {% if prop.rawTags.property-usage-scope == "recommended" %}
+	   {% if prop.rawTags['property-usage-scope'] == "recommended" %}
 	   <tr><td>
 	        <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | urlencode }}">{{ prop.label[language] }} </a>
 	     </td><td>
@@ -713,13 +713,12 @@
         {% endfor %}
         <tr> <td colspan="2">Optional</td> </tr>
         {% for prop in entity['properties'] | sort(attribute=sortattr) %}
-	   {% if prop.rawTags.property-usage-scope != "recommended"  and prop.rawTags.property-usage-scope != "mandatory" %}
+	   {% if prop.rawTags['property-usage-scope'] != "recommended"  and prop.rawTags['property-usage-scope'] != "mandatory" %}
 	   <tr><td>
 	        <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | urlencode }}">{{ prop.label[language] }} </a>
 	     </td><td>
 	       {{ prop.uri }} 
-               prop.rawTags.property-usage-scope
-               prop.rawTags
+               prop.rawTags['property-usage-scope']
 	   </td></tr>
            {% endif %}
         {% endfor %}
