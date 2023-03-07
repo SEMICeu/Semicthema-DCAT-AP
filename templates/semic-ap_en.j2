@@ -236,12 +236,12 @@
     {% endblock %}
 </section>
 
+{% block summary %}
 <section id="abstract">
-    {% block summary %}
     <h2>Summary</h2>
         {% if metadata.description %}{{ metadata.description[language] }}{% endif %}
-    {% endblock %}
 </section>
+{% endblock %}
 
 {% block status %}
 <!--  should support https://www.w3.org/2021/Process-20211102/, mostly like https://www.w3.org/2021/Process-20211102/#maturity-levels -->
@@ -718,7 +718,7 @@
 	        <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | urlencode }}">{{ prop.label[language] }} </a>
 	     </td><td>
 	       {{ prop.uri }} 
-               prop.rawTags['property-usage-scope']
+	       {{ prop.rawTags['property-usage-scope'] }}
 	   </td></tr>
            {% endif %}
         {% endfor %}
