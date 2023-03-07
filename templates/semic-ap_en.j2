@@ -135,7 +135,8 @@
 	    var shorten = document.getElementsByClassName("shorten");
 	    for ( k in shorten ) {
 			var selem = shorten[k];	
-	                selem.innerhtml = shorturl(selem.innerhtml);
+				console.log(selem);
+	                selem.innerhtml = shorturl(selem.innerhtml.trim());
 			}
     </script>
     <style>
