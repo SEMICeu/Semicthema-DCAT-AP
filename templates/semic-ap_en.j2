@@ -132,8 +132,11 @@
 			};
 	    shorturl("http://www.w3.org/ns/dcat#TEST");
 
-	    var shorten = document.getElementById("shorten");
-	    shorten.innerhtml = shorten.eval(shorturl(shorten.innerhtml))
+	    var shorten = document.getElementsByClassName("shorten");
+	    for ( k in shorten ) {
+			var selem = shorten[k];	
+	                selem.innerhtml = shorturl(selem.innerhtml);
+			}
     </script>
     <style>
       .figure img, .sidefigure img, figure img, .figure object, .sidefigure object, figure object, img, .img {
@@ -705,7 +708,7 @@
 <tr><td>
 		<a href="#{{ entity.label[language] | urlencode }}">{{ entity.label[language] }}</a>
 	</td><td>
-		<div id="shorten">
+		<div class="shorten">
 		{{ entity.uri }}
 		</div>
 	</td><td>
