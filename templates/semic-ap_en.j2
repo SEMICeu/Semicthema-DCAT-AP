@@ -699,7 +699,9 @@
 	   <tr><td>
 	        <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | urlencode }}">{{ prop.label[language] }} </a>
 	     </td><td>
+		<div class="shorten">
 	       {{ prop.uri }}
+		</div>
 	   </td></tr>
            {% endif %}
         {% endfor %}
@@ -709,7 +711,9 @@
 	   <tr><td>
 	        <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | urlencode }}">{{ prop.label[language] }} </a>
 	     </td><td>
+		<div class="shorten">
 	       {{ prop.uri }}
+		</div>
 	   </td></tr>
            {% endif %}
         {% endfor %}
@@ -719,8 +723,9 @@
 	   <tr><td>
 	        <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | urlencode }}">{{ prop.label[language] }} </a>
 	     </td><td>
+		<div class="shorten">
 	       {{ prop.uri }} 
-	       {{ prop.rawTags['property-usage-scope'] }}
+		</div>
 	   </td></tr>
            {% endif %}
         {% endfor %}
@@ -764,23 +769,23 @@ Contributors:
 
 
 	    var prefixes = [ 
-{'pref':'adms', 'ns': 'http://www.w3.org/ns/adms#'},
-{'pref':'dcat', 'ns': 'http://www.w3.org/ns/dcat#'},
-{'pref':'dcatap', 'ns': 'http://data.europa.eu/r5r/'},
-{'pref':'dct', 'ns': 'http://purl.org/dc/terms/'},
-{'pref':'dctype', 'ns': 'http://purl.org/dc/dcmitype/'},
-{'pref':'foaf', 'ns': 'http://xmlns.com/foaf/0.1/'},
-{'pref':'locn', 'ns': 'http://www.w3.org/ns/locn#'},
-{'pref':'odrl', 'ns': 'http://www.w3.org/ns/odrl/2/'},
-{'pref':'owl', 'ns': 'http://www.w3.org/2002/07/owl#'},
-{'pref':'prov', 'ns': 'http://www.w3.org/ns/prov#'},
-{'pref':'rdf', 'ns': 'http://www.w3.org/1999/02/22-rdf-syntax-ns#'},
-{'pref':'rdfs', 'ns': 'http://www.w3.org/2000/01/rdf-schema#'},
-{'pref':'skos', 'ns': 'http://www.w3.org/2004/02/skos/core#'},
-{'pref':'spdx', 'ns': 'http://spdx.org/rdf/terms#'},
-{'pref':'time', 'ns': 'http://www.w3.org/2006/time#'},
-{'pref':'vcard', 'ns': 'http://www.w3.org/2006/vcard/ns#'},
-{'pref':'xsd', 'ns': 'http://www.w3.org/2001/XMLSchema#'}
+{'pref':'adms:', 'ns': 'http://www.w3.org/ns/adms#'},
+{'pref':'dcat:', 'ns': 'http://www.w3.org/ns/dcat#'},
+{'pref':'dcatap:', 'ns': 'http://data.europa.eu/r5r/'},
+{'pref':'dct:', 'ns': 'http://purl.org/dc/terms/'},
+{'pref':'dctype:', 'ns': 'http://purl.org/dc/dcmitype/'},
+{'pref':'foaf:', 'ns': 'http://xmlns.com/foaf/0.1/'},
+{'pref':'locn:', 'ns': 'http://www.w3.org/ns/locn#'},
+{'pref':'odrl:', 'ns': 'http://www.w3.org/ns/odrl/2/'},
+{'pref':'owl:', 'ns': 'http://www.w3.org/2002/07/owl#'},
+{'pref':'prov:', 'ns': 'http://www.w3.org/ns/prov#'},
+{'pref':'rdf:', 'ns': 'http://www.w3.org/1999/02/22-rdf-syntax-ns#'},
+{'pref':'rdfs:', 'ns': 'http://www.w3.org/2000/01/rdf-schema#'},
+{'pref':'skos:', 'ns': 'http://www.w3.org/2004/02/skos/core#'},
+{'pref':'spdx:', 'ns': 'http://spdx.org/rdf/terms#'},
+{'pref':'time:', 'ns': 'http://www.w3.org/2006/time#'},
+{'pref':'vcard:', 'ns': 'http://www.w3.org/2006/vcard/ns#'},
+{'pref':'xsd:', 'ns': 'http://www.w3.org/2001/XMLSchema#'}
 				];
 
 	    function shorturl (url) {
