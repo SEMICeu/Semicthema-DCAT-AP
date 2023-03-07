@@ -134,7 +134,9 @@
 
 	    var shorten = document.getElementsByClassName("shorten");
 	    console.log(shorten);
-	    for (k=0;k<shorten.length;k++){
+	    console.log(shorten.length);
+	    for (k=0;k < shorten.length ; k++){
+	    for (k=0;k < 28 ; k++){
 			var selem = shorten[k];	
 				console.log(selem);
 	                selem.innerHTML = shorturl(selem.innerHTML.trim());
