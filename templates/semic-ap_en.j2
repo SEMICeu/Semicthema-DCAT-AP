@@ -133,10 +133,11 @@
 	    shorturl("http://www.w3.org/ns/dcat#TEST");
 
 	    var shorten = document.getElementsByClassName("shorten");
-	    for ( k in shorten ) {
+	    console.log(shorten);
+	    for (k=0;k<shorten.length;k++){
 			var selem = shorten[k];	
 				console.log(selem);
-	                selem.innerhtml = shorturl(selem.innerhtml.trim());
+	                selem.innerHTML = shorturl(selem.innerHTML.trim());
 			}
     </script>
     <style>
