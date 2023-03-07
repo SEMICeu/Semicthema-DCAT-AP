@@ -115,33 +115,6 @@
       }
     };
     </script>
-    <script defer>
-	    var prefixes = [ {'ns':"http://purl.org/dc/terms/",'pref':"dct:"},
-			     {'ns':"http://www.w3.org/ns/dcat#",'pref':"dcat:"}
-				];
-	    function shorturl (url) {
-				var short = url;
-				for (e in prefixes) {
-				   var elem = prefixes[e];
-				   if (short.startsWith(elem.ns)) {
-  					short = elem.pref + short.slice(elem.ns.length);
-					}
-				};
- 				console.log(short);
-				return short;
-			};
-	    shorturl("http://www.w3.org/ns/dcat#TEST");
-
-	    var shorten = document.getElementsByClassName("shorten");
-	    console.log(shorten);
-	    console.log(shorten.length);
-		//	    for (k=0;k < shorten.length ; k++){
-	    for (k=0;k < 28 ; k++){
-			var selem = shorten[k];	
-				console.log(selem);
-	                selem.innerHTML = shorturl(selem.innerHTML.trim());
-			}
-    </script>
     <style>
       .figure img, .sidefigure img, figure img, .figure object, .sidefigure object, figure object, img, .img {
       max-width: 100%;
@@ -785,4 +758,31 @@ Contributors:
 </section>
 <!-- End page content -->
 </body>
+    <script defer>
+	    var prefixes = [ {'ns':"http://purl.org/dc/terms/",'pref':"dct:"},
+			     {'ns':"http://www.w3.org/ns/dcat#",'pref':"dcat:"}
+				];
+	    function shorturl (url) {
+				var short = url;
+				for (e in prefixes) {
+				   var elem = prefixes[e];
+				   if (short.startsWith(elem.ns)) {
+  					short = elem.pref + short.slice(elem.ns.length);
+					}
+				};
+ 				console.log(short);
+				return short;
+			};
+	    shorturl("http://www.w3.org/ns/dcat#TEST");
+
+	    var shorten = document.getElementsByClassName("shorten");
+	    console.log(shorten);
+	    console.log(shorten.length);
+		//	    for (k=0;k < shorten.length ; k++){
+	    for (k=0;k < 28 ; k++){
+			var selem = shorten[k];	
+			console.log(selem);
+	                selem.innerHTML = shorturl(selem.innerHTML.trim());
+			}
+    </script>
 </html>
