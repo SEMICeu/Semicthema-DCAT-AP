@@ -122,8 +122,9 @@
 	    function shorturl (url) {
 				var short = url;
 				for (e in prefixes) {
-				   if (short.startsWith(e.ns)) {
-  					short = e.pref + short.slice(e.ns.length);
+				   var elem = prefixes[e];
+				   if (short.startsWith(elem.ns)) {
+  					short = elem.pref + short.slice(elem.ns.length);
 					}
 				};
  				console.log(short);
