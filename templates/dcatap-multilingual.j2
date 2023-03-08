@@ -12,7 +12,7 @@ Multilingual aspects related to this Application Profile concern all properties 
 </p><p>
 Wherever values of properties are expressed with either type of string, the property can be repeated with translations in the case of free text and with parallel versions in case of named entities. For free text, e.g. in the cases of titles, descriptions and keywords, the language tag is mandatory. 
 </p><p>
-Language tags to be used with rdfs:Literal are defined by BCP47 , which allows the use of the "t" extension for text transformations defined in RFC6497  with the field "t0"  indicating a machine translation.
+Language tags to be used with rdfs:Literal are defined by BCP47 [rfc5646], which allows the use of the "t" extension for text transformations defined in RFC6497 [rfc6497] with the field "t0"  indicating a machine translation.
 </p><p>
 A language tag will look like: "en-t-es-t0-abcd", which conveys the information that the string is in English, translated from Spanish by machine translation using a tool named "abcd". 
 </p><p>
@@ -20,7 +20,7 @@ For named entities, the language tag is optional and should only be provided if 
 </p><p>
 For linking to different language versions of associated web pages (e.g. landing pages) or documentation, a content negotiation  mechanism may be used whereby different content is served based on the Accept-Languages indicated by the browser. Using such a mechanism, the link to the page or document can resolve to different language versions of the page or document.
 </p><p>
-All the occurrences of the property dct:language, which can be repeated if the metadata is provided in multiple languages, MUST have a URI as their object, not a literal string from the ISO 639 code list.
+All the occurrences of the property dct:language, which can be repeated if the metadata is provided in multiple languages, MUST have a URI [rfc3986] as their object, not a literal string from the ISO 639 code list.
 </p><p>
 How multilingual information is handled in systems, for example in indexing and user interfaces, is outside of the scope of this Application Profile.
 </p>
