@@ -347,6 +347,14 @@
                 <dd>
                     {{ entity.description[language] }}
                 </dd>
+                {% if prop.rawTags['DCAT'] %}
+		<dt>
+		   Referentie in DCAT
+		</dt>
+		    <dd>
+		    <a href="{{ prop.rawTags['DCAT'] }}">Link</a>i
+		    </dd>
+		{% endif %}
                 {% if entity.usage[language] %}
                     <dt>
                         Usage Note
@@ -422,7 +430,8 @@
                                 class="class mandatory">
                                 <td>
 				    <a href="{{ metadata.feedbackurl }}/new?title=Issue%20for%20{{ prop.label[language] }}%20in%20{{ entity.label[language]}}&body=Explain%20your%20issue%20for%20{{ metadata.navigation.self }}%23{{ (entity.label[language] ~ '.' ~ prop.label[language]) | urlencode }}" target="_blank" rel="noopener noreferrer" >
-                                        <i class="icon">[o]</i>
+					    <!--                                        <i class="icon">[o]</i> -->
+                                        <img src="https://github.com/SEMICeu/Semicthema-DCAT-AP/raw/main/site-skeleton/dcat-ap/overview.jpg" loading="lazy" alt="…" width="100" height="100">
                                     </a>
                                 </td>
                                 <td>
