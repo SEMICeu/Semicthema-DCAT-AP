@@ -493,7 +493,6 @@
 
 	The following datatypes are used within this specification.
 
-        {% for entity in datatypes | sort(attribute=sortattr)%}
 	<table class="data-table simple" id="table-mandatory-classes">
 	    <thead>
 		<tr class="data-table__header">
@@ -508,6 +507,7 @@
 		</tr>
 	    </thead>
 	    <tbody class="supertype">
+            {% for entity in datatypes | sort(attribute=sortattr)%}
 		<tr><td>
                    <a href="{{ metadata.feedbackurl }}/new?title=Issue%20for%20{{ entity.name }}&body=Explain%20your%20issue"}}>
                      <img src="html/callout.png" loading="lazy" alt="(create issue)" width="50" height="50"/>
@@ -531,10 +531,10 @@
 		</td><td>
                     {{ entity.description[language] }}
 		</td></tr>
+            {%- endfor %}
             </tbody>
 	</table>
 
-        {%- endfor %}
 
 </section>
 {% endif %}
