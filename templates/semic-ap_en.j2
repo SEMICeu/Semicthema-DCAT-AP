@@ -308,14 +308,14 @@
                         <p>
                             This document describes the usage of the following entities for a correct usage of the Application Profile:
                             <br />
-                            | {%- for class in classes |sort(attribute=sortattr) %} <a href="#{{ class.label[language] | urlencode }}">{{ class.label[language] }}</a> | {%- endfor %}
+                            | {%- for class in classes |sort(attribute=sortattr) %} <a href="#{{ class.label[language] | replace(" ","") | urlencode }}">{{ class.label[language] }}</a> | {%- endfor %}
                         </p>
                 {% endif %}
                 {% if ( ( datatypes | length ) > 0 ) %}
                         <p>
                             This document describes the usage of the following datatypes for a correct usage of the Application Profile:
                             <br />
-                            | {%- for datatype in datatypes |sort(attribute=sortattr) %} <a href="#{{ datatype.label[language] | urlencode }}">{{ datatype.label[language] }}</a> | {%- endfor %}
+                            | {%- for datatype in datatypes |sort(attribute=sortattr) %} <a href="#{{ datatype.label[language] | replace(" ","") | urlencode }}">{{ datatype.label[language] }}</a> | {%- endfor %}
                         </p>
                 {% endif %}
     </div>
@@ -334,7 +334,7 @@
     </h2>
     {% for entity in classes | sort(attribute=sortattr) %}
         <section>
-            <h3 id="{{ entity.label[language]| urlencode }}">
+            <h3 id="{{ entity.label[language]| replace(" ","") |urlencode }}">
                 <a href="{{ entity.uri }}"
                    data-toggle="tooltip"
                    data-content="{{ entity.uri }}"
@@ -382,7 +382,7 @@
                     </dt>
                     {% if ((entity.properties | length) > 0 ) %}
                         <dd>
-                            For this entity the following properties are defined: {%- for prop in entity['properties'] | sort(attribute=sortattr) %} <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | urlencode }}">{{ prop.label[language] }}</a>
+                            For this entity the following properties are defined: {%- for prop in entity['properties'] | sort(attribute=sortattr) %} <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }}</a>
                             {% if not loop.last %},{% endif %}
                         {%- endfor %}.
                     </dd>
@@ -427,12 +427,12 @@
                     </thead>
                     <tbody class="supertype">
                         {% for prop in entity['properties'] | sort(attribute=sortattr) %}
-                            <tr id="{{ (entity.label[language] ~ '.' ~ prop.label[language]) | urlencode }}"
+                            <tr id="{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}"
                                 typeof="rdfs:Property"
                                 resource="{{ prop.uri }}"
                                 class="class mandatory">
                                 <td>
-				    <a href="{{ metadata.feedbackurl }}/new?title=Issue%20for%20{{ prop.label[language] }}%20in%20{{ entity.label[language]}}&body=Explain%20your%20issue%20for%20{{ metadata.navigation.self }}%23{{ (entity.label[language] ~ '.' ~ prop.label[language]) | urlencode }}" target="_blank" rel="noopener noreferrer" >
+				    <a href="{{ metadata.feedbackurl }}/new?title=Issue%20for%20{{ prop.label[language] }}%20in%20{{ entity.label[language]}}&body=Explain%20your%20issue%20for%20{{ metadata.navigation.self }}%23{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}" target="_blank" rel="noopener noreferrer" >
 					    <!--                                        <i class="icon">[o]</i> -->
                                         <img src="html/callout.png" loading="lazy" alt="[o]" width="100" height="100"/>
                                     </a>
@@ -447,12 +447,12 @@
                                 <td>
                                     {% for range in prop.scopedrange %}
                                         {% if range['range_uri'] == range['range_puri'] %}
-                                            <a href="#{{ range['range_label'][language] | urlencode }}"
+                                            <a href="#{{ range['range_label'][language] | replace(" ","") | urlencode }}"
                                                data-toggle="tooltip"
                                                data-content="{{ range['range_puri'] }}"
                                                data-placement="right">{{ range['range_label'][language] }}</a>
                                         {% else %}
-                                            <a href="#{{ range['range_label'][language] | urlencode }}" data-placement="right">{{ range['range_label'][language] }}</a>
+                                            <a href="#{{ range['range_label'][language] | replace(" ","") | urlencode }}" data-placement="right">{{ range['range_label'][language] }}</a>
                                         {% endif %}
                                     {% endfor %}
                                 </td>
@@ -491,14 +491,14 @@
         {% for entity in datatypes | sort(attribute=sortattr)%}
             <section>
                 {% if entity.scopeduri %}
-                    <h3 class="h3" id="{{ entity.label[language] | urlencode }}">
+                    <h3 class="h3" id="{{ entity.label[language] | replace(" ","") | urlencode }}">
                         <a href="{{ entity.scopeduri }}"
                            data-toggle="tooltip"
                            data-content="{{ entity.uri }}"
                            data-placement="right">{{ entity.label[language] }}</a>
                     </h3>
                 {% else %}
-                    <h3 class="h3" id="{{ entity.label[language] | urlencode }}">
+                    <h3 class="h3" id="{{ entity.label[language] | replace(" ","") | urlencode }}">
                         <a href="{{ entity.uri }}"
                            data-toggle="tooltip"
                            data-content="{{ entity.uri }}"
@@ -536,7 +536,7 @@
                             </dt>
                             {% if ((entity.properties | length) > 0 ) %}
                                 <dd>
-			            For this datatype are the following properties defined: {%- for prop in entity['properties'] | sort(attribute=sortattr) %} <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | urlencode }}">{{ prop.label[language] }}</a>
+			            For this datatype are the following properties defined: {%- for prop in entity['properties'] | sort(attribute=sortattr) %} <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }}</a>
                                     {% if not loop.last %},{% endif %}
                                 {%- endfor %}.
                             </dd>
@@ -579,12 +579,12 @@
                             </thead>
                             <tbody class="supertype">
                                 {% for prop in entity['properties'] | sort(attribute=sortattr) %}
-                                    <tr id="{{ (entity.label[language] ~ '.' ~ prop.label[language]) | urlencode }}"
+                                    <tr id="{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}"
                                         typeof="rdfs:Property"
                                         resource="{{ prop.uri }}"
                                         class="class mandatory">
                                         <td>
-				           <a href="{{ metadata.feedbackurl }}/new?title=Issue%20for%20{{ prop.label[language] }}%20in%20{{ entity.label[language]}}&body=Explain%20your%20issue%20for%20{{ metadata.navigation.self }}%23{{ (entity.label[language] ~ '.' ~ prop.label[language]) | urlencode }}" target="_blank" rel="noopener noreferrer" >
+				           <a href="{{ metadata.feedbackurl }}/new?title=Issue%20for%20{{ prop.label[language] }}%20in%20{{ entity.label[language]}}&body=Explain%20your%20issue%20for%20{{ metadata.navigation.self }}%23{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}" target="_blank" rel="noopener noreferrer" >
                                                 <i class="icon">[o]</i>
                                            </a>
                                         </td>
@@ -599,12 +599,12 @@
                                         <td>
                                             {% for range in prop.scopedrange %}
 					    	{% if range['range_uri'] == range['range_puri'] %}
-						    <a href="#{{ range['range_label'][language] | urlencode }}"
+						    <a href="#{{ range['range_label'][language] | replace(" ","") | urlencode }}"
 						       data-toggle="tooltip"
 						       data-content="{{ range['range_puri'] }}"
 						       data-placement="right">{{ range['range_label'][language] }}</a>
 						{% else %}
-						    <a href="#{{ range['range_label'][language] | urlencode }}" data-placement="right">{{ range['range_label'][language] }}</a>
+						    <a href="#{{ range['range_label'][language] | replace(" ","") | urlencode }}" data-placement="right">{{ range['range_label'][language] }}</a>
 					     	{% endif %}
                                             {% endfor %}
                                         </td>
@@ -695,7 +695,7 @@
 <tbody>
 {% for entity in classes | sort(attribute=sortattr) %}
 <tr><td>
-		<a href="#{{ entity.label[language] | urlencode }}">{{ entity.label[language] }}</a>
+		<a href="#{{ entity.label[language] | replace(" ","") | urlencode }}">{{ entity.label[language] }}</a>
 	</td><td>
 		<div class="shorten">
 		{{ entity.uri }}
@@ -709,7 +709,7 @@
         {% for prop in entity['properties'] | sort(attribute=sortattr) %}
 	   {% if prop.rawTags['property-usage-scope'] == "mandatory" %}
 	   <tr><td>
-	        <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | urlencode }}">{{ prop.label[language] }} </a>
+	        <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }} </a>
 	     </td><td>
 		<div class="shorten">
 	       {{ prop.uri }}
@@ -721,7 +721,7 @@
         {% for prop in entity['properties'] | sort(attribute=sortattr) %}
 	   {% if prop.rawTags['property-usage-scope'] == "recommended" %}
 	   <tr><td>
-	        <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | urlencode }}">{{ prop.label[language] }} </a>
+	        <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }} </a>
 	     </td><td>
 		<div class="shorten">
 	       {{ prop.uri }}
@@ -733,7 +733,7 @@
         {% for prop in entity['properties'] | sort(attribute=sortattr) %}
 	   {% if prop.rawTags['property-usage-scope'] != "recommended"  and prop.rawTags['property-usage-scope'] != "mandatory" %}
 	   <tr><td>
-	        <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | urlencode }}">{{ prop.label[language] }} </a>
+	        <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }} </a>
 	     </td><td>
 		<div class="shorten">
 	       {{ prop.uri }} 
