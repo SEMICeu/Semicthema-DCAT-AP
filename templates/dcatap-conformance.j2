@@ -11,13 +11,13 @@ It is thus unclear if these requirements apply to a subset or to all codelists.
 In order to conform to this Application Profile, an application that provides metadata MUST:
 <ul>
 <li>Provide a description of the Catalogue, including at least the mandatory properties specified for the class <a href="#Catalogue">Catalogue</a>.</li>
-<li>Provide information for the mandatory properties for <a href="#{{ "Catalogue Record" | urlencode}}">Catalogue Records</a>, if descriptions of Catalogue Records are provided – please note that the provision of descriptions of Catalogue Records is optional.</li>
-<li>Provide descriptions of Datasets in the Catalogue, including at least the mandatory properties for the class <a href="#{{ "Dataset" | urlencode}}">Dataset</a>.</li>
-<li>Provide descriptions of Distributions, if any, of Datasets in the Catalogue, including at least the mandatory properties for the class <a href="#{{ "Distribution" | urlencode}}">Distribution</a>.</li>
+<li>Provide information for the mandatory properties for <a href="#{{ "Catalogue Record" | replace(" ","") | urlencode}}">Catalogue Records</a>, if descriptions of Catalogue Records are provided – please note that the provision of descriptions of Catalogue Records is optional.</li>
+<li>Provide descriptions of Datasets in the Catalogue, including at least the mandatory properties for the class <a href="#{{ "Dataset" | replace(" ","") | urlencode}}">Dataset</a>.</li>
+<li>Provide descriptions of Distributions, if any, of Datasets in the Catalogue, including at least the mandatory properties for the class <a href="#{{ "Distribution" | replace(" ","") | urlencode}}">Distribution</a>.</li>
 
-<li>Provide descriptions of Data Services, if any, of Datasets in the Catalogue, including at least the mandatory properties for the class <a href="#{{ "Data Service" | urlencode}}">Data Service</a>.</li>
+<li>Provide descriptions of Data Services, if any, of Datasets in the Catalogue, including at least the mandatory properties for the class <a href="#{{ "Data Service" | replace(" ","") | urlencode}}">Data Service</a>.</li>
 
-<li>Provide descriptions of all organisations involved in the descriptions of Catalogue and Datasets, including at least the mandatory properties for the class <a href="#{{ "Agent" | urlencode}}">Agent</a>.</li>
+<li>Provide descriptions of all organisations involved in the descriptions of Catalogue and Datasets, including at least the mandatory properties for the class <a href="#{{ "Agent" | replace(" ","") | urlencode}}">Agent</a>.</li>
 <li>Provide descriptions of all category schemes that contain the categories that are asserted in any of the descriptions of Datasets in the Catalogue, including at least the mandatory properties specified in section 4.7.1.</li>
 <li>Provide descriptions of all categories involved in the descriptions of Datasets in the Catalogue, including at least the mandatory properties specified in section 4.8.1.</li>
 </ul>

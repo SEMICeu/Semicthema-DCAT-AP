@@ -12,7 +12,7 @@
 <p>
 The DCAT Application Profile specified in this document has a single property to relate an Agent (typically, an organisation) to a Dataset.
  The only such ‘agent role’ that can be expressed in the current version of the profile is through the property <a href="#{{ "Dataset.publisher" | urlencode}}">publisher</a>, defined as “An entity responsible for making the dataset available”.
-A second property is available in the DCAT recommendation,<a href="#{{ "Dataset.contact point" | urlencode}}">contact point</a>, defined as “Link a dataset to relevant contact information which is provided using VCard”, but this is not an agent role as the value of this property is contact data, rather than a representation of the organisation as such.
+A second property is available in the DCAT recommendation,<a href="#{{ "Dataset.contact point" | replace(" ", "") |urlencode}}">contact point</a>, defined as “Link a dataset to relevant contact information which is provided using VCard”, but this is not an agent role as the value of this property is contact data, rather than a representation of the organisation as such.
 In specific cases, for example in exchanging data among domain-specific portals, it may be useful to express other, more specific agent roles.
 In such cases, extensions to the base profile may be defined using additional properties with more specific meanings.
 </p><p>
