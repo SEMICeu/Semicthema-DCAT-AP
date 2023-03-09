@@ -526,7 +526,7 @@
                                 Subclass of
                                 <dt>
                                     <dd>
-                                        {%- for parent in entity['parents'] %} <a href="{{ parent.scoped_uri }}">{{ parent.label }}</a>
+                                        {%- for parent in entity['parents'] %} <a href="{{ parent.scoped_uri | replace(" ","") }}">{{ parent.label }}</a>
                                         {% if not loop.last %},{% endif %}
                                     {%- endfor %}
                                 </dd>
