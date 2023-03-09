@@ -372,7 +372,7 @@
                         Subclass of
                         <dt>
                             <dd>
-                                {%- for parent in entity['parents'] %} <a href="{{ parent.scoped_uri }}">{{ parent.label }}</a>
+                                {%- for parent in entity['parents'] %} <a href="{{ parent.scoped_uri | replace(" ","") }}">{{ parent.label }}</a>
                                 {% if not loop.last %},{% endif %}
                             {%- endfor %}
                         </dd>
@@ -482,155 +482,58 @@
     </div>
 </section>
 {% endfor %}
+
 </section>
 {% if datatypes %}
     <section>
         <h2>
             Datatypes
         </h2>
+
         {% for entity in datatypes | sort(attribute=sortattr)%}
-            <section>
+	<table class="data-table simple" id="table-mandatory-classes">
+	    <thead>
+		<tr class="data-table__header">
+		    <th class="data-table__header-title--sortable">
+		    </th>
+		    <th class="data-table__header-title--sortable data-table__header-title--sortable-active">
+			Class
+		    </th>
+		    <th class="data-table__header-title--sortable">
+			Definition
+		    </th>
+		</tr>
+	    </thead>
+	    <tbody class="supertype">
+		<tr><td>
+                   <a href="{{ metadata.feedbackurl }}/new?title=Issue%20for%20{{ entity.name }}&body=Explain%20your%20issue"}}>
+                     <img src="html/callout.png" loading="lazy" alt="(create issue)" width="50" height="50"/>
+		   </a>
+		</td><td>
                 {% if entity.scopeduri %}
-                    <h3 class="h3" id="{{ entity.label[language] | replace(" ","") | urlencode }}">
+                    <div id="{{ entity.label[language] | replace(" ","") | urlencode }}">
                         <a href="{{ entity.scopeduri }}"
                            data-toggle="tooltip"
                            data-content="{{ entity.uri }}"
                            data-placement="right">{{ entity.label[language] }}</a>
-                    </h3>
+                    </div>
                 {% else %}
-                    <h3 class="h3" id="{{ entity.label[language] | replace(" ","") | urlencode }}">
+                    <div id="{{ entity.label[language] | replace(" ","") | urlencode }}">
                         <a href="{{ entity.uri }}"
                            data-toggle="tooltip"
                            data-content="{{ entity.uri }}"
                            data-placement="right">{{ entity.label[language] }}</a>
-                    </h3>
-                {% endif %}
-                <div class="region region--no-space-top">
-                    <dl>
-                        <dt>
-                            Definition
-                        </dt>
-                        <dd>
-                            {{ entity.description[language] }}
-                        </dd>
-                        {% if entity.usage[language] %}
-                            <dt>
-                                Usage Note
-                            </dt>
-                            <dd>
-                                {{ entity.usage[language] | safe }}
-                            </dd>
-                        {% endif %}
-                        {% if ((entity.parents | length) > 0 ) %}
-                            <dt>
-                                Subclass of
-                                <dt>
-                                    <dd>
-                                        {%- for parent in entity['parents'] %} <a href="{{ parent.scoped_uri | replace(" ","") }}">{{ parent.label }}</a>
-                                        {% if not loop.last %},{% endif %}
-                                    {%- endfor %}
-                                </dd>
-                            {% endif %}
-                            <dt>
-                                Properties
-                            </dt>
-                            {% if ((entity.properties | length) > 0 ) %}
-                                <dd>
-			            For this datatype are the following properties defined: {%- for prop in entity['properties'] | sort(attribute=sortattr) %} <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }}</a>
-                                    {% if not loop.last %},{% endif %}
-                                {%- endfor %}.
-                            </dd>
-                        {% else %}
-                            <dd>
-                                No properties have been defined for this datatype.
-                            </dd>
-                        {% endif %}
-                    </dl>
-                    <dd>
-                        Add an issue for this property <a href="{{ metadata.feedbackurl }}/new?title=Issue%20for%20{{ entity.name }}&body=Explain%20your%20issue">here</a>.
-                    </dd>
-                </div>
-                {% if ((entity.properties | length) > 0 ) %}
-                    <div class="u-table-overflow">
-                        <table class="data-table simple" id="table-mandatory-classes">
-                            <thead>
-                                <tr class="data-table__header">
-                                    <th class="data-table__header-title--sortable">
-                                    </th>
-                                    <th class="data-table__header-title--sortable data-table__header-title--sortable-active">
-                                        Property
-                                    </th>
-                                    <th class="data-table__header-title--sortable">
-                                        Expected Range
-                                    </th>
-                                    <th class="data-table__header-title--sortable">
-                                        Cardinality
-                                    </th>
-                                    <th class="data-table__header-title--sortable">
-                                        Definition
-                                    </th>
-                                    <th class="data-table__header-title--sortable">
-                                        Usage Note
-                                    </th>
-                                    <th class="data-table__header-title--sortable">
-                                        Codelist
-                                    </th>
-                                </tr>
-                            </thead>
-                            <tbody class="supertype">
-                                {% for prop in entity['properties'] | sort(attribute=sortattr) %}
-                                    <tr id="{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}"
-                                        typeof="rdfs:Property"
-                                        resource="{{ prop.uri }}"
-                                        class="class mandatory">
-                                        <td>
-				           <a href="{{ metadata.feedbackurl }}/new?title=Issue%20for%20{{ prop.label[language] }}%20in%20{{ entity.label[language]}}&body=Explain%20your%20issue%20for%20{{ metadata.navigation.self }}%23{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}" target="_blank" rel="noopener noreferrer" >
-                                                <i class="icon">[o]</i>
-                                           </a>
-                                        </td>
-                                        <td>
-                                            <code property="rdfs:label">
-                                                <a href="{{ prop.uri }}"
-                                                   data-toggle="tooltip"
-                                                   data-content="{{ prop.uri }}"
-                                                   data-placement="right">{{ prop.label[language] }}</a>
-                                            </code>
-                                        </td>
-                                        <td>
-                                            {% for range in prop.scopedrange %}
-					    	{% if range['range_uri'] == range['range_puri'] %}
-						    <a href="#{{ range['range_label'][language] | replace(" ","") | urlencode }}"
-						       data-toggle="tooltip"
-						       data-content="{{ range['range_puri'] }}"
-						       data-placement="right">{{ range['range_label'][language] }}</a>
-						{% else %}
-						    <a href="#{{ range['range_label'][language] | replace(" ","") | urlencode }}" data-placement="right">{{ range['range_label'][language] }}</a>
-					     	{% endif %}
-                                            {% endfor %}
-                                        </td>
-                                        <td>
-                                            {{ prop['cardinality'] }}
-                                        </td>
-                                        <td property="rdfs:comment">
-                                            {{ prop.description[language] }}
-                                        </td>
-                                        <td property="skos:scopeNote">
-                                            {{ prop.usage[language] | safe }}
-                                        </td>
-                                        <td>
-                                            {% if prop['codelist_uri'] %}<a href="{{ prop['codelist_uri'] }}">Link</a>{% endif %}
-                                        </td>
-                                    </tr>
-                                {% endfor %}
-                            </tbody>
-                        </table>
                     </div>
                 {% endif %}
-            </section>
-            {# </div> #}
-        {% endfor %}
-    </section>
-{% endif %}
+		</td><td>
+                    {{ entity.description[language] }}
+		</td></tr>
+            </tbody>
+	</table>
+
+        {%- endfor %}
+
+</section>
 
 <section class="informative">
     <h2 aria-level="1" role="heading" id="h2_sotd">
