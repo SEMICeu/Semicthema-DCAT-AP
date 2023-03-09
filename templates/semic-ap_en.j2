@@ -484,11 +484,14 @@
 {% endfor %}
 
 </section>
+
 {% if datatypes %}
     <section>
         <h2>
             Datatypes
         </h2>
+
+	The following datatypes are used within this specification.
 
         {% for entity in datatypes | sort(attribute=sortattr)%}
 	<table class="data-table simple" id="table-mandatory-classes">
@@ -534,6 +537,7 @@
         {%- endfor %}
 
 </section>
+{% endif %}
 
 <section class="informative">
     <h2 aria-level="1" role="heading" id="h2_sotd">
