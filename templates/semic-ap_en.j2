@@ -352,7 +352,7 @@
 		   Referentie in DCAT
 		</dt>
 		    <dd>
-		    <a href="{{ entity.rawTags['DCAT'] }}">Link</a>i
+		    <a href="{{ entity.rawTags['DCAT'] }}">Link</a>
 		    </dd>
 		{% endif %}
                 {% if entity.usage[language] %}
@@ -397,7 +397,7 @@
                 <table class="data-table simple" id="table-mandatory-classes">
                     <thead>
                         <tr class="data-table__header">
-                            <th class="data-table__header-title--sortable" style="width:2%">
+                            <th class="data-table__header-title--sortable" style="width:5%">
                             </th>
                             <th class="data-table__header-title--sortable data-table__header-title--sortable-active" style="width:12%">
                                 Property
@@ -414,9 +414,11 @@
                             <th class="data-table__header-title--sortable" style="width:30%">
                                 Usage
                             </th>
+			    <!--
                             <th class="data-table__header-title--sortable" style="width:3%">
                                 Codelist
                             </th>
+			    -->
                             <th class="data-table__header-title--sortable" style="width:5%">
                                 DCAT
                             </th>
