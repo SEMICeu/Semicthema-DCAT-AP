@@ -308,12 +308,16 @@
                         <p>
                             This document describes the usage of the following main entities for a correct usage of the Application Profile:
                             <br />
-                            | {%- for class in classes |sort(attribute=sortattr) %} <a href="#{{ class.label[language] | replace(" ","") | urlencode }}">{{ class.label[language] }}</a> | {%- endfor %}
+                            | {%- for class in classes |sort(attribute=sortattr) %} 
+			      {%- if entity.rawTags['class-usage-scope'] == "main" %}
+			      <a href="#{{ class.label[language] | replace(" ","") | urlencode }}">{{ class.label[language] }}</a> | {%- endif %}{%- endfor %}
                         </p>
                         <p>
                             The main entities are supported by:
                             <br />
-                            | {%- for class in classes |sort(attribute=sortattr) %} <a href="#{{ class.label[language] | replace(" ","") | urlencode }}">{{ class.label[language] }}</a> | {%- endfor %}
+                            | {%- for class in classes |sort(attribute=sortattr) %} 
+			      {%- if entity.rawTags['class-usage-scope'] != "main" %}
+			      <a href="#{{ class.label[language] | replace(" ","") | urlencode }}">{{ class.label[language] }}</a> | {%- endif %}{%- endfor %}
                         </p>
                 {% endif %}
                 {% if ( ( datatypes | length ) > 0 ) %}
