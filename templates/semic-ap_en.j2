@@ -332,7 +332,9 @@
     <h2>
         Entities
     </h2>
-    {% for entity in classes | select( entity.rawTags['class-usage-scope'] == "main" ) | sort(attribute=sortattr) %}
+
+
+    {% macro renderentity(entity) %}
         <section>
             <h3 id="{{ entity.label[language]| replace(" ","") |urlencode }}">
                 <a href="{{ entity.uri }}"
@@ -482,6 +484,13 @@
         {% endif %}
     </div>
 </section>
+
+{% endmacro %}
+
+{% for entity in classes | | sort(attribute=sortattr) %}
+{% if entity.rawTags['class-usage-scope'] == "main"   %}
+   {{ renderentity(entity) }}
+{% endif %}
 {% endfor %}
 
 </section>
