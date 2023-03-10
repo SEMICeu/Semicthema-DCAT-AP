@@ -332,7 +332,7 @@
     <h2>
         Entities
     </h2>
-    {% for entity in classes | sort(attribute=sortattr) %}
+    {% for entity in classes | select( entity.rawTags['class-usage-scope'] == "main" ) | sort(attribute=sortattr) %}
         <section>
             <h3 id="{{ entity.label[language]| replace(" ","") |urlencode }}">
                 <a href="{{ entity.uri }}"
@@ -341,6 +341,7 @@
                    data-placement="right">{{ entity.label[language] }}</a>
 
             </h3>
+	        <!-- XXX an image in the h3 will break the rendering of the Table Of Contents of Respec -->
                 <a href="{{ metadata.feedbackurl }}/new?title=Issue%20for%20{{ entity.name }}&body=Explain%20your%20issue"}}>
                    <img src="html/callout.png" loading="lazy" alt="(create issue)" width="20" height="20"/>
 		</a>
