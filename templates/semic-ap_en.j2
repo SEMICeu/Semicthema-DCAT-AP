@@ -329,9 +329,6 @@
 
 
 <section>
-    <h2>
-        Entities
-    </h2>
 
 
     {% macro renderentity(entity) %}
@@ -487,8 +484,26 @@
 
 {% endmacro %}
 
-{% for entity in classes | | sort(attribute=sortattr) %}
+<h2>
+   Main Entities
+</h2>
+The main entities are those that form the core of the Application Profile.
+
+{% for entity in classes | sort(attribute=sortattr) %}
 {% if entity.rawTags['class-usage-scope'] == "main"   %}
+   {{ renderentity(entity) }}
+{% endif %}
+{% endfor %}
+
+<h2>
+   Supportive Entities
+</h2>
+The supportive entities are supporting the main entities in the Application Profile. 
+They are included in the Application Profile because they form the range of properties.
+
+
+{% for entity in classes | sort(attribute=sortattr) %}
+{% if entity.rawTags['class-usage-scope'] == "supportive"   %}
    {{ renderentity(entity) }}
 {% endif %}
 {% endfor %}
