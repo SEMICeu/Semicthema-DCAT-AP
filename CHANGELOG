@@ -6,6 +6,7 @@
 
 10-03-2023
  - align the diagram and specification text
-	add the optional property temporal coverage which was shown on the diagram to the specification. 
+	+ add the optional property temporal coverage which was shown on the diagram to the specification. 
             This carries also the additional information that for Catalogues this is optional while for Datasets it is recommended. 
- 
+        + the diagram showed correctly the usage of primary topic to Dataset and Data Service. 
+            However that representation made the max-cardinality expression ambigous. Therefore now the range is set to the abstract super class Catalogued Resource.
