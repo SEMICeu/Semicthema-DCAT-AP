@@ -22,4 +22,11 @@ The organisation and meaning of the git branches are documented in this table.
 
 | Branch | Purpose | Active (y/n) |
 | ------ | --------- | ---------------- | 
-|  |  |  |
+| main   | DCAT-AP profile 2.x | y |
+| voc    | r5r namespace | y |
+| 3.0    | new major release alignment with DCAT 3.0 | y |
+| hvd    | annex for HVD | y |
+
+
+### TODO
+ [] integrate past guidelines in the text https://joinup.ec.europa.eu/collection/semantic-interoperability-community-semic/solution/dcat-application-profile-implementation-guidelines.
