@@ -3,7 +3,7 @@
   "name": "hvd",
   "type": "ap",
   "eap": "DCAT-AP.eap",
-  "diagram": "DCAT-AP",
+  "diagram": "DCAT-AP-hvd",
   "publication-state": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
   "publication-date": "2023-02-22",
   "license": "https://creativecommons.org/licenses/by/4.0/",
