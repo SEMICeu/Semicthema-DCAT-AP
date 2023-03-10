@@ -1,6 +1,6 @@
 [
 {
-  "name": "dcat-ap",
+  "name": "hvd",
   "type": "ap",
   "eap": "DCAT-AP.eap",
   "diagram": "DCAT-AP",
@@ -16,7 +16,7 @@
     {
       "language":"en",
       "template":"dcat-ap.j2",
-      "title": "DCAT-AP",
+      "title": "DCAT-AP High Value Datasets",
       "translationjson":"dcat-ap_en.json",
       "mergefile":"dcat-ap_en_merged.jsonld"
     }

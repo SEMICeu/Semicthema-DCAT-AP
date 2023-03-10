@@ -9,24 +9,7 @@ Reference herein to any specific products, specifications, process, or service b
 All care has been taken by the author to ensure that s/he has obtained, where necessary, permission to use any parts of manuscripts including illustrations, maps, and graphs, on which intellectual property rights already exist from the titular holder(s) of such rights or from her/his or their legal representative.
 
 
+# HVD branch
 
-## Administrative information
+This branch contains the annex of DCAT-AP for the High Value Datasets
 
-### Tags
-To refer to the available git tags to create a publication point from, see the "Releases" tab of this repo.
-
-
-### Branches
-The organisation and meaning of the git branches are documented in this table.
-
-
-| Branch | Purpose | Active (y/n) |
-| ------ | --------- | ---------------- | 
-| main   | DCAT-AP profile 2.x | y |
-| voc    | r5r namespace | y |
-| 3.0    | new major release alignment with DCAT 3.0 | y |
-| hvd    | annex for HVD | y |
-
-
-### TODO
- [] integrate past guidelines in the text https://joinup.ec.europa.eu/collection/semantic-interoperability-community-semic/solution/dcat-application-profile-implementation-guidelines.

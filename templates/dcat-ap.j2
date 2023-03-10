@@ -2,31 +2,38 @@
 
 {% block introduction %}
 <h3>Context</h3>
+In light of the growing importance of data, the European Commission has adopted an <href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138">implementing act</a> focused on high-value datasets on 21 December 2022. 
+The implementing regulation groups the datasets in a list of six high-value datasets thematic categories: geospatial, earth observation and environment, meteorological, statistics, companies and company ownership, and mobility. 
+The <a href="https://data.europa.eu">Portal for European Data</a> has published an easy to read <a href="https://data.europa.eu/en/publications/datastories/high-value-datasets-overview-through-visualisation"> overview</a>.
+
+<h3>Scope</h3>
 <p>
-This document has been prepared in the context of Action 1.1 – Improving semantic interoperability in European eGovernment systems  of the European Commission’s Interoperability Solutions for European Public Administrations (ISA) programme [[ISA]].
+This document provides the guidelines for how to use DCAT-AP for a dataset that is subject to the requirements imposed by the high-value dataset implementing act.
+The document is called the "usage guidelines of DCAT-AP for High Value Datasets", in short DCAT-AP HVD.
+
 </p><p>
-Studies conducted on behalf of the European Commission  show that businesses and citizens still face difficulties in finding and re-using public sector information. In its communication on Open Data  of 12 December 2011, the European Commission states that the availability of the information in a machine-readable format as well as a thin layer of commonly agreed metadata could facilitate data cross-reference and interoperability and therefore considerably enhance its value for reuse.
+To understand these guidelines it is important to realize that the High-Value Dataset implementing regulation applies 
+to a subset of all the datasets that are collected by (Open) Data Portals in Europe.
+A single catalogue contains catalogued resources which are within and outside scope of the High-Value Dataset implementing regulation.
+
 </p><p>
-Much of the public sector information that would benefit from interoperability is published as datasets in data portals. Therefore, an agreement on a common format for data exchange would support the sharing, discovery and re-use of this data.
+This document supports the need for a common usage of DCAT-AP for catalogued resources within the scope of the High-Value Dataset implementing regulation.
+When conforming to these guidelines a dataset within the scope of the regulation will have satisfied the minimum metadata requirements to be included in the mandatory reporting of the regulation.
+It, however,  does not mean an automated compliance with the regulation because certains aspects are beyond DCAT-AP.
+For instance, the regulation imposes certain data aspects to be present, or the licencing requires to be more permissive as CC-By 4.0. 
+Such requirements cannot be verified by just inspecting the DCAT-AP description, but the DCAT-AP description will assist in the assessment.
+
 </p><p>
-This document is the result of the major semantic change release process described in the Change and Release Management Policy for DCAT-AP  and was built starting from DCAT-AP version 1.2.1 [[dcat-ap-20190528]]. 
+DCAT-AP HVD supports the implementers of the regulation in their assessment of their state of play. 
+When applying the guidelines to the metadata of their datasets, that are in scope of the regulation, this will raise the necessary attention points to drive towards conformance.
+And at the same time, this effort will create an immediate benefit the European citizens and businesses.
+Any improvement of the metadata will immediately flow throughout the European network of (Open) Data Portals and thus increase the level of metadata quality.
+
 </p>
 
-<h3>Scope of the revision</h3>
-<p>
-The objective of this work is to produce an updated release of the DCAT Application Profile based on numerous requests for change coming from real-world implementations of the specification listed on github since the previous release.  
-</p><p>
-The Application Profile specified in this document is based on the specification of the Data Catalog Vocabulary (DCAT) [[vocab-dcat-2]] developed under the responsibility of the Government Linked Data Working Group  at W3C. DCAT is an RDF  vocabulary designed to facilitate interoperability between data catalogues published on the Web. Additional classes and properties from other well-known vocabularies are re-used where necessary.
-</p><p>
-The work does not cover implementation issues like mechanisms for exchange of data and expected behaviour of systems implementing the Application Profile other than what is defined in the Conformance Statement in section [[[#conformance]]].
-</p><p>
-The Application Profile is intended to facilitate data exchange and therefore the classes and properties defined in this document are only relevant for the data to be exchanged; there are no requirements for communicating systems to implement specific technical environments. The only requirement is that the systems can export and import data in RDF in conformance with this Application Profile.
-</p>
 
-<h3>The DCAT specification</h3>
-The DCAT Application Profile defined in this document is based on the specification of the Data Catalog Vocabulary (DCAT) of 16 January 2014 , and the Data Catalog Vocabulary (DCAT) - Version 2, W3C Recommendation 04 February 2020 [[vocab-dcat-2]].
+</section>
 {% endblock %}
-
 
 
 {% block terminology %}
@@ -49,12 +56,6 @@ In the given context, the term "processing" means that receivers must accept inc
 
 <h3>Used Prefixes</h3>
 
-<p class="ednote" title="To Be investigated">
-The following prefixes should be checked for their use.
-schema: http://schema.org/
-vann: http://purl.org/vocab/vann/
-voaf: http://purl.org/vocommons/voaf#
-</p>
 
         <table id="table-namespaces" class="simple">
             <thead><tr><th>Prefix</th><th>Namespace IRI</th></tr></thead>
@@ -84,17 +85,19 @@ voaf: http://purl.org/vocommons/voaf#
 
 {% block overviewintro %}
 <p>
-DCAT-AP is a DCAT profile for sharing information about Catalogues containing Datasets and Data Services descriptions in Europe. The core classes of the Application Profile are thus the classes Catalogue, Dataset, Distribution and Data Service. DCAT-AP allows Catalogues of only Datasets, but also Catalogues of only Data Services, but usually it will be a mixture of both.
+DCAT-AP is a DCAT profile for sharing information about Catalogues containing Datasets and Data Services descriptions in Europe. 
+The core classes of the Application Profile are thus the classes Catalogue, Dataset, Distribution and Data Service. 
+DCAT-AP allows Catalogues of only Datasets, but also Catalogues of only Data Services, but usually it will be a mixture of both.
 </p><p>
-The properties of the core classes may enforce the existence of other classes. One such important class is the class Agent. However in contrast to the core classes, DCAT-AP leaves a lot of freedom to the implementors to shape them to their needs. Only minimal expectations are expressed by DCAT-AP.
+The properties of the core classes may enforce the existence of other classes. 
+One such important class is the class Agent. 
+However in contrast to the core classes, DCAT-AP leaves a lot of freedom to the implementors to shape them to their needs. i
+Only minimal expectations are expressed by DCAT-AP.
 </p><p>
 Elaborated statements about the expectations are found in section [[[#conformance]]] describing DCAT-AP conformance.
 </p><p>
 To improve the coherency between shared Dataset, Distribution and Data Service, DCAT-AP provides additional guidelines found in this document. 
 
-</p><p>
-The list of included properties contain a selection of the properties from the W3C DCAT 2.0 specification [[vocab-dcat-2]]  on which DCAT-AP expresses additional constraints or on which DCAT-AP wants to emphasize their usage. Any property that is mentioned in DCAT applicable to a class but not explicitly is listed DCAT-AP is considered an optional field for DCAT-AP for that class. It means that for these properties DCAT-AP has no use cases that require additional usage considerations beyond ‘use the property as DCAT specifies’.
-</p>
 
 <h3>Application profile diagram</h3>
 
@@ -121,15 +124,6 @@ The cardinalities and qualifications are included in the figure.
 {% endblock %}
 
 {% block conformance %}
-<section>
-    <h2>
-        Conformance
-    </h2>
-  <p class="ednote" title="To Be investigated">
-  The next section is from the original document. It would be good to position the content in an agreed structure.
-  </p>
-  {% include "dcatap-conformance.j2" ignore missing %}
-</section>
 {% endblock %}
 
 
@@ -137,10 +131,5 @@ The cardinalities and qualifications are included in the figure.
   {% include "dcatap-cv.j2" ignore missing %}
   {% include "dcatap-legal.j2" ignore missing %}
   {% include "dcatap-conformance.j2" ignore missing %}
-  {% include "dcatap-agentroles.j2" ignore missing %}
-  {% include "dcatap-multilingual.j2" ignore missing %}
-  {% include "guidelines.j2" ignore missing %}
-  {% include "hvd.j2" ignore missing %}
-  {% include "dcatap-validation.j2" ignore missing %}
 {% endblock %}
 
