@@ -306,14 +306,19 @@
     <div id="overview">
                 {% if ( ( classes | length > 0)   ) %}
                         <p>
-                            This document describes the usage of the following entities for a correct usage of the Application Profile:
+                            This document describes the usage of the following main entities for a correct usage of the Application Profile:
+                            <br />
+                            | {%- for class in classes |sort(attribute=sortattr) %} <a href="#{{ class.label[language] | replace(" ","") | urlencode }}">{{ class.label[language] }}</a> | {%- endfor %}
+                        </p>
+                        <p>
+                            The main entities are supported by:
                             <br />
                             | {%- for class in classes |sort(attribute=sortattr) %} <a href="#{{ class.label[language] | replace(" ","") | urlencode }}">{{ class.label[language] }}</a> | {%- endfor %}
                         </p>
                 {% endif %}
                 {% if ( ( datatypes | length ) > 0 ) %}
                         <p>
-                            This document describes the usage of the following datatypes for a correct usage of the Application Profile:
+                            And supported by these datatypes:
                             <br />
                             | {%- for datatype in datatypes |sort(attribute=sortattr) %} <a href="#{{ datatype.label[language] | replace(" ","") | urlencode }}">{{ datatype.label[language] }}</a> | {%- endfor %}
                         </p>
@@ -494,7 +499,9 @@ The main entities are those that form the core of the Application Profile.
    {{ renderentity(entity) }}
 {% endif %}
 {% endfor %}
+</section>
 
+<section>
 <h2>
    Supportive Entities
 </h2>
@@ -503,14 +510,13 @@ They are included in the Application Profile because they form the range of prop
 
 
 {% for entity in classes | sort(attribute=sortattr) %}
-{% if entity.rawTags['class-usage-scope'] == "supportive"   %}
+{% if entity.rawTags['class-usage-scope'] != "main"   %}
    {{ renderentity(entity) }}
 {% endif %}
 {% endfor %}
 
 </section>
 
-{% if datatypes %}
     <section>
         <h2>
             Datatypes
@@ -562,7 +568,6 @@ They are included in the Application Profile because they form the range of prop
 
 
 </section>
-{% endif %}
 
 <section class="informative">
     <h2 aria-level="1" role="heading" id="h2_sotd">
