@@ -272,7 +272,7 @@
 		  This specification </span> of <a rel="cc:attributionURL" property="cc:attributionName" href="ORGANISATION" xmlns:cc="http://creativecommons.org/ns#">ORGANISATION </a> 
 	          is published under <a href="{{ metadata.license }}" rel="license">"CC0"</a>.
 	-->
-             Copyright © 2023 European Union. All material in this repository is published under the license CC-By 4.0, unless explicitly otherwise mentioned.
+             Copyright © 2021 European Union. All material in this repository is published under the license CC-BY 4.0, unless explicitly otherwise mentioned.
         </p>
     {% endblock %}
 </section>
@@ -362,7 +362,7 @@
                 </dd>
                 {% if entity.rawTags['DCAT'] %}
 		<dt>
-		   Referentie in DCAT
+		   Reference in DCAT
 		</dt>
 		    <dd>
 		    <a href="{{ entity.rawTags['DCAT'] }}">Link</a>
@@ -632,7 +632,7 @@ They are included in the Application Profile because they form the range of prop
 
 
 <table id="table-quickoverview" class="simple">
-<thead><tr><th>Class</th><th>Class IRI</th><th>Properties</th>></tr></thead>
+<thead><tr><th>Class</th><th>Class IRI</th><th>Properties</th></tr></thead>
 <tbody>
 {% for entity in classes | sort(attribute=sortattr) %}
 <tr><td>
