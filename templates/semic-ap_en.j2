@@ -74,6 +74,7 @@
 		]
 
 
+   {% block respecconfig %}
     var respecConfig = {
       edDraftURI: "{{metadata.navigation.self}}",
       latestVersion: "{{metadata.navigation.prev}}",
@@ -114,6 +115,9 @@
 
       }
     };
+
+    {% endblock %}
+
     </script>
     <style>
       .figure img, .sidefigure img, figure img, .figure object, .sidefigure object, figure object, img, .img {
