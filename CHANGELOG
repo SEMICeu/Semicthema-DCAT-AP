@@ -5,5 +5,6 @@
   - add properties DatasetSeries
   - add properties DatasetInSeries (subclass of Dataset)
   - align diagram
+  - add section on deprecated terms
 
 
