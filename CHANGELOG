@@ -1,2 +1,9 @@
 23-03-2023
   - initialize model for DCAT-AP 3.0 integration.
+
+31-03-2023
+  - add properties DatasetSeries
+  - add properties DatasetInSeries (subclass of Dataset)
+  - align diagram
+
+
