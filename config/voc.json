@@ -15,7 +15,7 @@
   "translation": [
     {
       "language":"en",
-      "template":"dcat-ap.j2",
+      "template":"r5r.j2",
       "title": "DCAT-AP Vocabulary",
       "translationjson":"dcat-ap_en.json",
       "mergefile":"dcat-ap_en_merged.jsonld"
