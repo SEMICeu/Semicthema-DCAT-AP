@@ -362,7 +362,7 @@
                         </tr>
                     </thead>
 		    <tbody> 
-                        <tr id="{{ (entity.label[language] ~ '.uri' | replace(" ","") | urlencode }}">
+                        <tr id="{{ ( entity.label[language] ~ '.uri' ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
 				   URI
@@ -371,7 +371,7 @@
 				{{ entity.uri }}
 				</td>
 			</tr>
-                        <tr id="{{ (entity.label[language] ~ '.label' | replace(" ","") | urlencode }}">
+                        <tr id="{{ ( entity.label[language] ~ '.label' ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
 				   label
@@ -380,7 +380,7 @@
 				{{ entity.label[language]}}
 				</td>
 			</tr>
-                        <tr id="{{ (entity.label[language] ~ '.definition' | replace(" ","") | urlencode }}">
+                        <tr id="{{ ( entity.label[language] ~ '.definition' ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
 				   definition
@@ -389,7 +389,7 @@
 				{{ entity.description[language]}}
 				</td>
 			</tr>
-                        <tr id="{{ (entity.label[language] ~ '.usage' | replace(" ","") | urlencode }}">
+                        <tr id="{{ ( entity.label[language] ~ '.usage'  ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
 				   usage 
@@ -398,7 +398,7 @@
 				{{ entity.usage[language] | safe }}
 				</td>
 			</tr>
-                        <tr id="{{ (entity.label[language] ~ '.subclass' | replace(" ","") | urlencode }}">
+                        <tr id="{{ ( entity.label[language] ~ '.subclass' ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
 				   subclass of 
@@ -438,7 +438,7 @@
                         </tr>
                     </thead>
 		    <tbody> 
-                        <tr id="{{ (entity.label[language] ~ '.uri' | replace(" ","") | urlencode }}">
+                        <tr id="{{ ( entity.label[language] ~ '.uri' ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
 				   URI
@@ -447,7 +447,7 @@
 				{{ entity.uri }}
 				</td>
 			</tr>
-                        <tr id="{{ (entity.label[language] ~ '.label' | replace(" ","") | urlencode }}">
+                        <tr id="{{ ( entity.label[language] ~ '.label' )  | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
 				   label
@@ -456,7 +456,7 @@
 				{{ entity.label[language]}}
 				</td>
 			</tr>
-                        <tr id="{{ (entity.label[language] ~ '.definition' | replace(" ","") | urlencode }}">
+                        <tr id="{{ ( entity.label[language] ~ '.definition' ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
 				   definition
@@ -465,7 +465,7 @@
 				{{ entity.description[language]}}
 				</td>
 			</tr>
-                        <tr id="{{ (entity.label[language] ~ '.usage' | replace(" ","") | urlencode }}">
+                        <tr id="{{ ( entity.label[language] ~ '.usage' ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
 				   usage 
@@ -474,7 +474,7 @@
 				{{ entity.usage[language] | safe }}
 				</td>
 			</tr>
-                        <tr id="{{ (entity.label[language] ~ '.domain' | replace(" ","") | urlencode }}">
+                        <tr id="{{ ( entity.label[language] ~ '.domain' ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
 				   domain
@@ -485,7 +485,7 @@
                                 {%- endfor %}
 				</td>
 			</tr>
-                        <tr id="{{ (entity.label[language] ~ '.range' | replace(" ","") | urlencode }}">
+                        <tr id="{{ ( entity.label[language] ~ '.range' ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
 				   range
@@ -496,7 +496,7 @@
                                 {%- endfor %}
 				</td>
 			</tr>
-                        <tr id="{{ (entity.label[language] ~ '.subproperty' | replace(" ","") | urlencode }}">
+                        <tr id="{{ ( entity.label[language] ~ '.subproperty' )  | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
 				   subproperty of 
@@ -536,7 +536,7 @@
                         </tr>
                     </thead>
 		    <tbody> 
-                        <tr id="{{ (entity.label[language] ~ '.uri' | replace(" ","") | urlencode }}">
+                        <tr id="{{ ( entity.label[language] ~ '.uri' ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
 				   URI
@@ -545,7 +545,7 @@
 				{{ entity.uri }}
 				</td>
 			</tr>
-                        <tr id="{{ (entity.label[language] ~ '.label' | replace(" ","") | urlencode }}">
+                        <tr id="{{ ( entity.label[language] ~ '.label' ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
 				   label
@@ -554,7 +554,7 @@
 				{{ entity.label[language]}}
 				</td>
 			</tr>
-                        <tr id="{{ (entity.label[language] ~ '.definition' | replace(" ","") | urlencode }}">
+                        <tr id="{{ ( entity.label[language] ~ '.definition' ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
 				   definition
@@ -563,7 +563,7 @@
 				{{ entity.description[language]}}
 				</td>
 			</tr>
-                        <tr id="{{ (entity.label[language] ~ '.usage' | replace(" ","") | urlencode }}">
+                        <tr id="{{ ( entity.label[language] ~ '.usage' ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
 				   usage 
@@ -572,7 +572,7 @@
 				{{ entity.usage[language] | safe }}
 				</td>
 			</tr>
-                        <tr id="{{ (entity.label[language] ~ '.domain' | replace(" ","") | urlencode }}">
+                        <tr id="{{ ( entity.label[language] ~ '.domain' )  | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
 				   domain
@@ -583,7 +583,7 @@
                                 {%- endfor %}
 				</td>
 			</tr>
-                        <tr id="{{ (entity.label[language] ~ '.range' | replace(" ","") | urlencode }}">
+                        <tr id="{{ ( entity.label[language] ~ '.range' ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
 				   range
@@ -594,7 +594,7 @@
                                 {%- endfor %}
 				</td>
 			</tr>
-                        <tr id="{{ (entity.label[language] ~ '.subproperty' | replace(" ","") | urlencode }}">
+                        <tr id="{{ ( entity.label[language] ~ '.subproperty' ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
 				   subproperty of 
