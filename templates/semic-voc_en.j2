@@ -630,7 +630,7 @@ This section lists the classes matching the base namespace of this vocabulary.
 This section lists the properties matching the base namespace of this vocabulary.
 
 
-{% for entity in classes | sort(attribute=sortattr) %}
+{% for entity in properties | sort(attribute=sortattr) %}
    {{ renderproperty(entity) }}
 {% endfor %}
 
@@ -642,7 +642,7 @@ This section lists the classes and properties that are mapped on external URIs.
 Either these are reused as-is, i.e. with no formal additional constraints compared to those retrievable via dereferencing the URI, or they are reused with terminological changes, i.e. having additional changes restricting the use to the needs of this vocabulary context.
 
 
-{% for entity in classes | sort(attribute=sortattr) %}
+{% for entity in external_terms | sort(attribute=sortattr) %}
    {{ renderexternal(entity) }}
 {% endfor %}
 
