@@ -306,37 +306,6 @@
 </section>
 {% endblock %}
 
-<section id="specoverview">
-    <h2>Overview</h2>
-    {% block overviewintro %}
-    {% endblock %}
-    <div id="overview">
-                {% if ( ( classes | length > 0)   ) %}
-                        <p>
-                            This document defines the following classes:
-                            <br />
-                            | {%- for class in classes |sort(attribute=sortattr) %} 
-			      <a href="#{{ class.label[language] | replace(" ","") | urlencode }}">{{ class.label[language] }}</a> | {%- endfor %}
-                        </p>
-                {% endif %}
-                {% if ( ( datatypes | length ) > 0 ) %}
-                        <p>
-                            And supported by these datatypes:
-                            <br />
-                            | {%- for datatype in datatypes |sort(attribute=sortattr) %} <a href="#{{ datatype.label[language] | replace(" ","") | urlencode }}">{{ datatype.label[language] }}</a> | {%- endfor %}
-                        </p>
-                {% endif %}
-    </div>
-    <div>
-        <a href="{{ documentroot }}/html/overview.jpg"
-           target="_blank">
-            <img src="{{ documentroot }}/html/overview.jpg"/>
-        </a>
-    </div>
-</section>
-
-
-<section>
 
 
     {% macro renderclass(entity) %}
@@ -516,7 +485,7 @@
     {% macro renderexternal(entity) %}
 
     <h3>{{ entity.label[language] }}</h3>
-    <table id="table-term-{{ entity.name }}">
+    <table class="def" id="table-term-{{ entity.name }}">
                     <thead>
                         <tr >
                             <th class="" style="width:5%">
@@ -613,6 +582,7 @@
 
 
 
+<section>
 <h2>
    Classes
 </h2>
@@ -633,6 +603,7 @@ This section lists the properties matching the base namespace of this vocabulary
 {% for entity in properties | sort(attribute=sortattr) %}
    {{ renderproperty(entity) }}
 {% endfor %}
+</section>
 
 <section>
 <h2>
@@ -646,6 +617,7 @@ Either these are reused as-is, i.e. with no formal additional constraints compar
    {{ renderexternal(entity) }}
 {% endfor %}
 
+</section>
 
 
 {% block usages %}
