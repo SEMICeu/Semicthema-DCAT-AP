@@ -1,3 +1,5 @@
 05-04-2023 
  - initialise ADMS vocabulary
    temporary hosted in the DCAT-AP source repository as the orginal ADMS was defined as a DCAT profile
+ - adms:sample had as range adms:Asset, while in DCAT(-AP) it has range dcat:Distribution. This is incompatible.
+   Resolved by changing the range to rdfs:Resource. (Issue to be created)
