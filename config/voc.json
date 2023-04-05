@@ -2,7 +2,7 @@
 {
   "name": "r5r",
   "type": "voc",
-  "eap": "DCAT-AP.eap",
+  "eap": "DCAT-AP-voc.eap",
   "diagram": "DCAT-AP",
   "publication-state": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
   "publication-date": "2023-02-22",
