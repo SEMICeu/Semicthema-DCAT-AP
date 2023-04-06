@@ -3,3 +3,4 @@
    temporary hosted in the DCAT-AP source repository as the orginal ADMS was defined as a DCAT profile
  - adms:sample had as range adms:Asset, while in DCAT(-AP) it has range dcat:Distribution. This is incompatible.
    Resolved by changing the range to rdfs:Resource. (Issue to be created)
+ - use vCard:Kind instead of vCard:vCard to be in line with DCAT(-AP). Both classes are equivalent according to vCard vocabulary and can thus be used interchanged.
