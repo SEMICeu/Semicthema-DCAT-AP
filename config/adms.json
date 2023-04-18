@@ -3,7 +3,7 @@
   "name": "adms",
   "type": "voc",
   "eap": "ADMS-voc.eap",
-  "diagram": "ADMS",
+  "diagram": "ADMS-voc",
   "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsWD",
   "publication-date": "2023-04-05",
   "license": "https://creativecommons.org/licenses/by/4.0/",
