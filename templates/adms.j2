@@ -54,7 +54,17 @@
 	  "href" : "http://www.w3.org/2011/gld/",
           "title" : "Government Linked Data Working Group (Closed community group)",
           "publisher" : "W3C"
-        }
+        },
+       "NAL-FileType" : {
+	  "href" : "http://publications.europa.eu/resource/authority/file-type",
+          "title" : "Named Authority List File Type",
+	  "publisher" : "Publication Office of the EU, EU Vocabularies"
+	},
+       "codelist-adms" : {
+	  "href" : "purl.org/adms/",
+          "title" : "Controlled Vocabularies supporting the ADMS vocabulary.",
+	  "publisher" : "European Commission, Interoperable Europe"
+	}
 
       }
     };
@@ -205,4 +215,5 @@ The historic depencency should facilitate the creation of such profile easily.
 
 {% block usages %} 
   {% include "adms-as-dcat.j2" ignore missing %}
+  {% include "adms-overview.j2" ignore missing %}
 {% endblock %}
