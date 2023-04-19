@@ -73,7 +73,7 @@
 
 {% block introduction %}
         <p>
-            This document describes an <strong>vocabulary</strong>, in this case <strong>{{ metadata.title }}</strong>. 
+            This document describes a <strong>vocabulary</strong>, in this case <strong>{{ metadata.title }}</strong>. 
 	    A vocabulary is a semantic data specification designed so that the included terms are highly reusable.
 	    The included classes and properties come with a limited set of constraints.
         </p>
@@ -84,18 +84,21 @@
 
 {% block summary %}
 <section id="abstract">
-    <h2>Summary</h2>
+    <h2>Motivation for this vocabulary</h2>
 <p>
-This allows them to be used in a broad range of use cases. This document focuses on ADMS, which is a profile of DCAT used to describe semantic assets, such as metadata and reference data. ADMS is designed for those searching for a document-like asset that can be easily opened and read using familiar desktop software, rather than a dataset that needs to be processed. Although there are overlaps between assets and datasets, the difference in user expectation is at the core of what distinguishes ADMS from DCAT. Moreover, while DCAT is centred on facilitating interoperability between data catalogues, ADMS focuses on the assets within a catalogue.
-
+Someone searching for a Semantic Asset is likely to have different needs, priorities and expectations than someone searching for a dataset in a data catalog and these differences are reflected in ADMS. 
+In particular, users seeking an Asset are likely to be searching for a document — something they can open and read using familiar desktop software, as opposed to something that needs to be processed. 
+Of course this is a very broad generalization. 
+If a code list is published as a SKOS Concept scheme [[skos-reference]] then it is both an Asset and a dataset offered to be exploited in a data exchange.
+As vocabulary ADMS focusses on the nature of the Assets, rather than on the organisation of the Assets in a catalogue.
 </p><p>
-ADMS, the Asset Description Metadata Schema, is a profile of DCAT [ DCAT ] for describing so-called Semantic Assets (or just 'Assets'), that is, highly reusable metadata (e.g. xml schemata, generic data models) and reference data (e.g. code lists, taxonomies, dictionaries, vocabularies) that are used for eGovernment system development [ TOGD ]. 
 
-Someone searching for an Asset is likely to have different needs, priorities and expectations than someone searching for a dataset in a data catalog and these differences are reflected in ADMS. In particular, users seeking an Asset are likely to be searching for a document — something they can open and read using familiar desktop software, as opposed to something that needs to be processed. Of course this is a very broad generalization. If a code list is published as a SKOS Concept scheme then it is both an Asset and a dataset and it can be argued that all Assets are datasets. Therefore the difference in user expectation is at the heart of what distinguishes ADMS as a profile of DCAT. A further distinction between DCAT and ADMS can be made in that DCAT is designed to facilitate interoperability between data catalogs , i.e. the catalog itself is at the heart of the vocabulary. ADMS is focused on the assets within a catalog.
-
-
+Although ADMS has been designed from the above usage case in mind, some terms are used beyond that use case and operate in a broader context.
+For instance <code>adms:identifier</code> got a wide adoption in various vocabularies such as DCAT-AP [[dcat-ap]] and the SEMIC Core Vocabularies. 
+In this new release of ADMS this usage has been made more visible, by decoupling ADMS in a formal sense from DCAT and restricting the specification to the classes and properties defined in the ADMS namespace.
+The historic connection with DCAT has been reformulated an as usage example of ADMS.
 </p><p>
-The namespace for ADMS is http://www.w3.org/ns/adms# .
+The namespace for ADMS is <code>http://www.w3.org/ns/adms#</code> .
 </p>
 </section>
 
