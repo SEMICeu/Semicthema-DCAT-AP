@@ -586,6 +586,22 @@
 
      {% endmacro%}
 
+    {% macro renderexternaltablerow(entity) %}
+
+         <tr id="{{ ( entity.label[language] ~ '.uri' ) | replace(" ","") | urlencode }}">
+				<td>
+				{{ entity.label[language]}}
+				</td>
+				<td>
+				{{ entity.uri }}
+				</td>
+				<td>
+				{{ entity.usage[language] | safe }}
+				</td>
+         </tr>
+
+     {% endmacro%}
+
 
 
 <section>

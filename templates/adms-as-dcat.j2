@@ -2,29 +2,45 @@
 <section class="informative">
 <h1>Historic interpretation of ADMS in the context of DCAT.</h1>
 
-ADMS was originally very tight with DCAT integrated. 
-As explained in the introduction (XXX REF), this version has decoupled ADMS from DCAT.
+ADMS was originally very tightly integrated with DCAT. 
+As motivated in the introduction [[[#specintro]]], this version decouples ADMS from DCAT.
+Nevertheless, this historic connection is important. 
+This section, therefore, provides the base principles for building an ADMS based profile of DCAT. 
 
-In this section, the base principles for building an ADMS based profile of DCAT are given.
 
+The principles are:
 <ul>
-   <li>The main classes adms:AssetRepository, adms:Asset and adms:AssetDistribution are defined as subclasses of dcat:Catalog, dcat:Dataset and dcat:Distribution. </li>
-   <li>The properties adms:last, adms:next, adms:prev have dcat:last, dcat:next, dcat:prev counterparts. It is recommended to use these. </li>
+   <li>The main classes adms:AssetRepository, adms:Asset and adms:AssetDistribution are respectively defined as subclasses of dcat:Catalog, dcat:Dataset and dcat:Distribution. </li>
    <li>Use the relations dcat:dataset (or the more generic dcat:resource) and dcat:distribution to interconnect adms:AssetRepository, adms:Asset and adms:AssetDistibution. </li>
+   <li>The properties adms:last, adms:next, adms:prev have dcat:last, dcat:next, dcat:prev counterparts. It is recommended to use the DCAT ones in favor of the adms counterparts.</li>
 </ul>
+The last principle formulates that if the objective is to create a profile of DCAT, it recommended to the best extend with the DCAT specification. 
+ADMS terminology should only be adopted in the profile when they precisely capture the needs. 
 
-The last principle is to reflect on the usage of the properties of DCAT. 
-Hereunder is are the properties that were included in the original ADMS with their profile interpretation. 
 
-<h2>
-   Reused terms from DCAT
-</h2>
-This section lists the classes and properties that are mapped on external URIs.
-Either these are reused as-is, i.e. with no formal additional constraints compared to those retrievable via dereferencing the URI, or they are reused with terminological changes, i.e. having additional changes restricting the use to the needs of this vocabulary context.
+Using these principles, the original profile of DCAT for ADMS can be contructed. As illustration, the properties that were included in that context are listed below.
 
-{% for entity in external_terms | sort(attribute=sortattr) %}
-   {{ renderexternal(entity) }}
-{% endfor %}
+<table class="" id="table-dcatprofile">
+                    <thead>
+                        <tr >
+                            <th class="" style="width:20%">
+                                Label
+                            </th>
+                            <th class="" style="width:30%">
+                                URI
+                            </th> 
+                            <th class="" style="width:50%">
+                                Usage Note
+                            </th> 
+                        </tr>
+                    </thead>
+		<tbody> 
+		{% for entity in external_terms | sort(attribute=sortattr) %}
+		   {{ renderexternaltablerow(entity) }}
+		{% endfor %}
+		</tbody>
+        </table>
+	<p/>
 
 
 </section>
