@@ -316,8 +316,8 @@
 
     {% macro renderclass(entity) %}
 
-    <h3>{{ entity.label[language] }}</h3>
-    <table class="def" id="table-term-{{ entity.name }}">
+    <h3 id="{{ entity.name }}" >{{ entity.label[language] }}</h3>
+    <table class="def" id="{{ entity.name }}">
                     <thead>
                         <tr >
                             <th class="" style="width:5%">
@@ -605,6 +605,38 @@
 
 
 <section>
+<h2>Vocabulary Overview</h2>
+
+    <div id="overview">
+                {% if ( ( classes | length > 0)   ) %}
+                        <p>
+                            This specification describes the following classes:
+                            <br />
+                            | {%- for entityi in classes |sort(attribute=sortattr) %} 
+			      <a href="#{{ entity.name }}">{{ entity.label[language] }}</a> | {%- endfor %}
+                        </p>
+                        <p> and the following properties
+                            <br />
+                            | {% for entity in properties | sort(attribute=sortattr) %}
+			      <a href="#{{ entity.name }}">{{ entity.label[language] }}</a> | {%- endfor %}
+                        </p>
+                {% endif %}
+                {% if ( ( datatypes | length ) > 0 ) %}
+                        <p>
+                            And supported by these datatypes:
+                            <br />
+                            | {%- for datatype in datatypes |sort(attribute=sortattr) %} <a href="#{{ datatype.label[language] | replace(" ","") | urlencode }}">{{ datatype.label[language] }}</a> | {%- endfor %}
+                        </p>
+                {% endif %}
+    </div>
+    <div>
+        <a href="{{ documentroot }}/html/overview.jpg"
+           target="_blank">
+            <img src="{{ documentroot }}/html/overview.jpg"/>
+        </a>
+    </div>
+
+
 <h2>
    Classes
 </h2>
@@ -613,9 +645,7 @@ This section lists the classes matching the base namespace of this vocabulary.
 {% for entity in classes | sort(attribute=sortattr) %}
    {{ renderclass(entity) }}
 {% endfor %}
-</section>
 
-<section>
 <h2>
    Properties
 </h2>
