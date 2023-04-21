@@ -392,7 +392,7 @@
 
     {% macro renderproperty(entity) %}
 
-    <h3>{{ entity.label[language] }}</h3>
+    <h3 id="{{ entity.name }}">{{ entity.label[language] }}</h3>
     <table class="def" id="table-term-{{ entity.name }}">
                     <thead>
                         <tr >
@@ -612,7 +612,7 @@
                         <p>
                             This specification describes the following classes:
                             <br />
-                            | {%- for entityi in classes |sort(attribute=sortattr) %} 
+                            | {%- for entity in classes |sort(attribute=sortattr) %} 
 			      <a href="#{{ entity.name }}">{{ entity.label[language] }}</a> | {%- endfor %}
                         </p>
                         <p> and the following properties
