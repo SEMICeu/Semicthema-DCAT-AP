@@ -455,7 +455,8 @@
 				   domain
 				</td>
 				<td>
-				{%- for domain in entity['domain'] %} <a href="{{ domain }}">{{ domain }}</a>
+				{%- for domain in entity['domain'] %} 
+				<a href="{{ domain }}"><div class="shorten">{{ domain }}</div></a>
                                 {% if not loop.last %},{% endif %}
                                 {%- endfor %}
 				</td>
@@ -466,7 +467,8 @@
 				   range
 				</td>
 				<td>
-				{%- for range in entity['range'] %} <a href="{{ range }}">{{ range }}</a>
+				{%- for range in entity['range'] %} 
+				<a href="{{ range }}"><div class="shorten">{{ range }}</div></a>
                                 {% if not loop.last %},{% endif %}
                                 {%- endfor %}
 				</td>
@@ -477,7 +479,7 @@
 				   subproperty of 
 				</td>
 				<td>
-                                {%- for parent in entity['parents'] %} <a href="{{ parent }}">{{ parent }}</a>
+                                {%- for parent in entity['parents'] %} <a href="{{ parent }}"><div class="shorten">{{ parent }}</div></a>
                                 {% if not loop.last %},{% endif %}
                                 {%- endfor %}
 				</td>
@@ -593,7 +595,9 @@
 				{{ entity.label[language]}}
 				</td>
 				<td>
+				<div class="shorten">
 				{{ entity.uri }}
+				</div>
 				</td>
 				<td>
 				{{ entity.usage[language] | safe }}

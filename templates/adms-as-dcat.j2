@@ -2,11 +2,12 @@
 <section class="informative">
 <h1>Historic interpretation of ADMS in the context of DCAT.</h1>
 
+<p>
 ADMS was originally very tightly integrated with DCAT. 
 As motivated in the introduction [[[#specintro]]], this version decouples ADMS from DCAT.
 Nevertheless, this historic connection is important. 
 This section, therefore, provides the base principles for building an ADMS based profile of DCAT. 
-
+</p><p>
 
 The principles are:
 <ul>
@@ -17,19 +18,34 @@ The principles are:
 The last principle formulates that if the objective is to create a profile of DCAT, it recommended to the best extend with the DCAT specification. 
 ADMS terminology should only be adopted in the profile when they precisely capture the needs. 
 
+</p><p>
 
-Using these principles, the original profile of DCAT for ADMS can be contructed. As illustration, the properties that were included in that context are listed below.
 
-<table class="" id="table-dcatprofile">
+<h2>Example profile specification</h2>
+Using these principles, the original profile of DCAT for ADMS can be contructed. The orginal picture is depicted below.
+
+    <div>
+        <a href="{{ documentroot }}/html/adms-as-dcat.png"
+           target="_blank">
+           <figure id="figure">
+            <img src="{{ documentroot }}/html/adms-as-dcat.png"/>
+	    <figcaption>ADMS as DCAT profile</figcaption>
+	   </figure>
+        </a>
+    </div>
+
+The properties that are included in that context are listed below.
+
+<table class="simple" id="table-dcatprofile">
                     <thead>
                         <tr >
-                            <th class="" style="width:20%">
+                            <th style="width:20%">
                                 Label
                             </th>
-                            <th class="" style="width:30%">
+                            <th style="width:30%">
                                 URI
                             </th> 
-                            <th class="" style="width:50%">
+                            <th style="width:50%">
                                 Usage Note
                             </th> 
                         </tr>
@@ -40,7 +56,84 @@ Using these principles, the original profile of DCAT for ADMS can be contructed.
 		{% endfor %}
 		</tbody>
         </table>
-	<p/>
+
+</p>
+
+
+<h2>Example</h2>
+
+<p>
+This example illustrates the use of ADMS in the orginal context of a DCAT profile.
+Examples in this document are serialized in Turtle [[turtle]].
+
+</p><p>
+First, the repository description:
+<aside class="example" title="">
+  <pre class="nohighlight turtle">
+
+:Repository a adms:AssetRepository ;
+  dcterms:created "1947-02-07"^^xsd:date ;
+  dcterms:description "A complete catalog of code lists and standards created by the Exemplary Standards Body"@en ;
+  dcterms:publisher <http://example.com/data#org> ;
+  dcterms:title "The Exemplary Standards Body Catalog"@en .
+  </pre>
+</aside>
+
+This assumes that the Exemplary Standards Body is described at <code>http://example.com/data#org</code> .
+
+Next, an Asset. We'll create an imaginary code list called <code>'Fruit I like'</code> for our example:
+
+<ul>
+    <li>apples</li>
+    <li>pears</li>
+    <li>oranges</li>
+    <li>peaches</li>
+</ul>
+
+We might describe this Asset thus:
+
+<aside class="example" title="">
+  <pre class="nohighlight turtle">
+  :Fruit_02 a adms:Asset ;
+    dcterms:created "1999-05-24" ;
+    dcterms:description "Fruits that are found to be generally liked by most people." ;
+    dcterms:publisher <http://example.com/data#org> ;
+    dcterms:title "Fruit I like"@en ;
+    adms:status <http://purl.org/adms/status/Completed> ;
+    dcterms:type <http://purl.org/adms/assettype/CodeList> ;
+    adms:previous :Fruit_01 ;
+    adms:last :Fruit ;
+    dcat:distribution :Fruit_02.csv ;
+    dcat:distribution :Fruit_02.xml .
+  </pre>
+</aside>
+
+This provides the creation date (line 2), description (line 3), publisher (line 4) and a title (line 5) for the Asset. 
+The status of the Asset is given in line 6 using one of the values made available in the codelists created in the context of the first version of ADMS [[codelist-adms]] . Likewise the type of Asset in line 7. 
+In line 8 we can see that there was a previous version of this asset <code>(Fruit_01)</code> and that the latest version can be found by appending 'Fruit' to the data's root (line 9).
+
+This Asset has two distributions linked in lines 11 and 12. One of these might be described thus:
+
+<aside class="example" title="">
+  <pre class="nohighlight turtle">
+:Fruit_02.xml a adms:AssetDistribution ;
+  dcterms:description "XML encoding of Fruits that are found to be generally liked by most people." ;
+  dcterms:license <http://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:format <http://publications.europa.eu/resource/authority/file-type/XML> .
+  </pre>
+</aside>
+
+This is a very simple description of the Asset Distribution that just gives its description, format, and license. In this example we've used the NAL File Type [[NAL-FileType]] to provide a URI for the XML MIME type.
+
+The missing triple from this example is the one that includes the Asset in the Repository. This is done with a simple triple:
+
+<aside class="example" title="">
+  <pre class="nohighlight turtle">
+:Repository dcat:dataset :Fruit_02 .
+  </pre>
+</aside>
+
+
 
 
 </section>
