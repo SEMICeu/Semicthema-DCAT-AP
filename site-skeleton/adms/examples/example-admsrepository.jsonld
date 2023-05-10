@@ -5,7 +5,7 @@
     "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
     "adms": "http://www.w3.org/ns/adms#"
   },
-  "@id": "http://example.org/Repository",
+  "@id": "http://www.example.org/rdf#Repository",
   "@type": "adms:AssetRepository",
   "dcterms:created": {
     "@type": "xsd:date",
@@ -16,7 +16,7 @@
     "@value": "A complete catalog of code lists and standards created by the Exemplary Standards Body"
   },
   "dcterms:publisher": {
-    "@id": "http://example.org/org"
+    "@id": "http://www.example.org/rdf#org"
   },
   "dcterms:title": {
     "@language": "en",
