@@ -364,6 +364,7 @@
 				{{ entity.description[language]}}
 				</td>
 			</tr>
+			{% if ( ( entity.usage | length > 0 ) ) %}
                         <tr id="{{ ( entity.label[language] ~ '.usage'  ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
@@ -373,6 +374,8 @@
 				{{ entity.usage[language] | safe }}
 				</td>
 			</tr>
+			{% endif %}
+			{% if ( ( entity.parents | length > 0  ) ) %}
                         <tr id="{{ ( entity.label[language] ~ '.subclass' ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
@@ -384,6 +387,7 @@
                                 {%- endfor %}
 				</td>
 			</tr>
+			{% endif %}
 		    </tbody>
         </table>
 	<p/>
@@ -440,6 +444,7 @@
 				{{ entity.description[language]}}
 				</td>
 			</tr>
+			{% if ( ( entity.usage | length > 0 ) ) %}
                         <tr id="{{ ( entity.label[language] ~ '.usage' ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
@@ -449,6 +454,8 @@
 				{{ entity.usage[language] | safe }}
 				</td>
 			</tr>
+			{% endif %}
+			{% if ( ( entity.domain | length > 0 ) ) %}
                         <tr id="{{ ( entity.label[language] ~ '.domain' ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
@@ -461,6 +468,8 @@
                                 {%- endfor %}
 				</td>
 			</tr>
+			{% endif %}
+			{% if ( ( entity.range | length > 0 ) ) %}
                         <tr id="{{ ( entity.label[language] ~ '.range' ) | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
@@ -473,6 +482,8 @@
                                 {%- endfor %}
 				</td>
 			</tr>
+			{% endif %}
+			{% if ( ( entity.parents | length > 0 ) ) %}
                         <tr id="{{ ( entity.label[language] ~ '.subproperty' )  | replace(" ","") | urlencode }}">
                                 <td></td>
                                 <td>
@@ -484,6 +495,7 @@
                                 {%- endfor %}
 				</td>
 			</tr>
+			{% endif %}
 		    </tbody>
         </table>
 	<p/>
