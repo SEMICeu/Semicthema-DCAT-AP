@@ -11,7 +11,7 @@
   "contributors-column": "ADMS",
   "site": "site-skeleton/adms",
   "feedbackurl": "https://github.com/SEMICeu/ADMS/issues",
-  "standaardregisterurl": "https://github.com/SEMICeu/ADMS/",
+  "standaardregisterurl": "https://github.com/SEMICeu/ADMS/blob/main/releases/2.00/CHANGELOG.md",
   "translation": [
     {
       "language":"en",
