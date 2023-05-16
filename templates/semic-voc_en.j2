@@ -772,10 +772,8 @@ Additionally the editors and authors like to thank the assistence of W3C, especi
 	                selem.innerHTML = shorturl(selem.innerHTML.trim());
 			}
     </script>
-    <script>
-	    var w3cstate = document.getElementById("w3c-state");
-	    console.log(w3cstate);
-	    w3cstate.innerHTML = "SEMIC Recommendation" ;
+    <script defer>
+	    document.getElementById("w3c-state").insertAdjacentText("afterbegin", "SEMIC Recommendation ");
     </script>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.6/codemirror.min.css" />
