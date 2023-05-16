@@ -11,7 +11,7 @@ This section, therefore, provides the base principles for building an ADMS based
 
 The principles are:
 <ul>
-   <li>The main classes adms:AssetRepository, adms:Asset and adms:AssetDistribution correspond to respectively dcat:Catalog, dcat:Dataset and dcat:Distribution. Depending on the scope of the profile this could be expressed as subclassing. </li>
+   <li>The main classes adms:AssetRepository, adms:Asset and adms:AssetDistribution correspond to respectively dcat:Catalog, dcat:Dataset and dcat:Distribution. Depending on the scope of the profile this correspondenance can be expressed as an subclass statement in the context of that profile. </li>
    <li>Use the relations dcat:dataset (or the more generic dcat:resource) and dcat:distribution to interconnect adms:AssetRepository, adms:Asset and adms:AssetDistibution. </li>
    <li>The properties adms:last, adms:next, adms:prev have dcat:last, dcat:next, dcat:prev counterparts. It is recommended to use the DCAT ones in favor of the adms counterparts.</li>
 </ul>
