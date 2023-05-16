@@ -631,7 +631,7 @@
                             | {%- for entity in classes |sort(attribute=sortattr) %} 
 			      <a href="#{{ entity.name }}">{{ entity.label[language] }}</a> | {%- endfor %}
                         </p>
-                        <p> and the following properties
+                        <p> and the following properties:
                             <br />
                             | {% for entity in properties | sort(attribute=sortattr) %}
 			      <a href="#{{ entity.name }}">{{ entity.label[language] }}</a> | {%- endfor %}
