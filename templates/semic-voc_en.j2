@@ -772,6 +772,13 @@ Additionally the editors and authors like to thank the assistence of W3C, especi
 	                selem.innerHTML = shorturl(selem.innerHTML.trim());
 			}
     </script>
+    <script defer>
+	    var w3cstate = document.getElementsByClassName("w3c-state");
+	    for (k=0;k < w3cstate.length ; k++){
+			var selem = w3cstate[k];	
+	                selem.innerHTML = "SEMIC " ++ selem.innerHTML;
+			}
+    </script>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.6/codemirror.min.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css">
