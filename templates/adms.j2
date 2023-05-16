@@ -78,7 +78,7 @@
 	    The included classes and properties come with a limited set of constraints.
         </p>
         <p>
-        ADMS, the Asset Description Metadata Schema, is a vocabulary for describing semantic assets (or just 'Assets'), defined as highly reusable metadata (e.g. xml schemata, generic data models) and reference data (e.g. code lists, taxonomies, dictionaries, vocabularies).
+        ADMS, the Asset Description Metadata Schema, is a vocabulary for describing semantic assets (or just 'Assets'), defined as highly reusable metadata (e.g. XML1 schemata, generic data models) and reference data (e.g. code lists, taxonomies, dictionaries, vocabularies).
         </p>
 {% endblock %}
 
@@ -86,9 +86,9 @@
 <section id="abstract">
     <h2>Motivation for this vocabulary</h2>
 <p>
-Someone searching for a Semantic Asset is likely to have different needs, priorities and expectations than someone searching for a dataset in a data catalog and these differences are reflected in ADMS. 
+Someone searching for a Semantic Asset is likely to have different needs, priorities and expectations than someone searching for a dataset in a data catalogue and these differences are reflected in ADMS. 
 In particular, users seeking an Asset are likely to be searching for a document — something they can open and read using familiar desktop software, as opposed to something that needs to be processed. 
-Of course this is a very broad generalization. 
+Of course this is a very broad generalisation. 
 If a code list is published as a SKOS Concept scheme [[skos-reference]] then it is both an Asset and a dataset offered to be exploited in a data exchange.
 As vocabulary ADMS focusses on the nature of the Assets, rather than on the organisation of the Assets in a catalogue.
 </p><p>
@@ -100,7 +100,7 @@ The historic connection with DCAT has been reformulated an as usage example of A
 </p><p>
 The namespace for ADMS is <code>http://www.w3.org/ns/adms#</code> .
 </p><p>
-The vocabulary is also provided in different RDF serializations [ <a href="http://www.w3.org/ns/adms.ttl">turtle</a> | <a href="http://www.w3.org/ns/adms.nt">ntriples</a> | <a href="http://www.w3.org/ns/adms.rdf">rdf/xml</a> ].
+The vocabulary is also provided in different RDF serialisations [ <a href="http://www.w3.org/ns/adms.ttl">turtle</a> | <a href="http://www.w3.org/ns/adms.nt">ntriples</a> | <a href="http://www.w3.org/ns/adms.rdf">rdf/xml</a> ].
 
 
 </p>
@@ -140,16 +140,16 @@ With the active development of DCAT and its profiles, the status of ADMS as prof
 The impact of DCAT on the ADMS vocabulary as profile of DCAT is not only on its relationship, but also on how the profile is constructed and on the adoption of some terminology.
 For instance, ADMS has some versioning navigation properties, but those are not adopted by DCAT but replaced by similar properties in the DCAT namespace.
 All these changes to the base vocabulary DCAT, of which ADMS declared itself originally a profile, force an adaption of ADMS.
-Such aligmement is necessary each time DCAT is updated.
+Such alignment is necessary each time DCAT is updated.
 </p><p>
-With this new release ADMS is decoupled to the furtest extent possible from DCAT (no formal ties), while maintaining its original definitions.
+With this new release ADMS is decoupled to the furthest extent possible from DCAT (no formal ties), while maintaining its original definitions.
 In essence one can consider this as a broadening of the ADMS terms.
-Doing so the lifecycle of ADMS is not anymore bound to the lifecyle of DCAT. 
+Doing so the lifecycle of ADMS is not anymore bound to the lifecycle of DCAT. 
 </p><p>
 
 While this independence offers new potential for reuse, the goal is not to create a parallel universe to DCAT.
 When cataloguing Semantic Assets is the target use case then it is highly recommended in order to first create a DCAT profile with the ADMS terms included.
-The historic depencency should facilitate the creation of such profile easily. 
+The historic dependency should facilitate the creation of such profile easily. 
 
 
 </p>
