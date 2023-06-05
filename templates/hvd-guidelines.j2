@@ -1,5 +1,5 @@
 <section class="informative">
-<h2>Guidelines on the mapping of the HVD regulation to DCAT-AP</h2>
+<h2>Mapping the HVD regulation to DCAT-AP</h2>
 
 This section provides general insights in how the HVD regulation is encoded as a DCAT-AP metadata structure.
 Each topic is introduced first from the perspective of the HVD regulation, followed by an assessment of the topic on the use of DCAT-AP.
@@ -26,42 +26,42 @@ The same pattern is applied to other entities.
 <p>
 A Dataset is a HVD dataset if and only if a MS has included it in its reporting.
 The HVD regulation circumscribes HVD datasets. 
-It may be possible that the same circumpscription applies to multiple entities. 
+It may be possible that the same circumscription applies to multiple entities. 
 In that case a MS should select according to the rules in the regulation the most appropriate one. 
 If the MS decides to include multiple entities in the reporting, then for all the HVD regulation requirements will apply.
 Also, if a MS decides to include a dataset in the HVD reporting despite this one is not mandatory to include, then the HVD regulation requirements will apply.
 The report is an engagement of the MS to the European data community to provide all means to sustain those datasets. 
 
 </p><p>
-If a reuser discovers a dataset that seems to be in scope of the HVD regulation, then the responsible MS should be able to provide an explanation why it is not included in the reporting.
+If a re-user discovers a dataset that seems to be in scope of the HVD regulation, then the responsible MS should be able to provide an explanation why it is not included in the reporting.
 One response to this question could be by providing the relevant HVD corresponding to that dataset.
 
 </p>
 
-<h4>Denoting that a dataset is a HVD</h4>
-Each entity that is identified by a MS in scope of the HVD regulation should provide for the property <a href="">applicable legislation</a> the HVD regulation ELI <code>http://data.europa.eu/eli/reg_impl/2023/138/oj</code>. 
+<h4>Denoting a HVD dataset</h4>
+Each entity, i.e. Dataset, Data Service, Distribution, Catalogue, etc., that is identified by a MS in scope of the HVD regulation should provide for the property <a href="">applicable legislation</a> the HVD regulation ELI <code>http://data.europa.eu/eli/reg_impl/2023/138/oj</code>. 
 
 For the reporting, a MS can provide a catalogue containing all elements that are within scope for the reporting of the HVD. 
-In that case the catalogue should also set the value for the property applicable legistation to the HVD ELI.
+In that case the catalogue should also set the value for the property applicable legislation to the HVD ELI.
 
 
-<h4>Implementation Guidelines </h4>
+<h4>Special cases</h4>
 
 <p>
 <B>When a Dataset is within scope of HVD, it is not mandatory that all distributions are within scope of HVD.</B>
 
 The HVD implementing regulation does not impose the view that all distributions of a dataset in scope of HVD are also in scope of HVD. 
 This implementing guideline ensures that existing metadata (specified in DCAT-AP or other frameworks like INSPIRE) remains valid.
-Becomming a Dataset in scope of HVD is according to this an additive operation. 
+Becoming a Dataset in scope of HVD is according to this an additive operation. 
 
 </p><p>
 
 <B>When a Data Service offers access to multiple datasets and this Data Service fulfils the HVD requirements (e.g. the HVD API for that dataset) for a HVD then the HVD requirements apply only to that HVD.</B>
 
-It is common that the same API service endpoint (denoted with a dcat:DataService) is used to provide access to the different datasets. 
+It is common that the same API service endpoint (denoted by a dcat:DataService) is used to provide access to the different datasets. 
 As such its to be expected that only some of the datasets are within scope of HVD. 
 Similarly as for Distributions, the HVD does not enforce that all Datasets associated with a DataService must be a in scope of HVD. 
-By this implementing rule again the choice for a minimal impact on existing metadata is realized.
+By this implementing rule again the choice for a minimal impact on existing metadata is realised.
 Nevertheless, it must be noted that the HVD requirements on a DataService might indirectly impact the other associated Datasets, because a DataService will sharee.g. the operational and service level requirements for all it's associated datasets.
 
 </p>
@@ -74,11 +74,11 @@ According to HVD regulation the identifiers provided in the report should be an 
 </p><p>
 In short these are:
 <ul>
-  <li>Use managed URIs are indentifiers for the main entities (Catalogue, Dataset, Data Service and Distribution). </li>
+  <li>Use managed URIs are identifiers for the main entities (Catalogue, Dataset, Data Service and Distribution). </li>
   <li>These URIs are <b>dereferenceable</b>, i.e. users are redirected to the metadata describing the entity. </li>
   <li>URIs are well defined, i.e. follow the 10 principles for good URIs. </li>
   <li>Data portals and harvesters implement the identifier guidelines to not loose information of alternative identifiers. </li> 
-  <li>When the metadata in DCAT-AP orginates from other metadata (e.g. INSPIRE) then a cross reference to that representation is included. This can be via using the same identifiers, but also via some relation like source.</li>
+  <li>When the metadata in DCAT-AP originates from other metadata (e.g. INSPIRE) then a cross reference to that representation is included. This can be via using the same identifiers, but also via some relation like source.</li>
 </ul>
 
 In the practice it occurs that multiple identifiers have been assigned to a Dataset. 
@@ -94,14 +94,14 @@ These identifier processing recommendations are made to ensure that the informat
 The HVD regulation requires as part of the reporting requirements (article 5.3) that Licensing Conditions and APIs have a persistent link.
 
 </p><p>
-Persistency means that for these entities Member States take the responsibability to maintain the real world entity indefinitely and additionally reduce the accessibility challenge by maintaining the same name for that real world entity indefinitely.
-Thus for the enitities that MSs include in the reporting and for which the reporting requires a persistent link, a MS takes an engagement and commitment.
+Persistency means that for these entities Member States take the responsibility to maintain the real world entity indefinitely and additionally reduce the accessibility challenge by maintaining the same name for that real world entity indefinitely.
+Thus for the entities that MSs include in the reporting and for which the reporting requires a persistent link, a MS takes an engagement and commitment.
 
 </p><p>
 As DCAT-AP is a Semantic Web data specification, persistency has been associated with the use persistent URIs (PURIs) for the metadata descriptions.
 A general advice for DCAT-AP implementers is the use of PURIs for all entities, but in particular for Datasets and Data Services.
-The practice, though, shows that this is not commonly applied, and therefore guidelines on identifiers have proprosed which mitigate the existing practice and the ultimate situation [[IdentifierGuidelines]].
-Implementers of the HVD regulation are adviced to read these guidelines to understand how identity might or might not be preserved from one data portal to another.
+The practice, though, shows that this is not commonly applied, and therefore guidelines on identifiers have proposed which mitigate the existing practice and the ultimate situation [[IdentifierGuidelines]].
+Implementers of the HVD regulation are advised to read these guidelines to understand how identity might or might not be preserved from one data portal to another.
 And based on this take the appropriate actions.
 
 
@@ -124,20 +124,20 @@ They, however, expect a life cycle management of the API through meta data.
 For that DCAT-AP includes a few properties for life cycle management.  
 
 </p><p>
-For example, conside an API which is end-of-life. 
-According to the general DCAT-AP the PURI of the Data Service could get the status deprecated/out-of-service and the endpoint url could me made void when the endpoint url is taken offline. 
+For example, consider an API which is end-of-life. 
+According to the general DCAT-AP the PURI of the Data Service could get the status deprecated/out-of-service and the endpoint URL could me made void when the endpoint URL is taken offline. 
 Any data portal user would understand that this Data Service is not to be used anymore. 
 If the meta data is augmented with the information about the successor of the Data Service, the data portal owner could be guided to the new Data Service.
 
 </p><p>
-The impact for an user of the endpoint url is higher: it may face a sudden inaccessibility and systems might get broken when the endpoint url is taken offline.
-This situation is the result of a shared responsability: either the publishers did not applied a decent life cycle management or the users did not informed the publisher about their critical dependency.
-The enforcement of a persistent link for the endpoint url will be reduce the occurrance of such cases, but it won't resolve all issues.
-For that reason, even if the API provides open data (in the most extreme meaning) users that want to establish a critical dependency of their application on it, are adviced to inform the publisher.
-But also, publishers must improve their life cycle management for these APIs so that reusers get the right information, and can take the evolution of the API into account in their roadmaps.
+The impact for an user of the endpoint URL is higher: it may face a sudden inaccessibility and systems might get broken when the endpoint URL is taken offline.
+This situation is the result of a shared responsibility: either the publishers did not applied a decent life cycle management or the users did not informed the publisher about their critical dependency.
+The enforcement of a persistent link for the endpoint URL will be reduce the occurrence of such cases, but it won't resolve all issues.
+For that reason, even if the API provides open data (in the most extreme meaning) users that want to establish a critical dependency of their application on it, are advised to inform the publisher.
+But also, publishers must improve their life cycle management for these APIs so that re-users get the right information, and can take the evolution of the API into account in their roadmaps.
 
 </p><p>
-Nevertheless this exhaustive analysis of the pros and contras the recommendation is to have persistency for both aspects of the API: its metadata identifier as its endpoint URL.
+Nevertheless this exhaustive analysis of the pros and contra's the recommendation is to have persistency for both aspects of the API: its metadata identifier as its endpoint URL.
 </p>
 
 <h3 id="c3">Legal information</h3>
@@ -176,8 +176,8 @@ The decision trees in the figures allow to assess whether or not additional effo
 </figure>
 
 </p><p>
-To support the assement whether the assigned legal conditions are equal or more permissive than the reference CC-BY 4.0, the recommendation is to augment the machine readible publication of MS specific or publisher specific licences with mapping information on the NAL Licences. 
-It is recommened to use in order of preference, the SKOS mapping properties, owl:sameAs or rdfs:seeAlso to express this mapping.
+To support the assessment whether the assigned legal conditions are equal or more permissive than the reference CC-BY 4.0, the recommendation is to augment the machine readible publication of MS specific or publisher specific licences with mapping information on the NAL Licences. 
+It is recommended to use in order of preference, the SKOS mapping properties, owl:sameAs or rdfs:seeAlso to express this mapping.
 </p><p>
 
 In the reporting requirement of the HVD regulation, the notion <strong>terms of use</strong> is used. 
@@ -188,16 +188,16 @@ It has been agreed that providing terms of use information is the same activity 
 The HVD regulation request a contact point for APIs. 
 </p><p>
 This requirement is implemented as the following recommendation.
-A contact point is mandatory for HVD DataServices and recommended for HVD Datasets either in the form of an (persistent) email-address or a webform address (service desk).
+A contact point is mandatory for HVD DataServices and recommended for HVD Datasets either in the form of an (persistent) email-address or a web-form address (service desk).
 </p>
 
 <h3 id="c7">Adhere to specific data requirements</h3>
 <p>
-The HVD regulation decribes in its Annex precisely the data elements that should be provided for a HVD dataset. It is expected that a HVD dataset should comply to such a description.
+The HVD regulation describes in its Annex precisely the data elements that should be provided for a HVD dataset. It is expected that a HVD dataset should comply to such a description.
 </p><p>
 It is recommended to provide a reference to a public document (standard) that describes the internals of the Dataset (or Distribution) using the property conforms to.
-In ensures that the information about the content is made publicly accessible for reusers.
-Additionally it forms input for experts charged with the duty to perform a detailed assessement to verify if the Dataset matches the HVD requirements. 
+In ensures that the information about the content is made publicly accessible for re-users.
+Additionally it forms input for experts charged with the duty to perform a detailed assessment to verify if the Dataset matches the HVD requirements. 
 
 </p>
 
