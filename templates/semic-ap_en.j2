@@ -639,61 +639,47 @@ They are included in the Application Profile because they form the range of prop
 
 
 <table id="table-quickoverview" class="simple">
-<thead><tr><th>Class</th><th>Class IRI</th><th>Properties</th></tr></thead>
-<tbody>
-{% for entity in classes | sort(attribute=sortattr) %}
-<tr><td>
-		<a href="#{{ entity.label[language] | replace(" ","") | urlencode }}">{{ entity.label[language] }}</a>
-	</td><td>
-		<div class="shorten">
-		{{ entity.uri }}
-		</div>
-	</td><td>
-        {% if ((entity.properties | length) > 0 ) %}
-	<table class="simple">
-	<thead><th>Property</th><th>Property IRI</th></tr></thead>
+	<thead>
+		<tr><th rowspan="2">Class</th><th rowspan="2">Class IRI</th><th colspan="3">Properties</th></tr>
+		<tr><th>Type</type><th>Property</th><th>Property IRI</th></tr>
+	</thead>
 	<tbody>
-        <tr> <td colspan="2">Mandatory </td> </tr>
-        {% for prop in entity['properties'] | sort(attribute=sortattr) %}
-	   {% if prop.rawTags['property-usage-scope'] == "mandatory" %}
-	   <tr><td>
-	        <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }} </a>
-	     </td><td>
-		<div class="shorten">
-	       {{ prop.uri }}
-		</div>
-	   </td></tr>
-           {% endif %}
-        {% endfor %}
-        <tr> <td colspan="2">Recommended</td> </tr>
-        {% for prop in entity['properties'] | sort(attribute=sortattr) %}
-	   {% if prop.rawTags['property-usage-scope'] == "recommended" %}
-	   <tr><td>
-	        <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }} </a>
-	     </td><td>
-		<div class="shorten">
-	       {{ prop.uri }}
-		</div>
-	   </td></tr>
-           {% endif %}
-        {% endfor %}
-        <tr> <td colspan="2">Optional</td> </tr>
-        {% for prop in entity['properties'] | sort(attribute=sortattr) %}
-	   {% if prop.rawTags['property-usage-scope'] != "recommended"  and prop.rawTags['property-usage-scope'] != "mandatory" %}
-	   <tr><td>
-	        <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }} </a>
-	     </td><td>
-		<div class="shorten">
-	       {{ prop.uri }} 
-		</div>
-	   </td></tr>
-           {% endif %}
-        {% endfor %}
-        </tbody>
-	</table>
-        {% endif %}
-{% endfor %}
-<tbody>	     
+		{% for entity in classes | sort(attribute=sortattr) %}
+			<tr>
+				{% if ((entity.properties | length) > 0 ) %}
+					<td rowspan="#{{ (entity.properties | length)}}"><a href="#{{ entity.label[language] | replace(" ","") | urlencode }}">{{ entity.label[language] }}</a></td>
+					<td rowspan="#{{ (entity.properties | length)}}"><div class="shorten">{{ entity.uri }}</div></td>
+					{% for prop in entity['properties'] | sort(attribute=sortattr) %}
+						{% if prop.rawTags['property-usage-scope'] == "mandatory" %}
+							<td>Mandatory</td>
+							<td><a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }} </a></td>
+							<td><div class="shorten">{{ prop.uri }}</div></td>
+						{% endif %}
+					{% endfor %}
+					{% for prop in entity['properties'] | sort(attribute=sortattr) %}
+						{% if prop.rawTags['property-usage-scope'] == "recommended" %}
+							<td>Recommended</td>
+							<td><a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }} </a></td>
+							<td><div class="shorten">{{ prop.uri }}</div></td>
+						{% endif %}
+					{% endfor %}
+					{% for prop in entity['properties'] | sort(attribute=sortattr) %}
+						{% if prop.rawTags['property-usage-scope'] != "recommended"  and prop.rawTags['property-usage-scope'] != "mandatory" %}
+							<td>Optional</td>
+							<td><a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }} </a></td>
+							<td><div class="shorten">{{ prop.uri }}</div></td>
+						{% endif %}
+					{% endfor %}
+				{% else %}
+					<td><a href="#{{ entity.label[language] | replace(" ","") | urlencode }}">{{ entity.label[language] }}</a></td>
+					<td><div class="shorten">{{ entity.uri }}</div></td>
+					<td></td>
+					<td></td>
+					<td></td>
+				{% endif %}
+			</tr>
+		{% endfor %}
+	<tbody>
 </table>
 
 </section>
