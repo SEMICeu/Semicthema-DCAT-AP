@@ -161,16 +161,16 @@ For instance, if a publisher provides licence information referring to a licence
 The decision trees in the figures allow to assess whether or not additional effort has to be performed.
 
 <figure id="flow-licences">
-   <a href="{{ documentroot }}/html/flow-licenses.png"
+   <a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/flow-licenses.png"
            target="_blank">
             <img src="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/flow-licenses.png"/>
    </a>
   <figcaption>The decision tree for licence information.</figcaption>
 </figure>
 <figure id="flow-rights">
-   <a href="{{ documentroot }}/html/flow-rights.png"
+   <a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/flow-rights.png"
            target="_blank">
-            <img src="{{ metadata.documentconfig.editorDocumentroot }}/html/flow-rights.png"/>
+            <img src="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/flow-rights.png"/>
    </a>
   <figcaption>The decision tree for licence information.</figcaption>
 </figure>
