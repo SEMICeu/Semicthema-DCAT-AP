@@ -7,34 +7,19 @@ The examples in this section are fictious; there sole purpose is to illustrate t
 
 <h3>Datasets in scope of HVD</h3>
 
-Consider that a dataset "The population of bees" is within scope of the HVD while another dataset "The population of wasps" is not.
-Both datasets however are in scope of the INSPIRE directive.
-
+<p>Consider that a dataset "The population of bees" is within scope of the HVD while another dataset "The population of wasps" is not.
+Both datasets however are in scope of the INSPIRE directive.</p>
 
 <div class="h3" id="example-bees_wasps_dataset">Example 1 - Bees and wasps datasets</div>
 
 
-Both datasets are published by the Environment Agency of the EU Memberstate <code>ExampleMS</code> using a persistent identifier.
+<p>Both datasets are published by the Environment Agency of the EU Memberstate <code>ExampleMS</code> using a persistent identifier.</p>
 
+<div class="h3" id="example-ms_dataset">Example 2 - MS dataset</div>
 
-<aside class="example" title="">
-  <pre class="nohighlight turtle">
-
-exampleMS:1T2p3o4B a dcat:Dataset;
-  dct:title "The population of bees"@en;
-  dct:description "This dataset provides the population of bees based on 
-                   a yearly inquiry held among beekeepers and farmers in spring."@en;
-  dcatap:applicableLegislation <http://data.europa.eu/eli/reg_impl/2023/138/oj>, 
-                               <http://data.europa.eu/eli/dir/2007/2/2019-06-26>;
-  dct:publisher _:EA-MS;
-  dct:identifier "https://data.exampleMS.gov/id/dataset/1T2p3o4B".
-
-  </pre>
-</aside>
-
-The datasets are published on the EU Memberstates national data portal <code>https://dataportal.exampleMS.gov</code>.
+<p>The datasets are published on the EU Memberstates national data portal <code>https://dataportal.exampleMS.gov</code>.
 This portal provides another identifier to the datasets. 
-Because that new identifier is not the master identifier, the portal avoids this by sharing this identifier in its published DCAT-AP catalogue by listing it as an additional identifier.
+Because that new identifier is not the master identifier, the portal avoids this by sharing this identifier in its published DCAT-AP catalogue by listing it as an additional identifier.</p>
 
 <aside class="example" title="">
   <pre class="nohighlight turtle">
