@@ -23,13 +23,11 @@ exampleMS:1T2p3o4B a dcat:Dataset;
    dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/BIENNIAL>;
    dcat:distribution exampleMS:1T2p3o4B-dist-SHP, exampleMS:1T2p3o4B-dist-RDF.
 
-
 exampleMS:1T2p3o4B-dist-SHP a dcat:Distribution;
    dcat:accessURL <https://orgea.exampleMS.gov/files/1T2p3o4B.shp> ;
    dcat:spatialResolutionInMeters "25000"^^xsd:decimal;
    dct:format <http://publications.europa.eu/resource/authority/file-type/SHP>;
    dcatap:applicableLegislation <http://data.europa.eu/eli/reg_impl/2023/138/oj>.
-
 
 exampleMS:1T2p3o4B-dist-RDF a dcat:Distribution;
    dcat:accessURL <https://orgea.exampleMS.gov/files/1T2p3o4B.ttl>;
