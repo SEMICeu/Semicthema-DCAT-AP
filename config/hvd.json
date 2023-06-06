@@ -21,6 +21,9 @@
       "mergefile":"dcat-ap_en_merged.jsonld"
     }
   ],
-  "toolchainversion" : "3"
+  "toolchainversion" : "3",
+  "documentconfig": {
+	  "editorDocumentroot" : "https://semiceu.github.io/uri.semic.eu-generated/DCAT-AP/releases/2.2.0-hvd"
+  }
 }
 ]
