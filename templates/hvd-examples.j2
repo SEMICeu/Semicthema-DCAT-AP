@@ -30,46 +30,10 @@ According to the HVD regulation the datasets must be minimally available in bulk
 And it must be in available in an open format for geospatial data.
 Based on these requirements, the publsher of the dataset decides to indicate that the shape based distribution is a HVD bulk download.</p>
 
-<aside class="example" title="">
-  <pre class="nohighlight turtle">
+<div class="h3" id="example-ms_dataset_2_distributions">Example 4 - MS dataset with 2 distributions</div>
 
-exampleMS:1T2p3o4B a dcat:Dataset;
-  dct:title "The population of bees"@en;
-  dct:description "This dataset provides the population of bees based on 
-                   a yearly inquiry held among beekeepers and farmers in spring."@en;
-  dcatap:applicableLegislation <http://data.europa.eu/eli/reg_impl/2023/138/oj>, 
-                               <http://data.europa.eu/eli/dir/2007/2/2019-06-26> ;
-  dct:publisher _:EA-MS;
-  dct:identifier "https://data.exampleMS.gov/id/dataset/1T2p3o4B";
-  adms:identifier [
-        dct:creator _:EA-MS;
-        skos:notation "https://data.exampleMS.gov/id/dataset/1T2p3o4B"
-        ],
-        [
-        dct:creator <https://dataportal.exampleMS.gov>;
-        skos:notation "https://dataportal.exampleMS.gov/dataset/Thepopulationofbees";
-        ];
-   dct:accrualPeriodicity <http://publications.europa.eu/resource/authority/frequency/BIENNIAL>;
-   dcat:distribution exampleMS:1T2p3o4B-dist-SHP, exampleMS:1T2p3o4B-dist-RDF.
-
-
-exampleMS:1T2p3o4B-dist-SHP a dcat:Distribution;
-   dcat:accessURL <https://orgea.exampleMS.gov/files/1T2p3o4B.shp> ;
-   dcat:spatialResolutionInMeters "25000"^^xsd:decimal;
-   dct:format <http://publications.europa.eu/resource/authority/file-type/SHP> ;
-   dcatap:applicableLegislation <http://data.europa.eu/eli/reg_impl/2023/138/oj>.
-
-
-exampleMS:1T2p3o4B-dist-RDF a dcat:Distribution;
-   dcat:accessURL <https://orgea.exampleMS.gov/files/1T2p3o4B.ttl>;
-   dcat:spatialResolutionInMeters "25000"^^xsd:decimal;
-   dct:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> .
-
-  </pre>
-</aside>
-
-The HVD regulation also specifies that the dataset should at least provide information about the number of bees, the calculation method, the amount of honey being harvested and the number of beekeepers active in the area.
-The publisher describes the data semantically by an application profile, and provides for each distribution a detailed data schema documentation.
+<p>The HVD regulation also specifies that the dataset should at least provide information about the number of bees, the calculation method, the amount of honey being harvested and the number of beekeepers active in the area.
+The publisher describes the data semantically by an application profile, and provides for each distribution a detailed data schema documentation.</p>
 
 
 <aside class="example" title="">
