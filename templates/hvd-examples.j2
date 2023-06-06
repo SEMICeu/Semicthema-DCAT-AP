@@ -21,33 +21,14 @@ Both datasets however are in scope of the INSPIRE directive.</p>
 This portal provides another identifier to the datasets. 
 Because that new identifier is not the master identifier, the portal avoids this by sharing this identifier in its published DCAT-AP catalogue by listing it as an additional identifier.</p>
 
-<aside class="example" title="">
-  <pre class="nohighlight turtle">
-
-exampleMS:1T2p3o4B a dcat:Dataset;
-  dct:title "The population of bees"@en;
-  dct:description "This dataset provides the population of bees based on a yearly inquiry held among beekeepers and farmers in spring."@en;
-  dcatap:applicableLegislation <http://data.europa.eu/eli/reg_impl/2023/138/oj>, <http://data.europa.eu/eli/dir/2007/2/2019-06-26>;
-  dct:publisher _:EA-MS;
-  dct:identifier "https://data.exampleMS.gov/id/dataset/1T2p3o4B";
-  adms:identifier [
-        dct:creator _:EA-MS;
-        skos:notation "https://data.exampleMS.gov/id/dataset/1T2p3o4B"
-        ],
-        [
-        dct:creator <https://dataportal.exampleMS.gov>;
-        skos:notation "https://dataportal.exampleMS.gov/dataset/Thepopulationofbees";
-        ].
-
-  </pre>
-</aside>
+<div class="h3" id="example-ms_dataset_2_identifiers">Example 3 - MS dataset with 2 identifiers</div>
 
 <h3>Bulk downloads for HVD datasets</h3>
 
-The datasets are downloadable in various formats and level of detail. In our example, the data is availble in two formats: RDF and ESRI shape format.
+<p>The datasets are downloadable in various formats and level of detail. In our example, the data is availble in two formats: RDF and ESRI shape format.
 According to the HVD regulation the datasets must be minimally available in bulk download for having the granularity of 50 square km and with a bi-yearly update frequency.
 And it must be in available in an open format for geospatial data.
-Based on these requirements, the publsher of the dataset decides to indicate that the shape based distribution is a HVD bulk download.
+Based on these requirements, the publsher of the dataset decides to indicate that the shape based distribution is a HVD bulk download.</p>
 
 <aside class="example" title="">
   <pre class="nohighlight turtle">
