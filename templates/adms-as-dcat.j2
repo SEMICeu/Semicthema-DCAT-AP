@@ -61,29 +61,17 @@ The table below illustrates the usage of many properties that are included in th
 
 
 <h2>Data examples</h2>
-
+<div id="examples">
 <p>
 This example illustrates the use of ADMS in the original context of a DCAT profile.
 Examples in this document are serialised in Turtle [[turtle]].
 
 </p><p>
 First, the repository description:
-<aside class="example" title="">
-  <pre class="nohighlight turtle">
-
-:Repository a adms:AssetRepository ;
-  dcterms:created "1947-02-07"^^xsd:date ;
-  dcterms:description "A complete catalog of code lists and standards created by the Exemplary Standards Body"@en ;
-  dcterms:publisher <http://example.com/data#org> ;
-  dcterms:title "The Exemplary Standards Body Catalog"@en .
-  </pre>
-</aside>
-
-<div id="examples">
 <div class="h3" id="example-admsrepository">Example 1 - ADMS as DCAT profile</div>
-</div>
 
-This assumes that the Exemplary Standards Body is described at <code>http://example.com/data#org</code> .
+
+This assumes that the Exemplary Standards Body is described at <code>http://example.org/rdf#org</code> .
 
 Next, an Asset. We'll create an imaginary code list called <code>'Fruit I like'</code> for our example:
 
@@ -96,21 +84,7 @@ Next, an Asset. We'll create an imaginary code list called <code>'Fruit I like'<
 
 We might describe this Asset thus:
 
-<aside class="example" title="">
-  <pre class="nohighlight turtle">
-  :Fruit_02 a adms:Asset ;
-    dcterms:created "1999-05-24" ;
-    dcterms:description "Fruits that are found to be generally liked by most people." ;
-    dcterms:publisher <http://example.com/data#org> ;
-    dcterms:title "Fruit I like"@en ;
-    adms:status <http://purl.org/adms/status/Completed> ;
-    dcterms:type <http://purl.org/adms/assettype/CodeList> ;
-    adms:previous :Fruit_01 ;
-    adms:last :Fruit ;
-    dcat:distribution :Fruit_02.csv ;
-    dcat:distribution :Fruit_02.xml .
-  </pre>
-</aside>
+<div class="h3" id="example-fruitasset">Example 2 - Fruit Asset</div>
 
 This provides the creation date (line 2), description (line 3), publisher (line 4) and a title (line 5) for the Asset. 
 The status of the Asset is given in line 6 using one of the values made available in the codelists created in the context of the first version of ADMS [[codelist-adms]] . Likewise the type of Asset in line 7. 
@@ -137,5 +111,5 @@ The missing triple from this example is the one that includes the Asset in the R
   </pre>
 </aside>
 
-
+</div>
 </section>
