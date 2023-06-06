@@ -59,6 +59,11 @@
           "title" : "Named Authority List File Type",
 	  "publisher" : "Publication Office of the EU, EU Vocabularies"
 	},
+       "NAL-Licence" : {
+	  "href" : "http://publications.europa.eu/resource/authority/licence",
+          "title" : "Named Authority List Licence", 
+	  "publisher" : "Publication Office of the EU, EU Vocabularies"
+	},
        "codelist-adms" : {
 	  "href" : "purl.org/adms/",
           "title" : "Controlled Vocabularies supporting the ADMS vocabulary.",
@@ -220,7 +225,7 @@ For readibility of the document the core relationships between classes are inclu
 
 
 {% block usages %} 
-  {% include "dcatap-legal.j2" ignore missing %}
+  {% include "hvd-cv.j2" ignore missing %}
   {% include "hvd-guidelines.j2" ignore missing %}
   {% include "hvd-examples.j2" ignore missing %}
   {% include "dcatap-conformance.j2" ignore missing %}
