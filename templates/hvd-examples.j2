@@ -60,5 +60,154 @@ To provide information about the use of the API platform, the publisher provides
 
 <h3>Expressing legal conditions</h3>
 
+The MS imposes via its legislation to use national data licences for public bodies.
+Therefore the dataset publisher is required to use one of them. 
+As support to the community, the MS has published the data licences as a SKOS taxonomy using persistent URIs.
+
+For the Wasp population dataset a restrictive licence is chosen because the data is based on information that has commercial rights including fees.
+The Bee population dataset is shared with a very permissive licence.
+
+<aside class="example" title="">
+  <pre class="nohighlight turtle">
+
+
+exampleMS:1T2p3o4B a dcat:Dataset;
+   dct:title "The population of bees"@en;
+   dcatap:applicableLegislation <http://data.europa.eu/eli/reg_impl/2023/138/oj>, <http://data.europa.eu/eli/dir/2007/2/2019-06-26> ;
+   dcat:distribution exampleMS:1T2p3o4B-dist-SHP, exampleMS:1T2p3o4B-dist-RDF.
+
+exampleMS:1W2o3p4T a dcat:Dataset;
+  dct:title "The population of wasps"@en.
+   dcat:distribution exampleMS:1W2o3p4T-dist-SHP.
+
+exampleMS:1T2p3o4B-dist-SHP a dcat:Distribution;
+   dct:license <https://data.exampleMS.gov/resource/FreeAndOpen>;
+   dcatap:applicableLegislation <http://data.europa.eu/eli/reg_impl/2023/138/oj>.
+
+exampleMS:1T2p3o4B-dist-RDF a dcat:Distribution;
+   dct:license <https://data.exampleMS.gov/resource/FreeAndOpen>.
+
+exampleMS:1W2o3p4T-dist-SHP a dcat:Distribution;
+   dct:license <https://data.exampleMS.gov/resource/NoCommercialUseWithFees>;
+
+exampleMS:EAMS-APIplatform a dcat:DataService;
+   dct:title "EA API platform"@en;
+   dct:description "The EA API platform provides a uniform access to the real-time data collected by EA"@en;
+   dcat:endpointURL <https://orgea.exampleMS.gov/api/v2/> ;
+   dcatap:applicableLegislation <http://data.europa.eu/eli/reg_impl/2023/138/oj>;
+   dcat:servesDataset exampleMS:1T2p3o4B, exampleMS:1W2o3p4T ;
+
+  </pre>
+</aside>
+
+In order to support the assessment of the used licences, the MS maps the licences to the NAL Licences [[NAL-Licence]].
+
+
+<aside class="example" title="">
+  <pre class="nohighlight turtle">
+
+<https://data.exampleMS.gov/resource/FreeAndOpen>;
+   skos:exactMatch <http://publications.europa.eu/resource/authority/licence/CC0>.
+
+<https://data.exampleMS.gov/resource/NoCommercialUseWithFees>;
+   skos:broadMatch <http://publications.europa.eu/resource/authority/licence/CC_BYNC_4_0>
+
+  </pre>
+</aside>
+<p>
+The HVD regulation requires the licence for the Bee population dataset is at least as permissive as CC-BY 4.0.
+Since the Bee population licence is <code>https://data.exampleMS.gov/resource/FreeAndOpen</code> and it is an exact match with <code>http://publications.europa.eu/resource/authority/licence/CC0</code>, and this CC0 licence is more permissive than CC-BY-4.0, the HVD requirement is met.
+</p><p>
+Because in producing the RDF representation additional provenance information is included that is sensitive, the publisher changes the licence for that distribution to a more restrictive one.
+</p>
+
+<aside class="example" title="">
+  <pre class="nohighlight turtle">
+exampleMS:1T2p3o4B a dcat:Dataset;
+   dct:title "The population of bees"@en;
+   dcatap:applicableLegislation <http://data.europa.eu/eli/reg_impl/2023/138/oj>, <http://data.europa.eu/eli/dir/2007/2/2019-06-26> ;
+   dcat:distribution exampleMS:1T2p3o4B-dist-SHP, exampleMS:1T2p3o4B-dist-RDF.
+
+exampleMS:1W2o3p4T a dcat:Dataset;
+  dct:title "The population of wasps"@en.
+   dcat:distribution exampleMS:1W2o3p4T-dist-SHP.
+
+exampleMS:1T2p3o4B-dist-SHP a dcat:Distribution;
+   dct:license <https://data.exampleMS.gov/resource/FreeAndOpen>;
+   dcatap:applicableLegislation <http://data.europa.eu/eli/reg_impl/2023/138/oj>.
+
+exampleMS:1T2p3o4B-dist-RDF a dcat:Distribution;
+   dct:license <https://data.exampleMS.gov/resource/NoCommercialUseWithFees>.
+  </pre>
+</aside>
+<p>
+Although this restricted licence <code>https://data.exampleMS.gov/resource/NoCommercialUseWithFees</code> does not meet the HVD requirements for the Bee population dataset, the Bee population dataset is still conformant to the HVD regulation as the RDF distribution was not within scope of the HVD. 
+The same reasoning holds for the Wasp population dataset.
+This illustrates the flexibility the DCAT-AP HVD specification offers to address complex and rare scenarios data publishers might face.
+</p><p>
+The Data Service <code>exampleMS:EAMS-APIplatform</code> provides access to both datasets. 
+The legal conditions on the usage of the platform for the bee population dataset is a combination of the API platform conditions (e.g. no misuse by triggering DDOS activities, no sharing of access tokens to third parties, etc. ) and the dataset conditions.
+The API request <code>https://orgea.exampleMS.gov/api/v2/beepopulation/</code> has thus different conditions than <code>https://orgea.exampleMS.gov/api/v2/wasppopulation/</code>.
+Therefore the nature of the licence document associated with a Data Service is usually more oriented to the use of the API platform rather than to the use of the data it provides access too.
+In the example the 'Terms of Use' for the API platform are mentioned as the license.
+In addition, the API platform can also the SLA it offers. 
+</p>
+<aside class="example" title="">
+  <pre class="nohighlight turtle">
+
+
+exampleMS:1T2p3o4B a dcat:Dataset;
+   dct:title "The population of bees"@en;
+   dcatap:applicableLegislation <http://data.europa.eu/eli/reg_impl/2023/138/oj>, <http://data.europa.eu/eli/dir/2007/2/2019-06-26> ;
+   dcat:distribution exampleMS:1T2p3o4B-dist-SHP, exampleMS:1T2p3o4B-dist-RDF.
+
+exampleMS:1W2o3p4T a dcat:Dataset;
+  dct:title "The population of wasps"@en.
+   dcat:distribution exampleMS:1W2o3p4T-dist-SHP.
+
+exampleMS:1T2p3o4B-dist-SHP a dcat:Distribution;
+   dct:license <https://data.exampleMS.gov/resource/FreeAndOpen>;
+   dcatap:applicableLegislation <http://data.europa.eu/eli/reg_impl/2023/138/oj>.
+
+exampleMS:1T2p3o4B-dist-RDF a dcat:Distribution;
+   dct:license <https://data.exampleMS.gov/resource/NoCommercialUseWithFees>.
+
+exampleMS:1W2o3p4T-dist-SHP a dcat:Distribution;
+   dct:license <https://data.exampleMS.gov/resource/NoCommercialUseWithFees>;
+
+exampleMS:EAMS-APIplatform a dcat:DataService;
+   dct:title "EA API platform"@en;
+   dct:description "The EA API platform provides a uniform access to the real-time data collected by EA"@en;
+   dcat:endpointURL <https://orgea.exampleMS.gov/api/v2/> ;
+   dcat:endpointDescription <https://orgea.exampleMS.gov/api/openAPI/index.html>;
+   dcatap:applicableLegislation <http://data.europa.eu/eli/reg_impl/2023/138/oj>;
+   dct:license <https://orgea.exampleMS.gov/api/documentation/TermsOfUse> ;
+   foaf:page <https://orgea.exampleMS.gov/api/sla.html> ;
+   dcat:servesDataset exampleMS:1T2p3o4B, exampleMS:1W2o3p4T ;
+  </pre>
+</aside>
+
+
+<h3>Reporting</h3>
+The DCAT-AP HVD specification supports the use case where the official MS reporting is strongly aligned with the information EU citizens have access too.
+Namely by relying on the MS efforts to share and document their datasets and services to the public, and using a snapshot of that effort to construct the MS report, any EU citizen can perform the same analysis.
+<p/>
+An analysis of the level of compliance to the HVD regulation by a EU MS could require to answer several questions, amongst the following:
+<ul>
+<li>list all datasets that are in scope of HVD</li>
+<li>list all APIs that are in scope of HVD</li>
+<li>list all bulk downloads that are in scope of HVD, including their category</li>
+<li>list all datasets that are in scope of HVD and have a bulk download & API, and which don't</li>
+<li>list all licences assigned to entities in scope of HVD</li>
+</ul>
+
+
+
+
+
+
+
+
+
 </div>
 </section>
