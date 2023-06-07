@@ -647,10 +647,10 @@ They are included in the Application Profile because they form the range of prop
 		{% for entity in classes | sort(attribute=sortattr) %}
 			<tr>
 				{% if ((entity.properties | length) > 0 ) %}
-					<td rowspan="{{ (entity.properties | length)}}"><a href="#{{ entity.label[language] | replace(" ","") | urlencode }}">{{ entity.label[language] }}</a></td>
-					<td rowspan="{{ (entity.properties | length)}}"><div class="shorten">{{ entity.uri }}</div></td>
 					{% for prop in entity['properties'] | sort(attribute=sortattr) %}
 						{% if prop.rawTags['property-usage-scope'] == "mandatory" %}
+							<td><a href="#{{ entity.label[language] | replace(" ","") | urlencode }}">{{ entity.label[language] }}</a></td>
+							<td><div class="shorten">{{ entity.uri }}</div></td>
 							<td>Mandatory</td>
 							<td><a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }} </a></td>
 							<td><div class="shorten">{{ prop.uri }}</div></td>
@@ -658,6 +658,8 @@ They are included in the Application Profile because they form the range of prop
 					{% endfor %}
 					{% for prop in entity['properties'] | sort(attribute=sortattr) %}
 						{% if prop.rawTags['property-usage-scope'] == "recommended" %}
+							<td><a href="#{{ entity.label[language] | replace(" ","") | urlencode }}">{{ entity.label[language] }}</a></td>
+							<td><div class="shorten">{{ entity.uri }}</div></td>
 							<td>Recommended</td>
 							<td><a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }} </a></td>
 							<td><div class="shorten">{{ prop.uri }}</div></td>
@@ -665,6 +667,8 @@ They are included in the Application Profile because they form the range of prop
 					{% endfor %}
 					{% for prop in entity['properties'] | sort(attribute=sortattr) %}
 						{% if prop.rawTags['property-usage-scope'] != "recommended"  and prop.rawTags['property-usage-scope'] != "mandatory" %}
+							<td><a href="#{{ entity.label[language] | replace(" ","") | urlencode }}">{{ entity.label[language] }}</a></td>
+							<td><div class="shorten">{{ entity.uri }}</div></td>
 							<td>Optional</td>
 							<td><a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }} </a></td>
 							<td><div class="shorten">{{ prop.uri }}</div></td>
@@ -751,4 +755,12 @@ Past and current contributors are :
 	                selem.innerHTML = shorturl(selem.innerHTML.trim());
 			}
     </script>
+	<link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css">
+	<script type="text/javascript" language="javascript" src="https://code.jquery.com/jquery-3.5.1.js"></script>
+	<script type="text/javascript" language="javascript" src="https://cdn.datatables.net/1.13.4/js/jquery.dataTables.min.js"></script>
+	<script type="text/javascript" class="init">
+		$(document).ready(function () {
+			$('#table-quickoverview').DataTable();
+		});
+	</script>
 </html>
