@@ -775,6 +775,7 @@ Past and current contributors are :
 				.appendTo('#table-quickoverview thead');
 		 
 				var table = $('#table-quickoverview').DataTable({
+				lengthMenu: [ 10, 25, 50, 75, 100, 150 ],
 				orderCellsTop: true,
 				fixedHeader: true,
 				initComplete: function () {
