@@ -672,7 +672,7 @@ They are included in the Application Profile because they form the range of prop
 							<tr>
 								<td><a href="#{{ entity.label[language] | replace(" ","") | urlencode }}">{{ entity.label[language] }}</a></td>
 								<td><div class="shorten">{{ entity.uri }}</div></td>
-								<td>prop.rawTags['property-usage-scope']</td>
+								<td>Optional</td>
 								<td><a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }} </a></td>
 								<td><div class="shorten">{{ prop.uri }}</div></td>
 							</tr>
