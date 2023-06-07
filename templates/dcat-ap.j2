@@ -89,31 +89,31 @@
 
 {% block introduction %}
 <h3>Context</h3>
-In light of the growing importance of data, the European Commission has adopted an <href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138">implementing act</a> focused on high-value datasets on 21 December 2022 [[HVD]]. 
+In light of the growing importance of data, the European Commission has adopted an <href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138">implementing act</a> focused on High-Value Datasets on 21 December 2022 [[HVD]]. 
 The implementing regulation groups the datasets in a list of six high-value datasets thematic categories: geospatial, earth observation and environment, meteorological, statistics, companies and company ownership, and mobility. 
-The <a href="https://data.europa.eu">Portal for European Data</a> [[DEU]] has published an easy to read <a href="https://data.europa.eu/en/publications/datastories/high-value-datasets-overview-through-visualisation"> overview</a>.
+The <a href="https://data.europa.eu">Portal for European Data</a> [[DEU]] has published an easy-to-read <a href="https://data.europa.eu/en/publications/datastories/high-value-datasets-overview-through-visualisation"> overview</a>.
 
 <h3>Scope</h3>
 <p>
-This document provides the guidelines for how to use DCAT-AP for a dataset that is subject to the requirements imposed by the high-value dataset implementing act.
-The document is called the "usage guidelines of DCAT-AP for High Value Datasets", in short DCAT-AP HVD.
+This document provides the guidelines on how to use DCAT-AP for a dataset that is subject to the requirements imposed by the High-Value dataset implementing regulation (HVD IR).
+The document is called the "usage guidelines of DCAT-AP for High-Value Datasets", in short DCAT-AP HVD.
 
 </p><p>
-To understand these guidelines it is important to realise that the High-Value Dataset implementing regulation applies 
+To understand these guidelines, it is important to realise that the HVD IR applies 
 to a subset of all the datasets that are collected by (Open) Data Portals in Europe.
-A single catalogue contains catalogued resources which are within and outside scope of the High-Value Dataset implementing regulation.
+A single catalogue contains catalogued resources which are within and outside scope of the HVD IR.
 
 </p><p>
 This document supports the need for a common usage of DCAT-AP for catalogued resources within the scope of the High-Value Dataset implementing regulation.
-When conforming to these guidelines a dataset within the scope of the regulation will have satisfied the minimum metadata requirements to be included in the mandatory reporting of the regulation.
+When conforming to these guidelines, a dataset within the scope of the regulation will have satisfied the minimum metadata requirements to be included in the mandatory reporting of the regulation.
 It, however,  does not mean an automated compliance with the regulation because certain aspects are beyond DCAT-AP.
-For instance, the regulation imposes certain data aspects to be present, or the licencing requires to be more permissive as CC-BY 4.0. 
+For instance, the regulation imposes certain data aspects to be present, or the licencing requires to be more permissive than CC-BY 4.0. 
 Such requirements cannot be verified by just inspecting the DCAT-AP description, but the DCAT-AP description will assist in the assessment.
 
 </p><p>
 DCAT-AP HVD supports the implementers of the regulation in their assessment of their state of play. 
-When applying the guidelines to the metadata of their datasets, that are in scope of the regulation, this will raise the necessary attention points to drive towards conformance.
-And at the same time, this effort will create an immediate benefit the European citizens and businesses.
+When applying the guidelines to the metadata of their datasets, which are in scope of the regulation, the necessary attention will be raised to drive towards conformance.
+At the same time, this effort will create an immediate benefit for the European citizens and businesses.
 Any improvement of the metadata will immediately flow throughout the European network of (Open) Data Portals and thus increase the level of metadata quality.
 
 </p>
@@ -140,7 +140,7 @@ Any improvement of the metadata will immediately flow throughout the European ne
 <section id="specterminology">
 <h2>Terminology</h2>
 <p>
-An <strong>Application Profile</strong> is a specification that re-uses terms from one or more base standards, adding more specificity by identifying mandatory, recommended and optional elements to be used for a particular application, as well as recommendations for controlled vocabularies to be used.
+An <strong>Application Profile</strong> is a specification that reuses terms from one or more base standards, adding more specificity by identifying mandatory, recommended and optional elements to be used for a particular application, as well as recommendations for controlled vocabularies to be used.
 </p><p>
 An <strong>Annex to an Application Profile</strong> is a specification that precises the use of some aspects of the Application Profile for a specific context.
 </p>
@@ -173,9 +173,9 @@ This specification uses the following prefixes to shorten the URIs for readibili
 {% block overviewintro %}
 <p>
 DCAT-AP HVD is an annex to DCAT-AP. 
-It describes additional usage of the DCAT-AP to satisfy the High-Value Dataset regulation.
-In this document only the additional information that is required for the catalogued resources which are within scope of the regulation, is included.
-In any other case, the guidelines of DCAT-AP are applicable.
+It describes additional usage of the DCAT-AP to satisfy the High-Value Dataset implementing regulation (HVD IR).
+In this document only the additional information, that is required for the catalogued resources which are within scope of the regulation, is included.
+In any other case, the guidelines of DCAT-AP itself are applicable.
 </p>
 
 
@@ -185,13 +185,13 @@ An overview of DCAT-AP HVD is shown by the UML diagram below.
 The UML diagram illustrates the specification described in this document. 
 For readability purposes the representation has been condensed as follows:
 <ul>
-<li> no ranges for data properties are shown, because some of them are expressed as unions of XSD types</li>
-<li> The figure contain the key classes with some important supporting classes. Other object properties (relationships) are listed as properties on the UML class with their target range.</li>
-<li> The class dcat:Resource has been included to ease to see the connection with W3C DCAT. DCAT-AP treats it as an abstract notion. </li>
+<li> No ranges for data properties are shown, because some of them are expressed as unions of XSD types.</li>
+<li> The figure contains the key classes with some important supporting classes. Other object properties (relationships) are listed as properties on the UML class with their target range.</li>
+<li> The class dcat:Resource has been included more easily see the connection with W3C DCAT. DCAT-AP treats it as an abstract notion. </li>
 </ul>
 The cardinalities and qualifications are included in the figure.
 </p><p>
-For readibility of this document as annex to DCAT-AP the core relationships between classes are included.
+For readibility of this document as an annex to DCAT-AP, the core relationships between classes are included.
 </p>
 {% endblock %}
 
