@@ -133,30 +133,28 @@ Any data portal user would understand that this Data Service should not to used 
 If the metadata is augmented with the information about the successor of the Data Service, the data portal owner can be guided to the new Data Service. 
 
 </p><p>
-The impact for an user of the endpoint URL is higher: it may face a sudden inaccessibility and systems might get broken when the endpoint URL is taken offline.
-This situation is the result of a shared responsibility: either the publishers did not applied a decent life cycle management or the users did not informed the publisher about their critical dependency.
-The enforcement of a persistent link for the endpoint URL will be reduce the occurrence of such cases, but it won't resolve all issues.
-For that reason, even if the API provides open data (in the most extreme meaning) users that want to establish a critical dependency of their application on it, are advised to inform the publisher.
-But also, publishers must improve their life cycle management for these APIs so that re-users get the right information, and can take the evolution of the API into account in their roadmaps.
+The impact for a user of the endpoint URL is higher: systems might get broken when the endpoint URL is taken offline. 
+This situation is the result of a shared responsibility: either the publishers did not apply a decent life cycle management, or the users did not inform the publisher about their critical dependency. 
+The enforcement of a persistent link for the endpoint URL will reduce the occurrence of such cases, but it will not make them disappear. 
+Because of this, even if the API gives access to open data users that are dependent on the API are advised to inform the publisher. 
+But also, publishers must improve their life cycle management for these APIs so that re-users get the right information and can take the change of the endpoint of the API into account in their roadmaps. 
 
 </p><p>
-Nevertheless this exhaustive analysis of the pros and contra's the recommendation is to have persistency for both aspects of the API: its metadata identifier as its endpoint URL.
+In summary, the recommendation is to have persistency for both aspects of the API: its metadata identifier as its endpoint URL. 
 </p>
 
 <h3 id="c3">Legal information</h3>
 <p>
-The HVD regulation imposes a high level of metadata quality for legal information.
+The HVD regulation requires a high level of metadata quality for legal information. 
 The information should be provided in machine and human readable format, using a persistent link. 
-And it should be possible to investigate whether or not the legal conditions are equal or more permissive than the reference CC-BY 4.0. 
+Furthermore, it should be possible to investigate whether the legal conditions are equal or more permissive than the reference CC-BY 4.0. 
 
 </p><p>
-Despite these strong requirements, the HVD regulation does not alter the general use of DCAT-AP for legal information.
-The HVD requirements extend or precise how the legal information technically should be provided.
-In this assessment, it is assumed and agreed that legal information corresponds to licences as rights expressions. 
-Thus the current allowed practice that in case the legislation does not allow to provide a licence document but must be supplied by a collection of rights statements is compatible with the HVD regulation.
-In that case, the HVD requirements will also apply to the rights statements.
-HDV also does not force to adapt the current DCAT-AP principle to indicate the legal information at the most precise level in the metadata description: i.e. DataService and Distribution.
-Therefore this principle is maintained.
+Despite these strong requirements, the HVD regulation does not alter the general use of DCAT-AP for legal information. 
+The HVD requirements extend or precise how the legal information technically should be provided. 
+In this documentation it is assumed that legal information corresponds to licences as rights expressions. 
+In currently allowed practice, licence information may be supplied by a collection of rights statements, in cases that national legislation does not allow to provide a licence document. 
+This is compatible with the HVD regulation, and in that case, the HVD requirements will also apply to the rights statements. HDV does not force to adapt the current DCAT-AP principle to indicate the legal information at the most precise level in the metadata description: i.e., DataService and Distribution, therefore this principle is maintained. 
 </p><p>
 
 Catalogue owners are advised to assess the legal information provided by the publishers according to flows in the figures below. 
@@ -179,12 +177,12 @@ The decision trees in the figures allow to assess whether or not additional effo
 </figure>
 
 </p><p>
-To support the assessment whether the assigned legal conditions are equal or more permissive than the reference CC-BY 4.0, the recommendation is to augment the machine readible publication of MS specific or publisher specific licences with mapping information on the NAL Licences. 
-It is recommended to use in order of preference, the SKOS mapping properties, owl:sameAs or rdfs:seeAlso to express this mapping.
+To support the assessment whether the assigned legal conditions are equal or more permissive than the reference CC-BY 4.0, the recommendation is to augment the machine-readable publication of MS-specific or publisher-specific licences with mapping information on the Licence NAL. 
+It is recommended to use, in order of preference, the SKOS mapping properties, owl:sameAs or rdfs:seeAlso, to express this mapping. 
 </p><p>
 
-In the reporting requirement of the HVD regulation, the notion <strong>terms of use</strong> is used. 
-It has been agreed that providing terms of use information is the same activity as providing legal information for a DataService.
+In the reporting requirements of the HVD regulation, the notion <strong>terms of use</strong>is used. 
+It has been agreed, by the Working Group for this documentation, that providing terms of use information is the same as providing legal information for a DataService. 
 
 <h3 id="c6">Contact Point</h3>
 <p>
