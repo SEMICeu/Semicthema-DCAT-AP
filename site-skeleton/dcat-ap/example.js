@@ -121,7 +121,7 @@ $(document).ready(function () {
 		}
 	});
 	$("button.openinplayground").on('click', function(e) {
-		var index = $examples.children(".tabs").index($(this).parent().parent());
+		var index = $examples.children(".tabs").index($(this).parent());
 		newUrl = "https://json-ld.org/playground/#startTab=tab-expand&json-ld=" + editors[index].CM1.getValue(); 
 		window.open(encodeURI(newUrl), '_blank');
 		return false;
