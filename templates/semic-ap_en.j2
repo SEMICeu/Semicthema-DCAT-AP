@@ -849,7 +849,22 @@ Past and current contributors are :
 	<script type="text/javascript" class="init">
 		$(document).ready(function () {
 		
-			$('#table-quickoverview').DataTable();
+			$('#table-quickoverview').DataTable({"dom": 'irptflp'});
+			
+			$('#table-quickoverview tfoot th').each(function () {
+				var $cell = $(this), title, label, input;
+				title = $('#table-quickoverview thead th').eq($cell.index()).text();
+				label = '<label class="hiddenlabel" for="' + title + '">' + title + '</label>';
+				input = '<input type="text" id="' + title + '" placeholder="Search ' + title + '" />';
+				$cell.html(label + input);
+			});
+
+			table.columns().every(function () {
+				var that = this;
+				$('input', this.footer()).on('keyup change', function () {
+					that.search(this.value).draw();
+				});
+			});
 		});
 	</script>
 </html>
