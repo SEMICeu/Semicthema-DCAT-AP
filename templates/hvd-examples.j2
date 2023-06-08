@@ -72,17 +72,8 @@ The "bee population" dataset is shared with a very permissive licence.</p>
 <p>In order to support the assessment of the used licences, the MS maps the licences to the NAL Licences [[NAL-Licence]].</p>
 
 
-<aside class="example" title="">
-  <pre class="nohighlight turtle">
+<div class="h3 examples" id="example-map_licenses">Example 10 - Mapping licences</div>
 
-<https://data.exampleMS.gov/resource/FreeAndOpen> a dct:LicenseDocument ;
-   skos:exactMatch <http://publications.europa.eu/resource/authority/licence/CC0>.
-
-<https://data.exampleMS.gov/resource/NoCommercialUseWithFees> a dct:LicenseDocument ;
-   skos:broadMatch <http://publications.europa.eu/resource/authority/licence/CC_BYNC_4_0>
-
-  </pre>
-</aside>
 <p>
 The HVD regulation requires the licence for the Bee population dataset is at least as permissive as CC-BY 4.0.
 Since the Bee population licence is <code>https://data.exampleMS.gov/resource/FreeAndOpen</code> and it is an exact match with <code>http://publications.europa.eu/resource/authority/licence/CC0</code>, and this CC0 licence is more permissive than CC-BY-4.0, the HVD requirement is met.
