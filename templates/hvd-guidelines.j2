@@ -31,12 +31,12 @@ The report is an engagement of the Member State to the European data community t
 
 </p><p>
 If a re-user discovers a dataset that seems to be in scope of the HVD regulation, then the responsible MS should be able to provide an explanation why it is not included in the reporting. 
-One response to this question could be by providing the relevant HVD corresponding to that dataset. 
+One response to this question could be by providing the relevant HVD dataset corresponding to that dataset. 
 
 </p>
 
 <h4>Denoting a HVD dataset</h4>
-Each entity, i.e. Dataset, Data Service, Distribution, Catalogue, etc., that is identified by a MS in scope of the HVD IR should provide the European Legislation Identifier (ELI) <code>http://data.europa.eu/eli/reg_impl/2023/138/oj</code> of the HVD regulation for the property <a href="">applicable legislation</a>.
+Each entity (Dataset, Data Service, Distribution, Catalogue) that is identified by a MS in scope of the HVD IR should provide the European Legislation Identifier (ELI) <code>http://data.europa.eu/eli/reg_impl/2023/138/oj</code> of the HVD regulation for the property <a href="">applicable legislation</a>.
 
 For the reporting, a Member State can provide a catalogue containing all elements that are within scope for the reporting of the HVD IR. 
 In that case the catalogue should also set the value for the property applicable legislation to the ELI of the HVD.
@@ -58,7 +58,7 @@ Becoming a Dataset in scope of HVD is an additional operation.
 It is common that the same API service endpoint (denoted by a dcat:DataService) provides access to multiple datasets. 
 As such, it is to be expected that only some of the datasets are within scope of HVD. 
 Like for Distributions, the HVD does not enforce that all Datasets associated with a DataService must be in scope of HVD. 
-Nevertheless, it must be noted that the HVD requirements on a DataService might indirectly impact the other associated Datasets, because a DataService will shareethe operational and service level requirements for all its associated datasets. 
+Nevertheless, it must be noted that the HVD requirements on a DataService might indirectly impact The other datasets that are available through the same data service, because a DataService will shareethe operational and service level requirements for all its associated datasets. 
 
 </p>
 
@@ -196,19 +196,19 @@ A contact point is mandatory for HVD DataServices and recommended for HVD Datase
 <p>
 The HVD implementation regulation describes, in its Annex, precisely the data elements that should be provided for a HVD dataset. A HVD dataset must conform to the rules defined in the HVD IR. 
 </p><p>
-It is recommended to provide a reference to a public document (standard) that describes the internals of the Dataset (or Distribution) using the property conforms to.
+It is recommended to provide a reference to a public document (for instance: data standards) that describes the internals of the Dataset (or Distribution) using the property conforms to.
 This ensures that the information  is made publicly accessible for reusers.
 Additionally, it can be used by experts to verify if the Dataset matches the HVD requirements. 
 
 </p>
 
 <h3 id="c8">Reporting</h3>
-The HVD regulation requires EU Member States to report the list of HVD datasets. 
-This objective can be achieved by providing to the reporting authority a catalogue containing all the metadata about all the Datasets, Distributions and Data Services that are in scope of the HVD.
+The HVD regulation requires EU Member States (reporter) to report the list of HVD datasets. 
+This objective can be achieved by providing to the European Commission (reporting authority) a catalogue containing all the metadata about all the Datasets, Distributions and Data Services that are in scope of the HVD.
 When a MS has all metadata collected in a national data catalogue, then the report can be created by querying the national catalogue for all entities that have <code>http://data.europa.eu/eli/reg_impl/2023/138/oj</code> as <a href="#Dataset.applicablelegislation">applicable legislation</a>.
 
 If the MS has assigned persistent identifiers, as explained in [[[#c5]]], to the metadata entities, then it is even possible for the reporting authority to collect the metadata by querying the MS national catalogue or even the Portal for European Data [[DEU]]. 
-This potential shows that the this documentation and consensus reached during the Working Group for this specification aid in reducing the aggregation effort at MS level while at the same time re-enforcing the existing metadata practices.
+This potential shows that this documentation and consensus reached during the Working Group for this specification aid in reducing the aggregation effort at MS level while at the same time re-enforcing the existing metadata practices.
 
 However, the used approach (format and process) for the reporting is beyond scope of this document.
 
