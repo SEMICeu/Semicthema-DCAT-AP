@@ -73,9 +73,14 @@
 	{% endfor %}
 		]
 
+  function quickreference() {
+	$('#table-quickoverview').DataTable();
+		};
+
 
 {% block respecconfig %}
     var respecConfig = {
+      postProcess: [quickreference],
       edDraftURI: "https://semiceu.github.io/DCAT-AP/releases/2.2.0-hvd",
       latestVersion: "https://semiceu.github.io/DCAT-AP/releases/2.2.0-hvd",
       specStatus: "unofficial",
@@ -847,12 +852,7 @@ Past and current contributors are :
 		color:white;
 	}
   </style>
-    <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css">
+
+    	<link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css">
 	<script type="text/javascript" language="javascript" src="https://cdn.datatables.net/1.13.4/js/jquery.dataTables.min.js"></script>
-	<script type="text/javascript" class="init">
-		$(document).ready(function () {
-		
-			$('#table-quickoverview').DataTable();
-		});
-	</script>
 </html>
