@@ -60,47 +60,16 @@ To provide information about the use of the API platform, the publisher provides
 
 <h3>Expressing legal conditions</h3>
 
-The Member State (MS) imposes, via its legislation, to use national data licences for public bodies.
+<p>The Member State (MS) imposes, via its legislation, to use national data licences for public bodies.
 Therefore, the dataset publisher is required to use one of them. 
 As support to the community, the MS has published the data licences as a SKOS taxonomy, using persistent URIs.
 
 For the "wasp population" dataset, a restrictive licence is chosen because the data is based on information that has commercial rights including fees.
-The "bee population" dataset is shared with a very permissive licence.
+The "bee population" dataset is shared with a very permissive licence.</p>
 
-<aside class="example" title="">
-  <pre class="nohighlight turtle">
+<div class="h3 examples" id="example-ms_dataset_2_licenses">Example 9 - MS dataset distributions with different licences</div>
 
-
-exampleMS:1T2p3o4B a dcat:Dataset;
-   dct:title "The population of bees"@en;
-   dcatap:applicableLegislation <http://data.europa.eu/eli/reg_impl/2023/138/oj>, <http://data.europa.eu/eli/dir/2007/2/2019-06-26> ;
-   dcat:distribution exampleMS:1T2p3o4B-dist-SHP, exampleMS:1T2p3o4B-dist-RDF.
-
-exampleMS:1W2o3p4T a dcat:Dataset;
-  dct:title "The population of wasps"@en.
-   dcat:distribution exampleMS:1W2o3p4T-dist-SHP.
-
-exampleMS:1T2p3o4B-dist-SHP a dcat:Distribution;
-   dct:license <https://data.exampleMS.gov/resource/FreeAndOpen>;
-   dcatap:applicableLegislation <http://data.europa.eu/eli/reg_impl/2023/138/oj>.
-
-exampleMS:1T2p3o4B-dist-RDF a dcat:Distribution;
-   dct:license <https://data.exampleMS.gov/resource/FreeAndOpen>.
-
-exampleMS:1W2o3p4T-dist-SHP a dcat:Distribution;
-   dct:license <https://data.exampleMS.gov/resource/NoCommercialUseWithFees>;
-
-exampleMS:EAMS-APIplatform a dcat:DataService;
-   dct:title "EA API platform"@en;
-   dct:description "The EA API platform provides a uniform access to the real-time data collected by EA"@en;
-   dcat:endpointURL <https://orgea.exampleMS.gov/api/v2/> ;
-   dcatap:applicableLegislation <http://data.europa.eu/eli/reg_impl/2023/138/oj>;
-   dcat:servesDataset exampleMS:1T2p3o4B, exampleMS:1W2o3p4T ;
-
-  </pre>
-</aside>
-
-In order to support the assessment of the used licences, the MS maps the licences to the NAL Licences [[NAL-Licence]].
+<p>In order to support the assessment of the used licences, the MS maps the licences to the NAL Licences [[NAL-Licence]].</p>
 
 
 <aside class="example" title="">
