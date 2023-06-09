@@ -3,6 +3,7 @@
 {% block respecconfig %}
 
     var respecConfig = {
+	  postProcess: [quickreference],
       edDraftURI: "{{metadata.navigation.self}}",
       latestVersion: "{{metadata.navigation.prev}}",
       specStatus: "unofficial",
