@@ -3,6 +3,7 @@
 {% block respecconfig %}
 
     var respecConfig = {
+	  postProcess: [quickreference],
       edDraftURI: "{{metadata.navigation.self}}",
       latestVersion: "{{metadata.navigation.prev}}",
       specStatus: "unofficial",
@@ -43,8 +44,12 @@
           "href":"https://data.europa.eu",
           "title":"The official portal for European data",
           "publisher":"European Commission"
-        }
-
+        },
+		"HVD" : {
+		  "href":"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138",
+		  "title":"Implementing Regulation for High Value Datasets",
+		  "publisher":"European Commission"
+		}
       }
     };
 
