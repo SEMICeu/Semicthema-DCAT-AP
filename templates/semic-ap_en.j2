@@ -649,7 +649,7 @@ They are included in the Application Profile because they form the range of prop
 <h2>Quick Reference of Classes and Properties</h2>
 
 This section provides a condensed tabular overview of the mentioned classes and properties in this specification.
-The properties are grouped under headings <it>mandatory, recommended, optional</it> and <it>deprecated</it>. These terms have the following meaning.
+The properties are indicated as <it>mandatory, recommended, optional</it> and <it>deprecated</it>. These terms have the following meaning.
 <ul>
 <li>Mandatory property: a receiver MUST be able to process the information for that property; a sender MUST provide the information for that property.</li>
 <li>Recommended property: a receiver MUST be able to process the information for that property; a sender SHOULD provide the information for that property if it is available.</li>
@@ -710,6 +710,10 @@ The properties are grouped under headings <it>mandatory, recommended, optional</
 		{% endfor %}
 	<tbody>
 </table>
+
+   {% block deprecation %}
+   {% endblock %}
+
 
 </section>
 
