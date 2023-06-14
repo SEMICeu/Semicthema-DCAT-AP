@@ -4,7 +4,7 @@
   "type": "ap",
   "eap": "DCAT-AP.eap",
   "diagram": "DCAT-AP",
-  "publication-state": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+  "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsWD",
   "publication-date": "2023-03-22",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "contributors-file": "stakeholders.csv",
@@ -21,6 +21,10 @@
       "mergefile":"dcat-ap_en_merged.jsonld"
     }
   ],
-  "toolchainversion" : "3"
+  "toolchainversion" : "3",
+  "documentconfig": {
+	  "editorDocumentroot" : "https://semiceu.github.io/uri.semic.eu-generated/DCAT-AP/releases/3.0.0",
+	  "statuslabel" : "Working Draft"
+  }
 }
 ]
