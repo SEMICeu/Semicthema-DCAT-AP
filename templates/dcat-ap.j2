@@ -174,28 +174,8 @@ The cardinalities and qualifications are included in the figure.
 {% endblock %}
 
 
-{% block status %}
-<section id="specstatus">
-    <h2>Status</h2>
-        <p>
-            This application profile has the status <a href="{{ metadata.status }}">Working Draft</a> published at {{ metadata.issued }}.
-        </p>
-        <p>
-            Information about the process and the decisions involved in the creation of this specification are consultable at the <a href="{{ metadata.standaardregisterurl }}">Changelog</a>.
-        </p>
-</section>
-{% endblock %}
-
 {% block conformance %}
-<section>
-    <h2>
-        Conformance
-    </h2>
-  <p class="ednote" title="To Be investigated">
-  The next section is from the original document. It would be good to position the content in an agreed structure.
-  </p>
   {% include "dcatap-conformance.j2" ignore missing %}
-</section>
 {% endblock %}
 
 
@@ -203,7 +183,6 @@ The cardinalities and qualifications are included in the figure.
   {% include "dcatap-cv.j2" ignore missing %}
   {% include "dcatap-deprecated.j2" ignore missing %}
   {% include "dcatap-legal.j2" ignore missing %}
-  {% include "dcatap-conformance.j2" ignore missing %}
   {% include "dcatap-agentroles.j2" ignore missing %}
   {% include "dcatap-multilingual.j2" ignore missing %}
   {% include "guidelines.j2" ignore missing %}
