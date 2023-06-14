@@ -1,0 +1,181 @@
+<section class="informative">
+  <h2>Example Dataset Series</h2>
+
+This section describes the use of Dataset Series via examples.
+
+Consider the dataset 'Bee population in Greece" published by the Greek Environment Agency.
+Users can download the data as a CSV or an RDF file.
+
+<data.gov.gr/id/dataset/BeePopulation> a dcat:Dataset ;
+   dct:title "Bee population"@;
+   dct:description
+   dct:publisher <>.
+
+To see the evolution in the Bee population, the Greek Environment Agency publishes each year an update.
+This update can be reflected in the DCAT-AP description in various ways.
+
+The first option is to update and renew the metadata each update.
+For instance, the temporal coverage changes from the period "2020 - 2022" to "2020 - 2023".
+
+
+This solution has as benefit that new information is shared with a minimal effort of publisher.
+However this approach removes the previous state of affairs from the metadata and also does not reflect the aggregation and publishing effort for the dataset in the metadata.
+In some cases that is desired.
+
+*** XXX balance between updating existing dataset or creating a new one *** 
+
+
+
+
+The alternative option is the creation of a new dataset description.
+Often this choice is a voluntary decision, however it might be enforced by legislation. 
+Legislation can impose to share an audited dataset reflecting the state of affairs on a reference date.
+
+The creation of new dataset impacts also the metadata, as the generic title "Bee population" cannot be maintained for both.
+A publisher must perform a minimal disambiguation effort to make the two datasets distinct.
+
+
+<data.gov.gr/id/dataset/BeePopulation2022> a dcat:Dataset ;
+   dct:title "Bee population 2022"@;
+   dct:description
+   dct:publisher <>.
+
+
+<data.gov.gr/id/dataset/BeePopulation2023> a dcat:Dataset ;
+   dct:title "Bee population 2023"@;
+   dct:description
+   dct:publisher <>.
+
+
+Independent of the metadata descriptions, a core decision to take is whether the dataset <code>BeePopulation2022</code> is also contained in the dataset <code>BeePopulation2023</code>. 
+Either case is valuable and seen in the practice.
+
+However, without expressing any relationships between the datasets this approach has a major drawback:  a search on the catalogue for bee population will result in several variants of the same dataset.
+The catalogue user is not provided with any guidance to select the most recent or most appropriate one.
+To address that usecase Dataset Series come into the picture.
+Dataset Series offer a structured approach to order or organize the datasets by the publisher for the catalogue user. 
+
+To support the data portal users, the Greek Environment Agency starts managing a Dataset Series <code>BeePopulation</code>.
+
+<data.gov.gr/id/datasetseries/BeePopulation> a dcat:DatasetSeries;
+   dct:title "Bee population"
+
+   
+<data.gov.gr/id/dataset/BeePopulation2022> a dcat:Dataset ;
+   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
+
+<data.gov.gr/id/dataset/BeePopulation2023> a dcat:Dataset ;
+   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
+
+
+As the dataset <code>BeePopulation2023</code> is more recent than <code>BeePopulation2022</code>, a navigation ordering is added.
+
+<data.gov.gr/id/datasetseries/BeePopulation> a dcat:DatasetSeries;
+   dct:title "Bee population"@en ;
+   dcat:last <data.gov.gr/id/dataset/BeePopulation2022> ;
+
+   
+<data.gov.gr/id/dataset/BeePopulation2022> a dcat:Dataset ;
+   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
+
+<data.gov.gr/id/dataset/BeePopulation2023> a dcat:Dataset ;
+   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
+   dcat:previous <data.gov.gr/id/dataset/BeePopulation2022> ;
+
+
+In most cases, the navigation is a single chain sequence, although tree organised stuctures are not prohibited.
+
+Similarly as the introduction of a new dataset description, the introduction of a Dataset Series impacts the metadata of the involved datasets.
+
+For instance the notion of the update frequency becomes more precise.
+In case of a single dataset description, the statement, in the example below, means that the dataset is updated each year. 
+
+<data.gov.gr/id/dataset/BeePopulation> a dcat:Dataset ;
+    dct:frequency <YEARLY>
+
+So each year the actual data to which this dataset provides access to changes, and the most recent information can be found via this metadata.
+
+However when the publisher will introduces each year a new dataset description, then the update frequency of an existing dataset is none. Namely it will not be updated. 
+Without a Dataset Series notion the information of the yearly update is lost.
+
+
+<data.gov.gr/id/datasetseries/BeePopulation> a dcat:DatasetSeries;
+   dct:title "Bee population"@en ;
+   dcat:last <data.gov.gr/id/dataset/BeePopulation2022> ;
+   dct:frequency <YEARLY>
+
+   
+<data.gov.gr/id/dataset/BeePopulation2022> a dcat:Dataset ;
+   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
+   dct:frequency <NONE>
+
+<data.gov.gr/id/dataset/BeePopulation2023> a dcat:Dataset ;
+   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
+   dcat:previous <data.gov.gr/id/dataset/BeePopulation2022> ;
+   dct:frequency <NONE>
+
+
+
+Users expect that metadata of Dataset Series is coherent with the collection of datasets it refers to. 
+Up to 2022, the Greek Environment Agency has only the ability to provide the information for the region of Thessaloniki, and shared that via the spatial coverage.
+
+<data.gov.gr/id/datasetseries/BeePopulation> a dcat:DatasetSeries;
+   dct:title "Bee population"@en ;
+   dcat:last <data.gov.gr/id/dataset/BeePopulation2022> ;
+   dct:spatial <Thessaloniki>
+
+
+<data.gov.gr/id/dataset/BeePopulation2022> a dcat:Dataset ;
+   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
+   dct:spatial <Thessaloniki>
+
+
+From 2023 also data for the region of Athens is provided. As consequence not only the spatial coverage of the new dataset <code>BeePopulation2023</code> will reflect that, but also the one of the Dataset Series.
+Namely the geographical coverage of a dataset series will cover the union of all places of each dataset associated with the Dataset Series.
+
+
+<data.gov.gr/id/datasetseries/BeePopulation> a dcat:DatasetSeries;
+   dct:title "Bee population"@en ;
+   dcat:last <data.gov.gr/id/dataset/BeePopulation2022> ;
+   dct:spatial <Thessaloniki>, <Athens>
+
+
+<data.gov.gr/id/dataset/BeePopulation2022> a dcat:Dataset ;
+   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
+   dct:spatial <Thessaloniki>
+
+<data.gov.gr/id/dataset/BeePopulation2023> a dcat:Dataset ;
+   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
+   dcat:previous <data.gov.gr/id/dataset/BeePopulation2022> ;
+   dct:spatial <Thessaloniki>, <Athens>
+
+
+A similar coherency concern applies to the temporal coverage of datasets.
+Publisher are advised to verify the properties title and description to match any reference to temporal and geographical coverage information with the properties.
+
+<data.gov.gr/id/datasetseries/BeePopulation> a dcat:DatasetSeries;
+   dct:title "Bee population"@en ;
+   dcat:last <data.gov.gr/id/dataset/BeePopulation2022> ;
+   dct:spatial <Thessaloniki>, <Athens>
+
+
+<data.gov.gr/id/dataset/BeePopulation2022> a dcat:Dataset ;
+   dct:title "Bee population 2022 in the region of Thessaloniki"@en ;
+   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
+   dct:spatial <Thessaloniki>
+
+<data.gov.gr/id/dataset/BeePopulation2023> a dcat:Dataset ;
+   dct:title "Bee population 2023 in the region of Thessaloniki and Athens"@en ;
+   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
+   dcat:previous <data.gov.gr/id/dataset/BeePopulation2022> ;
+   dct:spatial <Thessaloniki>, <Athens>
+
+
+
+
+
+
+
+
+
+</section>
