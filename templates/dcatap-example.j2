@@ -1,5 +1,5 @@
 <section class="informative">
-  <h2>Example Dataset Series</h2>
+<h2>Example Dataset Series</h2>
 
 <p>This section describes the use of Dataset Series via examples.</p>
 
@@ -28,8 +28,7 @@ Legislation can impose to share an audited dataset reflecting the state of affai
 <p>The creation of new dataset impacts also the metadata, as the generic title "Bee population" cannot be maintained for both.
 A publisher must perform a minimal disambiguation effort to make the two datasets distinct.</p>
 
-
-<div class="h3 examples" id="example-bee-populaton-2022-2023">Example 2 - Bee population datasets for 2022 and 2023</div>
+<div class="h3 examples" id="example-bee-population-2022-2023">Example 2 - Bee population datasets for 2022 and 2023</div>
 
 <p>Independent of the metadata descriptions, a core decision to take is whether the dataset <code>BeePopulation2022</code> is also contained in the dataset <code>BeePopulation2023</code>. 
 Either case is valuable and seen in the practice.</p>
@@ -41,38 +40,18 @@ Dataset Series offer a structured approach to order or organize the datasets by 
 
 <p>To support the data portal users, the Greek Environment Agency starts managing a Dataset Series <code>BeePopulation</code>.</p>
 
-<data.gov.gr/id/datasetseries/BeePopulation> a dcat:DatasetSeries;
-   dct:title "Bee population"
+<div class="h3 examples" id="example-bee-population-dataset-series">Example 3 - Bee population datasets series</div>
 
-   
-<data.gov.gr/id/dataset/BeePopulation2022> a dcat:Dataset ;
-   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
+<p>As the dataset <code>BeePopulation2023</code> is more recent than <code>BeePopulation2022</code>, a navigation ordering is added.</p>
 
-<data.gov.gr/id/dataset/BeePopulation2023> a dcat:Dataset ;
-   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
+<div class="h3 examples" id="example-bee-population-dataset-series-ordered">Example 4 - Bee population datasets series ordered</div>
 
+<p>In most cases, the navigation is a single chain sequence, although tree organised stuctures are not prohibited.</p>
 
-As the dataset <code>BeePopulation2023</code> is more recent than <code>BeePopulation2022</code>, a navigation ordering is added.
+<p>Similarly as the introduction of a new dataset description, the introduction of a Dataset Series impacts the metadata of the involved datasets.</p>
 
-<data.gov.gr/id/datasetseries/BeePopulation> a dcat:DatasetSeries;
-   dct:title "Bee population"@en ;
-   dcat:last <data.gov.gr/id/dataset/BeePopulation2022> ;
-
-   
-<data.gov.gr/id/dataset/BeePopulation2022> a dcat:Dataset ;
-   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
-
-<data.gov.gr/id/dataset/BeePopulation2023> a dcat:Dataset ;
-   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
-   dcat:previous <data.gov.gr/id/dataset/BeePopulation2022> ;
-
-
-In most cases, the navigation is a single chain sequence, although tree organised stuctures are not prohibited.
-
-Similarly as the introduction of a new dataset description, the introduction of a Dataset Series impacts the metadata of the involved datasets.
-
-For instance the notion of the update frequency becomes more precise.
-In case of a single dataset description, the statement, in the example below, means that the dataset is updated each year. 
+<p>For instance the notion of the update frequency becomes more precise.
+In case of a single dataset description, the statement, in the example below, means that the dataset is updated each year.</p>
 
 <data.gov.gr/id/dataset/BeePopulation> a dcat:Dataset ;
     dct:frequency <YEARLY>
