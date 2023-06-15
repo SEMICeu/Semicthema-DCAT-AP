@@ -8,51 +8,38 @@ Users can download the data as a CSV or an RDF file.</p>
 
 <div class="h3 examples" id="example-bee-population">Example 1 - Bee population dataset</div>
 
-To see the evolution in the Bee population, the Greek Environment Agency publishes each year an update.
-This update can be reflected in the DCAT-AP description in various ways.
+<p>To see the evolution in the Bee population, the Greek Environment Agency publishes each year an update.
+This update can be reflected in the DCAT-AP description in various ways.</p>
 
-The first option is to update and renew the metadata each update.
-For instance, the temporal coverage changes from the period "2020 - 2022" to "2020 - 2023".
+<p>The first option is to update and renew the metadata each update.
+For instance, the temporal coverage changes from the period "2020 - 2022" to "2020 - 2023".</p>
 
 
-This solution has as benefit that new information is shared with a minimal effort of publisher.
+<p>This solution has as benefit that new information is shared with a minimal effort of publisher.
 However this approach removes the previous state of affairs from the metadata and also does not reflect the aggregation and publishing effort for the dataset in the metadata.
-In some cases that is desired.
+In some cases that is desired.</p>
 
-*** XXX balance between updating existing dataset or creating a new one *** 
+<h2> Balance between updating existing dataset or creating a new one </h2>
 
-
-
-
-The alternative option is the creation of a new dataset description.
+<p>The alternative option is the creation of a new dataset description.
 Often this choice is a voluntary decision, however it might be enforced by legislation. 
-Legislation can impose to share an audited dataset reflecting the state of affairs on a reference date.
+Legislation can impose to share an audited dataset reflecting the state of affairs on a reference date.</p>
 
-The creation of new dataset impacts also the metadata, as the generic title "Bee population" cannot be maintained for both.
-A publisher must perform a minimal disambiguation effort to make the two datasets distinct.
-
-
-<data.gov.gr/id/dataset/BeePopulation2022> a dcat:Dataset ;
-   dct:title "Bee population 2022"@;
-   dct:description
-   dct:publisher <>.
+<p>The creation of new dataset impacts also the metadata, as the generic title "Bee population" cannot be maintained for both.
+A publisher must perform a minimal disambiguation effort to make the two datasets distinct.</p>
 
 
-<data.gov.gr/id/dataset/BeePopulation2023> a dcat:Dataset ;
-   dct:title "Bee population 2023"@;
-   dct:description
-   dct:publisher <>.
+<div class="h3 examples" id="example-bee-populaton-2022-2023">Example 2 - Bee population datasets for 2022 and 2023</div>
 
+<p>Independent of the metadata descriptions, a core decision to take is whether the dataset <code>BeePopulation2022</code> is also contained in the dataset <code>BeePopulation2023</code>. 
+Either case is valuable and seen in the practice.</p>
 
-Independent of the metadata descriptions, a core decision to take is whether the dataset <code>BeePopulation2022</code> is also contained in the dataset <code>BeePopulation2023</code>. 
-Either case is valuable and seen in the practice.
-
-However, without expressing any relationships between the datasets this approach has a major drawback:  a search on the catalogue for bee population will result in several variants of the same dataset.
+<p>However, without expressing any relationships between the datasets this approach has a major drawback:  a search on the catalogue for bee population will result in several variants of the same dataset.
 The catalogue user is not provided with any guidance to select the most recent or most appropriate one.
 To address that usecase Dataset Series come into the picture.
-Dataset Series offer a structured approach to order or organize the datasets by the publisher for the catalogue user. 
+Dataset Series offer a structured approach to order or organize the datasets by the publisher for the catalogue user.</p>
 
-To support the data portal users, the Greek Environment Agency starts managing a Dataset Series <code>BeePopulation</code>.
+<p>To support the data portal users, the Greek Environment Agency starts managing a Dataset Series <code>BeePopulation</code>.</p>
 
 <data.gov.gr/id/datasetseries/BeePopulation> a dcat:DatasetSeries;
    dct:title "Bee population"
