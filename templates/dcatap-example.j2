@@ -251,14 +251,36 @@ As such the use of a new API platform has not changed the data denoted by the da
 Similarly adding or removing distributions to a dataset did not affected the membership of dataset <code>BeePopulation2023</code> in the Dataset Series. 
 And thus the modication date of the Dataset Series is not adapated.
 
+<p/>
+To support the users even more, the API platform is extended with a possibility to get life counts of the bee population.
+This means that there is a dataset which data is updated very frequently, eg. every second.
+In that case the modification date at the level of metadata looses it value. 
+Namely one gets the data at query time.
+
+
+<data.gov.gr/id/dataset/BeePopulationLive> a dcat:Dataset ;
+   dct:title "life counts of the Bee population in Greece"@en ;
+   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
+   dcat:previous <data.gov.gr/id/dataset/BeePopulation2023> ;
+   dct:issued "2023-03-21"^^xsd:date;
+   dct:spatial <Greece>;
+
+
+<data.gov.gr/id/service/EA-API-Platform> a dcat:DataService;
+   dct:title "API platform for biodiversity data"@en;
+   dct:description "This data platform offers access to data related to biodiversity collected and published by the Greek Environment Agency"@en;
+   dcat:endpointURL <https://ea.gov.gr/api/v2/biodiversity>;
+   dcat:servesDataset <data.gov.gr/id/dataset/BeePopulationLive>;
 
 
 
 
 
-    The creation date (dcterms:created) of the dataset series should correspond to the earliest creation date of the child datasets.
-    The publication date (dcterms:issued) of the dataset series should correspond to the earliest publication date of the child datasets.
-    The update date (dcterms:modified) of the dataset series should correspond to the latest publication or update date of the child datasets.
+
+
+
+
+
 
 
 
