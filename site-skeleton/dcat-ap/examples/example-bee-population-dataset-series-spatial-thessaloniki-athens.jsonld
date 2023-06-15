@@ -11,6 +11,10 @@
       "dcterms:spatial": {
         "@id": "http://sws.geonames.org/734077"
       },
+      "dcterms:title": {
+        "@language": "en",
+        "@value": "Bee population 2022 in the region of Thessaloniki"
+      },
       "dcat:inSeries": {
         "@id": "data.gov.gr/id/datasetseries/BeePopulation"
       }
@@ -26,6 +30,10 @@
           "@id": "http://www.geonames.org/264371"
         }
       ],
+      "dcterms:title": {
+        "@language": "en",
+        "@value": "Bee population 2023 in the region of Thessaloniki and Athens"
+      },
       "dcat:inSeries": {
         "@id": "data.gov.gr/id/datasetseries/BeePopulation"
       },
