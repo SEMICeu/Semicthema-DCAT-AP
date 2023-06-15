@@ -63,60 +63,20 @@ In case of a single dataset description, the statement, in the example below, me
 <p>However when the publisher will introduces each year a new dataset description, then the update frequency of an existing dataset is none. Namely it will not be updated. 
 Without a Dataset Series notion the information of the yearly update is lost.</p>
 
+<div class="h3 examples" id="example-bee-population-dataset-series-frequency">Example 6 - Bee population dataset series frequency</div>
 
-<data.gov.gr/id/datasetseries/BeePopulation> a dcat:DatasetSeries;
-   dct:title "Bee population"@en ;
-   dcat:last <data.gov.gr/id/dataset/BeePopulation2022> ;
-   dct:frequency <YEARLY>
+<p>Users expect that metadata of Dataset Series is coherent with the collection of datasets it refers to. 
+Up to 2022, the Greek Environment Agency has only the ability to provide the information for the region of Thessaloniki, and shared that via the spatial coverage.</p>
 
-   
-<data.gov.gr/id/dataset/BeePopulation2022> a dcat:Dataset ;
-   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
-   dct:frequency <NONE>
+<div class="h3 examples" id="example-bee-population-dataset-series-spatial-thessaloniki">Example 7 - Bee population dataset series about Thessaloniki</div>
 
-<data.gov.gr/id/dataset/BeePopulation2023> a dcat:Dataset ;
-   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
-   dcat:previous <data.gov.gr/id/dataset/BeePopulation2022> ;
-   dct:frequency <NONE>
+<p>From 2023 also data for the region of Athens is provided. As consequence not only the spatial coverage of the new dataset <code>BeePopulation2023</code> will reflect that, but also the one of the Dataset Series.
+Namely the geographical coverage of a dataset series will cover the union of all places of each dataset associated with the Dataset Series.</p>
 
+<div class="h3 examples" id="example-bee-population-dataset-series-spatial-thessaloniki-athens">Example 8 - Bee population dataset series about Thessaloniki and Athens</div>
 
-
-Users expect that metadata of Dataset Series is coherent with the collection of datasets it refers to. 
-Up to 2022, the Greek Environment Agency has only the ability to provide the information for the region of Thessaloniki, and shared that via the spatial coverage.
-
-<data.gov.gr/id/datasetseries/BeePopulation> a dcat:DatasetSeries;
-   dct:title "Bee population"@en ;
-   dcat:last <data.gov.gr/id/dataset/BeePopulation2022> ;
-   dct:spatial <Thessaloniki>
-
-
-<data.gov.gr/id/dataset/BeePopulation2022> a dcat:Dataset ;
-   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
-   dct:spatial <Thessaloniki>
-
-
-From 2023 also data for the region of Athens is provided. As consequence not only the spatial coverage of the new dataset <code>BeePopulation2023</code> will reflect that, but also the one of the Dataset Series.
-Namely the geographical coverage of a dataset series will cover the union of all places of each dataset associated with the Dataset Series.
-
-
-<data.gov.gr/id/datasetseries/BeePopulation> a dcat:DatasetSeries;
-   dct:title "Bee population"@en ;
-   dcat:last <data.gov.gr/id/dataset/BeePopulation2022> ;
-   dct:spatial <Thessaloniki>, <Athens>
-
-
-<data.gov.gr/id/dataset/BeePopulation2022> a dcat:Dataset ;
-   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
-   dct:spatial <Thessaloniki>
-
-<data.gov.gr/id/dataset/BeePopulation2023> a dcat:Dataset ;
-   dcat:inSeries <data.gov.gr/id/datasetseries/BeePopulation>;
-   dcat:previous <data.gov.gr/id/dataset/BeePopulation2022> ;
-   dct:spatial <Thessaloniki>, <Athens>
-
-
-A similar coherency concern applies to the temporal coverage of datasets.
-Publisher are advised to verify the properties title and description to match any reference to temporal and geographical coverage information with the properties.
+<p>A similar coherency concern applies to the temporal coverage of datasets.
+Publisher are advised to verify the properties title and description to match any reference to temporal and geographical coverage information with the properties.</p>
 
 <data.gov.gr/id/datasetseries/BeePopulation> a dcat:DatasetSeries;
    dct:title "Bee population"@en ;
