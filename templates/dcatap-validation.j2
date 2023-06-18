@@ -21,22 +21,22 @@ To assist this process the SHACL expressions are grouped in distinct files, matc
 </p>
 
 <ul>
-    <li>dcat-ap_2.1.1_shacl_shapes.ttl: constraints concerning existance, domain and literal range, and cardinalities. </li>
-    <li>dcat-ap_2.1.1_shacl_range.ttl: constraints concerning object range. </li>
-    <li>dcat-ap_2.1.1_shacl_mdr-vocabularies.shape.ttl: constraints concerning the usage of controlled vocabularies.</li>
+    <li><a href="./html/shacl/shapes.ttl">shapes.ttl</a>: constraints concerning existance, domain and literal range, and cardinalities. </li>
+    <li><a href="./html/shacl/range.ttl">range.ttl</a>: constraints concerning object range. </li>
+    <li><a href="./html/shacl/mdr-vocabularies.shape.ttl">mdr-vocabularies.shape.ttl</a>: constraints concerning the usage of controlled vocabularies.</li>
 </ul>
 
 The first file provides for each class mentioned in DCAT-AP and having additional properties defined a template with the corresponding constraints. Class membership constraints are not present in the first fil. These are collected in the second file.
 
 <ul>
-   <li>dcat-ap_2.1.1_shacl_shapes_recommended.ttl: constraints concerning existance of recommended properties.</li>
+   <li><a href="./html/shacl/shapes_recommended.ttl">shapes_recommended.ttl</a>: constraints concerning existance of recommended properties.</li>
 </ul>
 
 In order to validate a catalogue additional data might be required to import into the validator, such as the controlled vocabularies. These have to be retrieved from the appropriate places. As support, the following files express the imports (not transitive) according to the SHACL specification, which can be loaded into the ISA testbed.
 
 <ul>
-    <li>dcat-ap_2.1.1_shacl_imports.ttl: imports the vocabulary knowledge.</li>
-    <li>dcat-ap_2.1.1_shacl_mdr_imports.ttl: imports the recommended codelists.</li>
+    <li><a href="./html/shacl/imports.ttl">imports.ttl</a>: imports the vocabulary knowledge.</li>
+    <li><a href="./html/shacl/mdr_imports.ttl">mdr_imports.ttl</a>: imports the recommended codelists.</li>
 </ul>
 
 The shacl files are configured in this instance of the Interoperable Europe testbed: <a href="https://www.itb.ec.europa.eu/shacl/dcat-ap/upload">https://www.itb.ec.europa.eu/shacl/dcat-ap/upload</a>. More information about the configured validation profiles is <a href="https://github.com/ISAITB/validator-resources-dcat-ap">https://github.com/ISAITB/validator-resources-dcat-ap</a>.
