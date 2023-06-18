@@ -637,3 +637,40 @@
     ] ;
     sh:targetClass dcat:Relationship .
 
+#
+# Duplication is required to handle the inverse of the dcat:inSeries property.
+:DatasetInSeries_Shape
+    a sh:NodeShape ;
+    sh:name "Dataset in Series"@en ;
+    sh:property [
+  	shacl:path dcat:prev;
+  	shacl:nodeKind shacl:BlankNodeOrIRI;
+        sh:severity sh:Violation
+    ], [
+  	shacl:path dcat:next;
+  	shacl:nodeKind shacl:BlankNodeOrIRI;
+        sh:severity sh:Violation
+    ], [
+  	shacl:path dc:title;
+  	sh:nodeKind sh:Literal ;
+  	shacl:minCount 1;
+        sh:severity sh:Violation
+    ], [
+   	shacl:path dcat:inSeries;
+  	shacl:class dcat:DatasetSeries;
+	shacl:nodeKind shacl:BlankNodeOrIRI;
+        sh:severity sh:Violation
+    ], [
+	shacl:path dc:accrualPeriodicity;
+	shacl:nodeKind shacl:BlankNodeOrIRI;
+        sh:severity sh:Violation
+	
+    ], [
+	shacl:path dc:description;
+  	sh:nodeKind sh:Literal ;
+  	shacl:minCount 1;
+        sh:severity sh:Violation
+    ] ;
+    sh:targetObjectsOf <http://www.w3.org/ns/dcat#inSeries>.
+
+
