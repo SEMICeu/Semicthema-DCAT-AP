@@ -4,7 +4,7 @@
 <p>
 The support the check whether or not a catalogue satisfies the expressed constraints in this Application Profile, the constraints in this specification are expressed using SHACL [[shacl]].
 Each constraint in this specification that could be converted into a SHACL expression has been included.
-As such this collection of SHACL expressionsi that can be used to build a validation check for a data exchange between two systems. 
+As such this collection of SHACL expressions that can be used to build a validation check for a data exchange between two systems. 
 A typical use case is the harvesting of one catalogue into another.
 </p><p>
 It is up to the implementers of the data exchange to define the validation they expect.
@@ -21,15 +21,17 @@ To assist this process the SHACL expressions are grouped in distinct files, matc
 </p>
 
 <ul>
-    <li><a href="./html/shacl/shapes.ttl">shapes.ttl</a>: constraints concerning existance, domain and literal range, and cardinalities. </li>
+    <li><a href="./html/shacl/shapes.ttl">shapes.ttl</a>: constraints concerning existence, domain and literal range, and cardinalities. </li>
     <li><a href="./html/shacl/range.ttl">range.ttl</a>: constraints concerning object range. </li>
     <li><a href="./html/shacl/mdr-vocabularies.shape.ttl">mdr-vocabularies.shape.ttl</a>: constraints concerning the usage of controlled vocabularies.</li>
 </ul>
 
-The first file provides for each class mentioned in DCAT-AP and having additional properties defined a template with the corresponding constraints. Class membership constraints are not present in the first fil. These are collected in the second file.
+The first file provides for each class mentioned in DCAT-AP and having additional properties defined a template with the corresponding constraints. 
+Class membership constraints are not present in the first file. 
+These are collected in the second file.
 
 <ul>
-   <li><a href="./html/shacl/shapes_recommended.ttl">shapes_recommended.ttl</a>: constraints concerning existance of recommended properties.</li>
+   <li><a href="./html/shacl/shapes_recommended.ttl">shapes_recommended.ttl</a>: constraints concerning existence of recommended properties.</li>
 </ul>
 
 In order to validate a catalogue additional data might be required to import into the validator, such as the controlled vocabularies. These have to be retrieved from the appropriate places. As support, the following files express the imports (not transitive) according to the SHACL specification, which can be loaded into the Interoperable Europe Testbed.
