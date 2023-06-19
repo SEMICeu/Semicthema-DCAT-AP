@@ -701,7 +701,7 @@
         sh:severity sh:Violation
     ], [
   	sh:path dct:title;
-  	sh:class rdfs:Literal;
+  	sh:nodeKind sh:Literal;
   	sh:minCount 1;
         sh:severity sh:Violation
     ], [
