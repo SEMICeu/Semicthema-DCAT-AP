@@ -238,6 +238,13 @@
 </section>
 #}
 
+{% block summary %}
+<section id="abstract">
+    <h2>Summary</h2>
+        {% if metadata.description %}{{ metadata.description[language] }}{% endif %}
+</section>
+{% endblock %}
+
 <section id="specintro">
     <h2>
         Introduction
@@ -249,12 +256,6 @@
     {% endblock %}
 </section>
 
-{% block summary %}
-<section id="abstract">
-    <h2>Summary</h2>
-        {% if metadata.description %}{{ metadata.description[language] }}{% endif %}
-</section>
-{% endblock %}
 
 {% block status %}
 <!--  should support https://www.w3.org/2021/Process-20211102/, mostly like https://www.w3.org/2021/Process-20211102/#maturity-levels -->
