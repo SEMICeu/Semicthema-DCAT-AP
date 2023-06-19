@@ -669,7 +669,77 @@
   	sh:nodeKind sh:Literal ;
   	shacl:minCount 1;
         sh:severity sh:Violation
-    ] ;
-    sh:targetObjectsOf <http://www.w3.org/ns/dcat#inSeries>.
+    ] .
 
 
+
+:DatasetInSeries_ShapeClass
+    a sh:NodeShape ;
+    sh:name "Dataset in Series"@en ;
+    sh:node :DatasetInSeries_Shape ;
+    sh:targetSubjectsOf <http://www.w3.org/ns/dcat#inSeries>.
+
+:DatasetSeries_Shape
+    a sh:NodeShape ;
+    sh:name "Dataset Series"@en ;
+    sh:property [
+	sh:path dcat:seriesMember;
+  	sh:node :DatasetInSeries_Shape ;
+	sh:minCount 1;
+	sh:nodeKind sh:BlankNodeOrIRI;
+        sh:severity sh:Violation
+    ], [
+  	sh:path dct:spatial;
+  	sh:class dct:Location;
+  	sh:nodeKind sh:BlankNodeOrIRI;
+        sh:severity sh:Violation
+    ], [
+	sh:path dct:accrualPeriodicity;
+  	sh:class dct:Frequency;
+  	sh:maxCount 1;
+  	sh:nodeKind sh:BlankNodeOrIRI;
+        sh:severity sh:Violation
+    ], [
+  	sh:path dct:title;
+  	sh:class rdfs:Literal;
+  	sh:minCount 1;
+        sh:severity sh:Violation
+    ], [
+  	sh:path dct:description;
+  	sh:nodeKind sh:Literal;
+  	sh:minCount 1;
+        sh:severity sh:Violation
+    ], [
+  	sh:path dct:issued;
+        sh:node :DateOrDateTimeDataType_Shape ;
+  	sh:nodeKind sh:Literal;
+  	sh:maxCount 1;
+        sh:severity sh:Violation
+    ], [
+  	sh:path dct:modified;
+        sh:node :DateOrDateTimeDataType_Shape ;
+  	sh:nodeKind sh:Literal;
+  	sh:maxCount 1;
+        sh:severity sh:Violation
+    ], [
+  	sh:path dcat:first;
+  	sh:node :DatasetInSeries_Shape ;
+  	sh:nodeKind sh:BlankNodeOrIRI;
+        sh:severity sh:Violation
+    ], [
+  	sh:path dcat:last;
+  	sh:node :DatasetInSeries_Shape ;
+  	sh:nodeKind sh:BlankNodeOrIRI;
+        sh:severity sh:Violation
+    ], [
+  	sh:path dcat:contactPoint;
+  	sh:nodeKind sh:BlankNodeOrIRI;
+  	sh:class vcard:Kind;
+        sh:severity sh:Violation
+    ], [
+  	sh:path dct:temporal;
+  	sh:nodeKind sh:BlankNodeOrIRI;
+  	sh:class dct:PeriodOfTime;
+        sh:severity sh:Violation
+	 ] ;
+    sh:targetClass dcat:DatasetSeries .	
