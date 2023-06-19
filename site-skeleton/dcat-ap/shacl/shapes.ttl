@@ -725,11 +725,13 @@
   	sh:path dcat:first;
   	sh:node :DatasetInSeries_Shape ;
   	sh:nodeKind sh:BlankNodeOrIRI;
+  	sh:maxCount 1;
         sh:severity sh:Violation
     ], [
   	sh:path dcat:last;
   	sh:node :DatasetInSeries_Shape ;
   	sh:nodeKind sh:BlankNodeOrIRI;
+  	sh:maxCount 1;
         sh:severity sh:Violation
     ], [
   	sh:path dcat:contactPoint;
