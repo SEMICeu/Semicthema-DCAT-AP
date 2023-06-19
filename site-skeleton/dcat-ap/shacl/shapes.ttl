@@ -734,6 +734,11 @@
   	sh:maxCount 1;
         sh:severity sh:Violation
     ], [
+        sh:maxCount 1 ;
+        sh:path dct:publisher ;
+  	sh:nodeKind sh:BlankNodeOrIRI;
+        sh:severity sh:Violation
+    ], [
   	sh:path dcat:contactPoint;
   	sh:nodeKind sh:BlankNodeOrIRI;
   	sh:class vcard:Kind;
