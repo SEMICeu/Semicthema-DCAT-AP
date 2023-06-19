@@ -642,32 +642,32 @@
     a sh:NodeShape ;
     sh:name "Dataset in Series"@en ;
     sh:property [
-  	shacl:path dcat:prev;
-  	shacl:nodeKind shacl:BlankNodeOrIRI;
+  	sh:path dcat:prev;
+  	sh:nodeKind sh:BlankNodeOrIRI;
         sh:severity sh:Violation
     ], [
-  	shacl:path dcat:next;
-  	shacl:nodeKind shacl:BlankNodeOrIRI;
+  	sh:path dcat:next;
+  	sh:nodeKind sh:BlankNodeOrIRI;
         sh:severity sh:Violation
     ], [
-  	shacl:path dct:title;
+  	sh:path dct:title;
   	sh:nodeKind sh:Literal ;
-  	shacl:minCount 1;
+  	sh:minCount 1;
         sh:severity sh:Violation
     ], [
-   	shacl:path dcat:inSeries;
-  	shacl:class dcat:DatasetSeries;
-	shacl:nodeKind shacl:BlankNodeOrIRI;
+   	sh:path dcat:inSeries;
+  	sh:class dcat:DatasetSeries;
+	sh:nodeKind sh:BlankNodeOrIRI;
         sh:severity sh:Violation
     ], [
-	shacl:path dct:accrualPeriodicity;
-	shacl:nodeKind shacl:BlankNodeOrIRI;
+	sh:path dct:accrualPeriodicity;
+	sh:nodeKind sh:BlankNodeOrIRI;
         sh:severity sh:Violation
 	
     ], [
-	shacl:path dct:description;
+	sh:path dct:description;
   	sh:nodeKind sh:Literal ;
-  	shacl:minCount 1;
+  	sh:minCount 1;
         sh:severity sh:Violation
     ] .
 
