@@ -12,8 +12,8 @@
       "releaseDate": "2023-03-21",
       "modificationDate": "2023-03-21",
       "geographicalCoverage": [
-          "http://sws.geonames.org/734077",
-          "http://www.geonames.org/264371"
+          "https://sws.geonames.org/734077",
+          "https://sws.geonames.org/264371"
       ],
       "title": {
         "en": "Bee population 2023 in the region of Thessaloniki and Athens"

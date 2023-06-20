@@ -22,7 +22,7 @@
       "@type": ["Dataset", "DatasetMemberOfADatasetSeries"],
       "releaseDate": "2022-03-01",
       "modificationDate": "2022-03-20",
-      "geographicalCoverage": "http://sws.geonames.org/734077",
+      "geographicalCoverage": "https://sws.geonames.org/734077",
       "title": {
         "en": "Bee population 2022 in the region of Thessaloniki"
       },
@@ -35,8 +35,8 @@
       "releaseDate": "2023-03-21",
       "modificationDate": "2023-03-21",
       "geographicalCoverage": [
-          "http://sws.geonames.org/734077",
-          "http://www.geonames.org/264371"
+          "https://sws.geonames.org/734077",
+          "https://sws.geonames.org/264371"
       ],
       "title": {
         "en": "Bee population 2023 in the region of Thessaloniki and Athens"

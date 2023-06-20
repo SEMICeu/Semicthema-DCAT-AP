@@ -8,7 +8,7 @@
     {
       "@id": "example-ds:BeePopulation2022",
       "@type": ["Dataset", "DatasetMemberOfADatasetSeries"],
-      "geographicalCoverage": "http://sws.geonames.org/734077",
+      "geographicalCoverage": "https://sws.geonames.org/734077",
       "title": {
         "en": "Bee population 2022 in the region of Thessaloniki"
       },
