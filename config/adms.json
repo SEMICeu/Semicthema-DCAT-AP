@@ -4,8 +4,8 @@
   "type": "voc",
   "eap": "ADMS-voc.eap",
   "diagram": "ADMS-voc",
-  "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsWD",
-  "publication-date": "2023-05-16",
+  "publication-state": "htpps://www.w3.org/2021/Process-20211102/#RecsCR",
+  "publication-date": "2023-06-21",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "contributors-file": "stakeholders.csv",
   "contributors-column": "ADMS",
@@ -21,6 +21,9 @@
       "mergefile":"adms_en_merged.jsonld"
     }
   ],
-  "toolchainversion" : "3"
+  "toolchainversion" : "3",
+  "documentconfig": {
+        "statuslabel" : "Candidate Recommendation"
+  }
 }
 ]
