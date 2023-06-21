@@ -29,4 +29,13 @@ The organisation and meaning of the git branches are documented in this table.
 
 
 ### TODO
- [] integrate past guidelines in the text https://joinup.ec.europa.eu/collection/semantic-interoperability-community-semic/solution/dcat-application-profile-implementation-guidelines.
+
+
+## Examples
+To create examples the order is best as follows:
+ 
+   1. create a first draft of the application profile and use the toolchain to generate an initial context file
+   2. copy the context file to the examples directory
+   3. adjust and improve the context file to match the example story telling, ie. adding common prefixes, reduce the size to fit for purpose
+   4. create from the jsonld representation the turtle representation. This can be done using the makefiles.
+   
