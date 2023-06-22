@@ -11,7 +11,7 @@
   "contributors-column": "DCAT-AP",
   "site": "site-skeleton/dcat-ap",
   "feedbackurl": "https://github.com/SEMICeu/DCAT-AP/issues",
-  "standaardregisterurl": "https://github.com/SEMICeu/DCAT-AP",
+  "standaardregisterurl": "./html/CHANGELOG.md",
   "translation": [
     {
       "language":"en",
