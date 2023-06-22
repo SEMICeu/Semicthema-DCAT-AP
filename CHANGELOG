@@ -72,14 +72,14 @@ Consolidated ChangeLog
 
 # Alignement with DCAT 3
 ## introduction Dataset Series
-(issue 155, 239, 240, 249)
+(issue 155, 239, 240, 249): added a subsection to section 14 with summary of the webinar discussion and generic advices.
 
 ## other topics
 
-  - issue 203, 241: Versioning
-  - issue 242
-  - issue 243
-  - issue 244
+  - issue 203, 241: Versioning - not explicitly included, DCAT-AP users are advised to follow the generic DCAT 3 best practices.
+  - issue 242: indication of a need in which status the dataset is, no consensus reached.
+  - issue 243: the interpretation of Dataset Series as a Dataset is added in section 14. 
+  - issue 244: adoption of the practice in DCAT-AP in DCAT
   - Issue 214, 246: Bytesize range aligned with W3C to xsd:nonNegativeInteger
   - issue 177, 247: Range of locn:geometry is locn:Geometry  
 
