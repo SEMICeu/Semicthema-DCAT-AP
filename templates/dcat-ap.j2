@@ -73,7 +73,7 @@
 {% block introduction %}
 <h3>Context</h3>
 
-Around 2010, on behalf of the European Commission the access to public sector information was studied. These studies showed that businesses and citizens faced many difficulties in finding and re-using public sector information. 
+Around 2010, on behalf of the European Commission the access to public sector information was studied. These studies showed that businesses and citizens faced many difficulties in finding and reusing public sector information. 
 The studies indicated that the availability of the information in a machine-readable format as well as a thin layer of commonly agreed metadata could facilitate data cross-reference and interoperability and therefore considerably enhance its value for reuse.
 Therefore, to overcome these hurdles, the European Commission invested in policies [[PSI]], data interoperability [[SEMIC]]  and infrastructure [[DEU]]. 
 
@@ -103,7 +103,7 @@ The Application Profile is intended to facilitate data exchange and therefore th
 <p>
 As mentioned in the context, the prime objective of the Application Profile is to enhance data findability and promote reusability. 
 To achieve this goal, datasets should be coherently documented. 
-For that the Application Profile considers several essential aspects, including among others:
+To enable this, the Application Profile considers several essential aspects, including among others:
 <ul>
 	<li>Understanding the data or service structure, and how to get access to the data</li>
 	<li>Information on scope or purpose of the data</li>
@@ -120,23 +120,21 @@ With the adoption of the W3C DCAT 2 recommendation [[vocab-dcat-2]], an alignmen
 The years after this specification was further elaborated in new release 2.0.1, 2.1.0 and 2.1.1.
 W3C DCAT 2 restructured DCAT by introducing the notions of a generic Catalogued Resource of which Datasets and Data Services are special cases.
 In 2023, the adoption of W3C DCAT 3 [[vocab-dcat-3]] triggered a new alignment for DCAT-AP.
-W3C DCAT 3 extends the profile with the Dataset Series notion. 
+W3C DCAT 3 extends the profile with the Dataset Series notion.
 This document is the combination of addressing issues raised by the community and this alignment.
 
 <h4>Notes on alignment with DCAT 3</h4>
-The introduction of Dataset Series in DCAT is from semantical, data modeling perspective an additive operation. 
+The introduction of Dataset Series in DCAT is an additive operation from semantical, data modeling perspective. 
 Therefore the impact on exsting DCAT-AP 2.x exchanges is limited. 
 Nevertheless, publishers may face substantial impact on the existing catalogues as the new terminology for Dataset Series may require to revisit the publisher's metadata guidelines.
 For instance, if the publisher had chosen to document a Dataset Series as a Dataset with multiple Distributions, then the alignment with Dataset Series as expressed in this specification will require a substantial effort. 
-This impact is beyond the specification and dependent on the usage of the shared information.
-In the context of DCAT-AP and in line with the conformance expectations, a dataset series will be resources that are explicitly identified by the class Dataset Series. 
+This impact goes beyond the specification and dependent on the usage of the shared information.
+In the context of DCAT-AP and in line with the conformance expectations, dataset series will be resources that are explicitly identified by the class Dataset Series. 
 The situation, as mentioned, where a Dataset has multiple Distributions, will be considered as a Dataset with multiple Distributions and not as a Dataset Series. 
-In this way recievers of DCAT-AP metadata can rely on the classes to process the metadata.
+This way, receivers of DCAT-AP metadata can rely on the classes to process the metadata.
 <p/>
 The sole data model impact DCAT 3 creates, is by deprecating the use of some URIs and introducing new URIs in the DCAT namespace for the use case of dataset versioning.
-As these properties are optional and there is an equivalence between the deprecated and the new ones, catalogue owners can realign that quickly.
-
-
+As these properties are optional and there is an equivalence between the deprecated and the new ones, catalogue owners can realign this easily.
 
 <h3>Meeting minutes</h3>
 The following webinars have been held for the creation of this release
@@ -144,8 +142,6 @@ The following webinars have been held for the creation of this release
 	<li>Webinar 25 November 2022 (<a href="https://joinup.ec.europa.eu/sites/default/files/inline-files/MeetingMinutes.pdf">Meeting Minutes</a>, <a href="https://www.youtube.com/watch?v=vpCu3wrBeso">recording</a>, <a href="https://joinup.ec.europa.eu/sites/default/files/inline-files/Slides.pdf">slides</a>) </li>
        <li>Webinar 2 February 2023 (<a href="https://joinup.ec.europa.eu/sites/default/files/inline-files/20230202%20Webinar%20DCAT-AP.pdf">Meeting Minutes</a>, <a href="https://www.youtube.com/watch?v=teUeMLwv4Ks">recording</a>, <a href="https://joinup.ec.europa.eu/sites/default/files/inline-files/webinar_2_feb_2022_DCAT-AP_v.0.3.pdf">slides</a>) </li>
    </ul>
-
-
 
 
 <!--
@@ -180,10 +176,10 @@ This Application Profile provides a minimal common basis within Europe to share 
 <section id="specterminology">
     <h2>Terminology</h2>
 <p>
-An <strong>Application Profile</strong> is a specification that re-uses terms from one or more base standards, adding more specificity by identifying mandatory, recommended and optional elements to be used for a particular application, as well as recommendations for controlled vocabularies to be used.
+An <strong>Application Profile</strong> is a specification that reuses terms from one or more base standards, adding more specificity by identifying mandatory, recommended and optional elements to be used for a particular application, as well as recommendations for controlled vocabularies to be used.
 </p><p>
 A <strong>Dataset</strong> is a collection of data, published or curated by a single source, and available for access or download in one or more formats.
-A <strong>Data Portal</strong> is a Web-based system that contains a data catalogue with descriptions of datasets and provides services enabling discovery and re-use of the datasets.
+A <strong>Data Portal</strong> is a Web-based system that contains a data catalogue with descriptions of datasets and provides services enabling discovery and reuse of the datasets.
 
 <h3>Used Prefixes</h3>
 
@@ -216,7 +212,7 @@ A <strong>Data Portal</strong> is a Web-based system that contains a data catalo
 
 {% block overviewintro %}
 <p>
-DCAT-AP is a DCAT profile for sharing information about Catalogues containing Datasets and Data Services descriptions in Europe. The core classes of the Application Profile are thus the classes Catalogue, Dataset, Distribution and Data Service. DCAT-AP allows Catalogues of only Datasets, but also Catalogues of only Data Services, but usually it will be a mixture of both. To further organise the Datasets within a Catalogue Dataset Series are introduced. Datasets that are a member of a Dataset Series have additional constraints beyond those applicable for Dataset.
+DCAT-AP is a DCAT profile for sharing information about Catalogues containing Datasets and Data Services descriptions in Europe. The core classes of the Application Profile are thus the classes Catalogue, Dataset, Distribution and Data Service. DCAT-AP allows Catalogues of only Datasets, but also Catalogues of only Data Services, but usually it will be a mixture of both. Dataset Series are introduced to further organise the Datasets within a Catalogue. Datasets that are a member of a Dataset Series have additional constraints beyond those applicable for Dataset.
 These constraints are expressed in the class Dataset member of Dataset Series.
 </p><p>
 The properties of the core classes may enforce the existence of other classes. One such important class is the class Agent. However in contrast to the core classes, DCAT-AP leaves a lot of freedom to the implementors to shape them to their needs. Only minimal expectations are expressed by DCAT-AP.
@@ -231,10 +227,10 @@ The list of included properties contain a selection of the properties from the W
 
 <h3>Application profile diagram</h3>
 
-An overview of DCAT-AP is shown by the UML diagram below. The UML diagram illustrates the specification described in this document. For readability purposes the representation has been condensed as follows:
+An overview of DCAT-AP is shown by the UML diagram below. The UML diagram illustrates the specification described in this document. For readability purposes, the representation has been condensed as follows:
 <ul>
 <li> no ranges for data properties are shown, because some of them are expressed as unions of XSD types</li>
-<li> The figure contain the key classes with some important supporting classes. Other object properties (relationships) are listed as properties on the UML class with there target range.</li>
+<li> The figure contain the key classes with some important supporting classes. Other object properties (relationships) are listed as properties on the UML class with their target range.</li>
 <li> The class dcat:Resource has been included to ease to see the connection with W3C DCAT. DCAT-AP treats it as an abstract notion. </li>
 </ul>
 The cardinalities and qualifications are included in the figure.
