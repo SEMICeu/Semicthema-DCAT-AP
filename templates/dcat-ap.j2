@@ -125,7 +125,7 @@ This document is the combination of addressing issues raised by the community an
 
 <h4>Notes on alignment with DCAT 3</h4>
 The introduction of Dataset Series in DCAT is an additive operation from semantical, data modeling perspective. 
-Therefore the impact on exsting DCAT-AP 2.x exchanges is limited. 
+Therefore the impact on existing DCAT-AP 2.x exchanges is limited. 
 Nevertheless, publishers may face substantial impact on the existing catalogues as the new terminology for Dataset Series may require to revisit the publisher's metadata guidelines.
 For instance, if the publisher had chosen to document a Dataset Series as a Dataset with multiple Distributions, then the alignment with Dataset Series as expressed in this specification will require a substantial effort. 
 This impact goes beyond the specification and dependent on the usage of the shared information.
@@ -136,11 +136,22 @@ This way, receivers of DCAT-AP metadata can rely on the classes to process the m
 The sole data model impact DCAT 3 creates, is by deprecating the use of some URIs and introducing new URIs in the DCAT namespace for the use case of dataset versioning.
 As these properties are optional and there is an equivalence between the deprecated and the new ones, catalogue owners can realign this easily.
 
+<p class="ednote" title="Data model adaptations">
+<ul>
+<li>Added class Dataset Series, alignment with DCAT 3.0</li>
+<li>Added class Dataset member of a Dataset Series, to support the special case of datasets that are a member of a Dataset Series</li>
+<li>Replaced the URI mapping for the dataset properties hasVersion, isVersionOf and version, alignment with DCAT 3.0</li>
+<li>fix range for Distribution bytesize, alignment with DCAT 3.0</li>
+<li>change range for Location geometry, alignment with DCAT 3.0</li>
+<li>add property Data Service format
+</ul>
+</p>
+
 <h3>Meeting minutes</h3>
 The following webinars have been held for the creation of this release
     <ul>
-	<li>Webinar 25 November 2022 (<a href="https://joinup.ec.europa.eu/sites/default/files/inline-files/MeetingMinutes.pdf">Meeting Minutes</a>, <a href="https://www.youtube.com/watch?v=vpCu3wrBeso">recording</a>, <a href="https://joinup.ec.europa.eu/sites/default/files/inline-files/Slides.pdf">slides</a>) </li>
-       <li>Webinar 2 February 2023 (<a href="https://joinup.ec.europa.eu/sites/default/files/inline-files/20230202%20Webinar%20DCAT-AP.pdf">Meeting Minutes</a>, <a href="https://www.youtube.com/watch?v=teUeMLwv4Ks">recording</a>, <a href="https://joinup.ec.europa.eu/sites/default/files/inline-files/webinar_2_feb_2022_DCAT-AP_v.0.3.pdf">slides</a>) </li>
+	<li>Webinar 25 November 2022 (<a href="https://joinup.ec.europa.eu/sites/default/les/inline-files/MeetingMinutes.pdf">Meeting Minutes</a>, <a href="https://www.youtube.com/watch?v=vpCu3wrBeso">recording</a>, <a href="https://joinup.ec.europa.eu/sites/default/files/inline-files/Slides.pdf">slides</a>) </li>
+       <li>Webinar 2 February 2023 (<a href="https://joinup.ec.europa.eu/sites/default/les/inline-files/20230202%20Webinar%20DCAT-AP.pdf">Meeting Minutes</a>, <a href="https://www.youtube.com/watch?v=teUeMLwv4Ks">recording</a>, <a href="https://joinup.ec.europa.eu/sites/default/files/inline-files/webinar_2_feb_2022_DCAT-AP_v.0.3.pdf">slides</a>) </li>
    </ul>
 
 
