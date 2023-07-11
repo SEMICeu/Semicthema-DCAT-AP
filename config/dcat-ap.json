@@ -4,14 +4,14 @@
   "type": "ap",
   "eap": "DCAT-AP.eap",
   "diagram": "DCAT-AP",
-  "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsWD",
-  "publication-date": "2023-06-23",
+  "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsCR",
+  "publication-date": "2023-07-17",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "contributors-file": "stakeholders.csv",
   "contributors-column": "DCAT-AP",
   "site": "site-skeleton/dcat-ap",
   "feedbackurl": "https://github.com/SEMICeu/DCAT-AP/issues",
-  "standaardregisterurl": "./html/CHANGELOG.md",
+  "standaardregisterurl": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/CHANGELOG.html",
   "translation": [
     {
       "language":"en",
@@ -23,8 +23,8 @@
   ],
   "toolchainversion" : "3",
   "documentconfig": {
-	  "editorDocumentroot" : "https://semiceu.github.io/uri.semic.eu-generated/DCAT-AP/releases/3.0.0",
-	  "statuslabel" : "Working Draft"
+	  "editorDocumentroot" : "https://semiceu.github.io/DCAT-AP/releases/3.0.0",
+	  "statuslabel" : "Candidate Recommendation"
   }
 }
 ]
