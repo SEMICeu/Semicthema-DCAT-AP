@@ -1,0 +1,30 @@
+[
+{
+  "name": "r5r",
+  "type": "voc",
+  "eap": "r5r.eap",
+  "diagram": "r5r",
+  "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsWD",
+  "publication-date": "2023-08-24",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "contributors-file": "stakeholders.csv",
+  "contributors-column": "DCAT-AP",
+  "site": "site-skeleton/r5r",
+  "feedbackurl": "https://github.com/SEMICeu/DCAT-AP/issues",
+  "standaardregisterurl": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/CHANGELOG.html",
+  "translation": [
+    {
+      "language":"en",
+      "template":"r5r.j2",
+      "title": "DCAT-AP vocabulary, the r5r namespace",
+      "translationjson":"r5r_en.json",
+      "mergefile":"r5r_en_merged.jsonld"
+    }
+  ],
+  "toolchainversion" : "3",
+  "documentconfig": {
+	  "editorDocumentroot" : "https://semiceu.github.io/DCAT-AP/releases/3.0.0",
+	  "statuslabel" : "Working Draft"
+  }
+}
+]
