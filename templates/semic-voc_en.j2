@@ -260,10 +260,10 @@
 <section id="specstatus">
     <h2>Status</h2>
         <p>
-            This vocabulary has the status <a href="{{ metadata.status }}">{{ metadata.statuslabel }}</a> published at {{ metadata.issued }}.
+            This vocabulary has the status <a href="{{ metadata.status }}">{{ metadata.documentconfig.statuslabel if metadata.documentconfig.statuslabel else metadata.statuslabel }}</a> published at {{ metadata.issued }}.
         </p>
         <p>
-            Information about the process and the decisions involved in the creation of this specification are consultable at the <a href="{{ metadata.standaardregisterurl }}">registry of standards</a>.
+            Information about the process and the decisions involved in the creation of this specification are consultable at the <a href="{{ metadata.standaardregisterurl }}">Changelog</a>.
         </p>
 </section>
 {% endblock %}
@@ -646,9 +646,9 @@
                 {% endif %}
     </div>
     <div>
-        <a href="{{ documentroot }}/html/overview.jpg"
+        <a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.jpg"
            target="_blank">
-            <img src="{{ documentroot }}/html/overview.jpg"/>
+            <img src="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.jpg"/>
         </a>
     </div>
 
