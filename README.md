@@ -8,34 +8,7 @@ Reference herein to any specific products, specifications, process, or service b
 
 All care has been taken by the author to ensure that s/he has obtained, where necessary, permission to use any parts of manuscripts including illustrations, maps, and graphs, on which intellectual property rights already exist from the titular holder(s) of such rights or from her/his or their legal representative.
 
+# r5r branch
 
+This branch contains the information about the http://data.europa.eu/r5r namespace.
 
-## Administrative information
-
-### Tags
-To refer to the available git tags to create a publication point from, see the "Releases" tab of this repo.
-
-
-### Branches
-The organisation and meaning of the git branches are documented in this table.
-
-
-| Branch | Purpose | Active (y/n) |
-| ------ | --------- | ---------------- | 
-| main   | DCAT-AP profile 2.x | y |
-| voc    | r5r namespace | y |
-| 3.0    | new major release alignment with DCAT 3.0 | y |
-| hvd    | annex for HVD | y |
-
-
-### TODO
-
-
-## Examples
-To create examples the order is best as follows:
- 
-   1. create a first draft of the application profile and use the toolchain to generate an initial context file
-   2. copy the context file to the examples directory
-   3. adjust and improve the context file to match the example story telling, ie. adding common prefixes, reduce the size to fit for purpose
-   4. create from the jsonld representation the turtle representation. This can be done using the makefiles.
-   
