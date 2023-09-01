@@ -1,0 +1,30 @@
+[
+{
+  "name": "930",
+  "type": "voc",
+  "eap": "930.eap",
+  "diagram": "930",
+  "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsWD",
+  "publication-date": "2023-09-01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "contributors-file": "stakeholders.csv",
+  "contributors-column": "DCAT-AP",
+  "site": "site-skeleton/930",
+  "feedbackurl": "https://github.com/SEMICeu/DCAT-AP/issues",
+  "standaardregisterurl": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/CHANGELOG.html",
+  "translation": [
+    {
+      "language":"en",
+      "template":"930.j2",
+      "title": "GeODCAT-AP vocabulary, the 930 namespace",
+      "translationjson":"930_en.json",
+      "mergefile":"930_en_merged.jsonld"
+    }
+  ],
+  "toolchainversion" : "3",
+  "documentconfig": {
+	  "editorDocumentroot" : "https://semiceu.github.io/uri.semic.eu-generated/930/release/3.0.0",
+	  "statuslabel" : "Working Draft"
+  }
+}
+]
