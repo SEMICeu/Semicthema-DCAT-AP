@@ -84,10 +84,14 @@ All terms in this vocabulary have therefore a strong connection with STAT DCAT-A
 
 
 <h3>Revision history</h3>
-<ul>
-<li><div class="shorten">http://data.europa.eu/r5r/applicableLegislation</div></li>
-<li><div class="shorten">http://data.europa.eu/r5r/hvdCategory</div></li>
-</ul>
+
+<p class="ednote" title="NAMESPACE ISSUE">
+  Issue https://github.com/SEMICeu/StatDCAT-AP/issues/3 has to addressed!
+<br/>
+  In STAT DCAT-AP document the namespace mentioned in the pdf document is a temporary one http://data.europa.eu/(xyz)/statdcat-ap/. But in the ttl the Core Vocabularies namespace is used. See https://github.com/SEMICeu/StatDCAT-AP/blob/master/Release%201.0.1/StatDCAT-AP_1.0.1.ttl#L293. 
+<br/>
+ Proposal is to move it to this namespace as it was the intention and mentioned in the issue #3. 
+</p>
 
 
 <h3>Meeting minutes</h3>
@@ -121,10 +125,12 @@ The namespace for this vocabulary is <code>http://data.europa.eu/s1n/</code> .
             <tbody>
             <tr><td><code>dcat</code></td><td><code>http://www.w3.org/ns/dcat#</code></td></tr>
             <tr><td><code>dcatap</code></td><td><code>http://data.europa.eu/r5r/</code></td></tr>
-            <tr><td><code>stat</code></td><td><code>http://data.europa.eu/s1n/</code></td></tr>
+            <tr><td><code>oa</code></td><td><code>http://www.w3.org/ns/oa#</code></td></tr>
+            <tr><td><code>qb</code></td><td><code>http://purl.org/linked-data/cube#</code></td></tr>
             <tr><td><code>rdf</code></td><td><code>http://www.w3.org/1999/02/22-rdf-syntax-ns#</code></td></tr>
             <tr><td><code>rdfs</code></td><td><code>http://www.w3.org/2000/01/rdf-schema#</code></td></tr>
             <tr><td><code>skos</code></td><td><code>http://www.w3.org/2004/02/skos/core#</code></td></tr>
+            <tr><td><code>stat</code></td><td><code>http://data.europa.eu/s1n/</code></td></tr>
             <tr><td><code>xsd</code></td><td><code>http://www.w3.org/2001/XMLSchema#</code></td></tr>
             </tbody>
         </table>
@@ -143,6 +149,5 @@ The namespace for this vocabulary is <code>http://data.europa.eu/s1n/</code> .
 
 
 {% block usages %} 
-  {% include "s1n-cv.j2" ignore missing %}
 {% endblock %}
 

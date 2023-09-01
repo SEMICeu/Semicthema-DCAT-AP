@@ -5,7 +5,7 @@
   "eap": "s1n.eap",
   "diagram": "s1n",
   "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsWD",
-  "publication-date": "2023-08-24",
+  "publication-date": "2023-09-01",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "contributors-file": "stakeholders.csv",
   "contributors-column": "DCAT-AP",
@@ -16,7 +16,7 @@
     {
       "language":"en",
       "template":"s1n.j2",
-      "title": "DCAT-AP vocabulary, the s1n namespace",
+      "title": "STAT DCAT-AP vocabulary, the s1n namespace",
       "translationjson":"s1n_en.json",
       "mergefile":"s1n_en_merged.jsonld"
     }
