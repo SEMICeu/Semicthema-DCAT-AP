@@ -79,8 +79,22 @@
            "href":"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138",
            "title" : "Implementing Regulation for High Value Datasets",
            "publisher":"European Commission"
-        }
-
+        },
+        "EU-DIGI-STRAT" : {
+	   "href"  : "https://commission.europa.eu/strategy-and-policy/priorities-2019-2024/europe-fit-digital-age_en",
+           "title"  : "Digital Strategy for Europe",
+           "publisher": "European Commission"
+        },
+        "SDG" : {
+           "href" : "https://eur-lex.europa.eu/eli/reg_impl/2020/1121/oj",
+           "title" : "Single Digital Gateway Implementing Regulation",
+           "publisher" : "European Commission"
+        },
+        "OOTS" : {
+           "href" : "https://ec.europa.eu/digital-building-blocks/wikis/display/OOTS/About+OOTS#",
+           "title" : "Once-Only Technical System, the EU hub for the Single Digital Gateway",
+           "publisher" : "European Commision"
+       }
       }
     };
 
@@ -90,32 +104,51 @@
 
 {% block introduction %}
 <h3>Context</h3>
-In light of the growing importance of data, the European Commission has adopted an <href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138">implementing act</a> focused on High-Value Datasets on 21 December 2022 [[HVD]]. 
-The implementing regulation groups the datasets in a list of six high-value datasets thematic categories: geospatial, earth observation and environment, meteorological, statistics, companies and company ownership, and mobility. 
-The <a href="https://data.europa.eu">Portal for European Data</a> [[DEU]] has published an easy-to-read <a href="https://data.europa.eu/en/publications/datastories/high-value-datasets-overview-through-visualisation"> overview</a>.
+<p>
+One of the targets of the Digital Single Market [[EU-DIGI-STRAT]] is to deliver cross-border and crosssector
+public services in Europe. Thus, in order to succeed with this objective, Member
+States’ base registries need to be interconnected. Base registries are trusted and
+reliable sources of basic information on data items such as citizens, corporations,
+vehicles, driver licences, buildings, and locations. They are the cornerstone of public
+services and essential entities for public administration management.
+</p><p>
+The interoperability of base registries is key for the development of the EU Single Digital
+Gateway (or just Gateway) [[SDG]], a platform that aims to be the single point of access to
+public EU Member States’ services, facilitating digital public services among public
+administrations and citizens. The implementation of the Gateway [[OOTS]] relies on the once-only
+principle, ensuring data that is submitted at least once to an EU Member State,
+could be reused by any public authority across the EU.
+</p><p>
+To interconnect European base registries it is of interest to have a European wide insight 
+in the connection potential of these.
+The development of a European Registry of Base Registries (ERBR), a pan-European
+registry of base registries, will improve the interoperability of individual base registries
+and harmonise the existing registries of base registries, enabling a one-stop-platform for
+citizens, business and public bodies to access and manage base registries across the
+European Union and across different domains.
+</p><p>
+This specification, BRegDCAT-AP, facilitates the creation of ERBR. 
+It interconnects public services with base registries the and their associated services.
+By conforming to this specification Base Registries will becomes easier to find. 
+And subsequently together with the provision through the Once Only Hub [[OOTS]] make them more interoperable by .
+This set of recommendations will enable a mechanism for the update of EU reducing technical, organisational and multilingual barriers.
+</p><p>
+
+
+
+
+
+
 
 <h3>Scope</h3>
 <p>
-This document provides the guidelines on how to use DCAT-AP for a dataset that is subject to the requirements imposed by the High-Value dataset implementing regulation (HVD IR).
-The document is called the "usage guidelines of DCAT-AP for High-Value Datasets", in short DCAT-AP HVD.
+This document provides the guidelines on how to use DCAT-AP to make Base Registries well documented.
+The document is called the "usage guidelines of DCAT-AP for Base Registries", in short BRegDCAT-AP.
 
 </p><p>
-To understand these guidelines, it is important to realise that the HVD IR applies 
+To understand these guidelines, it is important to realise that the BRegDCAT-AP applies 
 to a subset of all the datasets that are collected by (Open) Data Portals in Europe.
-A single catalogue contains catalogued resources which are within and outside scope of the HVD IR.
-
-</p><p>
-This document supports the need for a common usage of DCAT-AP for catalogued resources within the scope of the High-Value Dataset implementing regulation.
-When conforming to these guidelines, a dataset within the scope of the regulation will have satisfied the minimum metadata requirements to be included in the mandatory reporting of the regulation.
-It, however,  does not mean an automated compliance with the regulation because certain aspects are beyond DCAT-AP.
-For instance, the regulation imposes certain data aspects to be present, or the licencing requires to be more permissive than CC-BY 4.0. 
-Such requirements cannot be verified by just inspecting the DCAT-AP description, but the DCAT-AP description will assist in the assessment.
-
-</p><p>
-DCAT-AP HVD supports the implementers of the regulation in their assessment of their state of play. 
-When applying the guidelines to the metadata of their datasets, which are in scope of the regulation, the necessary attention will be raised to drive towards conformance.
-At the same time, this effort will create an immediate benefit for the European citizens and businesses.
-Any improvement of the metadata will immediately flow throughout the European network of (Open) Data Portals and thus increase the level of metadata quality.
+A single catalogue may contain catalogued resources which are within and outside scope of BRegDCAT-AP.
 
 </p>
 
@@ -136,7 +169,7 @@ Any improvement of the metadata will immediately flow throughout the European ne
 
 {% block terminology %}
 
-{% include "hvd-conformance.j2" ignore missing %}
+{% include "bregdcatap-conformance.j2" ignore missing %}
 
 <section id="specterminology">
 <h2>Terminology</h2>
@@ -144,6 +177,15 @@ Any improvement of the metadata will immediately flow throughout the European ne
 An <strong>Application Profile</strong> is a specification that reuses terms from one or more base standards, adding more specificity by identifying mandatory, recommended and optional elements to be used for a particular application, as well as recommendations for controlled vocabularies to be used.
 </p><p>
 An <strong>Annex to an Application Profile</strong> is a specification that precises the use of some aspects of the Application Profile for a specific context.
+</p><p>
+A <strong>Base Registry</strong> is a web-based system that contains an inventory of descriptions of
+Master datasets and provides services enabling discovery and re-use of the datasets.
+The mandate of a Base Registry is given by specific legislation. 
+</p><p>
+At EU level, National
+Registers aggregate information about Base Registries in Registries of Base Registries. A
+<strong>Registry of Base Registries</strong> is considered as a Catalogue of collections of metadata about datasets or
+data services.
 </p>
 
 This specification uses the following prefixes to shorten the URIs for readibility.
@@ -173,8 +215,8 @@ This specification uses the following prefixes to shorten the URIs for readibili
 
 {% block overviewintro %}
 <p>
-DCAT-AP HVD is an annex to DCAT-AP. 
-It describes additional usage of the DCAT-AP to satisfy the High-Value Dataset implementing regulation (HVD IR).
+BRegDCAT-AP is an annex to DCAT-AP. 
+It describes additional usage of the DCAT-AP for Base Registries.
 In this document only the additional information, that is required for the catalogued resources which are within scope of the regulation, is included.
 In any other case, the guidelines of DCAT-AP itself are applicable.
 </p>
@@ -182,7 +224,7 @@ In any other case, the guidelines of DCAT-AP itself are applicable.
 
 <h3>Application profile diagram</h3>
 <p>
-An overview of DCAT-AP HVD is shown by the UML diagram below. 
+An overview of BRegDCAT-AP is shown by the UML diagram below. 
 The UML diagram illustrates the specification described in this document. 
 For readability purposes the representation has been condensed as follows:
 <ul>
@@ -202,8 +244,6 @@ For readibility of this document as an annex to DCAT-AP, the core relationships 
 
 
 {% block usages %} 
-  {% include "hvd-cv.j2" ignore missing %}
-  {% include "hvd-guidelines.j2" ignore missing %}
-  {% include "hvd-examples.j2" ignore missing %}
+  {% include "bregdcatap-cv.j2" ignore missing %}
 {% endblock %}
 
