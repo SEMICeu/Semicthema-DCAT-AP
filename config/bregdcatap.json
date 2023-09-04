@@ -1,0 +1,30 @@
+[
+{
+  "name": "bregdcatap",
+  "type": "ap",
+  "eap": "DCAT-AP.eap",
+  "diagram": "DCAT-AP-bregdcatap",
+  "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsCR",
+  "publication-date": "2023-09-04",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "contributors-file": "stakeholders.csv",
+  "contributors-column": "DCAT-AP",
+  "site": "site-skeleton/dcat-ap",
+  "feedbackurl": "https://github.com/SEMICeu/DCAT-AP/issues",
+  "standaardregisterurl": "https://github.com/SEMICeu/DCAT-AP/blob/gh-pages/releases/2.2.0-bregdcatap/CHANGELOG",
+  "translation": [
+    {
+      "language":"en",
+      "template":"dcat-ap.j2",
+      "title": "DCAT-AP for Base Registries",
+      "translationjson":"dcat-ap_en.json",
+      "mergefile":"dcat-ap_en_merged.jsonld"
+    }
+  ],
+  "toolchainversion" : "3",
+  "documentconfig": {
+	  "editorDocumentroot" : "https://semiceu.github.io/DCAT-AP/releases/2.2.0-bregdcatap",
+	  "statuslabel" : "Candidate Recommendation"
+  }
+}
+]
