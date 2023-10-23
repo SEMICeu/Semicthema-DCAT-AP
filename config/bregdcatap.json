@@ -10,8 +10,8 @@
   "contributors-file": "stakeholders.csv",
   "contributors-column": "DCAT-AP",
   "site": "site-skeleton/bregdcatap",
-  "feedbackurl": "https://github.com/SEMICeu/DCAT-AP/issues",
-  "standaardregisterurl": "https://github.com/SEMICeu/DCAT-AP/blob/gh-pages/releases/2.2.0-bregdcatap/CHANGELOG",
+  "feedbackurl": "https://github.com/SEMICeu/BregDCAT-AP/issues",
+  "standaardregisterurl": "",
   "translation": [
     {
       "language":"en",
