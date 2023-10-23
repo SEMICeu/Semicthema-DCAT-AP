@@ -9,7 +9,4 @@ Reference herein to any specific products, specifications, process, or service b
 All care has been taken by the author to ensure that s/he has obtained, where necessary, permission to use any parts of manuscripts including illustrations, maps, and graphs, on which intellectual property rights already exist from the titular holder(s) of such rights or from her/his or their legal representative.
 
 
-# HVD branch
-
-This branch contains the annex of DCAT-AP for the High Value Datasets
 
