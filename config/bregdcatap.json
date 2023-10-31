@@ -16,7 +16,7 @@
     {
       "language":"en",
       "template":"dcat-ap.j2",
-      "title": "DCAT-AP for Base Registries",
+      "title": "DCAT-AP for Base Registries (BRegDCAT-AP)",
       "translationjson":"dcat-ap_en.json",
       "mergefile":"dcat-ap_en_merged.jsonld"
     }
