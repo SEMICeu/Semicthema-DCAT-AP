@@ -10,7 +10,7 @@
       publishDate: "{{ metadata.issued }}",
       editors: myeditors,
       authors: myauthors,
-      github: "SEMICeu/DCAT-AP",
+      github: "SEMICeu/BregDCAT-AP",
       shortName: "{{metadata.title}}",
       xref: "web-platform",
       doJsonLd: true,
@@ -251,7 +251,5 @@ For readibility of this document as an annex to DCAT-AP, the core relationships 
 {% endblock %}
 
 
-{% block usages %} 
-  {% include "bregdcatap-cv.j2" ignore missing %}
-{% endblock %}
+
 
