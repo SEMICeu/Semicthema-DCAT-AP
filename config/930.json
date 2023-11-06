@@ -16,7 +16,7 @@
     {
       "language":"en",
       "template":"930.j2",
-      "title": "GeODCAT-AP vocabulary, the 930 namespace",
+      "title": "GeoDCAT-AP vocabulary, the 930 namespace",
       "translationjson":"930_en.json",
       "mergefile":"930_en_merged.jsonld"
     }
