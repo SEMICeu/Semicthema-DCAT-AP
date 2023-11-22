@@ -9,3 +9,7 @@
      + move the 'external terms' to this section.
  - fix typo original RDF representation:
 	schemeAgency => schemaAgency
+
+22-11-2023
+  - remove href to status statement concept. We used to refer to W3C process but the comment was that this was confusing. 
+    So by removing the href, only the label is maintained. 
