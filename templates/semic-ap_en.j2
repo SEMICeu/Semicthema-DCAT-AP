@@ -425,8 +425,10 @@
                 <table class="data-table simple" id="table-mandatory-classes">
                     <thead>
                         <tr class="data-table__header">
+<!--
                             <th class="data-table__header-title--sortable" style="width:5%">
                             </th>
+--->
                             <th class="data-table__header-title--sortable data-table__header-title--sortable-active" style="width:12%">
                                 Property
                             </th>
@@ -447,8 +449,11 @@
                                 Codelist
                             </th>
 			    -->
-                            <th class="data-table__header-title--sortable" style="width:5%">
+                            <th class="data-table__header-title--sortable" style="width:3%">
                                 DCAT
+                            </th>
+                            <th class="data-table__header-title--sortable" style="width:3%">
+                                DCAT-AP
                             </th>
                         </tr>
                     </thead>
@@ -458,12 +463,13 @@
                                 typeof="rdfs:Property"
                                 resource="{{ prop.uri }}"
                                 class="class mandatory">
+<!--
                                 <td>
 				    <a href="{{ metadata.feedbackurl }}/new?title=Issue%20for%20{{ prop.label[language] }}%20in%20{{ entity.label[language]}}&body=Explain%20your%20issue%20for%20{{ metadata.navigation.self }}%23{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}" target="_blank" rel="noopener noreferrer" >
-					    <!--                                        <i class="icon">[o]</i> -->
                                         <img src="html/callout.png" loading="lazy" alt="[o]" width="100" height="100"/>
                                     </a>
                                 </td>
+--->
                                 <td>
                                         <a href="{{ prop.uri }}"
                                            data-toggle="tooltip"
@@ -499,6 +505,17 @@
 				-->
                                 <td>
                                     {% if prop.rawTags['DCAT'] %}<a href="{{ prop.rawTags['DCAT'] }}">Link</a>{% endif %}
+                                </td>
+                                <td>
+                                    {% if prop.rawTags['DCAT-AP'] %}
+				       {% if prop.rawTags['reuse'] == "asis"   %}
+				        <a href="{{ prop.rawTags['DCAT-AP'] }}">As-Is</a>
+                                       {% else %}
+				        <a href="{{ prop.rawTags['DCAT-AP'] }}">Additional</a>
+				       {% endif %}
+                                    {% else %}
+				       Profile specific
+				    {% endif %}
                                 </td>
                             </tr>
                         {% endfor %}
