@@ -118,28 +118,30 @@ As the final objective is to provide a trusted legal statement, it is considered
 </p><p>
 The reporting requirement for a persistent link for APIs is ambiguous from the perspective of DCAT-AP. 
 In DCAT-AP, there is the identifier for the <a href="#DataService">Data Service</a>, i.e. the description about the API, and the property <a href="DataService.endpointURL">endpoint URL</a>, which is the technical endpoint via which the data exchange will happen. 
+The impact that the persistency requirement has on each is different and requires special attention from the HVD dataset publisher.
 As the HVD IR does not specify precisely which case it covers, both are considered in scope. 
-That means that each Dataset Service has a PURI and that the endpoint URL is persistent. 
-Thus when an API is moved to a new platform (e.g. from a local API gateway to an organisation-wide one), the original endpoint URL must be maintained, and also the metadata management must be maintained. 
-
+That means that a Data Service has a PURI and that its endpoint URL is persistent. 
 </p><p>
-DCAT-AP does not impose persistent identification of an endpoint URL. 
-It, however, expects a life cycle management of the API through metadata. 
-For that, DCAT-AP includes a few properties for life cycle management.   
 
+DCAT-AP does not impose persistent identification of an endpoint URL. 
+It, however, expects a life-cycle management of the API through metadata. 
+For that, DCAT-AP recommends to follow the DCAT guidelines on <a href="https://w3c.github.io/dxwg/dcat/#life-cycle">Resource life-cycle</a>.
 </p><p>
 For example, consider an API which is at the end of its lifecycle. 
-According to DCAT-AP, the PURI of the Data Service could get the status ‘deprecated’ and the endpoint URL could be made void when it is taken offline. 
+According to DCAT(-AP), the PURI of the Data Service could get the status ‘deprecated’ and the endpoint URL could be made void when it is taken offline. 
 Any data portal user would understand that this Data Service should not to used anymore. 
 If the metadata is augmented with the information about the successor of the Data Service, the data portal owner can be guided to the new Data Service. 
 
 </p><p>
 The impact for a user of the endpoint URL is higher: systems might get broken when the endpoint URL is taken offline. 
 This situation is the result of a shared responsibility: either the publishers did not apply a decent life cycle management, or the users did not inform the publisher about their critical dependency. 
-The enforcement of a persistent link for the endpoint URL will reduce the occurrence of such cases, but it will not make them disappear. 
-Because of this, even if the API gives access to open data users that are dependent on the API are advised to inform the publisher. 
+Because of this, even if the API gives open access to open data, users that are dependent on the API are advised to inform the publisher about their existance. 
 But also, publishers must improve their life cycle management for these APIs so that re-users get the right information and can take the change of the endpoint of the API into account in their roadmaps. 
 
+</p><p>
+The enforcement of a persistent link for the endpoint URL will reduce the occurrence of such cases, but it will not make them disappear. 
+And this enforcement imposes additional care on the Data Services (APIs) by HVD publishers.
+When an API is moved to a new platform (e.g. from a local API gateway to an organisation-wide one), the original endpoint URL must be maintained, and also the metadata management must be maintained. 
 </p><p>
 In summary, the recommendation is to have persistency for both aspects of the API: its metadata identifier as its endpoint URL. 
 </p>
