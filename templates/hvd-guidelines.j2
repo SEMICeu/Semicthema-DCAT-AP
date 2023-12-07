@@ -58,15 +58,15 @@ Becoming a Dataset in scope of HVD is an additional operation.
 It is common that the same API service endpoint (denoted by a dcat:DataService) provides access to multiple datasets. 
 As such, it is to be expected that only some of the datasets are within scope of HVD. 
 Like for Distributions, the HVD does not enforce that all Datasets associated with a Data Service must be in scope of HVD. 
-Nevertheless, it must be noted that the HVD requirements on a Data Service might indirectly impact the other datasets that are available through the same data service, because a Data Service will sharee the operational and service level requirements for all its associated datasets. 
+Nevertheless, it must be noted that the HVD requirements on a Data Service might indirectly impact the other datasets that are available through the same data service, because a Data Service will share the operational and service level requirements for all its associated datasets. 
 
 </p>
 
 <h3 id="c2">HVD data category</h3>
 The HVD IR defines six thematic data categories: geospatial, earth observation and environment, meteorological, statistics, companies and company ownership, and mobility. 
-A new property <a href="">HVD category</a> is introduced to indicate the HVD category to which an entity belongs.
-The code list will be created and maintained by the Publications Office.
-An entity may belong to more than one data category.
+A new property <a href="http://data.europa.eu/r5r/hvdCategory">HVD category</a> is introduced to indicate the HVD category to which an resource, i.e. a dataset, belongs.
+The controlled vocabulary with all possible values is maintained by the Publications Office.
+A resource may belong to more than one data category.
 
 
 
@@ -87,9 +87,9 @@ In short these are:
 
 In practice, multiple identifiers may have been assigned to a Dataset. 
 It is recommended to select a master identifier and use this one to implement the HVD regulation. 
-In general, harvesters and portals are advised to use and promote this identifier as the identifier for the HVD Dataset. 
-In addition it is recommended to augment the list of alternative identifiers (adms:identifier) with the encountered identifiers. 
-These identifier processing recommendations are made to ensure that the information in usages like the HVD reporting (i.e. a reference to a dataset) is interconnected with the real data. 
+In general, harvesters and portals are advised to use and promote this master identifier as the identifier for the HVD Dataset. 
+In addition it is recommended to augment the list of other identifiers (<a href="https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.otheridentifier">adms:identifier</a>) with the encountered identifiers. 
+These identifier processing recommendations are made to ensure that the information in usages like the HVD reporting (i.e. a reference to a dataset) is with the published metadata on data portals. 
 
 
 </p>
@@ -98,13 +98,14 @@ These identifier processing recommendations are made to ensure that the informat
 The HVD regulation requires as part of the reporting requirements (article 5.3), that Licensing Conditions and APIs have persistent links.
 
 </p><p>
-Persistence means that, for these entities, Member States take the responsibility to maintain the real world entity indefinitely and additionally reduce the accessibility challenge by maintaining the same name for that real world entity indefinitely.
+Persistence means that, for these entities, Member States take the responsibility to maintain the real world resource indefinitely and additionally reduce the accessibility challenge by maintaining the same name for that real world resource indefinitely.
 Thus for the entities that MSs include in the reporting and for which the reporting requires a persistent link, a MS makes a persistent commitment.
 
 </p><p>
 As DCAT-AP is a Semantic Web data specification, persistence is associated with the use persistent URIs (PURIs) for the metadata descriptions. 
-A general advice for DCAT-AP implementers is to use PURIs for all entities, but in particular for Datasets and Data Services. 
-The practice, though, shows that this is not commonly applied, and therefore we have proposed guidelines on identifiers [[IdentifierGuidelines]]. 
+A general advice for DCAT-AP implementers is to use PURIs for all entities, but mostly for Datasets and Data Services. 
+The practice, though, shows that this is not universally applied. 
+To reduce this gap between the intention and the practice DCAT-AP has proposed a number of guidelines on identifiers [[IdentifierGuidelines]]. 
 Implementers of the HVD regulation are advised to read these guidelines to understand how identity might or might not be preserved from one data portal to another,  and take the appropriate actions. 
 
 
@@ -116,8 +117,8 @@ As the final objective is to provide a trusted legal statement, it is considered
 
 </p><p>
 The reporting requirement for a persistent link for APIs is ambiguous from the perspective of DCAT-AP. 
-In DCAT-AP, there is the identifier for the Data Service, i.e. the description about the API, and the property endpoint URL, which is the technical endpoint via which the data exchange will happen. 
-As the HVD regulation does not specify precisely which case it covers, both are considered in scope. 
+In DCAT-AP, there is the identifier for the <a href="#DataService">Data Service</a>, i.e. the description about the API, and the property <a href="DataService.endpointURL">endpoint URL</a>, which is the technical endpoint via which the data exchange will happen. 
+As the HVD IR does not specify precisely which case it covers, both are considered in scope. 
 That means that each Dataset Service has a PURI and that the endpoint URL is persistent. 
 Thus when an API is moved to a new platform (e.g. from a local API gateway to an organisation-wide one), the original endpoint URL must be maintained, and also the metadata management must be maintained. 
 
@@ -150,8 +151,9 @@ The information should be provided in machine and human readable format, using a
 Furthermore, it should be possible to investigate whether the legal conditions are equal or more permissive than the reference CC-BY 4.0. 
 
 </p><p>
-Despite these strong requirements, the HVD regulation does not alter the general use of DCAT-AP for legal information. 
-The HVD requirements extend or precise how the legal information technically should be provided. 
+Despite these strong requirements, the HVD regulation does not alter the recommendations and practice of expressing <a href="https://semiceu.github.io/DCAT-AP/releases/3.0.0/#legal-information">legal information in DCAT-AP</a>. 
+The HVD requirements do extend or precise how the legal information technically should be provided. 
+
 In this documentation it is assumed that legal information corresponds to licences as rights expressions. 
 In currently allowed practice, licence information may be supplied by a collection of rights statements, in cases that national legislation does not allow to provide a licence document. 
 This is compatible with the HVD regulation, and in that case, the HVD requirements will also apply to the rights statements. HVD does not force to adapt the current DCAT-AP principle to indicate the legal information at the most precise level in the metadata description: i.e., Data Service and Distribution, therefore this principle is maintained. 
