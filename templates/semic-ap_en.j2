@@ -453,7 +453,7 @@
                                 DCAT
                             </th>
                             <th class="data-table__header-title--sortable" style="width:3%">
-                                DCAT-AP
+                                Reuse
                             </th>
                         </tr>
                     </thead>
@@ -509,12 +509,12 @@
                                 <td>
                                     {% if prop.rawTags['DCAT-AP'] %}
 				       {% if prop.rawTags['reuse'] == "asis"   %}
-				        <a href="{{ prop.rawTags['DCAT-AP'] }}">As-Is</a>
+				        <a href="{{ prop.rawTags['DCAT-AP'] }}">A</a>
                                        {% else %}
-				        <a href="{{ prop.rawTags['DCAT-AP'] }}">Additional</a>
+				        <a href="{{ prop.rawTags['DCAT-AP'] }}">E</a>
 				       {% endif %}
                                     {% else %}
-				       Profile specific
+				       P
 				    {% endif %}
                                 </td>
                             </tr>
@@ -531,7 +531,18 @@
 <h2>
    Main Entities
 </h2>
-The main entities are those that form the core of the Application Profile.
+The main entities are those that form the core of the Application Profile. 
+The properties and their associated constraints that apply in the context of this profile are listed in a tabular form.
+Each row corresponds to one property. 
+In addition to the constraints also cross-references are provided to DCAT and DCAT-AP. For the last, to save space, the following abbreviations are used:
+<ul>
+	<li>A: reused as-is defined and expressed in DCAT-AP</li>
+	<li>E: reused with additional usage notes or additional restrictions compared to DCAT-AP</li>
+	<li>P: profile specific extension where DCAT-AP had no requirements earlier on specified</li>
+</ul>
+This reuse qualification assessement is w.r.t. a specific version of DCAT-AP. 
+Therefore it may vary over time when new versions of DCAT-AP are created.
+
 
 {% for entity in classes | sort(attribute=sortattr) %}
 {% if entity.rawTags['class-usage-scope'] == "main"   %}
