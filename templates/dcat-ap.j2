@@ -5,7 +5,7 @@
     var respecConfig = {
       postProcess: [quickreference],
       edDraftURI: "{{metadata.navigation.self}}",
-      latestVersion: "{{metadata.navigation.prev}}",
+      latestVersion: "{{metadata.navigation.self}}",
       specStatus: "base",
       publishDate: "{{ metadata.issued }}",
       editors: myeditors,
@@ -208,5 +208,6 @@ For readibility of this document as an annex to DCAT-AP, the core relationships 
   {% include "hvd-cv.j2" ignore missing %}
   {% include "hvd-guidelines.j2" ignore missing %}
   {% include "hvd-examples.j2" ignore missing %}
+  {% include "hvd-validation.j2" ignore missing %}
 {% endblock %}
 
