@@ -652,5 +652,5 @@
 	) ; 
   a shacl:NodeShape ;
   shacl:targetClass vcard:Kind ;
-  shacl:severity sh:Warning ;
+  shacl:severity shacl:Warning ;
   <https://purl.eu/ns/shacl#message> "It is recommended to provide at least either an email or a contact form from e.g. a service desk. "@en .
