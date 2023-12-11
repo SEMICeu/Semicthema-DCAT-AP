@@ -1,6 +1,7 @@
 @prefix dc: <http://purl.org/dc/terms/> .
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix shacl: <http://www.w3.org/ns/shacl#> .
@@ -146,7 +147,9 @@
     <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DataServiceShape/eab49dbeb9d895c6e13fc1a939b8a3a7cde0b52b>,
     <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DataServiceShape/eb3ac4e4fdde2e2588a9502c5956060a18c5c99f>,
     <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DataServiceShape/f30149ffb6ec9d00dd5866b052105729fa27d02a>,
-    <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DataServiceShape/f514dbc668e2c9c457d61f1f2721c7fbcb22cb59>;
+    <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DataServiceShape/f514dbc668e2c9c457d61f1f2721c7fbcb22cb59>,
+    <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DataServiceShape/HVDELI>,
+    <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DataServiceShape/HVDCategoryCV>;
   shacl:targetClass dcat:DataService .
 
 <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DataServiceShape/0a6f3bb11ed4ea12f852c78996b89c9a54ffc0fb> rdfs:seeAlso "https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DataService.applicablelegislation";
@@ -338,7 +341,9 @@
     <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DatasetShape/9f9f581dcae4fbd1653141d8b35ba7f86b4cf740>,
     <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DatasetShape/c84f7330b9538a899ebb875c44dc23c9882e74ac>,
     <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DatasetShape/d36065836a29f463546e269c25db7b95b879b3fb>,
-    <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DatasetShape/f6f077451f13ccf5d721838425fcc37f6cebfe48>;
+    <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DatasetShape/f6f077451f13ccf5d721838425fcc37f6cebfe48>,
+    <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DatasetShape/HVDELI>,
+    <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DatasetShape/HVDCategoryCV>;
   shacl:targetClass dcat:Dataset .
 
 <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DatasetShape/08118c51bfc41b71d11f3a58e9410da74e6480e6> rdfs:seeAlso "https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#Dataset.conformsto";
@@ -448,7 +453,8 @@
     <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DistributionShape/d36065836a29f463546e269c25db7b95b879b3fb>,
     <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DistributionShape/dbcf2adef675735c48b532392359af27af5e8b71>,
     <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DistributionShape/e0065293221c5851ec508ae96cd4ad03ffdedd19>,
-    <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DistributionShape/f30149ffb6ec9d00dd5866b052105729fa27d02a>;
+    <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DistributionShape/f30149ffb6ec9d00dd5866b052105729fa27d02a>,
+    <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DistributionShape/HVDELI>;
   shacl:targetClass dcat:Distribution .
 
 <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DistributionShape/0a6f3bb11ed4ea12f852c78996b89c9a54ffc0fb> rdfs:seeAlso "https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#Distribution.applicablelegislation";
@@ -654,3 +660,88 @@
   shacl:targetClass vcard:Kind ;
   shacl:severity shacl:Warning ;
   <https://purl.eu/ns/shacl#message> "It is recommended to provide at least either an email or a contact form from e.g. a service desk. "@en .
+
+
+
+<https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DistributionShape/legalInformation> rdfs:seeAlso "https://semiceu.github.io/uri.semic.eu-generated/DCAT-AP/releases/2.2.0-hvd/#c3";
+  shacl:description """It is mandatory to provide legal information."""@en;
+  shacl:or (
+		[
+  			shacl:path dc:license;
+			shacl:minCount 1 ;
+		]
+		[
+  			shacl:path dc:rights;
+			shacl:minCount 1 ;
+		]
+	) ; 
+  a shacl:NodeShape ;
+  shacl:targetClass dcat:Distribution;
+  <https://purl.eu/ns/shacl#message> "It is mandatory to provide legal information."@en .
+
+<https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DataServiceShape/legalInformation> rdfs:seeAlso "https://semiceu.github.io/uri.semic.eu-generated/DCAT-AP/releases/2.2.0-hvd/#c3";
+  shacl:description """It is mandatory to provide legal information."""@en;
+  shacl:or (
+		[
+  			shacl:path dc:license;
+			shacl:minCount 1 ;
+		]
+		[
+  			shacl:path dc:rights;
+			shacl:minCount 1 ;
+		]
+	) ; 
+  a shacl:NodeShape ;
+  shacl:targetClass dcat:DataService;
+  <https://purl.eu/ns/shacl#message> "It is mandatory to provide legal information."@en .
+
+
+
+<https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DataServiceShape/HVDELI> rdfs:seeAlso "https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DataService.applicablelegislation";
+  shacl:description "The applicable legislation must be set to the HVD IR ELI."@en;
+  shacl:path <http://data.europa.eu/r5r/applicableLegislation> ;
+  shacl:hasValue <http://data.europa.eu/eli/reg_impl/2023/138/oj> ;
+  <https://purl.eu/ns/shacl#message> "The applicable legislation must be set to the HVD IR ELI."@en .
+
+
+<https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DatasetShape/HVDELI> rdfs:seeAlso "https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#Dataset.applicablelegislation";
+  shacl:description "The applicable legislation must be set to the HVD IR ELI."@en;
+  shacl:path <http://data.europa.eu/r5r/applicableLegislation> ;
+  shacl:hasValue <http://data.europa.eu/eli/reg_impl/2023/138/oj> ;
+  <https://purl.eu/ns/shacl#message> "The applicable legislation must be set to the HVD IR ELI."@en .
+
+
+<https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DistributionShape/HVDELI> rdfs:seeAlso "https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#Distribution.applicablelegislation";
+  shacl:description "The applicable legislation must be set to the HVD IR ELI."@en;
+  shacl:path <http://data.europa.eu/r5r/applicableLegislation> ;
+  shacl:hasValue <http://data.europa.eu/eli/reg_impl/2023/138/oj> ;
+  <https://purl.eu/ns/shacl#message> "The applicable legislation must be set to the HVD IR ELI."@en .
+
+<https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#SHACL> 
+  rdf:type owl:Ontology ;
+  owl:imports <http://data.europa.eu/bna/asd487ae75>.
+
+<https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#HVDCategoryRestriction> 
+    a shacl:NodeShape ;
+    rdfs:comment "HVD Category Restriction" ;
+    rdfs:label "HVD Category Restriction" ;
+    shacl:property [
+        shacl:hasValue <http://data.europa.eu/bna/asd487ae75> ;
+        shacl:minCount 1 ;
+        shacl:nodeKind shacl:IRI ;
+        shacl:path skos:inScheme
+    ] .
+
+<https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DatasetShape/HVDCategoryCV> rdfs:seeAlso "https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#Dataset.HVDcategory";
+  shacl:description "The HVD category to which this Dataset belongs."@en;
+  shacl:name "HVD category"@en;
+  shacl:path <http://data.europa.eu/r5r/hvdCategory>;
+  shacl:node <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#HVDCategoryRestriction> ;
+  <https://purl.eu/ns/shacl#message> "The range of HVD category must be of type <http://www.w3.org/2004/02/skos/core#Concept>."@en .
+
+<https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DataServiceShape/HVDCategoryCV> rdfs:seeAlso "https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#DataService.HVDcategory";
+  shacl:description "The HVD category to which this Data Service belongs."@en;
+  shacl:name "HVD category"@en;
+  shacl:path <http://data.europa.eu/r5r/hvdCategory>;
+  shacl:node <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#HVDCategoryRestriction> ;
+  <https://purl.eu/ns/shacl#message> "The range of HVD category must be of type <http://www.w3.org/2004/02/skos/core#Concept>."@en .
