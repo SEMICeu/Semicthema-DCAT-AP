@@ -640,17 +640,17 @@
 
 <https://semiceu.github.io//DCAT-AP/releases/2.2.0-hvd#KindShape/union> rdfs:seeAlso "https://semiceu.github.io/uri.semic.eu-generated/DCAT-AP/releases/2.2.0-hvd/#Kind";
   shacl:description """It is recommended to provide at least either an email or a contact form from e.g. a service desk. """@en;
-  sh:or (
+  shacl:or (
 		[
   			shacl:path vcard:hasEmail;
-			sh:minCount 1 ;
+			shacl:minCount 1 ;
 		]
 		[
   			shacl:path vcard:hasURL;
-			sh:minCount 1 ;
+			shacl:minCount 1 ;
 		]
 	) ; 
-  a sh:NodeShape ;
+  a shacl:NodeShape ;
   shacl:targetClass vcard:Kind ;
-  sh:severity sh:Warning ;
+  shacl:severity sh:Warning ;
   <https://purl.eu/ns/shacl#message> "It is recommended to provide at least either an email or a contact form from e.g. a service desk. "@en .
