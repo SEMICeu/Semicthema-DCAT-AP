@@ -1,5 +1,5 @@
 <section class="informative">
-<h2>Mapping the HVD regulation to DCAT-AP</h2>
+<h2>Mapping the HVD IR to DCAT-AP</h2>
 
 This section provides recommendations how to encode descriptions required by the HVD implementation regulation (HVD IR) as a DCAT-AP metadata structure. Each topic is introduced first from the perspective of the HVD IR, followed by an assessment of the topic on the use of DCAT-AP. The selected interpretation is further elaborated, where appropriate, with implementation guidelines. 
 
@@ -10,7 +10,7 @@ The HVD implementation regulation uses the terms Dataset, Bulk Download and API.
 
 </p><p>
 In the context of DCAT-AP, a HVD Dataset is mapped on a Dataset, Bulk Download on a Distribution and API on a Data Service.
-To be conformant with the use of DCAT-AP in the context of the HVD regulation, this mapping MUST be followed.
+To be conformant with the use of DCAT-AP in the context of the HVD IR, this mapping MUST be followed.
 
 </p><p>
 To make the text easier to read, with <strong>a HVD Dataset</strong> we mean a Dataset in scope of the HVD implementing regulation.
@@ -19,24 +19,24 @@ The same pattern is applied to other entities.
 </p>
 
 
-<h3 id="c1">In scope of HVD regulation</h3>
+<h3 id="c1">In scope of HVD IR</h3>
 
 <p>
-A Dataset is a HVD dataset if and only if a MS has included it in its reporting. 
-The HVD IR defines high-value datasets. It may be possible that the same definition applies to multiple entities. 
+A Dataset is a HVD Dataset if and only if a MS has included it in its reporting. 
+The HVD IR defines High-Value Datasets. It may be possible that the same definition applies to multiple entities. 
 In that case, a Member State should select the most appropriate one, according to the rules in the regulation. 
-If the Member State decides to include multiple entities in the reporting, the requirements set out in the HVD regulation will apply to all these entities.
-Also, if a Member State decides to include a dataset in the HVD reporting for which inclusion is not mandatory, then the requirements of the HVD regulation will apply. 
+If the Member State decides to include multiple entities in the reporting, the requirements set out in the HVD IR will apply to all these entities.
+Also, if a Member State decides to include a dataset in the HVD reporting for which inclusion is not mandatory, then the requirements of the HVD IR will apply. 
 The report is an engagement of the Member State to the European data community to sustain those datasets. 
 
 </p><p>
-If a re-user discovers a dataset that seems to be in scope of the HVD regulation, then the responsible MS should be able to provide an explanation why it is not included in the reporting. 
-One response to this question could be by providing the relevant HVD dataset corresponding to that dataset. 
+If a re-user discovers a dataset that seems to be in scope of the HVD IR, then the responsible MS should be able to provide an explanation why it is not included in the reporting. 
+One response to this question could be by providing the relevant HVD Dataset corresponding to that dataset. 
 
 </p>
 
-<h4>Denoting a HVD dataset</h4>
-Each entity (Dataset, Data Service, Distribution, Catalogue) that is identified by a MS in scope of the HVD IR should provide the European Legislation Identifier (ELI) <code>http://data.europa.eu/eli/reg_impl/2023/138/oj</code> of the HVD regulation for the property <a href="">applicable legislation</a>.
+<h4>Denoting a HVD Dataset</h4>
+Each entity (Dataset, Data Service, Distribution, Catalogue) that is identified by a MS in scope of the HVD IR should provide the European Legislation Identifier (ELI) <code>http://data.europa.eu/eli/reg_impl/2023/138/oj</code> of the HVD IR for the property <a href="">applicable legislation</a>.
 
 For the reporting, a Member State can provide a catalogue containing all elements that are within scope for the reporting of the HVD IR. 
 In that case the catalogue should also set the value for the property applicable legislation to the ELI of the HVD.
@@ -73,7 +73,7 @@ A resource may belong to more than one data category.
 <h3 id="c2">Identifiers</h3>
 <p>
 In general, the requirements of the HVD IR are satisfied when the best practices of DCAT-AP on identifiers are followed. 
-According to HVD regulation the identifiers provided in the report should be an online reference to the metadata. 
+According to HVD IR the identifiers provided in the report should be an online reference to the metadata. 
 
 </p><p>
 In short these are:
@@ -86,7 +86,7 @@ In short these are:
 </ul>
 
 In practice, multiple identifiers may have been assigned to a Dataset. 
-It is recommended to select a master identifier and use this one to implement the HVD regulation. 
+It is recommended to select a master identifier and use this one to implement the HVD IR. 
 In general, harvesters and portals are advised to use and promote this master identifier as the identifier for the HVD Dataset. 
 In addition it is recommended to augment the list of other identifiers (<a href="https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.otheridentifier">adms:identifier</a>) with the encountered identifiers. 
 These identifier processing recommendations are made to ensure that the information in usages like the HVD reporting (i.e. a reference to a dataset) is with the published metadata on data portals. 
@@ -95,7 +95,7 @@ These identifier processing recommendations are made to ensure that the informat
 </p>
 <h4 id="c5">Persistent identifiers</h4>
 <p>
-The HVD regulation requires as part of the reporting requirements (article 5.3), that Licensing Conditions and APIs have persistent links.
+The HVD IR requires as part of the reporting requirements (article 5.3), that Licensing Conditions and APIs have persistent links.
 
 </p><p>
 Persistence means that, for these entities, Member States take the responsibility to maintain the real world resource indefinitely and additionally reduce the accessibility challenge by maintaining the same name for that real world resource indefinitely.
@@ -106,7 +106,7 @@ As DCAT-AP is a Semantic Web data specification, persistence is associated with 
 A general advice for DCAT-AP implementers is to use PURIs for all entities, but mostly for Datasets and Data Services. 
 The practice, though, shows that this is not universally applied. 
 To reduce this gap between the intention and the practice DCAT-AP has proposed a number of guidelines on identifiers [[IdentifierGuidelines]]. 
-Implementers of the HVD regulation are advised to read these guidelines to understand how identity might or might not be preserved from one data portal to another,  and take the appropriate actions. 
+Implementers of the HVD IR are advised to read these guidelines to understand how identity might or might not be preserved from one data portal to another,  and take the appropriate actions. 
 
 
 </p><p>
@@ -118,7 +118,7 @@ As the final objective is to provide a trusted legal statement, it is considered
 </p><p>
 The reporting requirement for a persistent link for APIs is ambiguous from the perspective of DCAT-AP. 
 In DCAT-AP, there is the identifier for the <a href="#DataService">Data Service</a>, i.e. the description about the API, and the property <a href="DataService.endpointURL">endpoint URL</a>, which is the technical endpoint via which the data exchange will happen. 
-The impact that the persistency requirement has on each is different and requires special attention from the HVD dataset publisher.
+The impact that the persistency requirement has on each is different and requires special attention from the HVD Dataset publisher.
 As the HVD IR does not specify precisely which case it covers, both are considered in scope. 
 That means that a Data Service has a PURI and that its endpoint URL is persistent. 
 </p><p>
@@ -148,17 +148,17 @@ In summary, the recommendation is to have persistency for both aspects of the AP
 
 <h3 id="c3">Legal information</h3>
 <p>
-The HVD regulation requires a high level of metadata quality for legal information. 
+The HVD IR requires a high level of metadata quality for legal information. 
 The information should be provided in machine and human readable format, using a persistent link. 
 Furthermore, it should be possible to investigate whether the legal conditions are equal or more permissive than the reference CC-BY 4.0. 
 
 </p><p>
-Despite these strong requirements, the HVD regulation does not alter the recommendations and practice of expressing <a href="https://semiceu.github.io/DCAT-AP/releases/3.0.0/#legal-information">legal information in DCAT-AP</a>. 
+Despite these strong requirements, the HVD IR does not alter the recommendations and practice of expressing <a href="https://semiceu.github.io/DCAT-AP/releases/3.0.0/#legal-information">legal information in DCAT-AP</a>. 
 The HVD requirements do extend or precise how the legal information technically should be provided. 
 
 In the DCAT-AP legal information corresponds to licences as rights expressions. 
 In currently allowed practice, licence information may thus be supplied by a collection of rights statements, in cases that national legislation does not allow to provide a licence document. 
-This is compatible with the HVD regulation, and in that case, the HVD requirements will also apply to the rights statements. 
+This is compatible with the HVD IR, and in that case, the HVD requirements will also apply to the rights statements. 
 HVD IR also does not force to adapt the current DCAT-AP principle to indicate the legal information at the most precise level in the metadata description: i.e., Data Service and Distribution, therefore this principle is maintained. 
 </p><p>
 
@@ -186,12 +186,12 @@ To support the assessment whether the assigned legal conditions are equal or mor
 It is recommended to use, in order of preference, the SKOS mapping properties, owl:sameAs or rdfs:seeAlso, to express this mapping. 
 </p><p>
 
-In the reporting requirements of the HVD regulation, the notion <strong>terms of use</strong> is used. 
+In the reporting requirements of the HVD IR, the notion <strong>terms of use</strong> is used. 
 It has been agreed, by the Working Group for DCAT-AP HVD, that providing terms of use information is the same as providing legal information for a Data Service. 
 
 <h3 id="c6">Contact Point</h3>
 <p>
-The HVD regulation request a contact point for APIs. 
+The HVD IR request a contact point for APIs. 
 </p><p>
 This requirement is implemented as the following recommendation. 
 A contact point is mandatory for HVD Data Services and recommended for HVD Datasets either in the form of a (persistent) email address or a link to a contact form on a webpage, e.g. to contact a service desk. 
@@ -199,8 +199,8 @@ A contact point is mandatory for HVD Data Services and recommended for HVD Datas
 
 <h3 id="c7">Specific data requirements</h3>
 <p>
-The HVD implementation regulation describes, in its Annex, precisely the data elements that should be provided for a HVD dataset. 
-A HVD dataset must conform to the rules defined in the HVD IR. 
+The HVD implementation regulation describes, in its Annex, precisely the data elements that should be provided for a HVD Dataset. 
+A HVD Dataset must conform to the rules defined in the HVD IR. 
 </p><p>
 It is recommended to provide a reference to a public document (for instance: data standards) that describes the internals of the Dataset (or Distribution) using the property conforms to.
 This ensures that the information  is made publicly accessible for reusers.
@@ -208,7 +208,7 @@ It can be used by experts to verify if the Dataset matches the HVD requirements.
 
 </p><p>
 An alternative approach is the use of a <strong>self declaration of conformance</strong>. 
-In this case the publisher of the HVD dataset declares itself that it conforms to all data technical details the HVD IR imposes. 
+In this case the publisher of the HVD Dataset declares itself that it conforms to all data technical details the HVD IR imposes. 
 The INSPIRE community has used this approach before. 
 As the assessment of the validity of such self-declaration is a domain specific activity requiring expert knowledge, DCAT-AP HVD does not proposes a general self declaration statement. 
 But leaves the design of such statement to the data experts of the HVD categories to provide an trustable approach.
@@ -216,7 +216,7 @@ But leaves the design of such statement to the data experts of the HVD categorie
 </p>
 
 <h3 id="c8">Reporting</h3>
-The HVD regulation requires EU Member States (reporter) to report the list of HVD datasets. 
+The HVD IR requires EU Member States (reporter) to report the list of HVD Datasets. 
 This objective can be achieved by providing to the European Commission (reporting authority) a catalogue containing all the metadata about all the Datasets, Distributions and Data Services that are in scope of the HVD.
 When a MS has all metadata collected in a national data catalogue, then the report can be created by querying the national catalogue for all entities that have <code>http://data.europa.eu/eli/reg_impl/2023/138/oj</code> as <a href="#Dataset.applicablelegislation">applicable legislation</a>.
 
