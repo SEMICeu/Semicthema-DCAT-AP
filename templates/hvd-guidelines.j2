@@ -36,7 +36,7 @@ One response to this question could be by providing the relevant HVD Dataset cor
 </p>
 
 <h4>Denoting a HVD Dataset</h4>
-Each entity (Dataset, Data Service, Distribution, Catalogue) that is identified by a MS in scope of the HVD IR should provide the European Legislation Identifier (ELI) <code>http://data.europa.eu/eli/reg_impl/2023/138/oj</code> of the HVD IR for the property <a href="">applicable legislation</a>.
+Each entity (Dataset, Data Service, Distribution, Catalogue) that is identified by a MS in scope of the HVD IR should provide the European Legislation Identifier (ELI) <code>http://data.europa.eu/eli/reg_impl/2023/138/oj</code> of the HVD IR for the property <a href="http://data.europa.eu/r5r/applicableLegislation">applicable legislation</a>.
 
 For the reporting, a Member State can provide a catalogue containing all elements that are within scope for the reporting of the HVD IR. 
 In that case the catalogue should also set the value for the property applicable legislation to the ELI of the HVD.
@@ -88,7 +88,7 @@ In short these are:
 In practice, multiple identifiers may have been assigned to a Dataset. 
 It is recommended to select a master identifier and use this one to implement the HVD IR. 
 In general, harvesters and portals are advised to use and promote this master identifier as the identifier for the HVD Dataset. 
-In addition it is recommended to augment the list of other identifiers (<a href="https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.otheridentifier">adms:identifier</a>) with the encountered identifiers. 
+In addition it is recommended to augment the list of  <a href="https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.otheridentifier">other identifiers</a> with the encountered identifiers. 
 These identifier processing recommendations are made to ensure that the information in usages like the HVD reporting (i.e. a reference to a dataset) is with the published metadata on data portals. 
 
 
@@ -117,7 +117,7 @@ As the final objective is to provide a trusted legal statement, it is considered
 
 </p><p>
 The reporting requirement for a persistent link for APIs is ambiguous from the perspective of DCAT-AP. 
-In DCAT-AP, there is the identifier for the <a href="#DataService">Data Service</a>, i.e. the description about the API, and the property <a href="DataService.endpointURL">endpoint URL</a>, which is the technical endpoint via which the data exchange will happen. 
+In DCAT-AP, there is the identifier for the <a href="#DataService">Data Service</a>, i.e. the description about the API, and the property <a href="#DataService.endpointURL">endpoint URL</a>, which is the technical endpoint via which the data exchange will happen. 
 The impact that the persistency requirement has on each is different and requires special attention from the HVD Dataset publisher.
 As the HVD IR does not specify precisely which case it covers, both are considered in scope. 
 That means that a Data Service has a PURI and that its endpoint URL is persistent. 
