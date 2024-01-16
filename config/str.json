@@ -1,0 +1,30 @@
+[
+{
+  "name": "str",
+  "type": "ap",
+  "eap": "STR.eap",
+  "diagram": "STR",
+  "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsWD",
+  "publication-date": "2024-01-16",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "contributors-file": "stakeholders.csv",
+  "contributors-column": "STR",
+  "site": "site-skeleton/str",
+  "feedbackurl": "https://github.com/SEMICeu/STR/issues",
+  "standaardregisterurl": "",
+  "translation": [
+    {
+      "language":"en",
+      "template":"str.j2",
+      "title": "Short Term Rental Application Profile",
+      "translationjson":"str_en.json",
+      "mergefile":"str_en_merged.jsonld"
+    }
+  ],
+  "toolchainversion" : "3",
+  "documentconfig": {
+	  "editorDocumentroot" : "https://semiceu.github.io/uri.semic.eu-generated/STR/releases/1.0.0",
+	  "statuslabel" : "Working Draft"
+  }
+}
+]
