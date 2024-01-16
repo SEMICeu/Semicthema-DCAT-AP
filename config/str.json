@@ -4,14 +4,17 @@
   "type": "ap",
   "eap": "STR.eap",
   "diagram": "STR",
+  "template": "str-ap_en.j2",
   "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsWD",
   "publication-date": "2024-01-16",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "contributors-file": "stakeholders.csv",
   "contributors-column": "STR",
   "site": "site-skeleton/str",
+  "repourl": "https://github.com/SEMICeu/STR/tree/master/releases/1.0.0",
+  "versionurl": "https://semiceu.github.io/STR/releases/1.0.0",
   "feedbackurl": "https://github.com/SEMICeu/STR/issues",
-  "standaardregisterurl": "",
+  "standaardregisterurl": "https://github.com/SEMICeu/STR/blob/master/releases/1.0.0/Changelog.md",
   "translation": [
     {
       "language":"en",
