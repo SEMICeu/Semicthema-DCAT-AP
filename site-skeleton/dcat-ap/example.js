@@ -121,9 +121,9 @@ function validate(version, content, format) {
 		    dialog.dialog("open");
 			reg = /sh:conforms\s+true/g
 			if(response.search(reg) >=0 )
-				dialog.closest(".ui-dialog").children(".ui-dialog-titlebar").css("background", "darkgreen");
+				dialog.closest(".ui-dialog").children(".ui-dialog-titlebar").css({"background": "darkgreen", "background-image": "linear-gradient(to bottom,#6a996a,#006400)","color":"white"});
 			else
-				dialog.closest(".ui-dialog").children(".ui-dialog-titlebar").css("background", "red");
+				dialog.closest(".ui-dialog").children(".ui-dialog-titlebar").css({"background": "red", "background-image": "linear-gradient(to bottom,#ac6464,#b31c1c)","color":"white"});
 		},
 
 		error: function (jqXHR, status) {
