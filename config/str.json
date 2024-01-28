@@ -18,10 +18,10 @@
   "translation": [
     {
       "language":"en",
-      "template":"str.j2",
-      "title": "Short Term Rental Application Profile",
-      "translationjson":"str_en.json",
-      "mergefile":"str_en_merged.jsonld"
+      "template":"dcat-ap.j2",
+      "title": "DCAT-AP for Base Registries (BRegDCAT-AP)",
+      "translationjson":"dcat-ap_en.json",
+      "mergefile":"dcat-ap_en_merged.jsonld"
     }
   ],
   "toolchainversion" : "3",
