@@ -18,10 +18,10 @@
   "translation": [
     {
       "language":"en",
-      "template":"dcat-ap.j2",
-      "title": "DCAT-AP for Base Registries (BRegDCAT-AP)",
-      "translationjson":"dcat-ap_en.json",
-      "mergefile":"dcat-ap_en_merged.jsonld"
+      "template":"str-ap_en.j2",
+      "title": "STR Application Profile (STR-AP)",
+      "translationjson":"str-ap_en.json",
+      "mergefile":"str-ap_en_merged.jsonld"
     }
   ],
   "toolchainversion" : "3",
