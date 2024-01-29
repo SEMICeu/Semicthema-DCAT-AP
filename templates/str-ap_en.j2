@@ -25,16 +25,6 @@
       generatedSubtitle: "",
       additionalCopyrightHolders: "",
       localBiblio: {
-        "DXWG": {
-          "href" : "https://www.w3.org/2017/dxwg/wiki/Main_Page",
-          "title" : "Dataset Exchange Working Group",
-          "publisher" : "W3C"
-          },
-        "ISA":{
-           "href":"https://ec.europa.eu/isa/",
-           "title":"Interoperability Solutions for European Public Administrations (ISA)",
-           "publisher":"European Commission"
-          },
         "ISA2":{
           "href":"https://ec.europa.eu/isa2/",
           "title":"Interoperability solutions for public administrations, businesses and citizens (ISA²)",
@@ -45,26 +35,46 @@
           "title":"JoinUp welcomes Interoperable Europe",
           "publisher":"European Commission"
          },
-        "DEU" : {
-          "href":"https://data.europa.eu",
-          "title":"The official portal for European data",
-          "publisher":"European Commission"
-        },
-		"HVD" : {
-		  "href":"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138",
-		  "title":"Implementing Regulation for High Value Datasets",
-		  "publisher":"European Union"
-		},
-		"DCAT-AP-HVD" : {
-		  "href":"https://semiceu.github.io/uri.semic.eu-generated/DCAT-AP/releases/2.2.0-hvd/",
-		  "title":"Usage Guidelines of DCAT-AP for High-Value Datasets",
-		  "publisher":"European Commission"
-		},
-                "PSI" : {
-                  "href": "https://eur-lex.europa.eu/eli/dir/2019/1024/oj",
-                  "title" :  "Directive on open data and the re-use of public sector information (recast)",
-                  "publisher" : "European Union"
-                }
+        "2019/1150":{
+          "href":"http://data.europa.eu/eli/reg/2019/1150/oj"
+          "title":"Regulation (EU) 2019/1150 of the European Parliament and of the Council of 20 June 2019 on promoting fairness and transparency for business users of online intermediation services",
+          "publisher":"European Union"
+         },
+        "2022/2065":{
+          "href":"https://eur-lex.europa.eu/eli/reg/2022/2065/oj"
+          "title":"Regulation (EU) 2022/2065 of the European Parliament and of the Council of 19 October 2022 on a Single Market For Digital Services and amending Directive 2000/31/EC (Digital Services Act)",
+          "publisher":"European Union"
+         },
+        "2022/1925":{
+          "href":"http://data.europa.eu/eli/reg/2022/1925/oj"
+          "title":"Regulation (EU) 2022/1925 of the European Parliament and of the Council of 14 September 2022 on contestable and fair markets in the digital sector and amending Directives (EU) 2019/1937 and (EU) 2020/1828 (Digital Markets Act)",
+          "publisher":"European Union"
+         },
+        "2000/31/EC":{
+          "href":"https://eur-lex.europa.eu/eli/dir/2000/31/oj"
+          "title":"Directive 2000/31/EC of the European Parliament and of the Council of 8 June 2000 on certain legal aspects of information society services, in particular electronic commerce, in the Internal Market ('Directive on electronic commerce')",
+          "publisher":"European Union"
+         },
+        "2006/123/EC":{
+          "href":"http://data.europa.eu/eli/dir/2006/123/oj"
+          "title":"Directive 2006/123/EC of the European Parliament and of the Council of 12 December 2006 on services in the internal market",
+          "publisher":"European Union"
+         },
+        "2015/1535":{
+          "href":"http://data.europa.eu/eli/dir/2015/1535/oj"
+          "title":"Directive (EU) 2015/1535 of the European Parliament and of the Council of 9 September 2015 laying down a procedure for the provision of information in the field of technical regulations and of rules on Information Society services (codification)",
+          "publisher":"European Union"
+         },
+        "2010/24/EU":{
+          "href":"http://data.europa.eu/eli/dir/2010/24/oj"
+          "title":"Council Directive 2010/24/EU of 16 March 2010 concerning mutual assistance for the recovery of claims relating to taxes, duties and other measures",
+          "publisher":"European Union"
+         },
+        "2011/16/EU":{
+          "href":"http://data.europa.eu/eli/dir/2011/16/oj"
+          "title":"Council Directive 2011/16/EU of 15 February 2011 on administrative cooperation in the field of taxation and repealing Directive 77/799/EEC",
+          "publisher":"European Union"
+         }
       }
     };
 
@@ -73,7 +83,7 @@
 {% block summary %}
 <section id="abstract">
     <h2>Abstract</h2>
-The STR AP (Short Term Rental Application Profile) is a  data model that captures the concepts expressed in the current proposed Regulation on short-term accommodation rental services.
+The STR-AP (Short Term Rental Application Profile) is a  data model that captures the concepts expressed in the current proposed Regulation on short-term accommodation rental services.
 </section>
 {% endblock %}
 
@@ -90,6 +100,16 @@ More specifically, the proposal seeks to establish:
 <li>a harmonised approach to registration schemes for hosts, with an obligation for public authorities to maintain appropriately designed registration schemes if they want to obtain data for policymaking and enforcement purposes;</li>
 <li>obligations for online platforms to enable hosts to display registration numbers and to share specific data about hosts’ activities and their listings with public authorities, and</li>
 <li>specific tools and procedures to ensure that data sharing is safe, compliant with the General Data Protection Regulation, and cost-effective for all parties involved.</li>
+</ul>
+</p>
+<p>
+This Application Profile specifies a semantic data model. The specification consists of terms with their constraints and it is based on:
+<ul>
+<li><a href="https://semiceu.github.io/Core-Location-Vocabulary/releases/2.0.2/">Core Location Vocabulary 2.0.2</a> including Address, Geometry and Location</li>
+<li><a href="https://semiceu.github.io/Core-Person-Vocabulary/releases/2.1.0/">Core Person Vocabulary 2.1.0</a> including Person with its Address, Identifier and Contact Point</li>
+<li><a href="https://semiceu.github.io/Core-Business-Vocabulary/releases/2.1.0/">Core Business Vocabulary 2.1.0</a> including Legal Entity with its Address, Identifier and Contact Point</li>
+<li><a href="https://semiceu.github.io/CPOV/releases/2.1.0/">Core Public Organisation Vocabulary 2.1.0</a> including Public Organisation, Address</li>
+<li><a href="https://semiceu.github.io/uri.semic.eu-generated/BRegDCAT-AP/releases/3.0.0/">BregDCAT-AP 3.0.0</a> including Public Service, Dataset, Distribution, Catalogue and Data Service</li>
 </ul>
 </p>
 {% endblock %}
