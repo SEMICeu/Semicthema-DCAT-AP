@@ -11,10 +11,10 @@
   "contributors-file": "stakeholders.csv",
   "contributors-column": "STR",
   "site": "site-skeleton/str",
-  "repourl": "https://github.com/SEMICeu/STR/tree/master/releases/1.0.0",
-  "versionurl": "https://semiceu.github.io/STR/releases/1.0.0",
-  "feedbackurl": "https://github.com/SEMICeu/STR/issues",
-  "standaardregisterurl": "https://github.com/SEMICeu/STR/blob/master/releases/1.0.0/Changelog.md",
+  "repourl": "https://github.com/SEMICeu/STR-AP/tree/master/releases/1.0.0",
+  "versionurl": "https://semiceu.github.io/STR-AP/releases/1.0.0",
+  "feedbackurl": "https://github.com/SEMICeu/STR-AP/issues",
+  "standaardregisterurl": "https://github.com/SEMICeu/STR-AP/blob/master/releases/1.0.0/Changelog.md",
   "translation": [
     {
       "language":"en",
