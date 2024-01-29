@@ -1,8 +1,8 @@
 [
 {
-  "name": "str",
+  "name": "strap",
   "type": "ap",
-  "eap": "STR.eap",
+  "eap": "STR-AP.eap",
   "diagram": "STR",
   "template": "str-ap_en.j2",
   "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsWD",
@@ -10,7 +10,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "contributors-file": "stakeholders.csv",
   "contributors-column": "STR",
-  "site": "site-skeleton/str",
+  "site": "site-skeleton/strap",
   "repourl": "https://github.com/SEMICeu/STR-AP/tree/master/releases/1.0.0",
   "versionurl": "https://semiceu.github.io/STR-AP/releases/1.0.0",
   "feedbackurl": "https://github.com/SEMICeu/STR-AP/issues",

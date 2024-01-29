@@ -109,6 +109,10 @@
     {
       "@id": "ex:micro",
       "@type": "Concept"
+    },
+    {
+      "@id": "ex:validStatus",
+      "@type": "Concept"
     }
   ]
 }
