@@ -262,7 +262,10 @@
 <section id="specstatus">
     <h2>Status</h2>
         <p>
-            This application profile has the status <a href="{{ metadata.status }}">{{ metadata.documentconfig.statuslabel if metadata.documentconfig.statuslabel else metadata.statuslabel }}</a> published at {{ metadata.issued }}.
+<!-- readd when SEMIC has a codelist about it process 
+	This application profile has the status <a href="{{ metadata.status }}">{{ metadata.documentconfig.statuslabel if metadata.documentconfig.statuslabel else metadata.statuslabel }}</a> published at {{ metadata.issued }}.
+-->
+	This application profile has the status {{ metadata.documentconfig.statuslabel if metadata.documentconfig.statuslabel else metadata.statuslabel }} published at {{ metadata.issued }}.
         </p>
         <p>
             Information about the process and the decisions involved in the creation of this specification are consultable at the <a href="{{ metadata.standaardregisterurl }}">Changelog</a>.
@@ -423,8 +426,10 @@
                 <table class="data-table simple" id="table-mandatory-classes">
                     <thead>
                         <tr class="data-table__header">
+<!--
                             <th class="data-table__header-title--sortable" style="width:5%">
                             </th>
+--->
                             <th class="data-table__header-title--sortable data-table__header-title--sortable-active" style="width:12%">
                                 Property
                             </th>
@@ -448,6 +453,9 @@
                             <th class="data-table__header-title--sortable" style="width:5%">
                                 DCAT
                             </th>
+                            <th class="data-table__header-title--sortable" style="width:3%">
+                                Reuse
+                            </th>
                         </tr>
                     </thead>
                     <tbody class="supertype">
@@ -456,12 +464,14 @@
                                 typeof="rdfs:Property"
                                 resource="{{ prop.uri }}"
                                 class="class mandatory">
+<!--
                                 <td>
 				    <a href="{{ metadata.feedbackurl }}/new?title=Issue%20for%20{{ prop.label[language] }}%20in%20{{ entity.label[language]}}&body=Explain%20your%20issue%20for%20{{ metadata.navigation.self }}%23{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}" target="_blank" rel="noopener noreferrer" >
 					    <!--                                        <i class="icon">[o]</i> -->
                                         <img src="html/callout.png" loading="lazy" alt="[o]" width="100" height="100"/>
                                     </a>
                                 </td>
+--->
                                 <td>
                                         <a href="{{ prop.uri }}"
                                            data-toggle="tooltip"
@@ -498,6 +508,17 @@
                                 <td>
                                     {% if prop.rawTags['DCAT'] %}<a href="{{ prop.rawTags['DCAT'] }}">Link</a>{% endif %}
                                 </td>
+                                <td>
+                                    {% if prop.rawTags['DCAT-AP'] %}
+				       {% if prop.rawTags['reuse'] == "asis"   %}
+				        <a href="{{ prop.rawTags['DCAT-AP'] }}">A</a>
+                                       {% else %}
+				        <a href="{{ prop.rawTags['DCAT-AP'] }}">E</a>
+				       {% endif %}
+                                    {% else %}
+				       P
+				    {% endif %}
+                                </td>
                             </tr>
                         {% endfor %}
                     </tbody>
@@ -512,7 +533,18 @@
 <h2>
    Main Entities
 </h2>
-The main entities are those that form the core of the Application Profile.
+The main entities are those that form the core of the Application Profile. 
+The properties and their associated constraints that apply in the context of this profile are listed in a tabular form.
+Each row corresponds to one property. 
+In addition to the constraints also cross-references are provided to DCAT and DCAT-AP. For the last, to save space, the following abbreviations are used:
+<ul>
+	<li>A: reused as-is defined and expressed in DCAT-AP</li>
+	<li>E: reused with additional usage notes or additional restrictions compared to DCAT-AP</li>
+	<li>P: profile specific extension where DCAT-AP had no requirements earlier on specified</li>
+</ul>
+This reuse qualification assessement is w.r.t. a specific version of DCAT-AP. 
+Therefore it may vary over time when new versions of DCAT-AP are created.
+
 
 {% for entity in classes | sort(attribute=sortattr) %}
 {% if entity.rawTags['class-usage-scope'] == "main"   %}
@@ -650,7 +682,7 @@ They are included in the Application Profile because they form the range of prop
 <h2>Quick Reference of Classes and Properties</h2>
 
 This section provides a condensed tabular overview of the mentioned classes and properties in this specification.
-The properties are indicated as <it>mandatory, recommended, optional</it> and <it>deprecated</it>. These terms have the following meaning.
+The properties are grouped under headings <it>mandatory, recommended, optional</it> and <it>deprecated</it>. These terms have the following meaning.
 <ul>
 <li>Mandatory property: a receiver MUST be able to process the information for that property; a sender MUST provide the information for that property.</li>
 <li>Recommended property: a receiver MUST be able to process the information for that property; a sender SHOULD provide the information for that property if it is available.</li>
