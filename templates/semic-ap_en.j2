@@ -508,11 +508,11 @@
                                     {% if prop.rawTags['DCAT'] %}<a href="{{ prop.rawTags['DCAT'] }}">Link</a>{% endif %}
                                 </td>
                                 <td>
-                                    {% if prop.rawTags['DCAT-AP'] %}
+                                    {% if prop.rawTags['DCAT'] %}
 				       {% if prop.rawTags['reuse'] == "asis"   %}
-				        <a href="{{ prop.rawTags['DCAT-AP'] }}">A</a>
+				        <a href="{{ prop.rawTags['DCAT'] }}">A</a>
                                        {% else %}
-				        <a href="{{ prop.rawTags['DCAT-AP'] }}">E</a>
+				        <a href="{{ prop.rawTags['DCAT'] }}">E</a>
 				       {% endif %}
                                     {% else %}
 				       P
