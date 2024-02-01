@@ -74,28 +74,13 @@
 		]
 	
     var myowners = [
-	{% for role, contributors in contributors | groupby("role") %}
-	{% if role == "O" %}
-	    {% set editors = contributors|sort(attribute='last_name') %}
-	    {% if editors %}
-		{% for editor in editors %}
-		   {
-		    name: "{{ editor.first_name }} {{ editor.last_name}}",
-		      {% if editor.affiliation.website %}
-		    companyURL: "{{ editor.affiliation.website }}",
-		      {% endif %}
-		      {% if editor.affiliation.name %}
-		    company: "{{ editor.affiliation.name }}",
-		      {% endif %}
-		      {% if editor.email %}
-		    mailto: "{{ editor.email }}"
-		      {% endif %}
-		    }
-		{% if not loop.last %}, {% endif %}
-		{% endfor %}
-             {% endif %}
-        {% endif %}
-	{% endfor %}
+            {
+                value: "SEMIC",
+                href: "https://joinup.ec.europa.eu/collection/semic-support-centre",
+            },
+            {
+                value: "Pavlina Fragkou (DG DIGIT)",
+            },
 		]
 
 	function quickreference() {
