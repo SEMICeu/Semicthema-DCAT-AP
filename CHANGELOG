@@ -90,6 +90,8 @@ Consolidated ChangeLog
 # Other issue handling
 
 issue 209: provided a new guideline for legal information
+           provideded a new guideline on inverse properties
+               - remove dcat:isVersionOf as consequence
 
 
 # specification agnostic issues or questions for information/assistance
@@ -99,7 +101,7 @@ issue 261: question on DCAT-AP for agriculture
 issue 233: question to reach out on SEMIC conference
 
 # Bug fixes
-issue 311: corrected typos in multiple defintions
+issue 311: corrected typos in multiple definitions
 
 
 # todo
