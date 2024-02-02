@@ -387,7 +387,7 @@
                     Definition
                 </dt>
                 <dd>
-                    {{ entity.description[language] }}
+                    {{ entity.description[language] | safe }}
                 </dd>
                 {% if entity.rawTags['DCAT'] %}
 		<dt>
@@ -504,7 +504,7 @@
                                     {{ prop.cardinality }}
                                 </td>
                                 <td property="rdfs:comment">
-                                    {{ prop.description[language] }}
+                                    {{ prop.description[language] | safe }}
                                 </td>
                                 <td property="skos:scopeNote">
                                     {{ prop.usage[language] | safe }}
@@ -622,7 +622,7 @@ They are included in the Application Profile because they form the range of prop
                     </div>
                 {% endif %}
 		</td><td>
-                    {{ entity.description[language] }}
+                    {{ entity.description[language] | safe }}
 		</td></tr>
             {%- endfor %}
             </tbody>
