@@ -73,6 +73,8 @@ Consolidated ChangeLog
 # Alignement with DCAT 3
 ## introduction Dataset Series
 (issue 155, 239, 240, 249): added a subsection to section 14 with summary of the webinar discussion and generic advices.
+removal of the supporting class Dataset Member of Dataset Series as the working group agreed to align with W3C DCAT 3 and not to impose additional
+constraints on datasets in the collection of a Dataset Series.
 
 ## other topics
 
