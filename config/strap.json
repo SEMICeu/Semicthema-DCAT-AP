@@ -3,7 +3,7 @@
   "name": "strap",
   "type": "ap",
   "eap": "STR-AP.eap",
-  "diagram": "STR",
+  "diagram": "STR-AP",
   "template": "str-ap_en.j2",
   "publication-state": "Working Draft",
   "publication-date": "2024-01-28",
