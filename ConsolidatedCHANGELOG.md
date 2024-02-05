@@ -83,7 +83,7 @@ The reflections are summarized as general usage guidelines (section 14.2) for Da
 As consequence of the discussion, this resulted in a major editorial revision compared to the June 2023 Candidate release of DCAT-AP.  
 The supporting class Dataset Member of Dataset Series has been removed, because no additional constraints are being set on datasets which are a member of a Dataset Series collection.
 Consequently also the properties that were associated with this supporting class are removed and not included in DCAT-AP. 
-Users that want to use them can still do in line with the approach on extending (DCAT-AP)[https://semiceu.github.io/uri.semic.eu-generated/DCAT-AP/releases/3.0.0/#specoverview].
+Users that want to use them can still do in line with the approach on extending [DCAT-AP](https://semiceu.github.io/uri.semic.eu-generated/DCAT-AP/releases/3.0.0/#specoverviewr).
 
 
 Various aspects of this aligment have been discussed in the issues 155, 239, 240, 249, 289, 296, 278, 277, 276, 275. 
