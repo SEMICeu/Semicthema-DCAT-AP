@@ -26,6 +26,7 @@ Consolidated ChangeLog
   - turned PDF document into html representation (RESPEC style) (issue 150)
   - included all adopted guidelines and texts surrounding the DCAT-AP into the new document
   - added cross-references to existing texts so that readers can take benifit from the HTML representation
+  - address numerous typo's and pdf > html conversion issues 
   
 
 # Adaptions to the different sections
@@ -41,6 +42,7 @@ Consolidated ChangeLog
   - High Value Datasets: new section to create a reference to the guidelines for High Value Datasets
   - Validation of DCAT-AP: integrated this GitHub located section in the document
   - Example Dataset Series: new section containing examples for Dataset Series
+  - Inverse properties: new section on the handling of inverse properties
   - Annex Quick Reference of Classes and Properties: 
           - adapted the information to fit the HTML representation. 
           - The quick reference generated from the Data Model to be always in sync. (Issue 235)
@@ -53,28 +55,46 @@ Consolidated ChangeLog
 
   - DCAT-AP 2.1.1 has no notion of definition and usage notes. Splitted the exiting desciptive texts in definitions and usage nodes according to the SEMIC best practices for definitions as advised by the SEMIC style guide.
   - added for classes and properties that are explictly mentioned in DCAT 3 a direct link to the W3C specification
+    Indicate in a more precise way the relation of a property with W3C DCAT.
     Where appropriate we aligned the definitions and usage notes. (issue 128, 135, 179)
   - Reorganised the Application Profile in Main Entities, Supportive Entities and Datatypes in order to enhance the readibility.
-  - Added the classes Dataset Series and Dataset member of a Dataset Series to reflect the new notions in DCAT 3 
-  - applied the deprecation by replacing the mapping to the URIs for the impacted properties
+  - Added the classes Dataset Series to reflect the new notions in DCAT 3 
+    The notion Dataset member of a Dataset Series which was present during the first Candidate Recommendation has been removed. 
+  - applied the deprecation by replacing the mapping to the URIs for the impacted properties.
+  - Integrate DCAT-AP HVD specific aspects as general approach into DCAT-AP so that this is available for other profiles
 
 ## detailed issues
 
-  - issue 177, 247: Range of locn:geometry is locn:Geometry  
+  - Issue 177, 247: Range of locn:geometry is locn:Geometry  
   - Issue 228: Replace controlled vocabulary for Distribution status
   - Issue 207: applied new usage notes for Catalogue themes
   - Issue 214, 246: Bytesize range aligned with W3C to xsd:nonNegativeInteger
   - Issue 217: add format to Data service as the structure that can be returned by querying the endpointURL
   - Issue 236: missing class is included (coherency throughout UML visualisation, data model, quick-reference)
   - Issue 232: fix typo in class name
+  - Issue 319, 299, 294: change definition of type of Agent to be role (publisher) agnositic.
+  - Issue 333, 317: add and improve reference to property application profile (dct:conformsTo) for a Data Service 
+               as it was implicitly mentioned in usage note of the endpointDescription
+  - Issue 319, 305: make publisher a recommended property for a Data Service  
+  - Issue 304: improve the application area of the codelists to properties in all relevant classes
+  - Issue 301: adjust the definition of access rights for Dataset by replacing the policy notion 'Open Data' with a neutral term.
+  - Issue 284: lift the max cardinality of application profile (dct:conformsTo) for Catalogue Record.
+  - issue 260: include applicableLegislation as generic approach to indicate the legislation under which a dataset is made available.
+  - issue 237: introduction adapted to reflect a more recent view. 
 
 
 
-# Alignement with DCAT 3
+# Alignment with DCAT 3
 ## introduction Dataset Series
-(issue 155, 239, 240, 249): added a subsection to section 14 with summary of the webinar discussion and generic advices.
-removal of the supporting class Dataset Member of Dataset Series as the working group agreed to align with W3C DCAT 3 and not to impose additional
+(issue 155, 239, 240, 249, 289, 296, 278, 277, 276, 275) : added a subsection to section 14 with summary of the webinar discussion and generic advices.
+
+Removal of the supporting class Dataset Member of Dataset Series as the working group agreed to align with W3C DCAT 3 and not to impose additional
 constraints on datasets in the collection of a Dataset Series.
+
+The Working Group did an attempt to categorise different cases of Dataset Series and tried to give them a unique name (identified with dct:type).
+That work did not resulted in a clear path forward ready to be included in DCAT-AP.
+
+Consequently also those properties are lifted and not included in DCAT as they are optional an only seldom be available.
 
 ## other topics
 
@@ -84,6 +104,8 @@ constraints on datasets in the collection of a Dataset Series.
   - issue 244: adoption of the practice in DCAT-AP in DCAT
   - Issue 214, 246: Bytesize range aligned with W3C to xsd:nonNegativeInteger
   - issue 177, 247: Range of locn:geometry is locn:Geometry  
+  - issue 272: a request to enlarge the adopted properties for Data Services. 
+               A poll has been done during a Webinar: the result is available for discussion at issue XXX.
 
 
 # SHACL
@@ -92,19 +114,37 @@ constraints on datasets in the collection of a Dataset Series.
 # Other issue handling
 
 issue 209: provided a new guideline for legal information
-           provideded a new guideline on inverse properties
-               - remove dcat:isVersionOf as consequence
 
+      332,313,300      provideded a new guideline on inverse properties
+               - remove dcat:isVersionOf as consequence (issue 331)
+             
+issue 223: closed the issue as the reference to past assessment of Identifiers is included in the DCAT-AP guideline on identifiers.
+    The assessment is not uplifted as guideline, but it is now more accessible from the specification. 
+    A placeholder issue is not needed anymore.
+     
 
 # specification agnostic issues or questions for information/assistance
-issue 56, 99i, 152: relate to the governance of the specification on GitHub. 
+issue 56, 99, 152: relate to the governance of the specification on GitHub. 
 issue 234: request for information on behaviour of dereferencable URIs of EU Vocabularies
 issue 261: question on DCAT-AP for agriculture
 issue 233: question to reach out on SEMIC conference
+issue 189: During the Webinar of 16 jan 2024 an improve handling of GitHub issues has been presented. 
+    This also is now documented in https://github.com/SEMICeu/Policies-Governance-Maintenance-Communication.
 
 # Bug fixes
 issue 311: corrected typos in multiple definitions
-
+issue 338: improve reference to property application profile (dct:conformsTo)
+issue 297: many of the properties can apply to instances of Datasets, Data Services or Dataset Series. Use in that case the notion Catalogue Resource.
+  issue 337: part of issue 297
+  issue 336: part of issue 297
+  issue 336: part of issue 297
+issue 334: Supporting class Identifier improvements: aligmenent with ADMS 2.0.0 definitions and correction of the cardinality in line with DCAT-AP 2.1.1
+issue 330: correct cross-references
+issue 326: synctactical bugs in the examples 
+issue 303: a number of typos
+issue 291: incorrect conversion from PDF to HMTL: forgotten cardinality on creator
+issue 285: correct URL to specification 
+issue 267: fix malformed table for recommended Controlled Vocabularies
 
 # todo
 issue 175: propose a guideline for expressing geospatical coverage
