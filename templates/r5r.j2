@@ -5,10 +5,16 @@
     var respecConfig = {
       edDraftURI: "{{metadata.navigation.self}}",
       latestVersion: "{{metadata.navigation.prev}}",
-      specStatus: "LD",
+      specStatus: "base",
       publishDate: "{{ metadata.issued }}",
       editors: myeditors,
       authors: myauthors,
+      otherLinks: [
+        {
+          key: "Owners:",
+          data: myowners
+        }
+      ],
       github: "SEMICeu/DCAT-AP",
       shortName: "{{metadata.title}}",
       xref: "web-platform",

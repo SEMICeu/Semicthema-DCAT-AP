@@ -73,12 +73,23 @@
 	{% endfor %}
 		]
 
+    var myowners = [
+            {
+                value: "SEMIC",
+                href: "https://joinup.ec.europa.eu/collection/semic-support-centre",
+            },
+            {
+                value: "Pavlina Fragkou (DG DIGIT)",
+            },
+		]
+
+
 
    {% block respecconfig %}
     var respecConfig = {
       edDraftURI: "{{metadata.navigation.self}}",
       latestVersion: "{{metadata.navigation.prev}}",
-      specStatus: "LS",
+      specStatus: "base",
       publishDate: "{{ metadata.issued }}",
       editors: myeditors,
       authors: myauthors,
