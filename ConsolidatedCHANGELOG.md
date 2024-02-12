@@ -45,7 +45,7 @@ The impact of the alignment with W3C DCAT 3 is provided below.
   - Added a direct link to the W3C specification for classes and properties that are explictly mentioned in DCAT 3 to indicate the relation of a property with W3C DCAT in a more precise way.
     Where appropriate we aligned the definitions and usage notes. (issue [128](https://github.com/SEMICeu/dcat-ap/issues/128), [135](https://github.com/SEMICeu/dcat-ap/issues/135), [179](https://github.com/SEMICeu/dcat-ap/issues/179))
   - Reorganised the Application Profile in Main Entities, Supportive Entities and Datatypes in order to enhance the readibility.
-  - Added the classes Dataset Series to reflect the new notions in DCAT 3.
+  - Added the class Dataset Series to reflect the new notions in DCAT 3.
   - The notion Dataset member of a Dataset Series which was present during the first Candidate Recommendation has been removed. 
   - Applied the deprecation by replacing the mapping to the URIs for the impacted properties.
   - Integrated DCAT-AP HVD specific aspects as general approach in DCAT-AP so that this is available for other profiles.
