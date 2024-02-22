@@ -376,7 +376,7 @@
                     Definition
                 </dt>
                 <dd>
-                    {{ entity.description[language] }}
+                    {{ entity.description[language] | safe }}
                 </dd>
                 {% if entity.rawTags['DCAT'] %}
 		<dt>
