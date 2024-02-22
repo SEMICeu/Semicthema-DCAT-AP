@@ -439,17 +439,18 @@
                             <th class="data-table__header-title--sortable" style="width:30%">
                                 Definition 
                             </th>
-                            <th class="data-table__header-title--sortable" style="width:30%">
+                            <th class="data-table__header-title--sortable" style="width:25%">
                                 Usage
                             </th>
 			    <!--
                             <th class="data-table__header-title--sortable" style="width:3%">
                                 Codelist
                             </th>
+				 -->
                             <th class="data-table__header-title--sortable" style="width:5%">
-                                DCAT
+                                Use Case
                             </th>
-			    -->
+			   
                         </tr>
                     </thead>
                     <tbody class="supertype">
@@ -496,11 +497,11 @@
                                 <td>
                                     {% if prop['codelist_uri'] %}<a href="{{ prop['codelist_uri'] }}">Link</a>{% endif %}
                                 </td>
-
+               -->
                                 <td>
-                                    {% if prop.rawTags['DCAT'] %}<a href="{{ prop.rawTags['DCAT'] }}">Link</a>{% endif %}
+                                    {% if prop.rawTags['UC'] %} {{ prop.rawTags['UC'] }} {% endif %}
                                 </td>
-				-->
+	
                             </tr>
                         {% endfor %}
                     </tbody>
