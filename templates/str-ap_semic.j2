@@ -499,7 +499,7 @@
                                 </td>
                -->
                                 <td>
-                                    {% if prop.rawTags['UC'] %} {{ prop.rawTags['UC'] }} {% endif %}
+                                    {% if prop.rawTags['UC'] %} {{ prop.rawTags['UC'] | safe }} {% endif %}
                                 </td>
 	
                             </tr>
