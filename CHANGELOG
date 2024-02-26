@@ -1,32 +1,5 @@
-06-03-2023
- - transform the usage definitions into definitions and usage notes, remove the words "this property refers to" from the definition.
- - update the sections to perform proper cross-references.
+2024-02-24
+  - initialize GeoDCAT-AP 3.0
 
-10-03-2023
- - align the diagram and specification text
-        + add the optional property temporal coverage which was shown on the diagram to the specification. 
-            This carries also the additional information that for Catalogues this is optional while for Datasets it is recommended. 
-        + the diagram showed correctly the usage of primary topic to Dataset and Data Service. 
-            However that representation made the max-cardinality expression ambigous. Therefore now the range is set to the abstract super class Catalogued Resource.
-
-23-03-2023
-  - initialize model for DCAT-AP 3.0 integration.
-
-31-03-2023
-  - add properties DatasetSeries
-  - add properties DatasetInSeries (subclass of Dataset)
-  - align diagram
-  - add section on deprecated terms.
-
-05-02-2024
-  - address the changes as discussed in the feedback webinar 21 Nov 2023 and 16 jan 2024.
-  - prepare for 2e Candidate Release for DCAT-AP
-  - identified issues to be included in the release and provide feedback
-  - update the consolidated ChangeLog and move it to a separate file ConsolidateCHANGELOG.md
-
-# ToDo
- - issue 175: propose a guideline for expressing geospatical coverage
- - add governance section
- - improve introduction to include more recent context like Data Spaces
 
 

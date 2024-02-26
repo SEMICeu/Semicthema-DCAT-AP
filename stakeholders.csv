@@ -1,12 +1,13 @@
 Voornaam;Naam;Affiliatie;E-mail;Website;DCAT-AP
 Pavlina;Fragkou;DG DIGIT;;;O
 SEMIC;;;;;O
-Bert;Van Nuffelen;Digitaal Vlaanderen;bert.vannuffelen@vlaanderen.be;;A
+Bert;Van Nuffelen;Digitaal Vlaanderen;bert.vannuffelen@vlaanderen.be;;E
+Jakub;Klímek;;;;A
 Pavlina;Fragkou;DG DIGIT;;;E
-Makx;Dekkers;;;;E
 Anastasia;Sofou;Trasys International;;;E
 Arthur;Schiltz;PwC EU Services;;;E
 Jitse;De Cock;PwC EU Services;;;E
+Makx;Dekkers;;;;C
 Martin;Alvarez-Espinar;;;;C
 Oystein;Asnes;;;;C
 Makx;Dekkers;;;;C
@@ -17,7 +18,6 @@ Dietmar;Gattwinkel;;;;C
 Stijn;Goedertier;;;;C
 Bart;Hanssens;;;;C
 Luis;Daniel Ibáñez;;;;C
-Jakub;Klímek;;;;C
 Andreas;Kuckartz;;;;C
 Christine;Laaboudi-Spoiden;;;;C
 Giorgia;Lodi;;;;C
