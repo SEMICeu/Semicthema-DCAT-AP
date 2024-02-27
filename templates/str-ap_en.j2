@@ -146,7 +146,7 @@ The sequence diagram is then divided in use cases described below.
 
 <div><a href="./html/sequence.png" target="_blank"><img src="./html/sequence.png"/></a></div>
 
-<h3 id="UseCase1">Use Case 1 - Host requests a rgistration number to the Competent Authority</h3>
+<h3 id="UseCase1">Use Case 1 - Host requests a registration number to the Competent Authority</h3>
 <p>
 Actors:
 <ul>
@@ -184,12 +184,12 @@ Actors:
 <p>
 Actors:
 <ul>
-	<li><a href="#PublicOrganisation">Competent Authority</a></li>
 	<li><a href="#OnlineShortTermRentalPlatform">STR Platform</a></li>
 	<li><a href="#SingleDigitalEntryPoint">Single Digital Entry Point</a></li>
+	<li><a href="#PublicOrganisation">Competent Authority</a></li>
 </ul>
 </p>
-<p>In this case:
+<p>The use case is divided in the below steps:
 <ul>
 	<li id="UseCase3-step4">
 	[step 4] The STR Platform requests the list of the <a href="#Geometry">area</a> in which a <a href="#RegistrationNumber">registration number</a> is required to the Single Digital Entry Point.</li>
@@ -197,23 +197,44 @@ Actors:
 	<li id="UseCase3-step6">[step 6] The Competent Authority provides the list to the Single Digital Entry Point</li>
 	<li id="UseCase3-step7">[step 7] The Single Digital Entry Point provides the list to the STR Platform
 	<p>
-		This step could be implemented as API that provides such area in the form of GeoJSON.
-		<div><a href="./html/area.jpg" target="_blank"><img src="./html/area.jpg"/></a></div>
+		This step could be implemented as API that provides such area in the form of GeoJSON, for example:
+		<div><a href="./html/area.jpg" target="_blank"><img src="./html/area.jpg" width="300" /></a></div>
 	</p>
 	</li>
 </ul>
 </p>
 <h3 id="UseCase4">Use Case 4 - The STR Platform publishes the new listing and provides it the to the Competent Authority</h3>
+<p>
+Actors:
+<ul>
+	<li><a href="#OnlineShortTermRentalPlatform">STR Platform</a></li>
+	<li><a href="#SingleDigitalEntryPoint">Single Digital Entry Point</a></li>
+	<li><a href="#PublicOrganisation">Competent Authority</a></li>
+</ul>
+</p>
 <p>The use case is divided in the below steps:
 <ul>
-	<li id="UseCase4-step8">[step 8] The <a href="#OnlineShortTermRentalPlatform">STR Platform</a> publishes the unit in a listing.</li>
-	<li id="UseCase4-step9">[step 9]</li>
-	<li id="UseCase4-step10">[step 10]</li>
-	<li id="UseCase4-step11">[step 11]</li>
-	<li id="UseCase4-step12">[step 12]</li>
+	<li id="UseCase4-step8">[step 8] The STR Platform publishes the <a href="#Unit">unit</a> via a public URL (a listing is just a reference to a unit).</li>
+	<li id="UseCase4-step9">[step 9] The STR Platform provides the listing of the <a href="#Unit">unit</a> with its URL to the Singe Digital Entry Point with their <a href="#RegistrationNumber">registration number</a>
+		<p>
+			This step could be implemented as API that provides the listing, for example:
+			<div><a href="./html/listing.jpg" target="_blank"><img src="./html/listing.jpg" width="300" /></a></div>
+		</p>
+	</li>
+	<li id="UseCase4-step10">[step 10] The Single Digital Entry Point forwards the listing to the Competent Authority</li>
+	<li id="UseCase4-step11">[step 11] The Competent Authority acknowledge the listing received</li>
+	<li id="UseCase4-step12">[step 12] The Single Digital Entry Point replies that has accepted the listing received</li>
 </ul>
 </p>
 <h3 id="UseCase5">Use Case 5 - The STR Platform get a list of orders from the Single Digital Entry Point</h3>
+<p>
+Actors:
+<ul>
+	<li><a href="#OnlineShortTermRentalPlatform">STR Platform</a></li>
+	<li><a href="#SingleDigitalEntryPoint">Single Digital Entry Point</a></li>
+	<li><a href="#PublicOrganisation">Competent Authority</a></li>
+</ul>
+</p>
 <p>The use case is divided in the below steps:
 <ul>
 	<li id="UseCase5-step13">[step 13]</li>
@@ -224,6 +245,14 @@ Actors:
 </ul>
 </p>
 <h3 id="UseCase6">Use Case 6 - The STR Platform provides activity data to the Competent Authority</h3>
+<p>
+Actors:
+<ul>
+	<li><a href="#OnlineShortTermRentalPlatform">STR Platform</a></li>
+	<li><a href="#SingleDigitalEntryPoint">Single Digital Entry Point</a></li>
+	<li><a href="#PublicOrganisation">Competent Authority</a></li>
+</ul>
+</p>
 <p>The use case is divided in the below steps:
 <ul>
 	<li id="UseCase6-step18">[step 18]</li>
