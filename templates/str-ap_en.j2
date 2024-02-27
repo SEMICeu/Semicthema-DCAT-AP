@@ -237,11 +237,16 @@ Actors:
 </p>
 <p>The use case is divided in the below steps:
 <ul>
-	<li id="UseCase5-step13">[step 13]</li>
-	<li id="UseCase5-step14">[step 14]</li>
-	<li id="UseCase5-step15">[step 15]</li>
-	<li id="UseCase5-step16">[step 16]</li>
-	<li id="UseCase5-step17">[step 17]</li>
+	<li id="UseCase5-step13">[step 13] The STR Platform request the list of <a href="#Order">orders</a> concerning its <a href="#Unit">unit</a> published</li>
+	<li id="UseCase5-step14">[step 14] The Single Digital Entry Point forwards the request to the Competent Authority</li>
+	<li id="UseCase5-step15">[step 15] The Competent Authority provides the list of <a href="#Order">orders</a>
+		<p>
+			This step could be implemented as API that provides the list of order, for example:
+			<div><a href="./html/order.jpg" target="_blank"><img src="./html/order.jpg" width="300" /></a></div>
+		</p>
+	</li>
+	<li id="UseCase5-step16">[step 16] The Single Digital Entry Point forwards the list of <a href="#Order">orders</a> to the STR Platform</li>
+	<li id="UseCase5-step17">[step 17] Optionally, the STR Platform deletes the listings references in the <a href="#Order">order</a> </li>
 </ul>
 </p>
 <h3 id="UseCase6">Use Case 6 - The STR Platform provides activity data to the Competent Authority</h3>
@@ -255,8 +260,13 @@ Actors:
 </p>
 <p>The use case is divided in the below steps:
 <ul>
-	<li id="UseCase6-step18">[step 18]</li>
-	<li id="UseCase6-step19">[step 19]</li>
+	<li id="UseCase6-step18">[step 18] The STR Platform provides <a href="#ActivityData">activity data</a> to the Single Digital Entry Point
+		<p>
+			This step could be implemented as API that provides the activity data, for example:
+			<div><a href="./html/activity_data.jpg" target="_blank"><img src="./html/activity_data.jpg" width="300" /></a></div>
+		</p>
+	</li>
+	<li id="UseCase6-step19">[step 19] The Single Digital Entry Point forwards the <a href="#ActivityData">activity data</a> to the Competent Authority</li>
 </ul>
 </p>
 {% endblock %}
