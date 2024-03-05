@@ -3,7 +3,7 @@
   "name": "geodcat-ap",
   "type": "ap",
   "eap": "GEODCAT-AP.eap",
-  "diagram": "DCAT-AP",
+  "diagram": "GeoDCAT-AP",
   "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsCR",
   "publication-date": "2024-02-26",
   "license": "https://creativecommons.org/licenses/by/4.0/",
