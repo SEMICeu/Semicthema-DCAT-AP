@@ -389,12 +389,12 @@
                 <dd>
                     {{ entity.description[language] | safe }}
                 </dd>
-                {% if entity.rawTags['DCAT'] %}
+                {% if entity.rawTags['DCAT-AP'] %}
 		<dt>
-		   Reference in DCAT
+		   Reference in DCAT-AP
 		</dt>
 		    <dd>
-		    <a href="{{ entity.rawTags['DCAT'] }}">Link</a>
+		    <a href="{{ entity.rawTags['DCAT-AP'] }}">Link</a>
 		    </dd>
 		{% endif %}
                 {% if entity.usage[language] %}
@@ -460,9 +460,11 @@
                                 Codelist
                             </th>
 			    -->
+			    <!--
                             <th class="data-table__header-title--sortable" style="width:5%">
                                 DCAT
                             </th>
+			    -->
                             <th class="data-table__header-title--sortable" style="width:3%">
                                 Reuse
                             </th>
@@ -514,18 +516,28 @@
                                     {% if prop['codelist_uri'] %}<a href="{{ prop['codelist_uri'] }}">Link</a>{% endif %}
                                 </td>
 				-->
+				<!--
                                 <td>
                                     {% if prop.rawTags['DCAT'] %}<a href="{{ prop.rawTags['DCAT'] }}">Link</a>{% endif %}
                                 </td>
+				-->
                                 <td>
-                                    {% if prop.rawTags['DCAT'] %}
+                                    {% if prop.rawTags['DCAT-AP'] %}
 				       {% if prop.rawTags['reuse'] == "asis"   %}
-				        <a href="{{ prop.rawTags['DCAT'] }}">A</a>
+				        <a href="{{ prop.rawTags['DCAT-AP'] }}">A</a>
                                        {% else %}
-				        <a href="{{ prop.rawTags['DCAT'] }}">E</a>
+				        <a href="{{ prop.rawTags['DCAT-AP'] }}">E</a>
 				       {% endif %}
                                     {% else %}
-				       P
+                                       {% if prop.rawTags['DCAT'] %}
+				           {% if prop.rawTags['reuse'] == "asis"   %}
+				           <a href="{{ prop.rawTags['DCAT'] }}">A</a>
+                                           {% else %}
+				           <a href="{{ prop.rawTags['DCAT'] }}">E</a>
+				           {% endif %}
+                                       {% else %}
+				        P
+				       {% endif %}
 				    {% endif %}
                                 </td>
                             </tr>
