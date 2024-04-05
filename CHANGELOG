@@ -24,6 +24,17 @@
   - identified issues to be included in the release and provide feedback
   - update the consolidated ChangeLog and move it to a separate file ConsolidateCHANGELOG.md
 
+
+05-04-2024
+  - address topic
+      #344 generalise definition dct:source for dcat:CatalogRecord
+      #345 generalise definition dct:Standard
+      #351 provide feedback to difference in name giving DCAT-AP HVD as Annex versus the use of Profile
+      #352 add missing property foaf:page for dcat:DataService
+      #354 update minorly the usage guidelines for Dataset Series
+      #360 fix cardinality of dct:type for  dcat:Dataset (missed transition bug)
+
+
 # ToDo
  - issue 175: propose a guideline for expressing geospatical coverage
  - add governance section
