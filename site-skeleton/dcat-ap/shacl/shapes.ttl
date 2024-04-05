@@ -1,5 +1,5 @@
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-@prefix : <http://data.europa.eu/r5r/shacl_shapes#> .
+@prefix : <https://semiceu.github.io/DCAT-AP/releases/3.0.0/html/shacl/shapes.ttl#> .
 @prefix adms: <http://www.w3.org/ns/adms#> .
 @prefix cc: <http://creativecommons.org/ns#> .
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
@@ -20,53 +20,17 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix dcatap: <http://data.europa.eu/r5r> .
 
-<http://data.europa.eu/r5r/shacl_shapes>
-    dcat:accessURL <https://joinup.ec.europa.eu/solution/dcat-application-profile-data-portals-europe/distribution/dcat-ap-200-shacl-shapes>;
-    dcat:downloadURL <https://github.com/SEMICeu/DCAT-AP/raw/cea5a96bb4a6f120c20b7a2b3fb4d86bcd725952/releases/2.0.0/Draft/dcat-ap_2.0.0_shacl_shapes.ttl> ;
-    dcatap:availability <http://data.europa.eu/r5r/stable> ;
+<https://semiceu.github.io/DCAT-AP/releases/3.0.0/html/shacl/shapes.ttl> 
     dct:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> ;
     dct:conformsTo <https://www.w3.org/TR/shacl> ;
-    dct:creator [
-        rdfs:seeAlso <https://www.linkedin.com/in/bert-van-nuffelen-a349634/> ;
-        org:memberOf <https://tenforce.com> ;
-        foaf:homepage <https://www.linkedin.com/in/bert-van-nuffelen-a349634/> ;
-        foaf:name "Bert Van Nuffelen"
-    ], [
-        rdfs:seeAlso <https://www.ails.ece.ntua.gr/people/natasa> ;
-        org:memberOf <https://www.ails.ece.ntua.gr/> ;
-        foaf:homepage <https://www.ails.ece.ntua.gr/people/natasa> ;
-        foaf:name "Natasa Sofou"
-    ], [
-        rdfs:seeAlso <http://eugeniu.costezki.ro#me> ;
-        org:memberOf <http://publications.europa.eu/resource/authority/corporate-body/PUBL> ;
-        foaf:homepage <http://costezki.ro> ;
-        foaf:name "Eugeniu Costetchi"
-    ], [
-        rdfs:seeAlso <http://makxdekkers.com/#me> ;
-        org:memberOf <http://ami-consult.com/#id> ;
-        foaf:homepage <http://makxdekkers.com/> ;
-        foaf:name "Makx Dekkers"
-    ] ;
-    dct:license <https://creativecommons.org/licenses/by/4.0> ;
-    cc:attributionURL <http://ec.europa.eu/> ;
-    dct:modified "2021-12-01"^^xsd:date ;
-    dct:publisher <http://publications.europa.eu/resource/authority/corporate-body/DIGIT> ;
-    dct:relation <https://joinup.ec.europa.eu/collection/semantic-interoperability-community-semic/solution/dcat-application-profile-data-portals-europe/release/210> ;
-    dct:description "This document specifies the constraints on properties and classes expressed by DCAT-AP in SHACL."@en ;
-    dct:title "The constraints of DCAT Application Profile for Data Portals in Europe"@en ;
-    owl:versionInfo "3.0.0" ;
-    foaf:homepage <https://joinup.ec.europa.eu/collection/semantic-interoperability-community-semic/solution/dcat-application-profile-data-portals-europe/release/210> ;
-    foaf:maker [
-        foaf:mbox <mailto:contact@semic.eu> ;
-        foaf:name "DCAT-AP Working Group" ;
-        foaf:page <https://github.com/SEMICeu/DCAT-AP>, <https://joinup.ec.europa.eu/node/64331>
-    ] .
+    dct:description "This files specifies the core constraints on properties and classes expressed by DCAT-AP in SHACL."@en.
 
 
 
 #-------------------------------------------------------------------------
-# The shapes in this file cover all classes in DCAT-AP 2.1.1.
-# It covers all constraints that must be satisfied except those checking the ranges.
+# The shapes in this file cover all classes in DCAT-AP 3.0.0
+# It covers all constraints that must be satisfied except those verifying 
+# the class ranges. This can be found in a separate file.
 # 
 #-------------------------------------------------------------------------
 
@@ -457,6 +421,9 @@
         ]
         [
             sh:class dcat:DataService
+        ]
+        [
+            sh:class dcat:DatasetSeries
         ]
     ) .
 
