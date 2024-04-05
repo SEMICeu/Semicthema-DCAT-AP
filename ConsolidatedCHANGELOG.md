@@ -70,10 +70,10 @@ The impact of the alignment with W3C DCAT 3 is provided below.
   - issue [237](https://github.com/SEMICeu/dcat-ap/issues/236): introduction adapted to reflect a more recent view. 
   - issue [272](https://github.com/SEMICeu/dcat-ap/issues/272): a request to enlarge the adopted properties for Data Services. 
                A poll has been done during a Webinar: the result is available for discussion at issue XXX.
-  - issue #360: fix the cardinality of dct:type for  dcat:Dataset (missed transition bug)
-  - issue #352: add missing property foaf:page for dcat:DataService
-  - issue #344: generalise definition dct:source for dcat:CatalogRecord
-  - issue #345: generalise definition dct:Standard
+  - issue [360](https://github.com/SEMICeu/dcat-ap/issues/360): fix the cardinality of dct:type for  dcat:Dataset (missed transition bug)
+  - issue [352](https://github.com/SEMICeu/dcat-ap/issues/352): add missing property foaf:page for dcat:DataService
+  - issue [344](https://github.com/SEMICeu/dcat-ap/issues/344): generalise definition dct:source for dcat:CatalogRecord
+  - issue [345](https://github.com/SEMICeu/dcat-ap/issues/345): generalise definition dct:Standard
 
 
 
@@ -98,7 +98,7 @@ The Working Group did an attempt to categorise different cases of Dataset Series
 That work did not resulted in a clear path forward, ready to be included in DCAT-AP.
 
 
-In issue #353 reported the need for further improvements on the usage guidelines for Dataset Series.
+In issue [353](https://github.com/SEMICeu/dcat-ap/issues/353) reported the need for further improvements on the usage guidelines for Dataset Series.
 
 
 ## Other Alignment Topics
@@ -135,7 +135,7 @@ In issue #353 reported the need for further improvements on the usage guidelines
   - issue [233](https://github.com/SEMICeu/dcat-ap/issues/233): question to reach out on SEMIC conference.
   - issue [189](https://github.com/SEMICeu/dcat-ap/issues/189): during the Webinar of 16 jan 2024 an improved handling of GitHub issues has been presented. 
        This is now also documented in [Policies-Governance-Maintenance-Communication](https://github.com/SEMICeu/Policies-Governance-Maintenance-Communication).
-  - issue #351: provide feedback to difference in name giving DCAT-AP HVD as Annex versus the use of Profile
+  - issue [351](https://github.com/SEMICeu/dcat-ap/issues/351): provide feedback to difference in name giving DCAT-AP HVD as Annex versus the use of Profile
 
 # Bug fixes
 
