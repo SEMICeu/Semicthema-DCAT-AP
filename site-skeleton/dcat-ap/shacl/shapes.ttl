@@ -199,7 +199,6 @@
     a sh:NodeShape ;
     rdfs:label "Checksum"@en ;
     sh:property [
-        sh:hasValue spdx:checksumAlgorithm_sha1 ;
         sh:maxCount 1 ;
         sh:minCount 1 ;
         sh:path spdx:algorithm ;
@@ -217,13 +216,25 @@
     a sh:NodeShape ;
     rdfs:label "Data Service"@en ;
     sh:property [
-        sh:minCount 1 ;
-        sh:nodeKind sh:Literal ;
-        sh:path dct:title ;
+        sh:maxCount 1 ;
+        sh:path dct:accessRights ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
         sh:severity sh:Violation
     ], [
   	sh:path dcatap:applicableLegislation;
   	sh:nodeKind sh:IRI;
+        sh:severity sh:Violation
+    ], [
+        sh:path dct:conformsTo ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:path dcat:contactPoint ;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:Literal ;
+        sh:path dct:description ;
         sh:severity sh:Violation
     ], [
         sh:minCount 1 ;
@@ -231,23 +242,43 @@
         sh:path dcat:endpointURL ;
         sh:severity sh:Violation
     ], [
-        sh:path dcat:servesDataset ;
-        sh:severity sh:Violation
-    ], [
-        sh:nodeKind sh:Literal ;
-        sh:path dct:description ;
-        sh:severity sh:Violation
-    ], [
         sh:nodeKind sh:BlankNodeOrIRI ;
         sh:path dcat:endpointDescription ;
         sh:severity sh:Violation
     ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:path dct:format ;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:Literal ;
+        sh:path dcat:keyword ;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:path dcat:landingPage ;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
         sh:maxCount 1 ;
         sh:path dct:license ;
         sh:severity sh:Violation
     ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
         sh:maxCount 1 ;
-        sh:path dct:accessRights ;
+        sh:path dct:publisher ;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:path dcat:servesDataset ;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:IRI ;
+        sh:path dcat:theme ;
+        sh:severity sh:Violation
+    ], [
+        sh:minCount 1 ;
+        sh:nodeKind sh:Literal ;
+        sh:path dct:title ;
         sh:severity sh:Violation
     ] ;
     sh:targetClass dcat:DataService .
@@ -256,69 +287,74 @@
     a sh:NodeShape ;
     rdfs:label "Dataset"@en ;
     sh:property [
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:maxCount 1 ;
+        sh:path dct:accessRights ;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:IRI ;
+  	sh:class <http://data.europa.eu/eli/ontology#LegalResource>;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:path dct:conformsTo ;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:path dcat:contactPoint ;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:path dct:creator ;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:path dcat:distribution ;
+        sh:severity sh:Violation
+    ], [
         sh:minCount 1 ;
         sh:nodeKind sh:Literal ;
         sh:path dct:description ;
         sh:severity sh:Violation
     ], [
-  	sh:path dcatap:applicableLegislation;
-  	sh:nodeKind sh:IRI;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:path foaf:page ;
         sh:severity sh:Violation
     ], [
-        sh:minCount 1 ;
-        sh:nodeKind sh:Literal ;
-        sh:path dct:title ;
+        sh:maxCount 1 ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+	sh:path dct:accrualPeriodicity;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:path dct:spatial ;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:path dct:hasVersion ;
         sh:severity sh:Violation
     ], [
         sh:nodeKind sh:Literal ;
         sh:path dct:identifier ;
         sh:severity sh:Violation
     ], [
-        sh:path dcat:contactPoint ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:path dcat:inSeries ;
         sh:severity sh:Violation
     ], [
-        sh:path dcat:distribution ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:path dct:isReferencedBy ;
         sh:severity sh:Violation
     ], [
         sh:nodeKind sh:Literal ;
         sh:path dcat:keyword ;
         sh:severity sh:Violation
     ], [
-        sh:maxCount 1 ;
-        sh:path dct:publisher ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:path dcat:landingPage ;
         sh:severity sh:Violation
     ], [
-        sh:path dct:spatial ;
-        sh:severity sh:Violation
-    ], [
-        sh:path dct:temporal ;
-        sh:severity sh:Violation
-    ], [
-        sh:path dcat:theme ;
-        sh:severity sh:Violation
-    ], [
-        sh:maxCount 1 ;
-        sh:path dct:accessRights ;
-        sh:severity sh:Violation
-    ], [
-        sh:maxCount 1 ;
-        sh:path dct:accrualPeriodicity ;
-        sh:severity sh:Violation
-    ], [
-        sh:path dct:conformsTo ;
-        sh:severity sh:Violation
-    ], [
-        sh:path dct:hasVersion ;
-        sh:severity sh:Violation
-    ], [
-        sh:path dct:isVersionOf ;
-        sh:severity sh:Violation
-    ], [
-        sh:maxCount 1 ;
-        sh:path dct:issued ;
-        sh:severity sh:Violation ;
-        sh:shape :DateOrDateTimeDataType_Shape
-    ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
         sh:path dct:language ;
         sh:severity sh:Violation
     ], [
@@ -327,51 +363,51 @@
         sh:severity sh:Violation ;
         sh:shape :DateOrDateTimeDataType_Shape
     ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:path adms:identifier ;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
         sh:path dct:provenance ;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:maxCount 1 ;
+        sh:path dct:publisher ;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:path prov:qualifiedAttribution ;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:path dcat:qualifiedRelation ;
         sh:severity sh:Violation
     ], [
         sh:nodeKind sh:BlankNodeOrIRI ;
         sh:path dct:relation ;
         sh:severity sh:Violation
     ], [
-        sh:path dct:source ;
-        sh:severity sh:Violation
-    ], [
-        sh:path dct:type ;
-        sh:severity sh:Violation
-    ], [
         sh:maxCount 1 ;
-        sh:nodeKind sh:Literal ;
-        sh:path owl:versionInfo ;
-        sh:severity sh:Violation
+        sh:path dct:issued ;
+        sh:severity sh:Violation ;
+        sh:shape :DateOrDateTimeDataType_Shape
     ], [
-        sh:nodeKind sh:Literal ;
-        sh:path adms:versionNotes ;
-        sh:severity sh:Violation
-    ], [
-        sh:path adms:identifier ;
-        sh:severity sh:Violation
-    ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
         sh:path adms:sample ;
         sh:severity sh:Violation
     ], [
-        sh:path dcat:landingPage ;
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:path dct:source ;
         sh:severity sh:Violation
     ], [
-        sh:path foaf:page ;
-        sh:severity sh:Violation
-    ], [
-        sh:path dcat:qualifiedRelation ;
+        sh:datatype xsd:decimal ;
+	sh:maxCount 1 ;
+        sh:path dcat:spatialResolutionInMeters ;
         sh:severity sh:Violation
     ], [
         sh:nodeKind sh:BlankNodeOrIRI ;
-        sh:path dct:isReferencedBy ;
-        sh:severity sh:Violation
-    ], [
-        sh:path prov:qualifiedAttribution ;
-        sh:severity sh:Violation
-    ], [
-        sh:path prov:wasGeneratedBy ;
+        sh:path dct:temporal ;
         sh:severity sh:Violation
     ], [
         sh:datatype xsd:duration ;
@@ -379,12 +415,30 @@
         sh:path dcat:temporalResolution ;
         sh:severity sh:Violation
     ], [
-        sh:datatype xsd:decimal ;
-		sh:maxCount 1 ;
-        sh:path dcat:spatialResolutionInMeters ;
+        sh:nodeKind sh:IRI ;
+        sh:path dcat:theme ;
         sh:severity sh:Violation
     ], [
-        sh:path dct:creator ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:Literal ;
+        sh:path dct:title ;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:path dct:type ;
+        sh:severity sh:Violation
+    ], [
+        sh:maxCount 1 ;
+        sh:nodeKind sh:Literal ;
+        sh:path dcat:version ;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:Literal ;
+        sh:path adms:versionNotes ;
+        sh:severity sh:Violation
+    ], [
+        sh:nodeKind sh:BlankNodeOrIRI ;
+        sh:path prov:wasGeneratedBy ;
         sh:severity sh:Violation
     ] ;
     sh:targetClass dcat:Dataset .
