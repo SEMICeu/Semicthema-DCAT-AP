@@ -11,7 +11,7 @@
   "contributors-column": "DCAT-AP",
   "site": "site-skeleton/geodcat-ap",
   "feedbackurl": "https://github.com/SEMICeu/GeoDCAT-AP/issues",
-  "standaardregisterurl": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/CHANGELOG.html",
+  "standaardregisterurl": "https://semiceu.github.io/GeoDCAT-AP/releases/3.0.0/CHANGELOG.html",
   "translation": [
     {
       "language":"en",
@@ -23,7 +23,7 @@
   ],
   "toolchainversion" : "3",
   "documentconfig": {
-	  "editorDocumentroot" : "https://semiceu.github.io/DCAT-AP/releases/3.0.0",
+	  "editorDocumentroot" : "https://semiceu.github.io/GeoDCAT-AP/releases/3.0.0",
 	  "statuslabel" : "Working Draft"
   }
 }
