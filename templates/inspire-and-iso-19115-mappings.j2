@@ -2211,14 +2211,15 @@
 
 <p>Resource metadata in GeoDCAT-AP</p>
 
-<pre># Resource metadata
-[] dct:language
-  &lt;http://publications.europa.eu/resource/authority/language/DEU&gt; ;
-  foaf:isPrimaryTopicOf
-# Metadata on metadata
-    [ a dcat:CatalogRecord ;
-      dct:language
-      &lt;http://publications.europa.eu/resource/authority/language/NLD&gt; ] .</pre>
+<pre># Metadata on metadata
+[] a dcat:CatalogRecord ;
+  dct:language
+  &lt;http://publications.europa.eu/resource/authority/language/NLD&gt; ;
+  foaf:primaryTopic [ 
+    # Resource metadata
+    dct:language
+      &lt;http://publications.europa.eu/resource/authority/language/DEU&gt; .
+  ] .</pre>
 
 <p>Resource metadata in ISO 19139</p>
 
@@ -2777,18 +2778,18 @@
 <p>Resource metadata in GeoDCAT-AP</p>
 
 <pre>## Creation, publication and last revision dates
-[] dct:created &quot;2010-03-01&quot;^^xsd:date ;
-  dct:issued &quot;2010-10-05&quot;^^xsd:date ;
-  dct:modified &quot;2011-09-01&quot;^^xsd:date ;
-## Temporal extent
-  dct:temporal [ a dct:PeriodOfTime ;
-    dcat:endDate &quot;2006-12-31&quot;^^xsd:date ;
-    dcat:startDate &quot;2006-01-01&quot;^^xsd:date ] ;
-  foaf:isPrimaryTopicOf
 # Metadata on metadata
-## Metadata date
-    [ a dcat:CatalogRecord ;
-      dct:modified &quot;2012-08-13&quot;^^xsd:date ] .</pre>
+[] a dcat:CatalogRecord ;
+  ## Metadata date
+  dct:modified &quot;2012-08-13&quot;^^xsd:date ;
+  foaf:primaryTopic [
+     dct:created &quot;2010-03-01&quot;^^xsd:date ;
+     dct:issued &quot;2010-10-05&quot;^^xsd:date ;
+     dct:modified &quot;2011-09-01&quot;^^xsd:date ;
+  ## Temporal extent
+     dct:temporal [ a dct:PeriodOfTime ;
+       dcat:endDate &quot;2006-12-31&quot;^^xsd:date ;
+       dcat:startDate &quot;2006-01-01&quot;^^xsd:date ] ].</pre>
 
 <p>Resource metadata in ISO 19139:</p>
 
@@ -3386,29 +3387,29 @@ prov:wasUsedBy [
 <aside class="example" id="ex-mapping-responsible-party" title="Responsible party">
 <p>In this example, the same organisation is both the data custodian and the metadata point of contact.</p>
 <p>Resource metadata in GeoDCAT-AP:</p>
-<pre>[] dcat:contactPoint [ a vcard:Organization ;
-  vcard:hasEmail &lt;mailto:bag@kadaster.nl&gt; ;
-  vcard:organization-name &quot;Kadaster&quot;@nl ] ;
-  geodcat:custodian [ a prov:Agent , foaf:Organization ;
-    foaf:mbox &lt;mailto:bag@kadaster.nl&gt; ;
-    foaf:name &quot;Kadaster&quot;@nl ] ;
-  prov:qualifiedAttribution
-    [ a prov:Attribution ;
-      dcat:hadRole &lt;http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/custodian&gt; ;
-      prov:agent [ a prov:Agent , foaf:Organization ;
-        foaf:mbox &lt;mailto:bag@kadaster.nl&gt; ;
-        foaf:name &quot;Kadaster&quot;@nl ] ] ;
-  foaf:isPrimaryTopicOf
-# Metadata on metadata in GeoDCAT-AP
-    [ dcat:contactPoint [ a vcard:Organization ;
+<pre># Metadata on metadata in GeoDCAT-AP
+[] dcat:contactPoint [ a vcard:Organization ;
       vcard:hasEmail &lt;mailto:bag@kadaster.nl&gt; ;
       vcard:organization-name &quot;Kadaster&quot;@nl ] ;
-      prov:qualifiedAttribution [ a prov:Attribution ;
-        dcat:hadRole &lt;http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact&gt; ;
-        prov:agent [ a prov:Agent , foaf:Organization ;
-          foaf:mbox &lt;mailto:bag@kadaster.nl&gt; ;
-          foaf:workplaceHomepage &lt;http://www.kadaster.nl/bag&gt; ;
-          foaf:name &quot;Kadaster&quot;@nl ] ] ] .</pre>
+   prov:qualifiedAttribution [ a prov:Attribution ;
+      dcat:hadRole &lt;http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact&gt; ;
+      prov:agent [ a prov:Agent , foaf:Organization ;
+        foaf:mbox &lt;mailto:bag@kadaster.nl&gt; ;
+        foaf:workplaceHomepage &lt;http://www.kadaster.nl/bag&gt; ;
+        foaf:name &quot;Kadaster&quot;@nl ] ] ;
+   foaf:primaryTopic [ 
+      dcat:contactPoint [ a vcard:Organization ;
+      vcard:hasEmail &lt;mailto:bag@kadaster.nl&gt; ;
+      vcard:organization-name &quot;Kadaster&quot;@nl ] ;
+      geodcat:custodian [ a prov:Agent , foaf:Organization ;
+        foaf:mbox &lt;mailto:bag@kadaster.nl&gt; ;
+        foaf:name &quot;Kadaster&quot;@nl ] ;
+      prov:qualifiedAttribution
+        [ a prov:Attribution ;
+          dcat:hadRole &lt;http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/custodian&gt; ;
+          prov:agent [ a prov:Agent , foaf:Organization ;
+            foaf:mbox &lt;mailto:bag@kadaster.nl&gt; ;
+            foaf:name &quot;Kadaster&quot;@nl ] ] ] .</pre>
 
 <p>Resource metadata in ISO 19139:
 
