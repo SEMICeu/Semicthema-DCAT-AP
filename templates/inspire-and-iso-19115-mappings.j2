@@ -2855,7 +2855,7 @@
 
 <p>Following [[DCAT-AP-3]], this element is mapped to property <code>dct:provenance</code>.</p>
 
-<p>Since the range of <code>dct:provenance</code> is not a literal, but class <code>dct:ProvenanceStatement</code>, the free-text content of element “lineage” can be expressed by using <code>rdfs:label</code>, as illustrated in [[?DC-UG-PM]].</p>
+<p>Since the range of <code>dct:provenance</code> is not a literal, but class <code>dct:ProvenanceStatement</code>, the free-text content of element “lineage” can be expressed by using <code>dct:description</code>, as illustrated in [[?DC-UG-PM]].</p>
 
 <aside class="example" id="ex-mapping-lineage" title="Lineage">
 
@@ -2863,7 +2863,7 @@
 
 <pre>[] a dcat:Dataset ;
   dct:provenance [ a dct:ProvenanceStatement ;
-    rdfs:label &quot;Forest Map 2006 is derived from the IMAGE2006 (SPOT/LISS scenes)
+    dct:description &quot;Forest Map 2006 is derived from the IMAGE2006 (SPOT/LISS scenes)
       and CORINE2006 landcover dataset. In addition, MODIS composites are used for
       the Forest type classification.&quot;@en ] .</pre>
 
@@ -3099,11 +3099,11 @@ prov:wasUsedBy [
 -->
 <p>In [[DCAT-AP-3]], licensing information is specified on (a) data catalogues (services) and on (b) the distribution(s) of a dataset, and not on the dataset itself. The principle is that different dataset distributions may be associated with different licensing terms. Moreover, [[DCAT-AP-3]] recommends the use of <code>dct:accessRights</code> for specifying access conditions.</p>
 
-<p>Based on this, GeoDCAT-AP specifies use and access limitations by using, respectively, <code>dct:license</code> and <code>dct:accessRights</code>. These properties take as value the URI of the use / access limitations, when available. Otherwise, since the range of these properties is not a literal, but, respectively, classes <code>dct:LicenseDocument</code> and <code>dct:RightsStatement</code>, the free-text content of the corresponding ISO 19115 / INSPIRE metadata elements can be expressed by using <code>rdfs:label</code>, as illustrated in [[?DC-UG-PM]].</p>
+<p>Based on this, GeoDCAT-AP specifies use and access limitations by using, respectively, <code>dct:license</code> and <code>dct:accessRights</code>. These properties take as value the URI of the use / access limitations, when available. Otherwise, since the range of these properties is not a literal, but, respectively, classes <code>dct:LicenseDocument</code> and <code>dct:RightsStatement</code>, the free-text content of the corresponding ISO 19115 / INSPIRE metadata elements can be expressed by using <code>dct:description</code>, as illustrated in [[?DC-UG-PM]].</p>
 <!--
 <aside class="note">
 <p>It is worth noting that, for specifying use and access limitations, [[INSPIRE-MD-20170302]] recommends the use of the relevant URI sets operated by the INSPIRE Registry - namely, [[INSPIRE-CAU]], for two cases of use limitations (&ldquo;no conditions apply&rdquo; and &ldquo;conditions unknown&rdquo;), and [[INSPIRE-LPA]], for access limitations.</p>
-<p>Moreover, [[INSPIRE-MD-20170302]] recommends against the use of free-text only for specifying access limitations. Because of this, access limitations SHOULD be specified only with URIs from [[INSPIRE-LPA]]. Property <code>rdfs:label</code> MAY only be used to specify access limitations in legacy metadata records, not compliant with [[INSPIRE-MD-20170302]].</p>
+<p>Moreover, [[INSPIRE-MD-20170302]] recommends against the use of free-text only for specifying access limitations. Because of this, access limitations SHOULD be specified only with URIs from [[INSPIRE-LPA]]. Property <code>dct:description</code> MAY only be used to specify access limitations in legacy metadata records, not compliant with [[INSPIRE-MD-20170302]].</p>
 -->
 <!--
 <p>It is a RECOMMENDED good practice to mint URIs for licence documents and right statements.</p>
@@ -3117,7 +3117,7 @@ prov:wasUsedBy [
 
 <pre>[] dcat:distribution [ a dcat:Distribution ;
   dct:license [ a dct:LicenseDocument ;
-    rdfs:label &quot;&quot;&quot;
+    dct:description &quot;&quot;&quot;
         The dataset contains parts which are restricted 
         by the data providers and not to be made public. 
         For further information and specification regarding 
@@ -3126,7 +3126,7 @@ prov:wasUsedBy [
         which is provided together with the data.    
       &quot;&quot;&quot;@en ] ;
   dct:accessRights [ a dct:RightsStatement ;
-    rdfs:label &quot;&quot;&quot;
+    dct:description &quot;&quot;&quot;
         public access limited according to Article 13(1)(b) 
 	of the INSPIRE Directive
       &quot;&quot;&quot;@en ] ] .</pre>
