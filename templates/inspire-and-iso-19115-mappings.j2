@@ -2855,7 +2855,7 @@
 
 <p>Following [[DCAT-AP-3]], this element is mapped to property <code>dct:provenance</code>.</p>
 
-<p>Since the range of <code>dct:provenance</code> is not a literal, but class <code>dct:ProvenanceStatement</code>, the free-text content of element “lineage” can be expressed by using <code>dct:description</code>, as illustrated in [[?DC-UG-PM]].</p>
+<p>Since the range of <code>dct:provenance</code> is not a literal, but class <code>dct:ProvenanceStatement</code>, the free-text content of element “lineage” can be expressed by using <code>dct:description</code>.</p>
 
 <aside class="example" id="ex-mapping-lineage" title="Lineage">
 
@@ -3099,7 +3099,7 @@ prov:wasUsedBy [
 -->
 <p>In [[DCAT-AP-3]], licensing information is specified on (a) data catalogues (services) and on (b) the distribution(s) of a dataset, and not on the dataset itself. The principle is that different dataset distributions may be associated with different licensing terms. Moreover, [[DCAT-AP-3]] recommends the use of <code>dct:accessRights</code> for specifying access conditions.</p>
 
-<p>Based on this, GeoDCAT-AP specifies use and access limitations by using, respectively, <code>dct:license</code> and <code>dct:accessRights</code>. These properties take as value the URI of the use / access limitations, when available. Otherwise, since the range of these properties is not a literal, but, respectively, classes <code>dct:LicenseDocument</code> and <code>dct:RightsStatement</code>, the free-text content of the corresponding ISO 19115 / INSPIRE metadata elements can be expressed by using <code>dct:description</code>, as illustrated in [[?DC-UG-PM]].</p>
+<p>Based on this, GeoDCAT-AP specifies use and access limitations by using, respectively, <code>dct:license</code> and <code>dct:accessRights</code>. These properties take as value the URI of the use / access limitations, when available. Otherwise, since the range of these properties is not a literal, but, respectively, classes <code>dct:LicenseDocument</code> and <code>dct:RightsStatement</code>, the free-text content of the corresponding ISO 19115 / INSPIRE metadata elements can be expressed by using <code>dct:description</code>.</p>
 <!--
 <aside class="note">
 <p>It is worth noting that, for specifying use and access limitations, [[INSPIRE-MD-20170302]] recommends the use of the relevant URI sets operated by the INSPIRE Registry - namely, [[INSPIRE-CAU]], for two cases of use limitations (&ldquo;no conditions apply&rdquo; and &ldquo;conditions unknown&rdquo;), and [[INSPIRE-LPA]], for access limitations.</p>
