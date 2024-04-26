@@ -962,7 +962,7 @@
 <p>(<code>dcat:DataService</code> (O))</p>
 </td>
 <td><code>xsd:decimal</code></td>
-<td rowspan="3">See <a href="#spatial-resolution-spatial-resolution-of-the-dataset"></a>. Property <code>dcat:spatialResolutionInMeters</code> can only be used when spatial resolution is expressed as distance in metres. Property <code>dqv:hasQualityMeasurement</code> can be used to specify any type of spatial resolution. Property <code>geodcat:spatialResolutionAsText</code> is used only in case spatial resolution is specified as free-text.</td>
+<td rowspan="3">See <a href="#spatial-resolution-spatial-resolution-of-the-dataset"></a>. Property <code>dcat:spatialResolutionInMeters</code> can only be used when spatial resolution is expressed as distance in metres. Property <code>dqv:hasQualityMeasurement</code> can be used to specify any type of spatial resolution. Property <code>geodcatap:spatialResolutionAsText</code> is used only in case spatial resolution is specified as free-text.</td>
 </tr>
 
 <tr>
@@ -980,7 +980,7 @@
 
 <tr>
 <td>
-<p><code>geodcat:spatialResolutionAsText</code></p>
+<p><code>geodcatap:spatialResolutionAsText</code></p>
 </td>
 <td><code>rdfs:Literal</code></td>
 </tr>
@@ -1093,13 +1093,13 @@
 <tr>
 <td>
 <p><code>dct:rightsHolder</code></p>
-<p><code>geodcat:custodian</code></p>
-<p><code>geodcat:distributor</code></p>
-<p><code>geodcat:originator</code></p>
-<p><code>geodcat:principalInvestigator</code></p>
-<p><code>geodcat:processor</code></p>
-<p><code>geodcat:resourceProvider</code></p>
-<p><code>geodcat:user</code></p>
+<p><code>geodcatap:custodian</code></p>
+<p><code>geodcatap:distributor</code></p>
+<p><code>geodcatap:originator</code></p>
+<p><code>geodcatap:principalInvestigator</code></p>
+<p><code>geodcatap:processor</code></p>
+<p><code>geodcatap:resourceProvider</code></p>
+<p><code>geodcatap:user</code></p>
 </td>
 <td>
 <p>-</p>
@@ -2901,7 +2901,7 @@
 <p>This mapping has been revised in this version of the GeoDCAT-AP specification.</p>
 <p>In particular:</p>
 <ul>
-<li>Following [[VOCAB-DCAT-2]] and [[DCAT-AP-20200608]], property <code>rdfs:comment</code> has been <a href="#dataset-comment">deprecated</a>, and replaced by property <code>dcat:spatialResolutionInMeters</code> to specify spatial resolution as distance in metres, by property <code>dqv:hasQualityMeasurement</code> for all types of spatial resolution, and by property <code>geodcat:spatialResolutionAsText</code> when spatial resolution is specified as free-text.</li>
+<li>Following [[VOCAB-DCAT-2]] and [[DCAT-AP-20200608]], property <code>rdfs:comment</code> has been <a href="#dataset-comment">deprecated</a>, and replaced by property <code>dcat:spatialResolutionInMeters</code> to specify spatial resolution as distance in metres, by property <code>dqv:hasQualityMeasurement</code> for all types of spatial resolution, and by property <code>geodcatap:spatialResolutionAsText</code> when spatial resolution is specified as free-text.</li>
 </ul>
 </aside>
 -->
@@ -2912,7 +2912,7 @@
 <ul>
 <li>Property <code>dcat:spatialResolutionInMeters</code> is used for spatial resolution when it is expressed as distance in metres.</li>
 <li>Property <code>dqv:hasQualityMeasurement</code> is used for all types of spatial resolution. In such a case, the type of spatial resolution is specified by using property <code>dqv:isMeasurementOf</code>, which takes as value the relevant instance of class <code>dqv:Metric</code> defined in GeoDCAT-AP for this purpose (see <a class="no-secRef" href="#instances-of-metric"></a>).</li>
-<li>Property <code>geodcat:spatialResolutionAsText</code> is used when spatial resolution is specified as free-text.</li>
+<li>Property <code>geodcatap:spatialResolutionAsText</code> is used when spatial resolution is specified as free-text.</li>
 </ul>
 
 <p>The core mapping profile of GeoDCAT-AP, following [[DCAT-AP-3]], supports only the use property <code>dcat:spatialResolutionInMeters</code>, and, therefore, the other types of spatial resolution are left unmapped.</p>
@@ -2927,7 +2927,7 @@
 # Spatial resolution as equivalent scale
 [] a dcat:Dataset ;
   dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-    dqv:isMeasurementOf geodcat:spatialResolutionAsScale ;
+    dqv:isMeasurementOf geodcatap:spatialResolutionAsScale ;
     dqv:value "0.0001"^^xsd:decimal 
   ] .</pre> 
 
@@ -3252,14 +3252,14 @@ prov:wasUsedBy [
 <td>Resource provider</td>
 <td>Part B, §6.1</td>
 <td>Party that supplies the resource.</td>
-<td><code>geodcat:resourceProvider</code></td>
+<td><code>geodcatap:resourceProvider</code></td>
 </tr>
 
 <tr>
 <td>Custodian</td>
 <td>Part B, §6.2</td>
 <td>Party that accepts accountability and responsibility for the data and ensures appropriate care and maintenance of the resource.</td>
-<td><code>geodcat:custodian</code></td>
+<td><code>geodcatap:custodian</code></td>
 </tr>
 
 <tr>
@@ -3273,21 +3273,21 @@ prov:wasUsedBy [
 <td>User</td>
 <td>Part B, §6.4</td>
 <td>Party who uses the resource.</td>
-<td><code>geodcat:user</code></td>
+<td><code>geodcatap:user</code></td>
 </tr>
 
 <tr>
 <td>Distributor</td>
 <td>Part B, §6.5</td>
 <td>Party who distributes the resource</td>
-<td><code>geodcat:distributor</code></td>
+<td><code>geodcatap:distributor</code></td>
 </tr>
 
 <tr>
 <td>Originator</td>
 <td>Part B, §6.6</td>
 <td>Party who created the resource.</td>
-<td><code>geodcat:originator</code></td>
+<td><code>geodcatap:originator</code></td>
 </tr>
 
 <tr>
@@ -3301,14 +3301,14 @@ prov:wasUsedBy [
 <td>Principal investigator</td>
 <td>Part B, §6.8</td>
 <td>Key party responsible for gathering information and conducting research</td>
-<td><code>geodcat:principalInvestigator</code></td>
+<td><code>geodcatap:principalInvestigator</code></td>
 </tr>
 
 <tr>
 <td>Processor</td>
 <td>Part B, §6.9</td>
 <td>Party who has processed the data in a manner such that the resource has been modified.</td>
-<td><code>geodcat:processor</code></td>
+<td><code>geodcatap:processor</code></td>
 </tr>
 
 <tr>
@@ -3400,7 +3400,7 @@ prov:wasUsedBy [
       dcat:contactPoint [ a vcard:Organization ;
       vcard:hasEmail &lt;mailto:bag@kadaster.nl&gt; ;
       vcard:organization-name &quot;Kadaster&quot;@nl ] ;
-      geodcat:custodian [ a prov:Agent , foaf:Organization ;
+      geodcatap:custodian [ a prov:Agent , foaf:Organization ;
         foaf:mbox &lt;mailto:bag@kadaster.nl&gt; ;
         foaf:name &quot;Kadaster&quot;@nl ] ;
       prov:qualifiedAttribution
