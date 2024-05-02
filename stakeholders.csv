@@ -1,7 +1,9 @@
 Voornaam;Naam;Affiliatie;E-mail;Website;DCAT-AP;
 Pavlina;Fragkou;SEMIC EU;;;A;
-Bert;Van Nuffelen;TenForce;bert.van.nuffelen@tenforce.com;;E;
+Bert;Van Nuffelen;Digitaal Vlaanderen;bert.vannuffelen@vlaanderen.be;;E;
 Pavlina;Fragkou;SEMIC EU;;;E;
+Jakub;Klímek;CUIT;jakub@cuit.cz;;E;
+Jakub;Klímek;;;;C;
 Makx;Dekkers;;;;E;
 Natasa;Sofou;;;;E;
 Martin;Alvarez-Espinar;;;;C;
@@ -14,7 +16,6 @@ Dietmar;Gattwinkel;;;;C;
 Stijn;Goedertier;;;;C;
 Bart;Hanssens;;;;C;
 Luis;Daniel Ibáñez;;;;C;
-Jakub;Klímek;;;;C;
 Andreas;Kuckartz;;;;C;
 Christine;Laaboudi-Spoiden;;;;C;
 Giorgia;Lodi;;;;C;
