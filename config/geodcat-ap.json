@@ -18,7 +18,7 @@
     {
       "language":"en",
       "template":"geodcat-ap.j2",
-      "title": "GEODCAT-AP 3.0.0",
+      "title": "GeoDCAT-AP 3.0.0",
       "translationjson":"geodcat-ap_en.json",
       "mergefile":"geodcat-ap_en_merged.jsonld"
     }
