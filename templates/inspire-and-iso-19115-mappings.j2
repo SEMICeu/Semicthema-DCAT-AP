@@ -2593,20 +2593,17 @@
 
 <p>However, in case the geometry is a bounding box or a centroid, properties <code>dcat:bbox</code> and <code>dcat:centroid</code>, respectively, SHOULD be used instead of <code>locn:geometry</code>.</p>
 
-<p>It is worth noting that currently there is no agreement on a preferred format to be used in RDF for the representation of geometries. In GeoDCAT-AP, geometries can be provided in any, and possibly multiple, encodings, but at least one of the following must be made available: WKT or GML. An additional requirement concerns the coordinate reference system (CRS) used, which may vary on a country or territory basis. The CRS must be specified in the GML or WKT encoding as required by GeoSPARQL [[GeoSPARQL]]. Geometries shall be interpreted using the axis order defined in the spatial reference system used. For example, for <abbr title="WGS 84 longitude-latitude">CRS84</abbr> the axis order is longitude / latitude, whereas for <abbr title="World Geodetic System 1984">WGS84</abbr> the axis order is latitude / longitude. Summarising:</p>
+<p>It is worth noting that currently there is no agreement on a preferred format to be used in RDF for the representation of geometries. In GeoDCAT-AP, geometries can be provided in any, and possibly multiple, encodings, but at least one of the following must be made available: WKT or GML. An additional requirement concerns the coordinate reference system (CRS) used, which may vary on a country or territory basis. The CRS must be specified in the GML or WKT encoding as required by GeoSPARQL [[GeoSPARQL11]]. Geometries shall be interpreted using the axis order defined in the spatial reference system used. For example, for <abbr title="WGS 84 longitude-latitude">CRS84</abbr> the axis order is longitude / latitude, whereas for <abbr title="World Geodetic System 1984">WGS84</abbr> the axis order is latitude / longitude. Summarising:</p>
 
 <ul>
 <li><p>Geometries MAY be provided in multiple encodings, but at least one of the following MUST be made available: GML and WKT.</p></li>
-<li><p>For GML and WKT, the CRS MUST be specified as defined in GeoSPARQL [[GeoSPARQL]].</p></li>
+<li><p>For GML and WKT, the CRS MUST be specified as defined in GeoSPARQL [[GeoSPARQL11]].</p></li>
 </ul>
 
 <p>As geometries may be provided in multiple encodings, the corresponding datatype SHOULD be always specified to ensure that the geometry literal is correctly interpreted.</p>
 
-<p>For GML and WKT, the [[GeoSPARQL]] datatypes <code>gsp:gmlLiteral</code> and <code>gsp:wktLiteral</code>, respectively, MUST be used.</p>
+<p>For GML and WKT, the [[GeoSPARQL11]] datatypes <code>gsp:gmlLiteral</code> and <code>gsp:wktLiteral</code>, respectively, MUST be used.</p>
 
-<!--
-<p>For GeoJSON [[?RFC7946]], datatype <code>gsp:geoJSONLiteral</code>, defined in the current draft of the new version of GeoSPARQL [[?GeoSPARQL11]], SHOULD be used.</p>
--->
 <p>For GeoJSON [[?RFC7946]], datatype <code>gsp:geoJSONLiteral</code>, defined in GeoSPARQL, version 1.1 [[?GeoSPARQL11]], SHOULD be used.</p>
 
 <p>For the other geometry encodings, no datatype is currently available. Therefore, their interoperability is not ensured when metadata records are shared or harvested across catalogues.</p>
