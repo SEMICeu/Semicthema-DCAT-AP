@@ -137,10 +137,10 @@ The sequence diagram is then divided in use stories described below.
 
 <h3 id="Epic1">Epic 1</h3>
 <h4 id="UserStory1.1">User Story 1.1 - Host data submission</h4>
-<p><i>As a host I want to submit my personal and unit information through the platform of the competent authority, so I can register my property for short term rental.</i></p>
+<p><i>As a host I want to submit my personal and unit information through the platform of the Competent Authority, so I can register my property for short term rental.</i></p>
 <h5>Acceptance Criteria</h5>
 <p><ol>
-<li>The host (a <a href="#Person">person</a> or <a href="#LegalEntity">legal entity</a>) must be able to enter and update personal information online, including name, <a href="#Address">address</a>, and <a href="#ContactPoint">contact details</a>, through a user-friendly interface.</li>
+<li>The host (a <a href="#Person">person</a> or <a href="#LegalEntity">legal entity</a>) must be able to enter and update personal information online (and offline), including Name, <a href="#Identifier">ID number</a>, <a href="#Address">Address</a>, <a href="#ContactPoint">Contact Tel no, email</a>, <a href="#Unit">type of Unit, primary or secondary residence (or other), maximum no. of bed spaces/ guests</a> through a user-friendly interface.</li>
 <li>The system should allow the host to enter and modify <a href="#Unit">unit</a> details such as location, type, and other relevant attributes at any time.</li>
 <li>The system must validate and confirm the <a href="#RegistrationNumber">registration number</a>'s issuance through an automated check, ensuring its uniqueness and the correctness of the associated host information.</li>
 <li>Upon successful submission of the host information, the system must display a confirmation message to the host.</li>
@@ -155,10 +155,10 @@ The sequence diagram is then divided in use stories described below.
 </ol></p>
 
 <h4 id="UserStory1.2">User Story 1.2 - Registration Number Issuance</h4>
-<p><i>As a host, I want to receive a unique registration number which validates my property details so that I can officially list my property.</i></p>
+<p><i>As a host, I want to receive a unique registration number for each Unit I offer for STR which validates my property details so that I can officially list my property.</i></p>
 <h5>Acceptance Criteria</h5>
 <p><ol>
-<li>The system issues a unique <a href="#RegistrationNumber">registration number</a> upon successful data submission.</li>
+<li>The system automatically and immediately issues a unique <a href="#RegistrationNumber">registration number</a> upon successful data submission. Validation of data can happen afterwards.</li>
 <li>Hosts (a <a href="#Person">person</a> or <a href="#LegalEntity">legal entity</a>) can view the registration number in their account dashboard.</li>
 <li>The registration number includes the ISO 3166-1 alpha-2 country code prefix and is unique per country.</li>
 </ol></p>
@@ -170,33 +170,34 @@ The sequence diagram is then divided in use stories described below.
 
 <h3 id="Epic3">Epic 3</h3>
 <h4 id="UserStory3.1">User Story 3.1: Activity Data Sharing</h4>
-<p><i>As an STR platform, I want to share the activity data with the relevant stakeholders where the data can enhance their compliance to local regulations with minimum manual input.</i></p>
+<p><i>As an STR platform, I want to share the required activity data with the SDEP.</i></p>
 <h5>Acceptance Criteria</h5>
 <p><ol>
 <li>The <a href="#OnlineShortTermRentalPlatform">STR Platform</a> can compile and send <a href="#ActivityData">activity data</a> to the relevant stakeholders in a secure and compliant data format (e.g., API contract).</li>
-<li>Activity data included in scope → see data model.<li>
+<li>Activity data included in scope → see data model.</li>
 <li>The system can automatically pull the latest data from the <a href="#SingleDigitalEntryPoint">SDEP</a> to the <a href="#PublicOrganisation">Competent Authority</a>.</li>
-<li>The Platforms can send data automatically to the SDEP in the agreed format (see datamodel).</li>
+<li>The Platforms can send data automatically to the SDEP in the agreed format. (See <a href="#specoverview">datamodel</a>)</li>
 </ol></p>
 <h5>Definition of Done</h5>
 <p><ol>
 <li>Activity data compilation and transmission facilitated as per developed compliance standards.</li>
 <li>Data is sent (push) to SDEP endpoints ensuring data integrity.</li>
+<li>The back-end API for storing host data has been developed, deployed, and tested to confirm data integrity and security.</li>
 <li>Data is received (get) from SDEP endpoints for the Competent Authority.</li>
 </ol></p>
 
 <h4 id="UserStory3.2">User Story 3.2: Area List Updates</h4>
-<p><i>As a Competent Authority, I want to update the list of areas requiring registration so that the STR platform can enforce the regulation more accurately.</i></p>
+<p><i>As a Competent Authority, I want to update the list of areas requiring registration so that the STR platform can check the veracity of the host declaration regarding the existence of registration in their area.</i></p>
 <h5>Acceptance Criteria</h5>
 <p><ol>
 <li><a href="#PublicOrganisation">Competent Authorities</a> can update the list of areas requiring registration through the system interface.</li>
 <li>The system updates the area list dynamically, reflecting new data.</li>
-<li>MS are able to provide an API to call a Shapefile via the <a href="#SingleDigitalEntryPoint">SDEP</a> to the <a href="#OnlineShortTermRentalPlatform">STR Platforms</a></li>
-<li>MS are able to provide an API to give the list of postcodes of the STR area's via the SDEP to the STR Platforms.</li>
+<li>Member States are able to provide an API to call a Shapefile via the <a href="#SingleDigitalEntryPoint">SDEP</a> to the <a href="#OnlineShortTermRentalPlatform">STR Platforms</a>.</li>
+<li>Optional: Member States are able to provide an API to give the list of postcodes or other data of the STR area's via the SDEP to the STR Platforms if the shapefile approach is not suited. To be discussed.</li>
 </ol></p>
 <h5>Definition of Done</h5>
 <p><ol>
-<li>STR platform (or system) lists dynamically updated upon receiving new data. The update is triggered manually and no reaction time is indicated.</li>
+<li>STR platform (or system) Lists of registration areas/ numbers dynamically updated upon receiving new data. The update is triggered manually and no reaction time is indicated.</li>
 </ol></p>
 
 <h4 id="UserStory3.3">User Story 3.3:  Dispatching Activity Data</h4>
@@ -207,42 +208,41 @@ The sequence diagram is then divided in use stories described below.
 </ol></p>
 <h5>Definition of Done</h5>
 <p><ol>
-<li>An API contract is defined and agreed upon between the Competent Authority and the <a href="#SingleDigitalEntryPoint">SDEP</a>, that enables sharing <a href="#ActivityData">activity data</a>. (See datamodel)</li>
-<li>The functionality for the SDEP to forward activity data to the correct Competent Authority is implemented and tested, ensuring data is transmitted securely.</li>
+<li>An API contract is defined and agreed upon between the Competent Authority and the <a href="#SingleDigitalEntryPoint">SDEP</a>, that enables sharing <a href="#ActivityData">activity data</a>. (See <a href="#specoverview">datamodel</a>)</li>
+<li>The functionality for the SDEP to ensure that only those Competent Authorities in charge of registration processes and the development and enforcement of local rules receive platform data.</li>
 <li>The SDEP Platform's back-end is capable of receiving, acknowledging, processing, and responding to receiving activity data.</li>
 </ol></p>
 
 <h3 id="Epic4">Epic 4</h3>
 <h4 id="UserStory4.1">User Story 4.1: Share Listings flagged in random checks</h4>
-<p><i>As an STR platform, I want to comply to regulation of performing random check on the listings and flag and communicate possible invalid listings to Competent Authority via the SDEP.</i>
-Competent Authorities are not expected to respond directly to these requests. Competent Authority will be able to respond via users story 4.2.</p>
+<p><i>As an STR platform, I want to comply with the regulation by performing random checks on listings and flag and communicate possible invalid listings to Competent Authorities via the SDEP.</i>
+Competent Authorities are not expected to respond directly to these requests. Competent Authorities will be able to respond via <a href="UserStory4.2">User story 4.2</a>.</p>
 <h5>Acceptance Criteria</h5>
 <p><ol>
-<li>Invalid or non-existent <a href="#RegistrationNumber">registration numbers</a> flagged during the random check fase (to be defined), and the listings are sent to <a href="#SingleDigitalEntryPoint">SDEP</a></li>
+<li>Listings with invalid or non-existing <a href="#RegistrationNumber">registration numbers</a> flagged during the random check phase (to be defined), and the listings are sent to <a href="#SingleDigitalEntryPoint">SDEP</a>.</li>
 <li>SDEP dispatches data to the <a href="#PublicOrganisation">Competent Authority</a>.</li>
 </ol></p>
 <h5>Definition of Done</h5>
 <p><ol>
-<li>An API contract is defined and agreed upon between the Competent Authority and the <a href="#OnlineShortTermRentalPlatform">STR Platform</a>, that enables sharing listing information. (See datamodel)</li>
+<li>An API contract is defined and agreed upon between the Competent Authority and the <a href="#OnlineShortTermRentalPlatform">STR Platform</a>, that enables sharing URL, registration number and property address. (See <a href="#specoverview">datamodel</a>)</li>
 <li>The functionality for the STR Platform to send potential invalid listings is implemented and tested, ensuring data is transmitted securely.</li>
-<li>The SDEP Platform's back-end is capable of receiving, acknowledging, processing, and responding to flagged listings.</li>
+<li>The SDEP Platform's back-end is capable of receiving, acknowledging and processing flagged listings.</li>
 </ol></p>
 
 <h4 id="UserStory4.2">User Story 4.2: Order Removal Based on Listing URL and/or Registration Number</h4>
-<p><i>As a Competent Authority I want to be able to send orders to be removed from STR Platforms based on Listing URL and/or registration number.</i>
-This story does not discuss the how or the when, but strictly aims to showcase the possibility to take down orders as well as to define the API contract the can be used to align on the data exchange.</p>
+<p><i>As a Competent Authority I want to be able to send removal orders from STR Platforms based on Listing URL and /or registration number.</i>
+This story does not discuss the how or the when, but strictly aims to showcase the possibility to take down orders as well as to define the API contract that can be used to align on the data exchange.</p>
 <h5>Acceptance Criteria</h5>
 <p><ol>
-<li>The <a href="#PublicOrganisation">Competent Authority</a> can submit a removal <a href="#Order">order</a> through an established interface, specifying the listing URL and/or <a href="#RegistrationNumber">registration number</a>.</li>
+<li>The <a href="#PublicOrganisation">Competent Authority</a> can submit a removal <a href="#Order">order</a> through an established interface or other electronic means, specifying the listing URL and/or <a href="#RegistrationNumber">registration number</a>.</li>
 <li>The <a href="#OnlineShortTermRentalPlatform">STR Platform</a> acknowledges receipt of the removal order.</li>
-<li>The system verifies the presence of the listing URL and/or registration number against the platform's database.</li>
 <li>The STR Platform processes the removal order and confirms the takedown of the specified listings.</li>
 </ol></p>
 <h5>Definition of Done</h5>
 <p><ol>
 <li>An API contract is defined and agreed upon between the Competent Authority and the STR Platform, outlining the structure of removal orders and the expected responses.</li>
 <li>The functionality for the Competent Authority to send removal orders is implemented and tested, ensuring data is transmitted securely.</li>
-<li>The STR Platform's back-end is capable of receiving, acknowledging, processing, and responding to removal orders.</li>
+<li>The STR Platform has a process is capable of receiving, acknowledging, processing, and responding to removal orders.</li>
 </ol></p>
 {% endblock %}
 
