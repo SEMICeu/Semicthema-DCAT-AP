@@ -30,36 +30,62 @@
 
 <p>The objective of this work is to produce an updated release of GeoDCAT-AP based on requests for change coming from real-world implementations of the specification and an alignment with [[DCAT-AP-3]] and [[INSPIRE-MD-20230731]].</p> 
 
-<p>As [[DCAT-AP-3]], the Application Profile specified in this document is based on the specification of the <strong>Data Catalog Vocabulary</strong> (DCAT), originally  developed under the responsibility of the Government Linked Data Working Group [[GLD]] at W3C, and significantly revised in 2020 by the W3C Dataset Exchange Working Group [[DXWG]]. DCAT is an RDF [[RDF11-CONCEPTS]] vocabulary designed to facilitate interoperability between data catalogues published on the Web. Additional classes and properties from other well-known vocabularies are re-used where necessary.</p> 
+<p>As [[[DCAT-AP-3]]], the Application Profile specified in this document is based on the specification of the <strong>Data Catalog Vocabulary</strong> (DCAT). DCAT is originally developed under the responsibility of the Government Linked Data Working Group [[GLD]] at W3C, and was significantly revised in 2020 by the W3C Dataset Exchange Working Group [[DXWG]]. DCAT is an RDF [[RDF11-CONCEPTS]] vocabulary designed to facilitate interoperability between data catalogues published on the Web.
+</p> 
 
-<p>The work does not cover implementation issues like mechanisms for exchange of data and expected behaviour of systems implementing the Application Profile other than what is defined in the Conformance Statement in <a class="no-sectionRef" href="#conformance"></a>.</p> 
+<p>The objective of this work is to produce an extension of [[DCAT-AP-3]] based on numerous requests for change coming from real-world implementations of the specification listed on the <a href="https://github.com/SEMICeu/geoDCAT-AP/issues/">GitHub issues section</a> since the previous release [[GeoDCAT-AP-20201223]]. For that purpose the [[DCAT-AP-3]] specification is extended with improved definitions, usage notes and usages constraints such as cardinalities for properties and the usage of controlled vocabularies. Additional classes and properties are re-used or introduced where necessary.
+</p>
 
-<p>The Application Profile is intended to facilitate data exchange and therefore the classes and properties defined in this document are only relevant for the data to be exchanged; there are no requirements for communicating systems to implement specific technical environments. The only requirement is that the systems can export and import data in RDF in conformance with this Application Profile.</p> 
+<p>The work does not cover implementation issues like mechanisms for exchange of data and expected behaviour of systems implementing the Application Profile other than what is defined in the Conformance Statement in section [[[#conformance]]].
+The section [[[#validation-of-dcat-ap]]] provides SHACL templates and references to the Interoperability Testbed tool for validating a catalogue for compliance with DCAT-AP.
+</p>
+
+<p>The Application Profile is intended to facilitate data exchange and therefore the classes and properties defined in this document are only relevant for the data to be exchanged; there are no requirements for communicating systems to implement specific technical environments. The only requirement is that the systems can export and import data in RDF in conformance with this Application Profile.
+</p>
+
+<p>The work does not cover implementation issues like mechanisms for exchange of data and expected behaviour of systems implementing the Application Profile other than what is defined in the Conformance Statement in <a class="no-sectionRef" href="#conformance"></a>.
+</p> 
+
+<p>The Application Profile is intended to facilitate data exchange and therefore the classes and properties defined in this document are only relevant for the data to be exchanged; there are no requirements for communicating systems to implement specific technical environments. The only requirement is that the systems can export and import data in RDF in conformance with this Application Profile.
+</p> 
+
+<p>As mentioned in the context, the prime objective of the Application Profile is to enhance data findability and promote reusability. 
+To achieve this goal, datasets should be coherently documented. 
+To enable this, the Application Profile considers several essential aspects, including among others:
+<ul>
+	<li>Understanding the data or service structure, and how to get access to the data</li>
+	<li>Information on scope or purpose of the data</li>
+	<li>Legal information</li>
+	<li>Knowledge on data publishers, and any other agents involved</li>
+	<li>Knowledge of data availability and change policies</li>
+</ul>
+These are addressed with the aim to facilitate effective data reuse, allowing users to locate, understand and utilise the available data resources more efficiently.
+</p>
 
 </section>
 
 <h3>DCAT-AP Context</h3>
 
-Around 2010, on behalf of the European Commission the access to public sector information was studied. These studies showed that businesses and citizens faced many difficulties in finding and reusing public sector information. 
+<p>Around 2010, on behalf of the European Commission the access to public sector information was studied. These studies showed that businesses and citizens faced many difficulties in finding and reusing public sector information. 
 The studies indicated that the availability of the information in a machine-readable format as well as a thin layer of commonly agreed metadata could facilitate data cross-reference and interoperability and therefore considerably enhance its value for reuse.
-Therefore, to overcome these hurdles, the European Commission invested in policies [[PSI]], data interoperability [[SEMIC]]  and infrastructure [[DEU]]. 
+Therefore, to overcome these hurdles, the European Commission invested in policies [[PSI]], data interoperability [[SEMIC]] and infrastructure [[DEU]].
+</p>
 
-<p/>
-Interoperable Europe, within its mission to stimulate the data interoperability in Europe, manages this specification on the metadata agreements for sharing dataset descriptions between data portals. 
+<p>Interoperable Europe, within its mission to stimulate the data interoperability in Europe, manages this specification on the metadata agreements for sharing dataset descriptions between data portals. 
 The governance is taken care by the SEMIC action within Interoperable Europe. 
 Initially, the scope of the specification was the exchange between Open Data Portals in Europa.
 Although this is still at the core of the specification, DCAT-AP is not limited to public accessible Open Data, but can be applied to any kind of datasets.
 In the past decade, DCAT-AP has grown from a single specification to a whole ecosystem of related and interconnected specifications.
+</p>
 
 
+{# <h3>Scope of the Application Profile</h3>
 
-
-
-<h3>Scope of the Application Profile</h3>
 <p>
-The Application Profile specified in this document is based on the specification of the [[[vocab-dcat-3]]] developed under the responsibility of the [[[DXWG]]] at W3C. 
-</p><p>
-The objective of this work is to produce a profile of DCAT based on numerous requests for change coming from real-world implementations of the specification listed on GitHub since the previous release. For that the DCAT specification is extended with improved definitions, usage notes and usages constraints such as cardinalities for properties and the usage of controlled vocabularies.  Additional classes and properties from other well-known vocabularies are re-used where necessary.
+The Application Profile specified in this document, GeoDCAT-AP, is based on the specification of the [[DCAT-AP-3]] developed under the responsibility of SEMIC under the [[[INTEROPERABLE-EUROPE]]] programme of the European Commission. 
+</p>
+<p>
+The objective of this work is to produce an extension of [[DCAT-AP-3]] based on numerous requests for change coming from real-world implementations of the specification listed on the <a href="https://github.com/SEMICeu/geoDCAT-AP/issues/">GitHub issues section</a> since the previous release. For that purpose the [[DCAT-AP-3]] specification is extended with improved definitions, usage notes and usages constraints such as cardinalities for properties and the usage of controlled vocabularies. Additional classes and properties are re-used or introduced where necessary.
 </p><p>
 The work does not cover implementation issues like mechanisms for exchange of data and expected behaviour of systems implementing the Application Profile other than what is defined in the Conformance Statement in section [[[#conformance]]].
 The section [[[#validation-of-dcat-ap]]] provides SHACL templates and references to the Interoperability Testbed tool for validating a catalogue for compliance with DCAT-AP.
@@ -79,7 +105,7 @@ To enable this, the Application Profile considers several essential aspects, inc
 	<li>Knowledge of data availability and change policies</li>
 </ul>
 These are addressed with the aim to facilitate effective data reuse, allowing users to locate, understand and utilise the available data resources more efficiently.
-</p>
+</p> #}
 
 <h3>Revision history</h3>
 The first GeoDCAT-AP specification was released in December 2015. The subsequent release 1.0.1 improved the specification. These specifications are aligned with the core profile of ISO 19115:2003 [[ISO-19115]] and those defined in the framework of the INSPIRE Directive [[INSPIRE-DIR]].
@@ -89,14 +115,14 @@ W3C DCAT 3 extends the profile with the Dataset Series notion.
 This document is the combination of addressing issues raised by the community and this alignment.
 
 <h4>Notes on alignment with DCAT 3</h4>
-The introduction of Dataset Series in DCAT is an additive operation from semantical, data modeling perspective. 
-Therefore the impact on existing DCAT-AP 2.x, exchanges is limited. 
+Being an extension of [[DCAT-AP-3]], GeoDCAT-AP inherits the changes that were introduced in [[[DCAT-AP-3]]] due to the aligment with [[[vocab-dcat-3]]]. The introduction of Dataset Series in DCAT is an additive operation from semantical, data modeling perspective. 
+Therefore the impact on existing GeoDCAT-AP 2.x, exchanges is limited. 
 Nevertheless, publishers may face substantial impact on the existing catalogues as the new terminology for Dataset Series may require to revisit the publisher's metadata guidelines.
 For instance, if the publisher had chosen to document a Dataset Series as a Dataset with multiple Distributions, then the alignment with Dataset Series as expressed in this specification will require a substantial effort. 
 This impact goes beyond the specification and dependent on the usage of the shared information.
-In the context of DCAT-AP and in line with the conformance expectations, the term Dataset Series will be solely used for resources that are explicitly identified by the class Dataset Series. 
+In the context of GeoDCAT-AP and in line with the conformance expectations and [[DCAT-AP-3]], the term Dataset Series will be solely used for resources that are explicitly identified by the class Dataset Series. 
 The situation, as mentioned, where a Dataset has multiple Distributions, will be considered as a Dataset with multiple Distributions and not as a Dataset Series. 
-This way, receivers of DCAT-AP metadata can rely on the classes to process the metadata.
+This way, receivers of GeoDCAT-AP metadata can rely on the classes to process the metadata.
 <p/>
 The sole data model impact DCAT 3 creates, is by deprecating the use of some URIs and introducing new URIs in the DCAT namespace for the use case of Dataset versioning.
 As these properties are optional and since there is an equivalence between the deprecated and the new ones, catalogue owners can easily realign.
