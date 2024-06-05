@@ -874,11 +874,11 @@ The current specification does not change the set of geospatial metadata element
 
 <h3>Application profile diagram</h3>
 
-An overview of DCAT-AP is shown by the UML diagram below. The UML diagram illustrates the specification described in this document. For readability purposes, the representation has been condensed as follows:
+An overview of GeoDCAT-AP is shown by the UML diagram below. The UML diagram illustrates the specification described in this document. For readability purposes, the representation has been condensed as follows:
 <ul>
 <li> no ranges for data properties are shown, because some of them are expressed as unions of XSD types</li>
 <li> The figure contain the key classes with some important supporting classes. Other object properties (relationships) are listed as properties on the UML class with their target range.</li>
-<li> The class dcat:Resource has been included to ease to see the connection with W3C DCAT. DCAT-AP treats it as an abstract notion. </li>
+<li> The class dcat:Resource has been included to ease to see the connection with W3C DCAT. GeoDCAT-AP treats it as an abstract notion. </li>
 </ul>
 The cardinalities and qualifications are included in the figure.
 {% endblock %}
@@ -889,7 +889,7 @@ The cardinalities and qualifications are included in the figure.
 {% endblock %}
 
 {% block guidelines %}
-  {% include "Xgeodcatap-guidelines.j2" ignore missing %}
+  {% include "geodcatap-guidelines.j2" ignore missing %}
 {% endblock %}
 
 {% block hvd %}
