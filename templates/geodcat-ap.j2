@@ -885,14 +885,20 @@ The cardinalities and qualifications are included in the figure.
 
 
 {% block conformance %}
-  {% include "dcatap-conformance.j2" ignore missing %}
+  {% include "geodcatap-conformance.j2" ignore missing %}
+{% endblock %}
+
+{% block guidelines %}
+  {% include "Xgeodcatap-guidelines.j2" ignore missing %}
+{% endblock %}
+
+{% block hvd %}
+  {% include "geodcatap-hvd.j2" ignore missing %}
 {% endblock %}
 
 {% block deprecation %}
-  {% include "dcatap-deprecated.j2" ignore missing %}
+  {% include "geodcatap-deprecated.j2" ignore missing %}
 {% endblock %}
-
-
 
 {% block usages %} 
   {% include "geodcatap-cv.j2" ignore missing %}
@@ -901,8 +907,6 @@ The cardinalities and qualifications are included in the figure.
   {% include "geodcatap-multilingual.j2" ignore missing %}
   {% include "geodcatap-priv.j2" ignore missing %}
   {% include "geodcatap-testresults.j2" ignore missing %}
-  {% include "xgeodcatap-guidelines.j2" ignore missing %}
-  {% include "xgeodcatap-hvd.j2" ignore missing %}
   {% include "xgeodcatap-implementation.j2" ignore missing %}
   {% include "xgeodcatap-validation.j2" ignore missing %}
   {% include "xgeodcatap-example.j2" ignore missing %}
