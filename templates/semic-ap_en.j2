@@ -546,6 +546,13 @@
                 </table>
             </div>
         {% endif %}
+
+                {% if entity.rawTags['example'] %}
+                   
+                   {% include "example." +  entity.label[language]| replace(" ","") |urlencode  + ".j2" ignore missing %}
+                {% endif %}   
+
+
     </div>
 </section>
 
