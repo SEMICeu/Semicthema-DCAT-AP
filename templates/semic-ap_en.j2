@@ -549,7 +549,7 @@
 
                 {% if entity.rawTags['example'] %}
                    
-                   {% include "example.{{ entity.label[language]| replace(" ","") |urlencode }}.j2" ignore missing %}
+                   {% include "example." +  entity.label[language]| replace(" ","") |urlencode  + ".j2" ignore missing %}
                 {% endif %}   
 
 
