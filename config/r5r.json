@@ -4,14 +4,14 @@
   "type": "voc",
   "eap": "r5r.eap",
   "diagram": "r5r",
-  "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsWD",
-  "publication-date": "2024-02-12",
+  "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsW3C",
+  "publication-date": "2024-06-16",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "contributors-file": "stakeholders.csv",
   "contributors-column": "DCAT-AP",
   "site": "site-skeleton/r5r",
   "feedbackurl": "https://github.com/SEMICeu/DCAT-AP/issues",
-  "standaardregisterurl": "https://semiceu.github.io/DCAT-AP/r5r/releases/3.0.0/CHANGELOG.html",
+  "standaardregisterurl": "https://semiceu.github.io/DCAT-AP/r5r/releases/3.0.0/CHANGELOG.md",
   "translation": [
     {
       "language":"en",
@@ -23,8 +23,8 @@
   ],
   "toolchainversion" : "3",
   "documentconfig": {
-	  "editorDocumentroot" : "https://semiceu.github.io/uri.semic.eu-generated/r5r/release/3.0.0",
-	  "statuslabel" : "Candidate Release"
+	  "editorDocumentroot-old" : "https://semiceu.github.io/uri.semic.eu-generated/r5r/release/3.0.0",
+	  "statuslabel" : "SEMIC Recommendation"
   }
 }
 ]
