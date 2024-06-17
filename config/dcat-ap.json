@@ -4,7 +4,7 @@
   "type": "ap",
   "eap": "DCAT-AP.eap",
   "diagram": "DCAT-AP",
-  "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsCR",
+  "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsW3C",
   "publication-date": "2024-06-14",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "contributors-file": "stakeholders.csv",
@@ -24,7 +24,7 @@
   "toolchainversion" : "3",
   "documentconfig": {
 	  "editorDocumentroot" : "https://semiceu.github.io/DCAT-AP/releases/3.0.0",
-	  "statuslabel" : "Candidate Recommendation"
+	  "statuslabel" : "SEMIC Recommendation"
   }
 }
 ]
