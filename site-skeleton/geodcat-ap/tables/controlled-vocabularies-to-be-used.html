@@ -310,47 +310,6 @@
 </td>
 </tr>
 
-<!-- Conforms to subproperties -->
-
-<tr>
-<td>
-<p>+<code>geodcatap:referenceSystem</code></p>
-</td>
-<td>
-<p><a href="#DataService.referencesystem">Data Service</a></p>
-<p><a href="#Dataset.referencesystem">Dataset</a></p>
-<p><a href="#DatasetSeries.referencesystem">Dataset Series</a></p>
-<p><a href="#Distribution.referencesystem">Distribution</a></p>
-</td>
-<td>
-<p>OGC EPSG Coordinate Reference Systems Register [[OGC-EPSG]]</p>
-</td>
-<td>
-<p><a href="http://www.opengis.net/def/crs/EPSG/0/">http://www.opengis.net/def/crs/EPSG/0/</a></p>
-</td>
-<td>
-<p>GeoDCAT-AP extension.</p>
-</td>
-</tr>
-
-<tr>
-<td>
-<p>+<code>geodcatap:serviceProtocol</code></p>
-</td>
-<td>
-<p><a href="#DataService.serviceprotocol">Data Service</a></p>
-</td>
-<td>
-<p>INSPIRE Protocol Values [[INSPIRE-PV]]</p>
-</td>
-<td>
-<p><a href="https://inspire.ec.europa.eu/metadata-codelist/ProtocolValue">https://inspire.ec.europa.eu/metadata-codelist/ProtocolValue</a></p>
-</td>
-<td>
-<p>GeoDCAT-AP extension.</p>
-</td>    
-</tr>
-
 <!-- Format -->
 
 <tr>
@@ -440,6 +399,49 @@
 </td>
 </tr>
 
+<!-- Reference system -->
+
+<tr>
+<td>
+<p>+<code>geodcatap:referenceSystem</code></p>
+</td>
+<td>
+<p><a href="#DataService.referencesystem">Data Service</a></p>
+<p><a href="#Dataset.referencesystem">Dataset</a></p>
+<p><a href="#DatasetSeries.referencesystem">Dataset Series</a></p>
+<p><a href="#Distribution.referencesystem">Distribution</a></p>
+</td>
+<td>
+<p>OGC EPSG Coordinate Reference Systems Register [[OGC-EPSG]]</p>
+</td>
+<td>
+<p><a href="http://www.opengis.net/def/crs/EPSG/0/">http://www.opengis.net/def/crs/EPSG/0/</a></p>
+</td>
+<td>
+<p>GeoDCAT-AP extension.</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<p>+<code>geodcatap:resourceType</code></p>
+</td>
+<td>
+<p><a href="#Dataset.resourcetype">Dataset</a></p>
+<p><a href="#DatasetSeries.resourcetype">Dataset Series</a></p>
+<p><a href="#DataService.type">Data Service</a></p>
+</td>
+<td>
+<p>INSPIRE Resource Types [[INSPIRE-RT]]</p>
+</td>
+<td>
+<p><a href="http://inspire.ec.europa.eu/metadata-codelist/ResourceType">http://inspire.ec.europa.eu/metadata-codelist/ResourceType</a></p>
+</td>
+<td>
+<p>GeoDCAT-AP extension.</p>
+</td>
+</tr>
+
 <!-- Spatial -->
 
 <tr>
@@ -467,6 +469,60 @@
 
 <tr>
 <td>
+<p>+<code>geodcatap:serviceCategory</code></p>
+</td>
+<td>
+<p><a href="#DataService.servicecategory">Data Service</a></p>
+</td>
+<td>
+<p>INSPIRE Spatial Data Service Categories [[INSPIRE-SDSC]]</p>
+</td>
+<td>
+<p><a href="http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory">http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory</a></p>
+</td>
+<td>
+<p>GeoDCAT-AP extension.</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<p>+<code>geodcatap:serviceProtocol</code></p>
+</td>
+<td>
+<p><a href="#DataService.serviceprotocol">Data Service</a></p>
+</td>
+<td>
+<p>INSPIRE Protocol Values [[INSPIRE-PV]]</p>
+</td>
+<td>
+<p><a href="https://inspire.ec.europa.eu/metadata-codelist/ProtocolValue">https://inspire.ec.europa.eu/metadata-codelist/ProtocolValue</a></p>
+</td>
+<td>
+<p>GeoDCAT-AP extension.</p>
+</td>    
+</tr>
+
+<tr>
+<td>
+<p>+<code>geodcatap:serviceType</code></p>
+</td>
+<td>
+<p><a href="#DataService.type">Data Service</a></p>
+</td>
+<td>
+<p>INSPIRE Spatial Data Service Types [[INSPIRE-SDST]]</p>
+</td>
+<td>
+<p><a href="http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType">http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType</a></p>
+</td>
+<td>
+<p>GeoDCAT-AP extension.</p>
+</td>
+</tr>
+
+<tr>
+<td>
 <p>+<code>dct:spatial</code></p>
 </td>
 <td>
@@ -476,8 +532,6 @@
 <p>The use of this property for Data Services is a GeoDCAT-AP extension.</p>
 </td>
 </tr>
-
-<!-- Subject -->
 
 <tr>
 <td>
@@ -517,62 +571,6 @@
 </td>
 <td>
 <p>The list of terms in the ADMS publisher type vocabulary is included in the [[ADMS]] specification</p>
-</td>
-</tr>
-
-<tr>
-<td>
-<p>+<code>geodcatap:resourceType</code></p>
-</td>
-<td>
-<p><a href="#Dataset.resourcetype">Dataset</a></p>
-<p><a href="#DatasetSeries.resourcetype">Dataset Series</a></p>
-<p><a href="#DataService.type">Data Service</a></p>
-</td>
-<td>
-<p>INSPIRE Resource Types [[INSPIRE-RT]]</p>
-</td>
-<td>
-<p><a href="http://inspire.ec.europa.eu/metadata-codelist/ResourceType">http://inspire.ec.europa.eu/metadata-codelist/ResourceType</a></p>
-</td>
-<td>
-<p>GeoDCAT-AP extension.</p>
-</td>
-</tr>
-
-<tr>
-<td>
-<p>+<code>geodcatap:serviceCategory</code></p>
-</td>
-<td>
-<p><a href="#DataService.servicecategory">Data Service</a></p>
-</td>
-<td>
-<p>INSPIRE Spatial Data Service Categories [[INSPIRE-SDSC]]</p>
-</td>
-<td>
-<p><a href="http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory">http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory</a></p>
-</td>
-<td>
-<p>GeoDCAT-AP extension.</p>
-</td>
-</tr>
-
-<tr>
-<td>
-<p>+<code>geodcatap:serviceType</code></p>
-</td>
-<td>
-<p><a href="#DataService.type">Data Service</a></p>
-</td>
-<td>
-<p>INSPIRE Spatial Data Service Types [[INSPIRE-SDST]]</p>
-</td>
-<td>
-<p><a href="http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType">http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType</a></p>
-</td>
-<td>
-<p>GeoDCAT-AP extension.</p>
 </td>
 </tr>
 
