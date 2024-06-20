@@ -6,12 +6,12 @@
 
 <h2>Objectives</h2>
 
-<p>The objective of this work is to define an <em>RDF syntax</em> that can be used for the exchange of descriptions of <em>spatial</em> datasets, dataset series, and services among data portals. The RDF syntax should extend the DCAT Application Profile for data portals in Europe [[DCAT-AP]].</p>
+<p>The objective of this work is to define an <em>RDF syntax</em> that can be used for the exchange of descriptions of <em>spatial</em> datasets, dataset series, and services among data portals. The RDF syntax should extend the DCAT Application Profile for data portals in Europe [[DCAT-AP-3]].</p>
 
 <ul>
-<li><p>To provide an RDF syntax binding for the <em>union</em> of the elements in the INSPIRE metadata schema [[INSPIRE-MD-REG]], [[INSPIRE-MD]] and the core profile of ISO 19115:2003 [[ISO-19115]]. The guiding design principle is to make the resulting RDF syntax as simple as possible; thereby maximally using existing RDF vocabularies – such as the Dublin Core [[DCTERMS]] and [[DCAT-AP]] –, and as much as possible avoiding minting new terms. The defined syntax binding must enable the conversion of metadata records <em>from</em> ISO 19115 / INSPIRE <em>to</em> a harmonised RDF representation. The ability to convert metadata records from RDF to ISO 19115 / INSPIRE is not a requirement.</p></li>
+<li><p>To provide an RDF syntax binding for the <em>union</em> of the elements in the INSPIRE metadata schema [[INSPIRE-MD-REG]], [[INSPIRE-MD]] and the core profile of ISO 19115:2003 [[ISO-19115]]. The guiding design principle is to make the resulting RDF syntax as simple as possible; thereby maximally using existing RDF vocabularies – such as the Dublin Core [[DCTERMS]] and [[DCAT-AP-3]] –, and as much as possible avoiding minting new terms. The defined syntax binding must enable the conversion of metadata records <em>from</em> ISO 19115 / INSPIRE <em>to</em> a harmonised RDF representation. The ability to convert metadata records from RDF to ISO 19115 / INSPIRE is not a requirement.</p></li>
 <!--
-<li><p>To formulate recommendations to the Working Group dealing with the revision of the [[DCAT-AP]], to maximally align [[DCAT-AP]] and GeoDCAT-AP.</p></li>
+<li><p>To formulate recommendations to the Working Group dealing with the revision of the [[DCAT-AP-3]], to maximally align [[DCAT-AP-3]] and GeoDCAT-AP.</p></li>
 -->
 <li><p>To update the reference XSLT implementation [[GeoDCAT-XSLT]] of the mappings defined in the GeoDCAT-AP specification.</p></li>
 <li><p>To take into account and refer to alignment of relevant controlled vocabularies (e.g., the alignments between GEMET, INSPIRE themes, EuroVoc carried out by the Publications Office of the EU [[EUV-EUROVOC]]).</p></li>
@@ -34,7 +34,7 @@
 <!--
 <p>The basic use case that GeoDCAT-AP intends to enable is a cross-domain data portal search for datasets, as documented in the DCAT-AP specification, version 3.x.x [[DCAT-AP-3]]. GeoDCAT-AP will make it easier to share descriptions of spatial datasets between spatial data portals and general data portals, and thus help increase public and cross-sector access to such high value datasets. The datasets could include:</p>
 -->
-<p>The basic use case that GeoDCAT-AP intends to enable is a cross-domain data portal search for datasets, as documented in the DCAT-AP specification [[DCAT-AP]]. GeoDCAT-AP will make it easier to share descriptions of spatial datasets between spatial data portals and general data portals, and thus help increase public and cross-sector access to such high value datasets. The datasets could include:</p>
+<p>The basic use case that GeoDCAT-AP intends to enable is a cross-domain data portal search for datasets, as documented in the DCAT-AP specification [[DCAT-AP-3]]. GeoDCAT-AP will make it easier to share descriptions of spatial datasets between spatial data portals and general data portals, and thus help increase public and cross-sector access to such high value datasets. The datasets could include:</p>
 
 <dl>
 <dt>Datasets on the INSPIRE Geoportal</dt>
@@ -43,21 +43,21 @@
 -->
 <dd><p>The <a href="http://inspire-geoportal.ec.europa.eu/">INSPIRE Geoportal</a> aggregates metadata for over 100k datasets across Europe. It provides the means to search for spatial data sets and spatial data services, and subject to access restrictions, to view spatial data sets from the EU Member States within the framework of the INSPIRE Directive. The metadata stored on this portal is structured according to the INSPIRE Metadata Technical Guidelines [[INSPIRE-MD]]. In order to maximise visibility and re-use, spatial datasets could also be listed on general-purpose Open Data Portals, such as the <a href="http://data.europa.eu/euodp/">European Union Open Data Portal</a> (EU ODP) and the <a href="http://data.europa.eu/europeandataportal/">European Data Portal</a> (EDP).</p></dd>
 <dt>Datasets on national <abbr title="Spatial Data Infrastructures">SDIs</abbr></dt>
-<dd><p>GeoDCAT-AP would facilitate the integration of SDIs operated by EU Member States with any data catalogue able to consume [[DCAT-AP]]-compliant metadata.</p></dd>
+<dd><p>GeoDCAT-AP would facilitate the integration of SDIs operated by EU Member States with any data catalogue able to consume [[DCAT-AP-3]]-compliant metadata.</p></dd>
 <dt>General geospatial datasets</dt>
 <dd><p>The geospatial community shares a common background and makes consistent use of consolidated standards and technologies. In particular, as far as metadata are concerned, it is widespread to use standards like [[ISO-19115]] / [[ISO-19139]], for the representation and encoding of metadata, and OGC’s [[?CSW]] (Catalog Service for the Web) for accessing and querying metadata records. These standards are also those currently recommended in INSPIRE.</p></dd>
 </dl>
 
-<p>An additional RDF syntax for INSPIRE and ISO 19115 metadata elements is beneficial, especially when other data portals support the [[DCAT-AP]] metadata elements only.</p>
-<p>Conversion rules to RDF syntax would allow Member States to maintain their collections of INSPIRE-relevant datasets following the INSPIRE Metadata Technical Guidelines [[INSPIRE-MD]], while at the same time publishing these collections on [[DCAT-AP]]-conformant data portals. A conversion to RDF syntax – using for example the GeoDCAT-AP XSLT script [[GeoDCAT-XSLT]] - allows additional metadata elements to be displayed on general-purposed data portals, provided that such data portals are capable of displaying additional metadata elements. Furthermore, data portals are frequently complemented by a triple store, making the full set of GeoDCAT-AP metadata queryable through a SPARQL endpoint [[SPARQL11-QUERY]].</p>
+<p>An additional RDF syntax for INSPIRE and ISO 19115 metadata elements is beneficial, especially when other data portals support the [[DCAT-AP-3]] metadata elements only.</p>
+<p>Conversion rules to RDF syntax would allow Member States to maintain their collections of INSPIRE-relevant datasets following the INSPIRE Metadata Technical Guidelines [[INSPIRE-MD]], while at the same time publishing these collections on [[DCAT-AP-3]]-conformant data portals. A conversion to RDF syntax – using for example the GeoDCAT-AP XSLT script [[GeoDCAT-XSLT]] - allows additional metadata elements to be displayed on general-purposed data portals, provided that such data portals are capable of displaying additional metadata elements. Furthermore, data portals are frequently complemented by a triple store, making the full set of GeoDCAT-AP metadata queryable through a SPARQL endpoint [[SPARQL11-QUERY]].</p>
 
 </section>
 
-<section id="supported tooling">
+<section id="supported-tooling">
 
 <h2>Supported tooling</h2>
 
-<p> To support the trasnformation from INSPIRE metadata to GeoDCAT-AP compliant metadata an XSLT tool was developed. This tool has been updated to trasnform data to be compliant with GeoDCAT-AP 3.0.0. The GeoDCAT-AP XSLT can be found on <a href="https://github.com/SEMICeu/iso-19139-to-dcat-ap/tree/master">this GitHub repository</a>. The XSLT can be run directly on the ouput of a CSW or on single metadata records, by using any of the programming languages supporting XSLT conversion. Additionally, a proof-of-concept API has been developed to facilitate the testing of the XSLT on single metadata records or on top of a CSW endpoint. </p>
+<p>To support the transformation from INSPIRE metadata to GeoDCAT-AP compliant metadata an XSLT tool was developed. This tool has been updated to transform data to be compliant with GeoDCAT-AP 3.0.0. The GeoDCAT-AP XSLT can be found on <a href="https://github.com/SEMICeu/iso-19139-to-dcat-ap/tree/dev">the <code>dev</code> branch of the GitHub repository</a>. The XSLT can be run directly on the output of a CSW or on single metadata records, by using any of the programming languages supporting XSLT conversion. Additionally, a proof-of-concept API has been developed to facilitate the testing of the XSLT on single metadata records or on top of a CSW endpoint.</p>
 
 </section>
 
@@ -80,7 +80,7 @@
 <p>The overall objective of GeoDCAT-AP is twofold:</p>
 
 <ol>
-<li><p>Provide a [[DCAT-AP]]-conformant representation of geospatial metadata.</p></li>
+<li><p>Provide a [[DCAT-AP-3]]-conformant representation of geospatial metadata.</p></li>
 <li><p>Provide an as much as possible comprehensive RDF-based representation of geospatial metadata, based on widely used vocabularies, trying, at the same time, to avoid semantic loss and to promote cross-domain re-use.</p></li>
 <li><p>Ensure backward compatibiliy with previous versions of GeoDCAT-AP.</p></li>
 </ol>
@@ -90,8 +90,8 @@
 <p>Note that point (1) implies that:</p>
 
 <ul>
-<li><p>GeoDCAT-AP must include, at least, all the mandatory [[DCAT-AP]] elements.</p></li>
-<li><p>Vocabularies different from [[DCAT-AP]] can be used only for those geospatial metadata elements not supported in [[DCAT-AP]].</p></li>
+<li><p>GeoDCAT-AP must include, at least, all the mandatory [[DCAT-AP-3]] elements.</p></li>
+<li><p>Vocabularies different from [[DCAT-AP-3]] can be used only for those geospatial metadata elements not supported in [[DCAT-AP-3]].</p></li>
 </ul>
 
 <p>Another key criterion was to base as much as possible the defined alignments on existing practices, in particular those contributed by the GeoDCAT-AP WG. The objective was to build upon experiences having already addressed issues in scope of GeoDCAT-AP, and to avoid a negative impact on existing implementations.</p>
@@ -150,7 +150,7 @@
 <!---
 <p>The alignments defined in the current version of GeoDCAT-AP are the result of an iterative revision process, following the criteria illustrated in the previous sections and the review of the GeoDCAT-AP WG.</p>
 
-<p>The work started with the review of the suite of specifications concerning the INSPIRE profile of [[DCAT-AP]] (INSPIRE+DCAT-AP) [[INSPIRE-DCAT]], and of the preliminary proposals concerning the metadata elements not covered by INSPIRE+DCAT-AP.</p>
+<p>The work started with the review of the suite of specifications concerning the INSPIRE profile of [[DCAT-AP-3]] (INSPIRE+DCAT-AP) [[INSPIRE-DCAT]], and of the preliminary proposals concerning the metadata elements not covered by INSPIRE+DCAT-AP.</p>
 
 <p>In two specific cases, feedback has been asked to relevant standardisation bodies, in order to validate the proposal made in GeoDCAT-AP. In particular, this concerned feedback provided by the W3C Provenance Working Group on the use of the W3C PROV ontology [[PROV-O]] to specify responsible party roles and conformance results (data quality).</p>
 
@@ -220,13 +220,13 @@
 </td>
 <td><code>dct:title</code> (M)</td>
 <td>
-<p>-</p>
-<p>(<code>dcat:Catalog</code> (M))</p>
-<p>(<code>dcat:Dataset</code> (M))</p>
-<p>(<code>dcat:DatasetSeries</code> (M))</p>
-<p>(<code>dcat:DataService</code> (O))</p>
+
+<p><code>dcat:Catalog</code></p>
+<p><code>dcat:Dataset</code></p>
+<p><code>dcat:DatasetSeries</code></p>
+<p><code>dcat:DataService</code></p>
 </td>
-<td><code>rdf:PlainLiteral</code></td>
+<td><code>rdfs:Literal</code></td>
 <td>See <a href="#resource-title---dataset-title"></a></td>
 </tr>
 
@@ -237,13 +237,13 @@
 </td>
 <td><code>dct:description</code> (M)</td>
 <td>
-<p>-</p>
-<p>(<code>dcat:Catalog</code> (M))</p>
-<p>(<code>dcat:Dataset</code> (M))</p>
-<p>(<code>dcat:DatasetSeries</code> (M))</p>
-<p>(<code>dcat:DataService</code> (O))</p>
+
+<p><code>dcat:Catalog</code></p>
+<p><code>dcat:Dataset</code></p>
+<p><code>dcat:DatasetSeries</code></p>
+<p><code>dcat:DataService</code></p>
 </td>
-<td><code>rdf:PlainLiteral</code></td>
+<td><code>rdfs:Literal</code></td>
 <td>See <a href="#resource-abstract---abstract-describing-the-dataset"></a></td>
 </tr>
 
@@ -257,11 +257,11 @@
 <p>(see also binding for GeoDCAT-AP Extended)</p>
 </td>
 <td>
-<p>-</p>
-<p>(<code>dcat:Catalog</code> (M))</p>
-<p>(<code>dcat:Dataset</code> (M))</p>
-<p>(<code>dcat:DatasetSeries</code> (M))</p>
-<p>(<code>dcat:DataService</code> (0))</p>
+
+<p><code>dcat:Catalog</code></p>
+<p><code>dcat:Dataset</code></p>
+<p><code>dcat:DatasetSeries</code></p>
+<p><code>dcat:DataService</code></p>
 </td>
 <td>
 <p><code>rdfs:Class</code></p>
@@ -293,9 +293,9 @@
 <p><code>dcat:endpointDescription</code></p>
 </td>
 <td>
-<p>-</p>
-<p>(<code>dcat:Catalog</code> (M))</p>
-<p>(<code>dcat:DataService</code> (O))</p>
+
+<p><code>dcat:Catalog</code></p>
+<p><code>dcat:DataService</code></p>
 </td>
 <td>
 <code>foaf:Document</code>
@@ -313,8 +313,8 @@
 </td>
 <td><code>dcat:landingPage</code> (O)</td>
 <td>
-<p><code>dcat:Dataset</code> (M)</p>
-<p><code>dcat:DatasetSeries</code> (M)</p>
+<p><code>dcat:Dataset</code></p>
+<p><code>dcat:DatasetSeries</code></p>
 </td>
 <td><code>foaf:Document</code></td>
 <td>See <a href="#resource-locator---on-line-resource"></a>.</td>
@@ -327,7 +327,7 @@
 </blockquote>
 </td>
 <td><code>dcat:accessURL</code> (M)</td>
-<td><code>dcat:Distribution</code> (R)</td>
+<td><code>dcat:Distribution</code></td>
 <td><code>rdfs:Resource</code></td>
 <td>See <a href="#resource-locator---on-line-resource"></a>. Property <code>dcat:accessURL</code> is also used whenever the resource locator points to a service endpoint.</td>
 </tr>
@@ -340,9 +340,9 @@
 </td>
 <td><code>foaf:page</code></td>
 <td>
-<p>-</p>
-<p>(<code>dcat:Dataset</code> (M))</p>
-<p>(<code>dcat:DatasetSeries</code> (M))</p>
+
+<p><code>dcat:Dataset</code></p>
+<p><code>dcat:DatasetSeries</code></p>
 </td>
 <td><code>foaf:Document</code></td>
 <td>See <a href="#resource-locator---on-line-resource"></a>.</td>
@@ -355,7 +355,7 @@
 </blockquote>
 </td>
 <td><code>dcat:accessURL</code> (M)</td>
-<td><code>dcat:Distribution</code> (R)</td>
+<td><code>dcat:Distribution</code></td>
 <td><code>rdfs:Resource</code></td>
 <td>See <a href="#resource-locator---on-line-resource"></a>. Property <code>dcat:accessURL</code> is also used whenever the resource locator points to a service endpoint.</td>
 </tr>
@@ -367,7 +367,7 @@
 </blockquote>
 </td>
 <td><code>dcat:accessURL</code> (M)</td>
-<td><code>dcat:Distribution</code> (R)</td>
+<td><code>dcat:Distribution</code></td>
 <td><code>rdfs:Resource</code></td>
 <td>See <a href="#resource-locator---on-line-resource"></a>. Property <code>dcat:accessURL</code> is also used whenever the resource locator points to a service endpoint.</td>
 </tr>
@@ -380,9 +380,8 @@
 </td>
 <td><code>foaf:page</code></td>
 <td>
-<p>-</p>
-<p>(<code>dcat:Dataset</code>)</p>
-<p>(<code>dcat:DatasetSeries</code>)</p>
+<p><code>dcat:Dataset</code></p>
+<p><code>dcat:DatasetSeries</code></p>
 </td>
 <td><code>foaf:Document</code></td>
 <td>See <a href="#resource-locator---on-line-resource"></a>.</td>
@@ -395,9 +394,8 @@
 </td>
 <td><code>dct:identifier</code> (O)</td>
 <td>
-<p>-</p>
-<p>(<code>dcat:Dataset</code> (M))</p>
-<p>(<code>dcat:DatasetSeries</code> (M))</p>
+<p><code>dcat:Dataset</code></p>
+<p><code>dcat:DatasetSeries</code></p>
 </td>
 <td><code>rdfs:Literal</code></td>
 <td>See <a href="#unique-resource-identifier---not-in-iso19115-core"></a>. In RDF, this could also be represented as the URI of the dataseti or of the dataset series.</td>
@@ -408,12 +406,11 @@
 <p>Resource language (C)</p>
 <p>*Dataset language (M)</p>
 </td>
-<td><code>dct:language</code> (O for <code>dcat:Dataset</code> and R for <code>dcat:Catalog</code>)</td>
+<td><code>dct:language</code> (O for <code>dcat:Dataset</code> and <code>dcat:DatasetSeries</code>, R for <code>dcat:Catalog</code>)</td>
 <td>
-<p>-</p>
-<p>(<code>dcat:Dataset</code> (M))</p>
-<p>(<code>dcat:DatasetSeries</code> (M))</p>
-<p>(<code>dcat:Catalog</code> (M))</p>
+<p><code>dcat:Dataset</code></p>
+<p><code>dcat:DatasetSeries</code></p>
+<p><code>dcat:Catalog</code></p>
 </td>
 <td><code>dct:LinguisticSystem</code></td>
 <td>See <a href="#resource-language-and-metadata-language---dataset-language-and-metadata-language"></a>.</td>
@@ -441,8 +438,8 @@
 <p><code>dcat:theme</code> (R)</p>
 <p>(see also binding for GeoDCAT-AP Extended)</p></td>
 <td>
-<p><code>dcat:Dataset</code> (M)</p>
-<p><code>dcat:DatasetSeries</code> (M)</p>
+<p><code>dcat:Dataset</code></p>
+<p><code>dcat:DatasetSeries</code></p>
 </td>
 <td><code>rdfs:Literal</code></td>
 <td>
@@ -459,10 +456,9 @@
 </td>
 <td><code>dct:spatial</code> (O)</td>
 <td>
-<p>-</p>
-<p>(<code>dcat:Catalog</code> (M))</p>
-<p>(<code>dcat:Dataset</code> (M))</p>
-<p>(<code>dcat:DatasetSeries</code> (M))</p>
+<p><code>dcat:Catalog</code></p>
+<p><code>dcat:Dataset</code></p>
+<p><code>dcat:DatasetSeries</code></p>
 </td>
 <td><code>dct:Location</code></td>
 <td>See <a href="#geographic-bounding-box---geographic-location-of-the-dataset-by-4-coordinates-or-by-geographic-identifier"></a> on the preferred format to be used in RDF for the representation of geometries.</td>
@@ -475,9 +471,8 @@
 </td>
 <td><code>dct:temporal</code> (O)</td>
 <td>
-<p>-</p>
-<p>(<code>dcat:Dataset</code> (M))</p>
-<p>(<code>dcat:DatasetSeries</code> (M))</p>
+<p><code>dcat:Dataset</code></p>
+<p><code>dcat:DatasetSeries</code></p>
 </td>
 <td><code>dct:PeriodOfTime</code></td>
 <td>See <a href="#temporal-reference-and-metadata-date-additional-extent-information-for-the-dataset-vertical-and-temporal-and-metadata-date-stamp"></a>.</td>
@@ -488,14 +483,13 @@
 <p>Date of publication (C)</p>
 <p>*Dataset reference date (M) – publication</p>
 </td>
-<td><code>dct:issued</code> (R for <code>dcat:Catalog</code> and O for <code>dcat:Dataset</code>)</td>
+<td><code>dct:issued</code> (R for <code>dcat:Catalog</code> and O for <code>dcat:Dataset</code> and <code>dcat:DatasetSeries</code>)</td>
 <td>
-<p>-</p>
-<p>(<code>dcat:Dataset</code> (M))</p>
-<p>(<code>dcat:DatasetSeries</code> (M))</p>
-<p>(<code>dcat:Catalog</code> (M))</p>
+<p><code>dcat:Dataset</code></p>
+<p><code>dcat:DatasetSeries</code></p>
+<p><code>dcat:Catalog</code></p>
 </td>
-<td><code>xsd:date</code></td>
+<td><code><a href="#TemporalLiteral">Temporal Literal</a></code></td>
 <td>See <a href="#temporal-reference-and-metadata-date-additional-extent-information-for-the-dataset-vertical-and-temporal-and-metadata-date-stamp"></a>.</td>
 </tr>
 
@@ -504,14 +498,13 @@
 <p>Date of last revision (C)</p>
 <p>*Dataset reference date (M) – revision</p>
 </td>
-<td><code>dct:modified</code> (R for <code>dcat:Catalog</code> and O for <code>dcat:Dataset</code>)</td>
+<td><code>dct:modified</code> (R for <code>dcat:Catalog</code> and O for <code>dcat:Dataset</code> and <code>dcat:DatasetSeries</code>)</td>
 <td>
-<p>-</p>
-<p>(<code>dcat:Catalog</code> (M))</p>
-<p>(<code>dcat:Dataset</code> (M))</p>
-<p>(<code>dcat:DatasetSeries</code> (M))</p>
+<p><code>dcat:Catalog</code></p>
+<p><code>dcat:Dataset</code></p>
+<p><code>dcat:DatasetSeries</code></p>
 </td>
-<td><code>xsd:date</code></td>
+<td><code><a href="#TemporalLiteral">Temporal Literal</a></code></td>
 <td>See <a href="#temporal-reference-and-metadata-date-additional-extent-information-for-the-dataset-vertical-and-temporal-and-metadata-date-stamp"></a>.</td>
 </tr>
 
@@ -524,9 +517,8 @@
 <p><code>dcat:spatialResolutionInMeters</code> (O)</p>
 </td>
 <td>
-<p>-</p>
-<p>(<code>dcat:Dataset</code> (M))</p>
-<p>(<code>dcat:DatasetSeries</code> (M))</p>
+<p><code>dcat:Dataset</code></p>
+<p><code>dcat:DatasetSeries</code></p>
 </td>
 <td><code>xsd:decimal</code></td>
 <td>See <a href="#spatial-resolution-spatial-resolution-of-the-dataset"></a>. Property <code>dcat:spatialResolutionInMeters</code> can only be used when spatial resolution is expressed as distance in metres.</td>
@@ -538,10 +530,9 @@
 <p>*Lineage (O)</p>
 </td>
 <td><code>dct:provenance</code> (O)</td>
-<td><p>-</p>
-<p>-</p>
-<p>(<code>dcat:Dataset</code> (M)</p>
-<p>(<code>dcat:DatasetSeries</code> (M)</p>
+<td>
+<p><code>dcat:Dataset</code></p>
+<p><code>dcat:DatasetSeries</code></p>
 </td>
 <td><code>dct:ProvenanceStatement</code></td>
 <td>See <a href="#lineage---lineage"></a>.</td>
@@ -555,9 +546,8 @@
 <td><p><code>dct:conformsTo</code> (O)</p>
 <p>(see also binding for GeoDCAT-AP Extended)</p></td>
 <td>
-<p>-</p>
-<p>(<code>dcat:Dataset</code> (M))</p>
-<p>(<code>dcat:DatasetSeries</code> (M))</p>
+<p><code>dcat:Dataset</code></p>
+<p><code>dcat:DatasetSeries</code></p>
 </td>
 <td><code>dct:Standard</code></td>
 <td>See <a href="#conformity-and-data-quality---not-in-iso19115-core"></a>. <code>dct:conformsTo</code> can be used to specify only one of the cases supported in INSPIRE. i.e., when the degree of conformity is “conformant”.</td>
@@ -576,8 +566,7 @@
 <p>(see also binding for GeoDCAT-AP Extended)</p>
 </td>
 <td><code>rdfs:Resource</code></td>
-<td><p><code>rdf:PlainLiteral</code></p>
-<p><code>xsd:date</code></p></td>
+<td><code><a href="#TemporalLiteral">Temporal Literal</a></code></td>
 <td>See <a href="#conformity-and-data-quality---not-in-iso19115-core"></a>.</td>
 </tr>
 
@@ -588,10 +577,9 @@
 </td>
 <td><code>dct:license</code> (R for <code>dcat:Catalog</code> and <code>dcat:Distribution</code>, O for <code>dcat:DataService</code>)</td>
 <td>
-<p>-</p>
-<p>(<code>dcat:Catalog</code> (M))</p>
-<p>(<code>dcat:Distribution</code> (R))</p>
-<p>(<code>dcat:DataService</code> (O))</p>
+<p><code>dcat:Catalog</code></p>
+<p><code>dcat:Distribution</code></p>
+<p><code>dcat:DataService</code></p>
 </td>
 </td>
 <td><code>dct:LicenseDocument</code></td>
@@ -603,10 +591,9 @@
 <p>Limitations on public access (C)</p>
 <p>*not in ISO&nbsp;19115 core</p>
 </td>
-<td><code>dct:accessRights</code> (O)</td>
+<td><code>dct:accessRights</code> (O), <code>dct:rights</code> (O)</td>
 <td>
-<p>-</p>
-<p>(<code>dcat:DataService</code> (O))</p>
+<p><code>dcat:DataService</code></p>
 </td>
 <td><code>dct:RightsStatement</code></td>
 <td>See <a href="#conditions-for-access-and-use-and-limitations-on-public-access-use-limitation-and-access-other-constraints"></a>.</td>
@@ -622,11 +609,10 @@
 <p><code>dct:creator</code> (O)</p>
 </td>
 <td>
-<p>-</p>
-<p>(<code>dcat:Catalog</code> (M))</p>
+<p><code>dcat:Catalog</code></p>
 </td>
 <td>
-<p><code>dct:Agent</code></p>
+<p><code>foaf:Agent</code></p>
 </td>
 <td rowspan="2">See <a href="#responsible-party-and-metadata-point-of-contact---dataset-responsible-party-and-metadata-point-of-contact"></a>. [[DCAT-AP-3]] supports only 3 of the 11 responsible party roles supported in INSPIRE. GeoDCAT-AP Extended makes use of [[PROV-O]] to specify information concerning provenance not covered in [[DCAT-AP-3]].</td>
 </tr>
@@ -638,14 +624,13 @@
 <p><code>dct:creator</code> (O)</p>
 </td>
 <td>
-<p>-</p>
-<p>(<code>dcat:Dataset</code> (M))</p>
-<p>(<code>dcat:DatasetSeries</code> (M))</p>
+<p><code>dcat:Dataset</code></p>
+<p><code>dcat:DatasetSeries</code></p>
 </td>
 <td>
-<p><code>dct:Agent</code></p>
+<p><code>foaf:Agent</code></p>
 <p><code>vcard:Kind</code></p>
-<p><code>dct:Agent</code></p>
+<p><code>foaf:Agent</code></p>
 </td>
 </tr>
 
@@ -655,8 +640,8 @@
 <p>*Distribution format (O)</p>
 </td>
 <td><code>dct:format</code> (R), <code>dcat:mediaType</code> (O)</td>
-<td><code>dcat:Distribution</code> (R)</td>
-<td><code>dc:MediaTypeOrExtent</code></td>
+<td><code>dcat:Distribution</code></td>
+<td><code>dct:MediaTypeOrExtent</code></td>
 <td>See <a href="#encoding---distribution-format"></a>. See controlled vocabularies for encoding in <a href="#controlled-vocabularies-to-be-used"></a>.</td>
 </tr>
 
@@ -667,8 +652,8 @@
 </td>
 <td><code>dct:accrualPeriodicity</code> (O)</td>
 <td>
-<p><code>dctype:Collection</code></p>
-<p>(<code>dcat:Dataset</code> (M))</p>
+<p><code>dcat:Dataset</code></p>
+<p><code>dcat:DatasetSeries</code></p>
 </td>
 <td><code>dct:Frequency</code></td>
 <td>See <a href="#maintenance-information---not-in-iso19115-core"></a>.</td>
@@ -677,8 +662,8 @@
 <tr>
 <td><em>*Metadata standard</em></td>
 <td><code>dct:conformsTo</code> (R)</td>
-<td><p>-</p>
-<p>(<code>dcat:CatalogRecord</code> (O))</p></td>
+<td>
+<p><code>dcat:CatalogRecord</code></p></td>
 <td><code>dct:Standard</code></td>
 <td>See <a href="#metadata-standard-name-metadata-standard-version"></a>. This element, not existing in ISO 19115, is just meant to provide the context for the specification of the metadata standard name and version.</td>
 </tr>
@@ -686,9 +671,9 @@
 <tr>
 <td>*Metadata standard name (O)</td>
 <td><code>dct:title</code></td>
-<td><p>-</p>
-<p>(<code>dct:Standard</code> (O))</p></td>
-<td><code>rdf:PlainLiteral</code></td>
+<td>
+<p><code>dct:Standard</code></p></td>
+<td><code>rdfs:Literal</code></td>
 <td>See <a href="#metadata-standard-name-metadata-standard-version"></a>.</td>
 </tr>
 
@@ -696,8 +681,7 @@
 <td>*Metadata standard version (O)</td>
 <td><code>owl:versionInfo</code></td>
 <td>
-<p>-</p>
-<p>(<code>dct:Standard</code> (O))</p>
+<p><code>dct:Standard</code></p>
 </td>
 <td><code>rdfs:Literal</code></td>
 <td>See <a href="#metadata-standard-name-metadata-standard-version"></a>. This can be part of the information specified for metadata standard name.</td>
@@ -709,9 +693,9 @@
 <p>*Metadata date stamp (M)</p>
 </td>
 <td><code>dct:modified</code> (M)</td>
-<td><p>-</p>
-<p>(<code>dcat:CatalogRecord</code> (O))</p></td>
-<td><code>xsd:date</code></td>
+<td>
+<p><code>dcat:CatalogRecord</code></p></td>
+<td><code><a href="#TemporalLiteral">Temporal Literal</a></code></td>
 <td>See <a href="#temporal-reference-and-metadata-date-additional-extent-information-for-the-dataset-vertical-and-temporal-and-metadata-date-stamp"></a>.</td>
 </tr>
 
@@ -722,8 +706,7 @@
 </td>
 <td><code>dct:language</code> (O)</td>
 <td>
-<p>-</p>
-<p>(<code>dcat:CatalogRecord</code> (O))</p>
+<p><code>dcat:CatalogRecord</code></p>
 </td>
 <td><code>dct:LinguisticSystem</code></td>
 <td>See <a href="#resource-language-and-metadata-language---dataset-language-and-metadata-language"></a>.</td>
@@ -1083,7 +1066,7 @@
 <p>(<code>dcat:CatalogRecord</code> (O))</p>
 <p>(<code>dcat:DataService</code> (O))</p>
 </td>
-<td><code>dct:Agent</code></td>
+<td><code>foaf:Agent</code></td>
 <td rowspan="4">See <a href="#responsible-party-and-metadata-point-of-contact---dataset-responsible-party-and-metadata-point-of-contact"></a>.</td>
 </tr>
 
@@ -1117,7 +1100,7 @@
 <p>(<code>dcat:CatalogRecord</code> (O))</p>
 <p>(<code>dcat:DataService</code> (O))</p>
 </td>
-<td><code>dct:Agent</code></td>
+<td><code>foaf:Agent</code></td>
 </tr>
 
 <tr>
@@ -1789,7 +1772,7 @@
 <li>The original mapping rules have been updated in case the resource locator points to a service endpoint.</li>
 <li>Property <code>foaf:homepage</code> has been <a href="#data-service-homepage">deprecated</a>, and replaced by property <code>dcat:endointURL</code> to specify resource locators for services.</li>
 <li>The mapping has been complemented with two additional properties, namely, <code>dcat:endpointDescription</code> and <code>dct:conformsTo</code>.</li>
-<li>The mappings to properties <code>dcat:endpointURL</code> and <code>dcat:endpointURL</code> have been moved to the core mapping profile of GeoDCAT-AP, as they are both part of [[DCAT-AP-20200608]], whereas the mapping to <code>dct:conformsTo</code> is available only in the extended mapping profile.</li>
+<li>The mappings to properties <code>dcat:endpointURL</code> and <code>dcat:endpointDescription</code> have been moved to the core mapping profile of GeoDCAT-AP, as they are both part of [[DCAT-AP-20200608]], whereas the mapping to <code>dct:conformsTo</code> is available only in the extended mapping profile.</li>
 </ul>
 </aside>
 -->
@@ -3102,9 +3085,9 @@ prov:wasUsedBy [
 <p>In particular, the mapping has been aligned with [[INSPIRE-MD-20170302]], which defined new encoding rules for use and access limitations.</p>
 </aside>
 -->
-<p>In [[DCAT-AP-3]], licensing information is specified on (a) data catalogues (services) and on (b) the distribution(s) of a dataset, and not on the dataset itself. The principle is that different dataset distributions may be associated with different licensing terms. Moreover, [[DCAT-AP-3]] recommends the use of <code>dct:accessRights</code> for specifying access conditions.</p>
+<p>In [[DCAT-AP-3]], licensing information is specified on (a) data catalogues (services) and on (b) the distribution(s) of a dataset, and not on the dataset itself. The principle is that different dataset distributions may be associated with different licensing terms. Moreover, [[DCAT-AP-3]] recommends the use of <code>dct:accessRights</code> for specifying access conditions. Both licenses and access rights should be indicated by their corresponding URIs.</p>
 
-<p>Based on this, GeoDCAT-AP specifies use and access limitations by using, respectively, <code>dct:license</code> and <code>dct:accessRights</code>. These properties take as value the URI of the use / access limitations, when available. Otherwise, since the range of these properties is not a literal, but, respectively, classes <code>dct:LicenseDocument</code> and <code>dct:RightsStatement</code>, the free-text content of the corresponding ISO 19115 / INSPIRE metadata elements can be expressed by using <code>dct:description</code>.</p>
+<p>Based on this, GeoDCAT-AP specifies use and access limitations by using, respectively, <code>dct:license</code> and <code>dct:accessRights</code> whenever the value is available as a URI. Otherwise, since the range of these properties is not a literal, but, respectively, classes <code>dct:LicenseDocument</code> and <code>dct:RightsStatement</code>, the free-text content of the corresponding ISO 19115 / INSPIRE metadata elements can be expressed using <code>dct:description</code> on the <code>dct:RightsStatement</code> instance, connected using the <code>dct:rights</code> property.</p>
 <!--
 <aside class="note">
 <p>It is worth noting that, for specifying use and access limitations, [[INSPIRE-MD-20170302]] recommends the use of the relevant URI sets operated by the INSPIRE Registry - namely, [[INSPIRE-CAU]], for two cases of use limitations (&ldquo;no conditions apply&rdquo; and &ldquo;conditions unknown&rdquo;), and [[INSPIRE-LPA]], for access limitations.</p>
@@ -3118,10 +3101,17 @@ prov:wasUsedBy [
 -->
 <aside class="example" id="ex-mapping-conditions-for-access-and-use" title="Conditions for access and use">
 
-<p>Resource metadata in GeoDCAT-AP:</p>
+<p>Resource metadata in GeoDCAT-AP (using URIs for use and access limitations):</p>
 
 <pre>[] dcat:distribution [ a dcat:Distribution ;
-  dct:license [ a dct:LicenseDocument ;
+  dct:license &lt;https://creativecommons.org/licenses/by/4.0/&gt; ;
+  dct:accessRights &lt;https://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations&gt; ;
+] .</pre>
+
+<p>Resource metadata in GeoDCAT-AP, free-text version:</p>
+
+<pre>[] dcat:distribution [ a dcat:Distribution ;
+  dct:rights [ a dct:RightsStatement ;
     dct:description &quot;&quot;&quot;
         The dataset contains parts which are restricted 
         by the data providers and not to be made public. 
@@ -3130,18 +3120,43 @@ prov:wasUsedBy [
         the file WISE_WFD_ReferenceSpatialDataSets_2020-04-02.pdf 
         which is provided together with the data.    
       &quot;&quot;&quot;@en ] ;
-  dct:accessRights [ a dct:RightsStatement ;
+  dct:rights [ a dct:RightsStatement ;
     dct:description &quot;&quot;&quot;
         public access limited according to Article 13(1)(b) 
 	of the INSPIRE Directive
       &quot;&quot;&quot;@en ] ] .</pre>
 
-<p>Resource metadata in GeoDCAT-AP (using URIs for use and access limitations):</p>
+<p>Resource metadata in ISO 19139 (using URIs for use and access limitations):</p>
 
-<pre>[] dcat:distribution [ a dcat:Distribution ;
-  dct:license &lt;https://creativecommons.org/licenses/by/4.0/&gt; ;
-  dct:accessRights &lt;https://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations&gt; ;
-] .</pre>
+<pre>&lt;gmd:MD_Metadata&gt;
+  ...
+  &lt;gmd:MD_LegalConstraints&gt;
+    &lt;gmd:useConstraints&gt;
+      &lt;gmd:MD_RestrictionCode
+        codeList=&quot;http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_RestrictionCode&quot;
+        codeListValue=&quot;otherRestrictions&quot;/&gt;
+    &lt;/gmd:useConstraints&gt;
+    &lt;gmd:otherConstraints&gt;
+      &lt;gmx:Anchor xlink:href=&quot;https://creativecommons.org/licenses/by/4.0/&quot;&gt;
+        CC-BY 4.0
+      &lt;/gmx:Anchor&gt;
+    &lt;/gmd:otherConstraints&gt;
+  &lt;/gmd:MD_LegalConstraints&gt;
+  ...
+  &lt;gmd:MD_LegalConstraints&gt;
+    &lt;gmd:accessConstraints&gt;
+      &lt;gmd:MD_RestrictionCode
+        codeList=&quot;http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_RestrictionCode&quot;
+        codeListValue=&quot;otherRestrictions&quot;/&gt;
+    &lt;/gmd:accessConstraints&gt;
+    &lt;gmd:otherConstraints&gt;
+      &lt;gmx:Anchor xlink:href=&quot;https://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations&quot;&gt;
+        no limitations to public access
+      &lt;/gmx:Anchor&gt;
+    &lt;/gmd:otherConstraints&gt;
+  &lt;/gmd:MD_LegalConstraints&gt;
+  ...
+&lt;/gmd:MD_Metadata&gt;</pre>
 
 <p>Resource metadata in ISO 19139:</p>
 
@@ -3176,38 +3191,6 @@ prov:wasUsedBy [
         public access limited according to Article 13(1)(b) 
 	of the INSPIRE Directive
       &lt;/gco:CharacterString&gt;
-    &lt;/gmd:otherConstraints&gt;
-  &lt;/gmd:MD_LegalConstraints&gt;
-  ...
-&lt;/gmd:MD_Metadata&gt;</pre>
-
-<p>Resource metadata in ISO 19139 (using URIs for use and access limitations):</p>
-
-<pre>&lt;gmd:MD_Metadata&gt;
-  ...
-  &lt;gmd:MD_LegalConstraints&gt;
-    &lt;gmd:useConstraints&gt;
-      &lt;gmd:MD_RestrictionCode
-        codeList=&quot;http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_RestrictionCode&quot;
-        codeListValue=&quot;otherRestrictions&quot;/&gt;
-    &lt;/gmd:useConstraints&gt;
-    &lt;gmd:otherConstraints&gt;
-      &lt;gmx:Anchor xlink:href=&quot;https://creativecommons.org/licenses/by/4.0/&quot;&gt;
-        CC-BY 4.0
-      &lt;/gmx:Anchor&gt;
-    &lt;/gmd:otherConstraints&gt;
-  &lt;/gmd:MD_LegalConstraints&gt;
-  ...
-  &lt;gmd:MD_LegalConstraints&gt;
-    &lt;gmd:accessConstraints&gt;
-      &lt;gmd:MD_RestrictionCode
-        codeList=&quot;http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_RestrictionCode&quot;
-        codeListValue=&quot;otherRestrictions&quot;/&gt;
-    &lt;/gmd:accessConstraints&gt;
-    &lt;gmd:otherConstraints&gt;
-      &lt;gmx:Anchor xlink:href=&quot;https://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations&quot;&gt;
-        no limitations to public access
-      &lt;/gmx:Anchor&gt;
     &lt;/gmd:otherConstraints&gt;
   &lt;/gmd:MD_LegalConstraints&gt;
   ...
@@ -4222,7 +4205,7 @@ prov:wasUsedBy [
 <tr>
 <td>asNeeded</td>
 <td>-</td>
-<td>-</td>
+<td>AS_NEEDED</td>
 </tr>
 
 <tr>
@@ -4234,7 +4217,7 @@ prov:wasUsedBy [
 <tr>
 <td>notPlanned</td>
 <td>-</td>
-<td>-</td>
+<td>NOT_PLANNED</td>
 </tr>
 
 <tr>
