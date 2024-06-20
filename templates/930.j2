@@ -5,10 +5,16 @@
     var respecConfig = {
       edDraftURI: "{{metadata.navigation.self}}",
       latestVersion: "{{metadata.navigation.prev}}",
-      specStatus: "LD",
+      specStatus: "base",
       publishDate: "{{ metadata.issued }}",
       editors: myeditors,
       authors: myauthors,
+      otherLinks: [
+        {
+          key: "Owners:",
+          data: myowners
+        }
+      ],
       github: "SEMICeu/DCAT-AP",
       shortName: "{{metadata.title}}",
       xref: "web-platform",
@@ -20,7 +26,7 @@
         width: 154,
         height: 140,
         id: "semic-logo",
-      }],
+      },],
       generatedSubtitle: "",
       additionalCopyrightHolders: "",
       localBiblio: {
@@ -62,6 +68,16 @@
         "DCAT-AP": {
           "href":"https://semiceu.github.io/DCAT-AP/releases/3.0.0/",
           "title":"DCAT-AP, a DCAT profile for European data portals",
+          "publisher":"European Commission"
+        },
+        "GEODCAT-AP": {
+          "href":"https://semiceu.github.io/GEODCAT-AP/releases/3.0.0/",
+          "title":"GEODCAT-AP, a DCAT-AP profile for geospatial datasets",
+          "publisher":"European Commission"
+        },
+        "GEODCAT-AP-2.0.0": {
+          "href":"https://semiceu.github.io/GEODCAT-AP/releases/2.0.0/",
+          "title":"GEODCAT-AP, a DCAT-AP profile for geospatial datasets",
           "publisher":"European Commission"
         },
         "PSI": {
@@ -107,18 +123,27 @@
 {% block introduction %}
 <h3>Context</h3>
 
-This vocabulary is <strong>supporting</strong> GeoDCAT-AP, a specialisation of the DCAT application profile for European data portals [[DCAT-AP]] for geospatial data. 
+This vocabulary is <strong>supporting</strong> GeoDCAT-AP [[GEODCAT-AP]], a specialisation of the DCAT application profile for European data portals [[DCAT-AP]] for geospatial data. 
 The terms defined in this namespace are defined as broad as possible for wider reuse but are scoped to the needs of GeoDCAT-AP. 
 All terms in this vocabulary have therefore a strong connection with GeoDCAT-AP.
-<p/>
 
 
 <h3>Revision history</h3>
 
+Up to GeoDCAT-AP 2.0.0 [[GEODCAT-AP-2.0.0]] this vocabulary and the DCAT-AP application profile for geospatial datasets where combined in a single document. 
+In order to facilitate the reuse of the defined terms in a broader context than GEODCAT-AP this specification with solely the terms defined in the namespace 
+<code>http://data.europa.eu/930</code> is created and published.
 
-<p class="ednote" title="DOMAIN">
-The domain is set to rdfs:Resource while these properties are only meaningful with DCAT ecosystem. Suggestion to  change the domain to dcat:Resource. The problem is that dcat:Distribution not a subclass is from dcat:Resource. 
-That would possibly limit the reuse.
+<p>
+This reuse objective resulted in wideing the domain and ranges of the properties. 
+In case the properties could be applied to any catalogued resource they are set to dcat:Resource.
+Where needed or possible, the range has been even further broadened to rdfs:Resource. 
+This is because according to DCAT the class dcat:Distribution not a subclass is from dcat:Resource. 
+</p>
+
+<p>
+The creation of  GEODCAT-AP 3 also applied the SEMIC Style Guide. 
+This resulted in the creation of explicit subproperties which where implictly present in GEODCAT-AP 2.
 </p>
 
 
@@ -172,7 +197,7 @@ The namespace for this vocabulary is <code>http://data.europa.eu/930/</code> .
 {% endblock %}
 
 {% block deprecation %}
-  {% include "dcatap-deprecated.j2" ignore missing %}
+  {% include "930-deprecated.j2" ignore missing %}
 {% endblock %}
 
 
