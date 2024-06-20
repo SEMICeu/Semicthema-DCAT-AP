@@ -547,8 +547,9 @@
             </div>
         {% endif %}
 
+                   {% include "example." +  entity.label[language]| replace(" ","") |urlencode  + ".j2" ignore missing %}
+
 	{% if entity.rawTags['example'] %} 
-                   
                    {% include "example." +  entity.label[language]| replace(" ","") |urlencode  + ".j2" ignore missing %}
 	{% endif %}  
 
