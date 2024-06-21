@@ -2259,7 +2259,7 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 <p>As far as dataset metadata are concerned, in both [[VOCAB-DCAT-3]] and [[DCAT-AP-3]], a distinction is made only between free keywords and keywords from controlled vocabularies, associated with a URI. For the former, <code>dcat:keyword</code> is used, whereas for the latter <code>dcat:theme</code> (which is a sub-property of <code>dct:subject</code>). Since the INSPIRE Registry operates URI registers for topic categories and INSPIRE spatial data themes, and in order to keep the distinction existing in INSPIRE between topic categories and keywords, the mapping is as follows:</p>
 
 <ul>
-<li><p>Topic category is mapped to <code>dct:subject</code>, and expressed by the corresponding URIs minted for the ISO code list in the INSPIRE Registry – reference register:</p>
+<li><p>Topic category is mapped to <code>geodcatap:topicCategory</code>, and expressed by the corresponding URIs minted for the ISO code list in the INSPIRE Registry – reference register:</p>
 <p><a href="http://inspire.ec.europa.eu/metadata-codelist/TopicCategory">http://inspire.ec.europa.eu/metadata-codelist/TopicCategory</a></p></li>
 <li><p>Keywords not associated with a controlled vocabulary will be mapped to <code>dcat:keyword</code>;</p></li>
 <li><p>INSPIRE spatial data themes are mapped to <code>dcat:theme</code> and expressed by the corresponding URI in the INSPIRE Registry – reference register:</p>
