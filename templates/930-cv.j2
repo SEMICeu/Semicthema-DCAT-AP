@@ -1,10 +1,26 @@
 <section id="controlled-vocs" class="informative">
   <h2>Controlled Vocabularies</h2>
+  The shared use of Controlled Vocabularie is an important aspect in data harmonisation. 
+  This section contains information on the controlled vocabularies (or data instances) that are defined in the namespace <code>http://data.europa.eu/930</code>.
+  And additionally it connects properties that are defined in this namespace with external Controlled Vocabularies to improve the semantical interoperability.
+  
 
-  <div data-include-format="html" data-include-replace="true" data-include="./html/tables/controlled-vocabularies-to-be-used.html"></div>
 
   <h3 id="instances-of-metric">Instances of Metric</h3>
-  For the class Metric the following instances are defined.
+  For the class Metric the following instances are defined in the namespace <code>http://data.europa.eu/930</code>.
 
   {% include "instances-of-metric.html" ignore missing %}
+
+  <h3 id="suggestions-of-cv">Suggested Controlled Vocabularies</h3> 
+  Imposing the use of a controlled vocabulary for a property in the vocabulary is restricting severely its reusability. 
+  The table below is added to increase the insight in the preferred way how to use these properties.
+  <p/>
+  Therefore the table SHOULD be read as a strong suggestion because deviating from the presented choices may lead to conflicts 
+  when using it for datasets that are also described by GeoDCAT-AP.
+  It should be observed that this strong suggestion is also a consequense from the precise semantics of the properties. 
+  Their definitions hint at the usage of a Controlled Vocabulary.
+  Nevertheless it should be noted that the listed Controlled Vocabularies and properties have seperate life cycles. 
+  And that in the future other choices might be presented. 
+
+  {% include "controlled-vocabularies-to-be-used.html" ignore missing %}
 </section>
