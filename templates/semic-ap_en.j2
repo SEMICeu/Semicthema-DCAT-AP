@@ -937,6 +937,12 @@ Past and current contributors are :
 	.simple th[scope=row]{background:inherit;color:inherit;border-top:1px solid #ddd}
 	.simple td{padding:3px 10px;border-top:1px solid #ddd}
 	.simple tr:nth-child(even){background:#f0f6ff}
+    
+    @media (prefers-color-scheme: dark) {
+        .simple th{background:#005a9c94;color:#ddd}
+	    .simple th a{color:#ddd}
+	    .simple tr:nth-child(even){background:#f0f6ff26}
+    }
   </style>
 
     	<link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css">
