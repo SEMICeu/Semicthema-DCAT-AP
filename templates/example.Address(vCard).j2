@@ -1,0 +1,18 @@
+<aside id="ex-address-vcard" class="example" title="Address (vCard)">
+The address in this example is the same of <a href="#ex-address-locn"></a>, but represented by using [[VCARD-RDF]].
+
+For the mapping between [[LOCN]] and [[VCARD-RDF]], see [[LOCN-MAPPING]].
+<pre class="turtle">
+@prefix rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .
+@prefix rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt; .
+@prefix vcard: &lt;http://www.w3.org/2006/vcard/ns#&gt; .
+@prefix xml: &lt;http://www.w3.org/XML/1998/namespace&gt; .
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
+
+[] a vcard:Address ;
+  vcard:country-name "Denmark" ;
+  vcard:locality "Copenhagen" ;
+  vcard:postal-code "1050" ;
+  vcard:region "K" ;
+  vcard:street-address "Kongens Nytorv 6" .</pre>
+</aside>

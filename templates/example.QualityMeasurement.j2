@@ -1,0 +1,30 @@
+<aside id="ex-quality-measurement" class="example" title="Quality Measurement">
+  <pre class="turtle">
+@prefix dqv: &lt;http://www.w3.org/ns/dqv#&gt; .
+@prefix geodcatap: &lt;http://data.europa.eu/930/&gt; .
+@prefix rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .
+@prefix rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt; .
+@prefix resource: &lt;https://some.catalogue/resource/&gt; .
+@prefix sdmx-attribute: &lt;http://purl.org/linked-data/sdmx/2009/attribute#&gt; .
+@prefix xml: &lt;http://www.w3.org/XML/1998/namespace&gt; .
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
+
+resource:a12345 dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+      dqv:isMeasurementOf geodcatap:spatialResolutionAsScale ;
+      dqv:value 0.000001 ] .
+
+resource:b23456 dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+      sdmx-attribute:unitMeasure &lt;http://www.qudt.org/vocab/unit/M&gt; ;
+      dqv:isMeasurementOf geodcatap:spatialResolutionAsDistance ;
+      dqv:value 100.0 ] .
+
+resource:c34567 dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+      sdmx-attribute:unitMeasure &lt;http://www.qudt.org/vocab/unit/DEG&gt; ;
+      dqv:isMeasurementOf geodcatap:spatialResolutionAsAngularDistance ;
+      dqv:value 20.0 ] .
+
+resource:d45678 dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+      sdmx-attribute:unitMeasure &lt;http://www.qudt.org/vocab/unit/M&gt; ;
+      dqv:isMeasurementOf geodcatap:spatialResolutionAsVerticalDistance ;
+      dqv:value 10.0 ] .</pre>
+</aside>

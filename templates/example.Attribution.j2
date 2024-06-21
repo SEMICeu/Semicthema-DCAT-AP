@@ -1,28 +1,27 @@
 <aside id="ex-attribution" class="example" title="Attribution">
 <pre class="turtle">
-  @prefix dcat: &lt;http://www.w3.org/ns/dcat#&gt; .
-  @prefix foaf: &lt;http://xmlns.com/foaf/0.1/&gt; .
-  @prefix locn: &lt;http://www.w3.org/ns/locn#&gt; .
-  @prefix prov: &lt;http://www.w3.org/ns/prov#&gt; .
-  @prefix rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .
-  @prefix rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt; .
-  @prefix resource: &lt;https://some.catalogue/resource/&gt; .
-  @prefix xml: &lt;http://www.w3.org/XML/1998/namespace&gt; .
-  @prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
-  
-  resource:eea_v_4326_1_mio_EU27-2020-basemap_i_2020_v01_r00 prov:qualifiedAttribution [ a prov:Attribution ;
-        dcat:hadRole &lt;http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact&gt; ;
-        prov:agent &lt;http://publications.europa.eu/resource/authority/corporate-body/EEA&gt; ] .
-  
-  &lt;http://publications.europa.eu/resource/authority/corporate-body/EEA&gt; a prov:Organization,
-      foaf:Organization ;
-    locn:address [ a locn:Address ;
-        locn:adminUnitL1 "Denmark" ;
-        locn:adminUnitL2 "K" ;
-        locn:postCode "1050" ;
-        locn:postName "Copenhagen" ;
-        locn:thoroughfare "Kongens Nytorv 6" ] ;
-    foaf:mbox &lt;mailto:sdi@eea.europa.eu&gt; ;
-    foaf:name "European Environment Agency"@en .
-</pre>
+@prefix dcat: &lt;http://www.w3.org/ns/dcat#&gt; .
+@prefix foaf: &lt;http://xmlns.com/foaf/0.1/&gt; .
+@prefix locn: &lt;http://www.w3.org/ns/locn#&gt; .
+@prefix prov: &lt;http://www.w3.org/ns/prov#&gt; .
+@prefix rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .
+@prefix rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt; .
+@prefix resource: &lt;https://some.catalogue/resource/&gt; .
+@prefix xml: &lt;http://www.w3.org/XML/1998/namespace&gt; .
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
+
+resource:eea_v_4326_1_mio_EU27-2020-basemap_i_2020_v01_r00 prov:qualifiedAttribution [ a prov:Attribution ;
+      dcat:hadRole &lt;http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact&gt; ;
+      prov:agent &lt;http://publications.europa.eu/resource/authority/corporate-body/EEA&gt; ] .
+
+&lt;http://publications.europa.eu/resource/authority/corporate-body/EEA&gt; a prov:Organization,
+    foaf:Organization ;
+  locn:address [ a locn:Address ;
+      locn:adminUnitL1 "Denmark" ;
+      locn:adminUnitL2 "K" ;
+      locn:postCode "1050" ;
+      locn:postName "Copenhagen" ;
+      locn:thoroughfare "Kongens Nytorv 6" ] ;
+  foaf:mbox &lt;mailto:sdi@eea.europa.eu&gt; ;
+  foaf:name "European Environment Agency"@en .</pre>
 </aside>

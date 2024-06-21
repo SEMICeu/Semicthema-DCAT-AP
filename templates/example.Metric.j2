@@ -1,0 +1,32 @@
+<aside id="ex-metric" class="example" title="Metric">
+  This example shows an abridged description of the instances of <code>dqv:Metric</code> defined in the geodcatap-AP namespace (see <a href="https://data.europa.eu/930#instances-of-metric">Instances of Metric</a>).
+
+  <pre class="turtle">
+@prefix dqv: &lt;http://www.w3.org/ns/dqv#&gt; .
+@prefix geodcatap: &lt;http://data.europa.eu/930/&gt; .
+@prefix rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .
+@prefix rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt; .
+@prefix skos: &lt;http://www.w3.org/2004/02/skos/core#&gt; .
+@prefix xml: &lt;http://www.w3.org/XML/1998/namespace&gt; .
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
+
+geodcatap:spatialResolutionAsAngularDistance a dqv:Metric ;
+  skos:prefLabel "Spatial resolution as angular distance"@en ;
+  dqv:expectedDataType xsd:decimal ;
+  dqv:inDimension dqv:precision .
+
+geodcatap:spatialResolutionAsDistance a dqv:Metric ;
+  skos:prefLabel "Spatial resolution as distance"@en ;
+  dqv:expectedDataType xsd:decimal ;
+  dqv:inDimension dqv:precision .
+
+geodcatap:spatialResolutionAsScale a dqv:Metric ;
+  skos:prefLabel "Spatial resolution as equivalent scale"@en ;
+  dqv:expectedDataType xsd:decimal ;
+  dqv:inDimension dqv:precision .
+
+geodcatap:spatialResolutionAsVerticalDistance a dqv:Metric ;
+  skos:prefLabel "Spatial resolution as vertical distance"@en ;
+  dqv:expectedDataType xsd:decimal ;
+  dqv:inDimension dqv:precision .</pre>
+</aside>

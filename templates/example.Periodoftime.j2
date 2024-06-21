@@ -1,0 +1,31 @@
+<aside id="ex-period-of-time" class="example" title="Period of Time">
+  <pre class="turtle">
+@prefix dcat: &lt;http://www.w3.org/ns/dcat#&gt; .
+@prefix dct: &lt;http://purl.org/dc/terms/&gt; .
+@prefix rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .
+@prefix rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt; .
+@prefix xml: &lt;http://www.w3.org/XML/1998/namespace&gt; .
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
+
+[] a dct:PeriodOfTime ;
+  dcat:endDate "2016-12-31"^^xsd:date ;
+  dcat:startDate "2016-01-01"^^xsd:date .</pre>
+</aside>
+
+<a href="ex-period-of-time-with-owl-time"></a> is equivalent to <a href="ex-period-of-time"></a>, but it uses the [[OWL-TIME]] properties.
+
+<aside id="ex-period-of-time-with-owl-time" class="example" title="Period of Time using properties time:hasBeginning and time:hasEnd">
+  <pre class="turtle">
+@prefix dct: &lt;http://purl.org/dc/terms/&gt; .
+@prefix rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .
+@prefix rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt; .
+@prefix time: &lt;http://www.w3.org/2006/time#&gt; .
+@prefix xml: &lt;http://www.w3.org/XML/1998/namespace&gt; .
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
+
+[] a dct:PeriodOfTime ;
+  time:hasBeginning [ a time:Instant ;
+      time:inXSDDate "2016-01-01"^^xsd:date ] ;
+  time:hasEnd [ a time:Instant ;
+      time:inXSDDate "2016-12-31"^^xsd:date ] .
+</aside>

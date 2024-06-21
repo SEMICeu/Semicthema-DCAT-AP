@@ -1,0 +1,19 @@
+<aside id="ex-kind" class="example" title="Kind">
+  <pre class="turtle">
+@prefix rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .
+@prefix rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt; .
+@prefix vcard: &lt;http://www.w3.org/2006/vcard/ns#&gt; .
+@prefix xml: &lt;http://www.w3.org/XML/1998/namespace&gt; .
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
+
+[] a vcard:Organization ;
+  vcard:fn "European Environment Agency"@en ;
+  vcard:hasAddress [ a vcard:Address ;
+      vcard:country-name "Denmark" ;
+      vcard:locality "Copenhagen" ;
+      vcard:postal-code "1050" ;
+      vcard:region "K" ;
+      vcard:street-address "Kongens Nytorv 6" ] ;
+  vcard:hasEmail &lt;mailto:sdi@eea.europa.eu&gt; ;
+  vcard:hasTelephone &lt;tel:+451234567890&gt; .</pre>
+</aside>

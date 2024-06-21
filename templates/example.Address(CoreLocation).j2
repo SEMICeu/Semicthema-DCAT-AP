@@ -1,0 +1,17 @@
+<aside id="ex-address-locn" class="example" title="Address (Core Location)">
+  The address in this example is the same of <a href="#ex-address-vcard"></a>, but represented by using [[LOCN]].
+  
+  <pre class="turtle">
+@prefix locn: &lt;http://www.w3.org/ns/locn#&gt; .
+@prefix rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .
+@prefix rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt; .
+@prefix xml: &lt;http://www.w3.org/XML/1998/namespace&gt; .
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
+
+[] a locn:Address ;
+  locn:adminUnitL1 "Denmark" ;
+  locn:adminUnitL2 "K" ;
+  locn:postCode "1050" ;
+  locn:postName "Copenhagen" ;
+  locn:thoroughfare "Kongens Nytorv 6" .</pre>
+</aside>
