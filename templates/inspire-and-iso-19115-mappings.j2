@@ -3594,7 +3594,7 @@ prov:wasUsedBy [
 
 <h2>*Metadata characterset</h2>
 
-<p>See <a href="#character-encoding---dataset-character-set-and-metadata-character-set"></a>.</p>
+<p>Since in RDF serializations always use UTF-8, the metadata characterset is not reflected in the GeoDCAT-AP.</p>
 
 </section>
 
@@ -3626,7 +3626,7 @@ prov:wasUsedBy [
 
 <h2>Coordinate reference systems and Temporal reference systems – *Reference System</h2>
 
-<p>In GeoDCAT-AP, these elements are mapped to property <code>dct:conformsTo</code>. Moreover, in order to indicate that the object of <code>dct:conformsTo</code> denotes a reference system, an additional statement with predicate <code>dct:type</code> is added, with a code list value defining the notion of (spatial / temporal) reference system, taken from the glossary operated by the INSPIRE Registry [[INSPIRE-GLOSSARY]].</p>
+<p>In GeoDCAT-AP, these elements are mapped to property <code>geodcatap:referenceSystem</code>. Moreover, in order to indicate which type of a reference system the object of <code>geodcatap:referenceSystem</code> denotes, an additional statement with predicate <code>dct:type</code> is added, with a code list value defining the notion of (spatial / temporal) reference system, taken from the glossary operated by the INSPIRE Registry [[INSPIRE-GLOSSARY]].</p>
 
 <p>More precisely, the following URIs SHOULD be used to denote, respectively, spatial and temporal reference systems:</p>
 
@@ -3662,7 +3662,7 @@ prov:wasUsedBy [
 <p>Resource metadata in GeoDCAT-AP:</p>
 
 <pre class="turtle">[] a dcat:Dataset ;
-  dct:conformsTo &lt;http://www.opengis.net/def/crs/EPSG/0/4258&gt; .
+  geodcatap:referenceSystem &lt;http://www.opengis.net/def/crs/EPSG/0/4258&gt; .
 
 &lt;http://www.opengis.net/def/crs/EPSG/0/4258&gt;
   a dct:Standard ;
@@ -3694,7 +3694,7 @@ prov:wasUsedBy [
 <p>Resource metadata in GeoDCAT-AP:</p>
 
 <pre class="turtle">[] a dcat:Dataset ;
-  dct:conformsTo [ a dct:Standard ;
+  geodcatap:referenceSystem [ a dct:Standard ;
     dct:identifer &quot;EPSG:4258&quot;^^xsd:string ;
     dct:type &lt;http://inspire.ec.europa.eu/glossary/SpatialReferenceSystem&gt; .
   ] .</pre>
@@ -3722,7 +3722,7 @@ prov:wasUsedBy [
 
 <h2>Character encoding - *Dataset character set and *Metadata character set</h2>
 
-<p>In [[VOCAB-DCAT-3]] and [[DCAT-AP-3]], the specification of the character encoding of a dataset and the character encoding of a metadata record is not explicitly supported.</p>
+<p>In [[VOCAB-DCAT-3]] and [[DCAT-AP-3]], the specification of the character encoding of a dataset and the character encoding of a metadata record is not explicitly supported. Moreover, since GeoDCAT-AP is an RDF-based specification, the metadata represented using GeoDCAT-AP are always in the UTF-8 encoding.</p>
 
 <p>According to [[?RFC4288]], the character set can be part of the media type specification, but only for type “text”. By contrast, in INSPIRE the character set can be specified also for other media types.</p>
 
@@ -3917,24 +3917,11 @@ prov:wasUsedBy [
 
 <pre class="turtle">[] a dcat:Dataset ;
   dcat:distribution [ a dcat:Distribution ;
-    cnt:characterEncoding &quot;UTF-8&quot;^^xsd:string ] .
-
-# Metadata on metadata in GeoDCAT-AP
-[] a dcat:CatalogRecord ;
-  cnt:characterEncoding &quot;UTF-8&quot;^^xsd:string .</pre>
+    cnt:characterEncoding &quot;UTF-8&quot;^^xsd:string ] .</pre>
 
 <p>Resource metadata in ISO 19139:</p>
 
 <pre class="xml">&lt;gmd:MD_Metadata&gt;
-  ...
-&lt;!-- Metadata on metadata: metadata character set --&gt;
-  &lt;gmd:characterSet&gt;
-    &lt;MD_CharacterSetCode
-      codeList=&quot;http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_CharacterSetCode&quot;
-      codeListValue=&quot;utf8&quot;&gt; UTF-8 &lt;/MD_CharacterSetCode&gt;
-  &lt;/gmd:characterSet&gt;
-  ...
-
 &lt;!-- Resource metadata: dataset character set --&gt;
   &lt;gmd:identificationInfo&gt;
     &lt;gmd:MD_DataIdentification&gt;
