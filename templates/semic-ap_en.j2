@@ -941,6 +941,13 @@ Past and current contributors are :
     body.darkmode .simple th{background:#005a9c94;color:#ddd}
 	body.darkmode .simple th a{color:#ddd}
 	body.darkmode .simple tr:nth-child(even){background:#f0f6ff26}
+
+    body.darkmode :is(h4,h5,h6)+a.self-link::before {
+        color: var(--heading-text);
+    }
+    body.darkmode img {
+        background: none;
+    }
   </style>
 
     	<link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css">
