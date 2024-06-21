@@ -2336,23 +2336,20 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 -->
 <p>As far as service metadata are concerned, keywords can classify either a service or the datasets / series operated by the service itself. For the latter, INSPIRE Metadata Regulation requires using at least one of the keywords from the ISO 19119 code list of spatial data service categories.</p>
 
-<p>Both [[VOCAB-DCAT-3]] and [[DCAT-AP-3]] do not have any specific property for keywords classifying either a service or the datasets / series operated by a service. Moreover, <code>dcat:theme</code> and <code>dcat:keyword</code> cannot be used for services, since their domain is restricted to <code>dcat:Dataset</code>.</p>
+<!--<p>Both [[VOCAB-DCAT-3]] and [[DCAT-AP-3]] do not have any specific property for keywords classifying either a service or the datasets / series operated by a service. Moreover, <code>dcat:theme</code> and <code>dcat:keyword</code> cannot be used for services, since their domain is restricted to <code>dcat:Dataset</code>.</p>-->
 
 <p>In order to keep the distinction between these two types of keywords, the adopted solution is as follows:</p>
 
 <ul>
-<li><p>Keywords from the ISO 19119 codelists of spatial data service type and categories are mapped to <code>dct:type</code>, and expressed by the corresponding URI in the INSPIRE Registry – reference registers:</p>
+<li>Keywords from the ISO 19119 codelist of spatial data service type mapped to <code>geodcatap:serviceType</code>, and expressed by the corresponding URI in the INSPIRE Registry <a href="http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType">http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType</a>;</li>
+<li>Keywords from the ISO 19119 codelists of spatial data service type categories are mapped to <code>geodcatap:serviceCategory</code>, and expressed by the corresponding URI in the INSPIRE Registry <a href="http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory">http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory</a>;</li>
+<li>Keywords not associated with a controlled vocabulary will be mapped to <code>dcat:keyword</code>, and represented as un-typed literals;</li>
+<li>INSPIRE spatial data themes are mapped to <code>dcat:theme</code>, and expressed by the corresponding URI in the INSPIRE Registry – reference register:
 <ul>
-<li><p><a href="http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType">http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType</a></p></li>
-<li><p><a href="http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory">http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory</a></p></li>
-</ul></li>
-<li><p>Keywords not associated with a controlled vocabulary will be mapped to <code>dcat:keyword</code>, and represented as un-typed literals;</p></li>
-<li><p>INSPIRE spatial data themes are mapped to <code>dcat:theme</code>, and expressed by the corresponding URI in the INSPIRE Registry – reference register:</p>
-<ul>
-<li><p><a href="http://inspire.ec.europa.eu/theme">http://inspire.ec.europa.eu/theme</a></p></li>
+<li><a href="http://inspire.ec.europa.eu/theme">http://inspire.ec.europa.eu/theme</a></li>
 </ul>
 </li>
-<li><p>Keywords associated with other controlled vocabularies are mapped to <code>dcat:theme</code>. If not denoted by an HTTP URI, they SHOULD be expressed as a <code>skos:Concept</code> associated with a <code>skos:ConceptScheme</code>, and annotated with the textual content and reference date(s) in the relevant INSPIRE metadata elements.</p></li>
+<li>Keywords associated with other controlled vocabularies are mapped to <code>dcat:theme</code>. If not denoted by an HTTP URI, they SHOULD be expressed as a <code>skos:Concept</code> associated with a <code>skos:ConceptScheme</code>, and annotated with the textual content and reference date(s) in the relevant INSPIRE metadata elements.</li>
 </ul>
 
 <aside class="example" id="ex-topic-category-and-keyword" title="Topic categories and keywords">
@@ -2376,14 +2373,14 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
         dct:title &quot;GEMET - Concepts, version 2.4&quot;@en ;
         dct:issued &quot;2010-01-13&quot;^^xsd:date ] ] ;
 ### Topic categories
-  dct:subject &lt;http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/geoscientificInformation&gt; .
+  geodcatap:topicCategory &lt;http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/geoscientificInformation&gt; .
 
 ## Services
 [] a dcat:DataService ;
 ### Free keywords
   dcat:keyword &quot;hydrography&quot;@en ;
 ### Keyword from ISO 19119 codelist of spatial data service categories
-  dct:type &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory/humanGeographicViewer&gt; ;
+  geodcatap:serviceCategory &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory/humanGeographicViewer&gt; ;
 ### Keywords from controlled vocabularies
   dcat:theme &lt;http://inspire.ec.europa.eu/theme/hy&gt; ,
     [ a skos:Concept ;
