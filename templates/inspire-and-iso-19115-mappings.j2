@@ -2259,12 +2259,10 @@
 <p>As far as dataset metadata are concerned, in both [[VOCAB-DCAT-3]] and [[DCAT-AP-3]], a distinction is made only between free keywords and keywords from controlled vocabularies, associated with a URI. For the former, <code>dcat:keyword</code> is used, whereas for the latter <code>dcat:theme</code> (which is a sub-property of <code>dct:subject</code>). Since the INSPIRE Registry operates URI registers for topic categories and INSPIRE spatial data themes, and in order to keep the distinction existing in INSPIRE between topic categories and keywords, the mapping is as follows:</p>
 
 <ul>
-<li><p>Topic category is mapped to <code>geodcatap:topicCategory</code>, and expressed by the corresponding URIs minted for the ISO code list in the INSPIRE Registry – reference register:</p>
-<p><a href="http://inspire.ec.europa.eu/metadata-codelist/TopicCategory">http://inspire.ec.europa.eu/metadata-codelist/TopicCategory</a></p></li>
-<li><p>Keywords not associated with a controlled vocabulary will be mapped to <code>dcat:keyword</code>;</p></li>
-<li><p>INSPIRE spatial data themes are mapped to <code>dcat:theme</code> and expressed by the corresponding URI in the INSPIRE Registry – reference register:</p>
-<p><a href="http://inspire.ec.europa.eu/theme">http://inspire.ec.europa.eu/theme</a></p></li>
-<li><p>Keywords associated with other controlled vocabularies are mapped to <code>dcat:theme</code>.</p></li>
+<li>Topic category is mapped to <code>geodcatap:topicCategory</code>, and expressed by the corresponding URIs minted for the ISO code list in the INSPIRE Registry – reference register <a href="http://inspire.ec.europa.eu/metadata-codelist/TopicCategory">http://inspire.ec.europa.eu/metadata-codelist/TopicCategory</a>;</li>
+<li>Keywords not associated with a controlled vocabulary will be mapped to <code>dcat:keyword</code>;</li>
+<li>INSPIRE spatial data themes are mapped to <code>dcat:theme</code> and expressed by the corresponding URI in the INSPIRE Registry – reference register <a href="http://inspire.ec.europa.eu/theme">http://inspire.ec.europa.eu/theme</a>;</li>
+<li>Keywords associated with other controlled vocabularies are mapped to <code>dcat:theme</code>.</li>
 </ul>
 
 <p>Following [[DCAT-AP-3]] recommendations, keywords from controlled vocabularies SHOULD be preferably specified with dereferenceable HTTP URIs. In such a case, the information concerning the originating controlled vocabulary can be omitted.</p>
@@ -2341,13 +2339,10 @@
 <p>In order to keep the distinction between these two types of keywords, the adopted solution is as follows:</p>
 
 <ul>
-<li>Keywords from the ISO 19119 codelist of spatial data service type mapped to <code>geodcatap:serviceType</code>, and expressed by the corresponding URI in the INSPIRE Registry <a href="http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType">http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType</a>;</li>
-<li>Keywords from the ISO 19119 codelists of spatial data service type categories are mapped to <code>geodcatap:serviceCategory</code>, and expressed by the corresponding URI in the INSPIRE Registry <a href="http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory">http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory</a>;</li>
+<li>Keywords from the ISO 19119 codelist of spatial data service types mapped to <code>geodcatap:serviceType</code>, and expressed by the corresponding URI in the INSPIRE Registry – reference register <a href="http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType">http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType</a>;</li>
+<li>Keywords from the ISO 19119 codelist of spatial data service categories are mapped to <code>geodcatap:serviceCategory</code>, and expressed by the corresponding URI in the INSPIRE Registry – reference register <a href="http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory">http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory</a>;</li>
 <li>Keywords not associated with a controlled vocabulary will be mapped to <code>dcat:keyword</code>, and represented as un-typed literals;</li>
-<li>INSPIRE spatial data themes are mapped to <code>dcat:theme</code>, and expressed by the corresponding URI in the INSPIRE Registry – reference register:
-<ul>
-<li><a href="http://inspire.ec.europa.eu/theme">http://inspire.ec.europa.eu/theme</a></li>
-</ul>
+<li>INSPIRE spatial data themes are mapped to <code>dcat:theme</code>, and expressed by the corresponding URI in the INSPIRE Registry – reference register <a href="http://inspire.ec.europa.eu/theme">http://inspire.ec.europa.eu/theme</a>
 </li>
 <li>Keywords associated with other controlled vocabularies are mapped to <code>dcat:theme</code>. If not denoted by an HTTP URI, they SHOULD be expressed as a <code>skos:Concept</code> associated with a <code>skos:ConceptScheme</code>, and annotated with the textual content and reference date(s) in the relevant INSPIRE metadata elements.</li>
 </ul>
