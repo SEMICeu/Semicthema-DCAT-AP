@@ -3,21 +3,17 @@
 @prefix dcat: &lt;http://www.w3.org/ns/dcat#&gt; .
 @prefix dct: &lt;http://purl.org/dc/terms/&gt; .
 @prefix foaf: &lt;http://xmlns.com/foaf/0.1/&gt; .
-@prefix geodcat: &lt;http://data.europa.eu/930/&gt; .
+@prefix geodcatap: &lt;http://data.europa.eu/930/&gt; .
 @prefix gsp: &lt;http://www.opengis.net/ont/geosparql#&gt; .
-@prefix locn: &lt;http://www.w3.org/ns/locn#&gt; .
 @prefix prov: &lt;http://www.w3.org/ns/prov#&gt; .
-@prefix rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .
-@prefix rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt; .
 @prefix record: &lt;https://some.catalogue/record/&gt; .
 @prefix resource: &lt;https://some.catalogue/resource/&gt; .
 @prefix vcard: &lt;http://www.w3.org/2006/vcard/ns#&gt; .
-@prefix xml: &lt;http://www.w3.org/XML/1998/namespace&gt; .
 @prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
 
 resource:eea_v_4326_250_k_wise-eionet-monitoring-sites_service a dcat:DataService ;
-  geodcat:custodian &lt;http://publications.europa.eu/resource/authority/corporate-body/EEA&gt; ;
-  geodcat:processor [ a foaf:Organization ;
+  geodcatap:custodian &lt;http://publications.europa.eu/resource/authority/corporate-body/EEA&gt; ;
+  geodcatap:processor [ a foaf:Organization ;
       foaf:mbox &lt;mailto:wisesoe.helpdesk@eionet.europa.eu&gt; ;
       foaf:name "Tracasa"@en ] ;
   dct:accessRights &lt;http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations&gt; ;
@@ -35,8 +31,8 @@ resource:eea_v_4326_250_k_wise-eionet-monitoring-sites_service a dcat:DataServic
   """@en ;
   dct:identifier "eea_v_4326_250_k_wise-eionet-monitoring-sites_service" ;
   dct:issued "2018-09-15"^^xsd:date ;
-  dct:license [ a dct:LicenseDocument ;
-      rdfs:label "No limitations in the use of this web service."@en ] ;
+  dct:rights [ a dct:LicenseDocument ;
+      dcterms:description "No limitations in the use of this web service."@en ] ;
   dct:spatial [ a dct:Location ;
       dcat:bbox "&lt;gml:Envelope srsName=\"http://www.opengis.net/def/crs/OGC/1.3/CRS84\"&gt;&lt;gml:lowerCorner&gt;-62.9951 -21.378367&lt;/gml:lowerCorner&gt;&lt;gml:upperCorner&gt;55.813367 70.620781&lt;/gml:upperCorner&gt;&lt;/gml:Envelope&gt;"^^gsp:gmlLiteral,
         "POLYGON((-62.9951 70.620781,55.813367 70.620781,55.813367 -21.378367,-62.9951 -21.378367,-62.9951 70.620781))"^^gsp:wktLiteral ] ;
