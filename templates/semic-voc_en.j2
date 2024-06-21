@@ -18,6 +18,7 @@
     {% set name = metadata.title|lower|replace(' ', '-') %}
 	
     <meta charset="utf-8" />
+    <meta name="color-scheme" content="light dark">
     <title>{{ metadata.title }}</title>
     <script src="https://www.w3.org/Tools/respec/respec-w3c" class="remove" defer></script>
     <script class="remove">
@@ -862,6 +863,9 @@ Past and current contributors are :
         .simple th a{color:#fff;padding:3px 5px;text-align:left}                            
         .simple th[scope=row]{background:inherit;color:inherit;border-top:1px solid #ddd}   
         .simple td{padding:3px 10px;border-top:1px solid #ddd}                              
-        .simple tr:nth-child(even){background:#f0f6ff}                   
+        .simple tr:nth-child(even){background:#f0f6ff}
+    body.darkmode .simple th{background:#005a9c94;color:#ddd}
+	body.darkmode .simple th a{color:#ddd}
+	body.darkmode .simple tr:nth-child(even){background:#f0f6ff26}
   </style>
 </html>
