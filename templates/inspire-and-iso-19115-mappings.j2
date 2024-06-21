@@ -1552,11 +1552,11 @@
 
 <p>Resource metadata in GeoDCAT-AP:</p>
 
-<pre>[] dct:title &quot;Forest / Non-Forest Map 2006&quot;@en.</pre>
+<pre class="turtle">[] dct:title &quot;Forest / Non-Forest Map 2006&quot;@en.</pre>
 
 <p>Resource metadata in ISO 19139:</p>
 
-<pre>&lt;gmd:MD_Metadata&gt;
+<pre class="turtle">&lt;gmd:MD_Metadata&gt;
   ...
   &lt;gmd:identificationInfo&gt;
     &lt;gmd:MD_DataIdentification&gt;
@@ -1589,7 +1589,7 @@
 
 <p>Resource metadata in GeoDCAT-AP:</p>
 
-<pre>[] dct:description &quot;Pan-European Forest / Non Forest Map with target year 2006,
+<pre class="turtle">[] dct:description &quot;Pan-European Forest / Non Forest Map with target year 2006,
   Data Source: Landsat ETM+ and Corine Land Cover 2006, Classes: for-est, non-forest,
   clouds/snow, no data; Method: automatic classification performed with an in-house
   algorithm; spatial resolution: 25m. In addition, the forest map 2006 is extended to
@@ -1598,7 +1598,7 @@
 
 <p>Resource metadata in ISO 19139:</p>
 
-<pre>&lt;gmd:MD_Metadata&gt;
+<pre class="xml">&lt;gmd:MD_Metadata&gt;
   ...
   &lt;gmd:identificationInfo&gt;
     &lt;gmd:MD_DataIdentification&gt;
@@ -1682,7 +1682,7 @@
 
 <p>Resource metadata in GeoDCAT-AP:</p>
 
-<pre>## Resource type for datasets
+<pre class="turtle"># Resource type for datasets
 [] a dcat:Dataset;
   geodcatap:resourceType &lt;http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset&gt; .
 
@@ -1697,7 +1697,7 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource metadata in ISO 19139:</p>
 
-<pre>&lt;!-- MD_ScopeCode for a dataset in ISO 19139 --&gt;
+<pre class="xml">&lt;!-- MD_ScopeCode for a dataset in ISO 19139 --&gt;
 &lt;gmd:MD_Metadata&gt;
   ...
   &lt;gmd:hierarchyLevel&gt;
@@ -1927,7 +1927,7 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource metadata in GeoDCAT-AP:</p>
 
-<pre>## Resource locator for datasets and series
+<pre class="turtle">## Resource locator for datasets and series
 [] a dcat:Dataset;
   foaf:page &lt;http://forest.jrc.ec.europa.eu/forestmap-download&gt; .
 
@@ -1941,7 +1941,7 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource metadata in ISO 19139 for datasets:</p>
 
-<pre>&lt;gmd:MD_Metadata&gt;
+<pre class="xml">&lt;gmd:MD_Metadata&gt;
   ...
   &lt;gmd:transferOptions&gt;
     &lt;gmd:MD_DigitalTransferOptions&gt;
@@ -1971,7 +1971,7 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource locator in ISO 19139 for services:</p>
 
-<pre>&lt;gmd:MD_Metadata&gt;
+<pre class="xml">&lt;gmd:MD_Metadata&gt;
   ...
   &lt;gmd:distributionInfo&gt;
     &lt;gmd:MD_Distribution&gt;
@@ -2019,11 +2019,11 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource metadata in GeoDCAT-AP:</p>
 
-<pre>[] dct:identifier &quot;1234567890&quot;^^xsd:string .</pre>
+<pre class="turtle">[] dct:identifier &quot;1234567890&quot;^^xsd:string .</pre>
 
 <p>Resource metadata in ISO 19139</p>
 
-<pre>&lt;gmd:MD_Metadata&gt;
+<pre class="xml">&lt;gmd:MD_Metadata&gt;
   ...
   &lt;gmd:identificationInfo&gt;
     &lt;gmd:MD_DataIdentification&gt;
@@ -2048,12 +2048,12 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource metadata in GeoDCAT-AP</p>
 
-<pre>&lt;https://some.catalogue/resource/1234567890&gt;
+<pre class="turtle">&lt;https://some.catalogue/resource/1234567890&gt;
   dct:identifier &quot;https://some.catalogue/resource/1234567890&quot;^^xsd:anyURI .</pre>
 
 <p>Resource metadata in ISO 19139</p>
 
-<pre>&lt;!-- Unique resource identifier specified only with code --&gt;
+<pre class="xml">&lt;!-- Unique resource identifier specified only with code --&gt;
 &lt;gmd:MD_Metadata&gt;
   ...
   &lt;gmd:identificationInfo&gt;
@@ -2129,7 +2129,7 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource metadata in GeoDCAT-AP</p>
 
-<pre>[] a dcat:DataService ;
+<pre class="turtle">[] a dcat:DataService ;
   dct:type &lt;http://inspire.ec.europa.eu/metadata-codelist/ResourceType/service&gt; ,
     &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType/view&gt; ;
   dcat:servesDataset [ a dcat:Dataset ;
@@ -2138,7 +2138,7 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource metadata in ISO 19139</p>
 
-<pre>&lt;gmd:MD_Metadata&gt;
+<pre class="xml">&lt;gmd:MD_Metadata&gt;
   ...
   &lt;gmd:identificationInfo&gt;
     &lt;srv:SV_ServiceIdentification&gt;
@@ -2188,7 +2188,7 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource metadata in GeoDCAT-AP</p>
 
-<pre># Metadata on metadata
+<pre class="turtle"># Metadata on metadata
 [] a dcat:CatalogRecord ;
   dct:language
   &lt;http://publications.europa.eu/resource/authority/language/NLD&gt; ;
@@ -2200,7 +2200,7 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource metadata in ISO 19139</p>
 
-<pre>&lt;gmd:MD_Metadata&gt;
+<pre class="xml">&lt;gmd:MD_Metadata&gt;
   ...
 &lt;!-- Metadata on metadata: metadata language --&gt;
   &lt;gmd:language&gt;
@@ -2359,7 +2359,7 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource metadata in GeoDCAT-AP:</p>
 
-<pre>## Datasets and series
+<pre class="turtle">## Datasets and series
 [] a dcat:Dataset ;
 ### Free keywords
   dcat:keyword &quot;CHM&quot;@en, &quot;RDSI&quot;@en ;
@@ -2394,7 +2394,7 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource metadata in ISO 19139:</p>
 
-<pre>&lt;!-- Datasets and series --&gt;
+<pre class="xml">&lt;!-- Datasets and series --&gt;
 &lt;gmd:MD_Metadata&gt;
   ...
   &lt;gmd:identificationInfo&gt;
@@ -2603,7 +2603,7 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource metadata in GeoDCAT-AP using a geographic bounding box. This example uses multiple encodings, namely, the recommended ones (GML and WKT), plus GeoJSON.</p>
 
-<pre>[] dct:spatial [ a dct:Location ;
+<pre class="turtle">[] dct:spatial [ a dct:Location ;
   dcat:bbox &quot;&quot;&quot;
       POLYGON((-10.58 70.09,34.59 70.09,34.59 34.56,-10.58 34.56,-10.58 70.09))
     &quot;&quot;&quot;^^gsp:wktLiteral ;
@@ -2626,7 +2626,7 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource metadata in ISO 19139 using a geographic bounding box:</p>
 
-<pre>&lt;gmd:MD_Metadata&gt;
+<pre class="xml">&lt;gmd:MD_Metadata&gt;
   ...
   &lt;gmd:identificationInfo&gt;
     &lt;gmd:MD_DataIdentification&gt;
@@ -2694,7 +2694,7 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource metadata in GeoDCAT-AP using a geographic identifier</p>
 
-<pre># If a URI is used for the geographic identifier (recommended)
+<pre class="turtle"># If a URI is used for the geographic identifier (recommended)
 []
   dct:spatial &lt;http://publications.europa.eu/resource/authority/country/NLD&gt; .
 
@@ -2751,7 +2751,7 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource metadata in GeoDCAT-AP</p>
 
-<pre>## Creation, publication and last revision dates
+<pre class="turtle">## Creation, publication and last revision dates
 # Metadata on metadata
 [] a dcat:CatalogRecord ;
   ## Metadata date
@@ -2767,7 +2767,7 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource metadata in ISO 19139:</p>
 
-<pre>&lt;gmd:MD_Metadata&gt;
+<pre class="xml">&lt;gmd:MD_Metadata&gt;
   ...
   &lt;!-- metadata date --&gt;
   &lt;gmd:dateStamp&gt;
@@ -2835,7 +2835,7 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource metadata in GeoDCAT-AP:</p>
 
-<pre>[] a dcat:Dataset ;
+<pre class="turtle">[] a dcat:Dataset ;
   dct:provenance [ a dct:ProvenanceStatement ;
     dct:description &quot;Forest Map 2006 is derived from the IMAGE2006 (SPOT/LISS scenes)
       and CORINE2006 landcover dataset. In addition, MODIS composites are used for
@@ -2843,7 +2843,7 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource metadata in ISO 19139:</p>
 
-<pre>&lt;gmd:MD_Metadata&gt;
+<pre class="xml">&lt;gmd:MD_Metadata&gt;
   ...
   &lt;gmd:dataQualityInfo&gt;
     &lt;gmd:DQ_DataQuality&gt;
@@ -2895,7 +2895,7 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource metadata in GeoDCAT-AP:</p>
 
-<pre># Spatial resolution as distance in metres
+<pre class="turtle"># Spatial resolution as distance in metres
 [] a dcat:Dataset ;
   dcat:spatialResolutionInMeters &quot;5000&quot;^^xsd:decimal .
 # Spatial resolution as equivalent scale
@@ -2907,7 +2907,7 @@ geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialD
 
 <p>Resource metadata in ISO 19139</p>
 
-<pre>&lt;gmd:MD_Resolution&gt;
+<pre class="xml">&lt;gmd:MD_Resolution&gt;
   &lt;gmd:equivalentScale&gt;
     &lt;gmd:MD_RepresentativeFraction&gt;
       &lt;gmd:denominator&gt;
@@ -2999,7 +2999,7 @@ To limit the impact, it was decided to only provide a partial mapping for Data Q
 
 <p>Resource metadata in GeoDCAT-AP:</p>
 
-<pre>
+<pre class="turtle">
 prov:wasUsedBy [
   a prov:Activity;
 # Conformity degree
@@ -3023,7 +3023,7 @@ prov:wasUsedBy [
 
 <p>Resource metadata in ISO 19139:</p>
 
-<pre>&lt;gmd:result&gt;
+<pre class="xml">&lt;gmd:result&gt;
   &lt;gmd:DQ_ConformanceResult&gt;
     &lt;gmd:specification&gt;
       &lt;gmd:CI_Citation&gt;
@@ -3089,14 +3089,14 @@ prov:wasUsedBy [
 
 <p>Resource metadata in GeoDCAT-AP (using URIs for use and access limitations):</p>
 
-<pre>[] dcat:distribution [ a dcat:Distribution ;
+<pre class="turtle">[] dcat:distribution [ a dcat:Distribution ;
   dct:license &lt;https://creativecommons.org/licenses/by/4.0/&gt; ;
   dct:accessRights &lt;https://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations&gt; ;
 ] .</pre>
 
 <p>Resource metadata in GeoDCAT-AP, free-text version:</p>
 
-<pre>[] dcat:distribution [ a dcat:Distribution ;
+<pre class="turtle">[] dcat:distribution [ a dcat:Distribution ;
   dct:rights [ a dct:RightsStatement ;
     dct:description &quot;&quot;&quot;
         The dataset contains parts which are restricted 
@@ -3114,7 +3114,7 @@ prov:wasUsedBy [
 
 <p>Resource metadata in ISO 19139 (using URIs for use and access limitations):</p>
 
-<pre>&lt;gmd:MD_Metadata&gt;
+<pre class="xml">&lt;gmd:MD_Metadata&gt;
   ...
   &lt;gmd:MD_LegalConstraints&gt;
     &lt;gmd:useConstraints&gt;
@@ -3146,7 +3146,7 @@ prov:wasUsedBy [
 
 <p>Resource metadata in ISO 19139:</p>
 
-<pre>&lt;gmd:MD_Metadata&gt;
+<pre class="xml">&lt;gmd:MD_Metadata&gt;
   ...
   &lt;gmd:MD_LegalConstraints&gt;
     &lt;gmd:useConstraints&gt;
@@ -3360,7 +3360,7 @@ prov:wasUsedBy [
 <aside class="example" id="ex-mapping-responsible-party" title="Responsible party">
 <p>In this example, the same organisation is both the data custodian and the metadata point of contact.</p>
 <p>Resource metadata in GeoDCAT-AP:</p>
-<pre># Metadata on metadata in GeoDCAT-AP
+<pre class="turtle"># Metadata on metadata in GeoDCAT-AP
 [] dcat:contactPoint [ a vcard:Organization ;
       vcard:hasEmail &lt;mailto:bag@kadaster.nl&gt; ;
       vcard:organization-name &quot;Kadaster&quot;@nl ] ;
@@ -3386,7 +3386,7 @@ prov:wasUsedBy [
 
 <p>Resource metadata in ISO 19139:
 
-<pre>&lt;gmd:MD_Metadata&gt;
+<pre class="xml">&lt;gmd:MD_Metadata&gt;
   ...
   &lt;gmd:pointOfContact&gt;
     &lt;gmd:CI_ResponsibleParty&gt;
@@ -3458,10 +3458,10 @@ prov:wasUsedBy [
 
 <p>Metadata on metadata in GeoDCAT-AP:</p>
 
-<pre>[] a dcat:CatalogRecord ;
+<pre class="turtle">[] a dcat:CatalogRecord ;
   dct:identifier &quot;947e5a55-e548-11e1-9105-0017085a97ab&quot;^^xsd:string .</pre><p>Resource metadata in ISO 19139:</p>
 
-<pre>&lt;gmd:MD_Metadata&gt;
+<pre class="xml">&lt;gmd:MD_Metadata&gt;
 &lt;!-- Metadata on metadata --&gt;
   ...
   &lt;gmd:fileIdentifier&gt;
@@ -3480,7 +3480,7 @@ prov:wasUsedBy [
 
 <p>Metadata on metadata in GeoDCAT-AP:</p>
 
-<pre>&lt;https://some.catalogue/record/947e5a55-e548-11e1-9105-0017085a97ab&gt;
+<pre class="turtle">&lt;https://some.catalogue/record/947e5a55-e548-11e1-9105-0017085a97ab&gt;
   a dcat:CatalogRecord ;
   dct:identifier
     &quot;https://some.catalogue/record/947e5a55-e548-11e1-9105-0017085a97ab&quot;^^xsd:anyURI .</pre>
@@ -3530,7 +3530,7 @@ prov:wasUsedBy [
 
 <p>Metadata on metadata in GeoDCAT-AP:</p>
 
-<pre>[] a dcat:CatalogRecord ;
+<pre class="turtle">[] a dcat:CatalogRecord ;
   dct:conformsTo &lt;https://joinup.ec.europa.eu/release/geodcat-ap/10&gt; ;
 .
 
@@ -3543,7 +3543,7 @@ prov:wasUsedBy [
 
 <p>Resource metadata in ISO 19139 for datasets:</p>
 
-<pre>&lt;gmd:MD_Metadata&gt;
+<pre class="xml">&lt;gmd:MD_Metadata&gt;
   ...
   &lt;gmd:metadataStandardName&gt;
     &lt;gco:CharacterString&gt;ISO 19115&lt;/gco:CharacterString&gt;
@@ -3561,7 +3561,7 @@ prov:wasUsedBy [
 
 <p>Metadata on metadata in GeoDCAT-AP:</p>
 
-<pre>[] a dcat:CatalogRecord ;
+<pre class="turtle">[] a dcat:CatalogRecord ;
   dct:conformsTo &lt;https://joinup.ec.europa.eu/release/geodcat-ap/10&gt; ;
   dct:source [ a dcat:CatalogRecord ; 
 # Standard name and version of the source ISO 19115 record
@@ -3579,7 +3579,7 @@ prov:wasUsedBy [
 
 <p>Resource metadata in ISO 19139 for datasets:</p>
 
-<pre>&lt;gmd:MD_Metadata&gt;
+<pre class="xml">&lt;gmd:MD_Metadata&gt;
   ...
   &lt;gmd:metadataStandardName&gt;
     &lt;gco:CharacterString&gt;ISO 19115&lt;/gco:CharacterString&gt;
@@ -3664,7 +3664,7 @@ prov:wasUsedBy [
 
 <p>Resource metadata in GeoDCAT-AP:</p>
 
-<pre>[] a dcat:Dataset ;
+<pre class="turtle">[] a dcat:Dataset ;
   dct:conformsTo &lt;http://www.opengis.net/def/crs/EPSG/0/4258&gt; .
 
 &lt;http://www.opengis.net/def/crs/EPSG/0/4258&gt;
@@ -3673,7 +3673,7 @@ prov:wasUsedBy [
 
 <p>Resource metadata in ISO 19139:</p>
 
-<pre>&lt;gmd:referenceSystemInfo&gt;
+<pre class="xml">&lt;gmd:referenceSystemInfo&gt;
   &lt;gmd:MD_ReferenceSystem&gt;
     &lt;gmd:referenceSystemIdentifier&gt;
       &lt;gmd:RS_Identifier&gt;
@@ -3696,7 +3696,7 @@ prov:wasUsedBy [
 
 <p>Resource metadata in GeoDCAT-AP:</p>
 
-<pre>[] a dcat:Dataset ;
+<pre class="turtle">[] a dcat:Dataset ;
   dct:conformsTo [ a dct:Standard ;
     dct:identifer &quot;EPSG:4258&quot;^^xsd:string ;
     dct:type &lt;http://inspire.ec.europa.eu/glossary/SpatialReferenceSystem&gt; .
@@ -3704,7 +3704,7 @@ prov:wasUsedBy [
 
 <p>Resource metadata in ISO 19139:</p>
 
-<pre>&lt;gmd:referenceSystemInfo&gt;
+<pre class="xml">&lt;gmd:referenceSystemInfo&gt;
   &lt;gmd:MD_ReferenceSystem&gt;
     &lt;gmd:referenceSystemIdentifier&gt;
       &lt;gmd:RS_Identifier&gt;
@@ -3918,7 +3918,7 @@ prov:wasUsedBy [
 
 <p>Resource metadata in GeoDCAT-AP:</p>
 
-<pre>[] a dcat:Dataset ;
+<pre class="turtle">[] a dcat:Dataset ;
   dcat:distribution [ a dcat:Distribution ;
     cnt:characterEncoding &quot;UTF-8&quot;^^xsd:string ] .
 
@@ -3928,7 +3928,7 @@ prov:wasUsedBy [
 
 <p>Resource metadata in ISO 19139:</p>
 
-<pre>&lt;gmd:MD_Metadata&gt;
+<pre class="xml">&lt;gmd:MD_Metadata&gt;
   ...
 &lt;!-- Metadata on metadata: metadata character set --&gt;
   &lt;gmd:characterSet&gt;
@@ -3981,13 +3981,13 @@ prov:wasUsedBy [
 
 <p>Resource metadata in GeoDCAT-AP:</p>
 
-<pre>[] a dcat:Dataset ;
+<pre class="turtle">[] a dcat:Dataset ;
   dcat:distribution [ a dcat:Distribution ;
     dct:format &lt;http://publications.europa.eu/resource/authority/file-type/TIFF&gt; ] .</pre>
 
 <p>Resource metadata in ISO 19139:</p>
 
-<pre>&lt;gmd:MD_Metadata&gt;
+<pre class="xml">&lt;gmd:MD_Metadata&gt;
   ...
   &lt;gmd:distributionInfo&gt;
     &lt;gmd:MD_Distribution&gt;
@@ -4105,14 +4105,14 @@ prov:wasUsedBy [
 
 <p>Resource metadata in GeoDCAT-AP:</p>
 
-<pre>[] a dcat:Dataset ;
+<pre class="turtle">[] a dcat:Dataset ;
   dcat:distribution [ a dcat:Distribution
     adms:representionTechnique &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/vector&gt;
 ] .</pre>
 
 <p>Resource metadata in ISO 19139:</p>
 
-<pre>&lt;gmd:spatialRepresentationType&gt;
+<pre class="xml">&lt;gmd:spatialRepresentationType&gt;
   &lt;gmd:MD_SpatialRepresentationTypeCode
     codeListValue=&quot;vector&quot;
     codeList=&quot;http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/gmxCodelists.xml#MD_SpatialRepresentationTypeCode&quot;&gt;vector&lt;/gmd:MD_SpatialRepresentationTypeCode&gt;
@@ -4313,10 +4313,10 @@ prov:wasUsedBy [
 
 <aside class="example" id="ex-mapping-maintenance-information" title="Maintenance information">
 <p>Resource metadata in GeoDCAT-AP:</p>
-<pre>[] a dcat:Dataset ;
+<pre class="turtle">[] a dcat:Dataset ;
   dct:accrualPeriodicity &lt;http://publications.europa.eu/resource/authority/frequency/DAILY&gt; .</pre>
 <p>Resource metadata in ISO 19139:</p>
-<pre>&lt;gmd:MD_MaintenanceInformation&gt;
+<pre class="xml">&lt;gmd:MD_MaintenanceInformation&gt;
   &lt;gmd:maintenanceAndUpdateFrequency gco:nilReason=&quot;missing&quot;&gt;
     &lt;gmd:MD_MaintenanceFrequencyCode
       codeList=&quot;http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_MaintenanceFrequencyCode&quot;
