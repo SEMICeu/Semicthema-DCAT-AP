@@ -3,17 +3,14 @@
 @prefix adms: &lt;http://www.w3.org/ns/adms#&gt; .
 @prefix dcat: &lt;http://www.w3.org/ns/dcat#&gt; .
 @prefix dct: &lt;http://purl.org/dc/terms/&gt; .
-@prefix rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .
-@prefix rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt; .
-@prefix xml: &lt;http://www.w3.org/XML/1998/namespace&gt; .
-@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
 
 [] a dcat:Distribution ;
   dct:accessRights &lt;http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/INSPIRE_Directive_Article13_1e&gt; ;
   dct:description "NoiseContours_air_lnight"@en ;
   dct:format &lt;http://publications.europa.eu/resource/authority/file-type/TIFF&gt; ;
-  dct:license [ a dct:LicenseDocument ;
-      rdfs:label "The full noise contour maps data set is in principle only available for EEA internal use. A public version of the data set may in the future be available, excluding those data sets for which there is any limitation or restriction in their use (beyond acknowledgement)."@en ] ;
+  dct:license &lt;http://publications.europa.eu/resource/authority/licence/CC_BY_4_0&gt; ;
+  dct:rights [ a dct:LicenseDocument ;
+      dct:description "The full noise contour maps data set is in principle only available for EEA internal use. A public version of the data set may in the future be available, excluding those data sets for which there is any limitation or restriction in their use (beyond acknowledgement)."@en ] ;
   adms:representationTechnique &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/grid&gt; ;
   dcat:accessService [ a dcat:DataService ;
       dct:conformsTo &lt;http://www.opengeospatial.org/standards/wms&gt; ;
