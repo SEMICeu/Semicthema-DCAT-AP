@@ -1,38 +1,28 @@
-<section>
-
-
-
-<h4 id="x4-5-3-examples-for-attribution"><bdi class="secno">4.5.3<!---0.006509%--> </bdi>Examples for Attribution<a class="self-link" aria-label="§" href="#examples-for-attribution"></a></h4>
-
-<aside class="example" id="ex-attribution"><div class="marker">
-    <a class="self-link" href="#ex-attribution">Example<!---0.006509%--><bdi> 5<!---0.006509%--></bdi></a><span class="example-title">: Attribution<!---0.006509%--></span><!---0.006509%-->
-  </div>
-<pre aria-busy="false"><code class="hljs css"><span class="hljs-keyword">@prefix</span> <span class="hljs-attribute">dcat</span>: &lt;<span class="hljs-attribute">http</span>://www.w3.org/ns/dcat#&gt; .
-@prefix <span class="hljs-attribute">foaf</span>: &lt;<span class="hljs-attribute">http</span>://xmlns.com/foaf/<span class="hljs-number">0.1</span>/&gt; .
-@prefix <span class="hljs-attribute">locn</span>: &lt;<span class="hljs-attribute">http</span>://www.w3.org/ns/locn#&gt; .
-@prefix <span class="hljs-attribute">prov</span>: &lt;<span class="hljs-attribute">http</span>://www.w3.org/ns/prov#&gt; .
-@prefix <span class="hljs-attribute">rdf</span>: &lt;<span class="hljs-attribute">http</span>://www.w3.org/<span class="hljs-number">1999</span>/<span class="hljs-number">02</span>/<span class="hljs-number">22</span>-rdf-syntax-ns#&gt; .
-@prefix <span class="hljs-attribute">rdfs</span>: &lt;<span class="hljs-attribute">http</span>://www.w3.org/<span class="hljs-number">2000</span>/<span class="hljs-number">01</span>/rdf-schema#&gt; .
-@prefix <span class="hljs-attribute">resource</span>: &lt;<span class="hljs-attribute">https</span>://some.catalogue/resource/&gt; .
-@prefix <span class="hljs-attribute">xml</span>: &lt;<span class="hljs-attribute">http</span>://www.w3.org/XML/<span class="hljs-number">1998</span>/namespace&gt; .
-@prefix <span class="hljs-attribute">xsd</span>: &lt;<span class="hljs-attribute">http</span>://www.w3.org/<span class="hljs-number">2001</span>/XMLSchema#&gt; .
-
-<span class="hljs-attribute">resource</span>:eea_v_4326_1_mio_EU27-<span class="hljs-number">2020</span>-basemap_i_2020_v01_r00 <span class="hljs-attribute">prov</span>:qualifiedAttribution [ a <span class="hljs-attribute">prov</span>:Attribution ;
-      dcat:hadRole &lt;http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact&gt; ;
-      prov:agent &lt;http://publications.europa.eu/resource/authority/corporate-body/EEA&gt; ] .
-
-&lt;http://publications.europa.eu/resource/authority/corporate-body/EEA&gt; a prov:Organization,
-    foaf:Organization ;
-  locn:address [ a locn:Address ;
-      locn:adminUnitL1 <span class="hljs-string">"Denmark"</span> ;
-      locn:adminUnitL2 <span class="hljs-string">"K"</span> ;
-      locn:postCode <span class="hljs-string">"1050"</span> ;
-      locn:postName <span class="hljs-string">"Copenhagen"</span> ;
-      locn:thoroughfare <span class="hljs-string">"Kongens Nytorv 6"</span> ] ;
-  foaf:mbox &lt;mailto:sdi@eea.europa.eu&gt; ;
-  foaf:name <span class="hljs-string">"European Environment Agency"</span>@en .</code></pre>
+<aside id="ex-attribution" class="example" title="Attribution">
+<pre class="turtle">
+  @prefix dcat: &lt;http://www.w3.org/ns/dcat#&gt; .
+  @prefix foaf: &lt;http://xmlns.com/foaf/0.1/&gt; .
+  @prefix locn: &lt;http://www.w3.org/ns/locn#&gt; .
+  @prefix prov: &lt;http://www.w3.org/ns/prov#&gt; .
+  @prefix rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .
+  @prefix rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt; .
+  @prefix resource: &lt;https://some.catalogue/resource/&gt; .
+  @prefix xml: &lt;http://www.w3.org/XML/1998/namespace&gt; .
+  @prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
+  
+  resource:eea_v_4326_1_mio_EU27-2020-basemap_i_2020_v01_r00 prov:qualifiedAttribution [ a prov:Attribution ;
+        dcat:hadRole &lt;http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole/pointOfContact&gt; ;
+        prov:agent &lt;http://publications.europa.eu/resource/authority/corporate-body/EEA&gt; ] .
+  
+  &lt;http://publications.europa.eu/resource/authority/corporate-body/EEA&gt; a prov:Organization,
+      foaf:Organization ;
+    locn:address [ a locn:Address ;
+        locn:adminUnitL1 "Denmark" ;
+        locn:adminUnitL2 "K" ;
+        locn:postCode "1050" ;
+        locn:postName "Copenhagen" ;
+        locn:thoroughfare "Kongens Nytorv 6" ] ;
+    foaf:mbox &lt;mailto:sdi@eea.europa.eu&gt; ;
+    foaf:name "European Environment Agency"@en .
+</pre>
 </aside>
-
-
-
-</section>

@@ -1,49 +1,38 @@
-<section>
-
-
-
-<h4 id="x4-7-4-examples-for-catalogue-record"><bdi class="secno">4.7.4<!---0.006509%--> </bdi>Examples for Catalogue Record<a class="self-link" aria-label="§" href="#examples-for-catalogue-record"></a></h4>
-
-<aside class="example" id="ex-catalogue-record"><div class="marker">
-    <a class="self-link" href="#ex-catalogue-record">Example<!---0.006509%--><bdi> 6<!---0.006509%--></bdi></a><span class="example-title">: Catalogue Record<!---0.006509%--></span><!---0.006509%-->
-  </div>
-<pre aria-busy="false"><code class="hljs">@prefix cnt: &lt;http://www.w3.org/2011/content#&gt; .
-@prefix dcat: &lt;http://www.w3.org/ns/dcat#&gt; .
-@prefix dct: &lt;http://purl.org/dc/terms/&gt; .
-@prefix foaf: &lt;http://xmlns.com/foaf/0.1/&gt; .
-@prefix locn: &lt;http://www.w3.org/ns/locn#&gt; .
-@prefix owl: &lt;http://www.w3.org/2002/07/owl#&gt; .
-@prefix prov: &lt;http://www.w3.org/ns/prov#&gt; .
-@prefix rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .
-@prefix rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt; .
-@prefix record: &lt;https://some.catalogue/record/&gt; .
-@prefix resource: &lt;https://some.catalogue/resource/&gt; .
-@prefix vcard: &lt;http://www.w3.org/2006/vcard/ns#&gt; .
-@prefix xml: &lt;http://www.w3.org/XML/1998/namespace&gt; .
-@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
-
-record:af4c4fd6-0485-45c8-b6bc-8a8ed12aa3eb a dcat:CatalogRecord ;
-  dct:conformsTo &lt;http://data.europa.eu/930/&gt; ;
-  dct:identifier "af4c4fd6-0485-45c8-b6bc-8a8ed12aa3eb"^^xsd:string ;
-  dct:language &lt;http://publications.europa.eu/resource/authority/language/ENG&gt; ;
-  dct:modified "2020-03-25"^^xsd:date ;
-  dct:source [ a dcat:CatalogRecord ;
-      dct:conformsTo [ a dct:Standard ;
-          dct:title "ISO 19119/19139"@en ;
-          owl:versionInfo "1.0"@en ] ;
-      cnt:characterEncoding "UTF-8"^^xsd:string ] ;
-  dcat:contactPoint [ a vcard:Organization ;
-      vcard:fn "European Environment Agency"@en ;
-      vcard:hasAddress [ a vcard:Address ;
-          vcard:country-name "Denmark" ;
-          vcard:locality "Copenhagen" ;
-          vcard:postal-code "1050" ;
-          vcard:region "K" ;
-          vcard:street-address "Kongens Nytorv 6" ] ;
-      vcard:hasEmail &lt;mailto:sdi@eea.europa.eu&gt; ] ;
-  foaf:primaryTopic resource:eea_v_4326_1_mio_EU27-2020-basemap_i_2020_v01_r00 .</code></pre>
+<aside id="ex-catalogue-record" class="example" title="Catalogue Record">
+    <pre class="turtle">
+        @prefix cnt: &lt;http://www.w3.org/2011/content#&gt; .
+        @prefix dcat: &lt;http://www.w3.org/ns/dcat#&gt; .
+        @prefix dct: &lt;http://purl.org/dc/terms/&gt; .
+        @prefix foaf: &lt;http://xmlns.com/foaf/0.1/&gt; .
+        @prefix locn: &lt;http://www.w3.org/ns/locn#&gt; .
+        @prefix owl: &lt;http://www.w3.org/2002/07/owl#&gt; .
+        @prefix prov: &lt;http://www.w3.org/ns/prov#&gt; .
+        @prefix rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .
+        @prefix rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt; .
+        @prefix record: &lt;https://some.catalogue/record/&gt; .
+        @prefix resource: &lt;https://some.catalogue/resource/&gt; .
+        @prefix vcard: &lt;http://www.w3.org/2006/vcard/ns#&gt; .
+        @prefix xml: &lt;http://www.w3.org/XML/1998/namespace&gt; .
+        @prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
+        
+        record:af4c4fd6-0485-45c8-b6bc-8a8ed12aa3eb a dcat:CatalogRecord ;
+          dct:conformsTo &lt;http://data.europa.eu/930/&gt; ;
+          dct:identifier "af4c4fd6-0485-45c8-b6bc-8a8ed12aa3eb"^^xsd:string ;
+          dct:language &lt;http://publications.europa.eu/resource/authority/language/ENG&gt; ;
+          dct:modified "2020-03-25"^^xsd:date ;
+          dct:source [ a dcat:CatalogRecord ;
+              dct:conformsTo [ a dct:Standard ;
+                  dct:title "ISO 19119/19139"@en ;
+                  owl:versionInfo "1.0"@en ] ;
+              cnt:characterEncoding "UTF-8"^^xsd:string ] ;
+          dcat:contactPoint [ a vcard:Organization ;
+              vcard:fn "European Environment Agency"@en ;
+              vcard:hasAddress [ a vcard:Address ;
+                  vcard:country-name "Denmark" ;
+                  vcard:locality "Copenhagen" ;
+                  vcard:postal-code "1050" ;
+                  vcard:region "K" ;
+                  vcard:street-address "Kongens Nytorv 6" ] ;
+              vcard:hasEmail &lt;mailto:sdi@eea.europa.eu&gt; ] ;
+          foaf:primaryTopic resource:eea_v_4326_1_mio_EU27-2020-basemap_i_2020_v01_r00 .</pre>
 </aside>
-
-
-
-</section>
