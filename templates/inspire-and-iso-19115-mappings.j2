@@ -1626,7 +1626,8 @@
 
 <aside class="note">
 <p>This mapping has been revised in this version of the GeoDCAT-AP specification.</p>
-<p>In particular, class <code>dcat:Dataset</code> has been replaced by class <code>dcat:DataSeries</code> to denote dataset series.</p>
+<p>The class <code>dcat:Dataset</code> has been replaced by class <code>dcat:DatasetSeries</code> to denote dataset series.</p>
+<p>Moreover, the usage of <code>dct:type</code> was replaced by specific subproperties <code>geodcatap:resourceType</code> and <code>geodcatap:serviceType</code>.</p>
 <!--
 <p>In particular:</p>
 <ul>
@@ -1649,7 +1650,7 @@
 
 <p>[[VOCAB-DCAT-3]] and [[DCAT-AP-3]] provide specific classes that can be used to represent the INSPIRE notions of <strong>dataset</strong>, <strong>dataset series</strong>, and <strong>service</strong>, namely, <code>dcat:Dataset</code>, <code>dcat:DatasetSeries</code>, and <code>dcat:DataService</code>.</p>
 
-<p>In order to explicitly indicate the correspondence with the relevant INSPIRE resource types, following the work on aligning INSPIRE Metadata and Dublin Core [[?INSPIRE-DC]], in the extended mapping profile of GeoDCAT-AP they will be denoted by using the resource type code list operated by the INSPIRE Registry [[INSPIRE-RT]], and by using <code>dct:type</code>. More precisely, the following URIs SHOULD be used to denote, respectively, dataset, series, and services:</p>
+<p>In order to explicitly indicate the correspondence with the relevant INSPIRE resource types, following the work on aligning INSPIRE Metadata and Dublin Core [[?INSPIRE-DC]], in the extended mapping profile of GeoDCAT-AP they will be denoted by using the resource type code list operated by the INSPIRE Registry [[INSPIRE-RT]], and by using <code>geodcatap:resourceType</code>. More precisely, the following URIs SHOULD be used to denote, respectively, dataset, series, and services:</p>
 
 <ul>
 <li><p><a href="http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset">http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset</a></p></li>
@@ -1657,7 +1658,7 @@
 <li><p><a href="http://inspire.ec.europa.eu/metadata-codelist/ResourceType/service">http://inspire.ec.europa.eu/metadata-codelist/ResourceType/service</a></p></li>
 </ul>
 
-<p>Additionally, the spatial data service type can be specified by using <code>dct:type</code> with the corresponding code lists operated by the INSPIRE Registry [[INSPIRE-SDST]].</p>
+<p>Additionally, the spatial data service type can be specified by using <code>geodcatap:serviceType</code> with the corresponding code lists operated by the INSPIRE Registry [[INSPIRE-SDST]].</p>
 
 <!--
 <p>In [[VOCAB-DCAT-2]], the notion of dataset is quite broad, and may include both the INSPIRE notions of <strong>dataset</strong> and <strong>dataset series</strong>. Moreover, currently no existing vocabulary provides suitable candidates for the INSPIRE notions of dataset series – the existing ones are very generic (e.g., <code>dctype:Collection</code> is defined as <q>An aggregation of resources</q> [[DCTERMS]]).</p>
@@ -1683,16 +1684,16 @@
 
 <pre>## Resource type for datasets
 [] a dcat:Dataset;
-  dct:type &lt;http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset&gt; .
+  geodcatap:resourceType &lt;http://inspire.ec.europa.eu/metadata-codelist/ResourceType/dataset&gt; .
 
 ## Resource type for series
 [] a dcat:DatasetSeries;
-  dct:type &lt;http://inspire.ec.europa.eu/metadata-codelist/ResourceType/series&gt; .
+geodcatap:resourceType &lt;http://inspire.ec.europa.eu/metadata-codelist/ResourceType/series&gt; .
 
 ## Resource type for services (here, a view service)
 [] a dcat:DataService;
-  dct:type &lt;http://inspire.ec.europa.eu/metadata-codelist/ResourceType/service&gt; ,
-    &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType/view&gt; .</pre>
+geodcatap:resourceType &lt;http://inspire.ec.europa.eu/metadata-codelist/ResourceType/service&gt; .
+geodcatap:serviceType &lt;http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType/view&gt; .</pre>
 
 <p>Resource metadata in ISO 19139:</p>
 
