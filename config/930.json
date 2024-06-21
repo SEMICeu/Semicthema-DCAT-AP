@@ -11,9 +11,9 @@
   "contributors-column": "DCAT-AP",
   "site": "site-skeleton/930",
   "repourl":"https://github.com/SEMICeu/GeoDCAT-AP/tree/gh-pages/releases/3.0.0",
-  "versionurl": "https://semiceu.github.io/GeoDCAT-AP/releases/3.0.0/",
+  "versionurl": "https://semiceu.github.io/GeoDCAT-AP/930/releases/3.0.0/",
   "feedbackurl": "https://github.com/SEMICeu/GeoDCAT-AP/issues",
-  "standaardregisterurl": "https://semiceu.github.io/GeoDCAT-AP/releases/3.0.0/CHANGELOG.html",
+  "standaardregisterurl": "https://semiceu.github.io/GeoDCAT-AP/930/releases/3.0.0/CHANGELOG.html",
   "translation": [
     {
       "language":"en",
@@ -25,7 +25,7 @@
   ],
   "toolchainversion" : "3",
   "documentconfig": {
-	  "editorDocumentroot" : "https://semiceu.github.io/uri.semic.eu-generated/930/release/3.0.0",
+	  "editorDocumentroot-old" : "https://semiceu.github.io/uri.semic.eu-generated/GeoDCAT-AP/930/releases/3.0.0",
 	  "statuslabel" : "Candidate Recommendation"
   }
 }
