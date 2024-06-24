@@ -63,7 +63,7 @@ The value space these properties encompass is very large and there is no univers
 <p>GeoDCAT-AP extension.</p>
 </td>
 <td>
-<a href="#cv-a">MUST</a>
+<a href="#cv-b">AT-LEAST</a>
 </td>
 </tr>
 <tr>
@@ -103,7 +103,7 @@ Inherited from DCAT-AP [[DCAT-AP]]
 <p>GeoDCAT-AP extension.</p>
 </td>
 <td>
-<a href="#cv-a">MUST</a>
+<a href="#cv-b">AT-LEAST</a>
 </td>
 </tr>
 
@@ -176,22 +176,22 @@ Inherited from DCAT [[DCAT]]
 <!-- Theme -->
 
 <tr>
-<td>
+<td rowspan="2">
 <p><code>dcat:theme</code></p>
 </td>
-<td>
+<td rowspan="2">
 <p><a href="#Dataset.theme">Dataset</a></p>
+<p><a href="#Catalogue.theme">Catalogue</a></p>
+<p><a href="#DataService.theme">Data Service</a></p>
+<p><a href="#DatasetSeries.theme">Dataset Series</a></p>
 </td>
-<td rowspan="2">
 <p>Dataset Theme Vocabulary [[EUV-THEMES]]</p>
-<p>INSPIRE Spatial Data Themes [[INSPIRE-THEMES]]</p>
-</td>
-<td rowspan="2">
-<p><a href="http://publications.europa.eu/resource/authority/data-theme">http://publications.europa.eu/resource/authority/data-theme</a></p>
-<p><a href="http://inspire.ec.europa.eu/theme">http://inspire.ec.europa.eu/theme</a></p>
 </td>
 <td>
-<p></p>
+<p><a href="http://publications.europa.eu/resource/authority/data-theme">http://publications.europa.eu/resource/authority/data-theme</a></p>
+</td>
+<td>
+<p>Inherited from DCAT-AP [[DCAT-AP]]</p>
 </td>
 <td>
 <a href="#cv-a">MUST</a>
@@ -200,23 +200,16 @@ Inherited from DCAT [[DCAT]]
 
 <tr>
 <td>
-<p>+<code>dcat:theme</code></p>
-</td>
-<td>
-<p><a href="#Catalogue.theme">Catalogue</a></p>
-<p><a href="#DataService.theme">Data Service</a></p>
-<p><a href="#DatasetSeries.theme">Dataset Series</a></p>
-</td>
-<!--
-<td>
 <p>INSPIRE Spatial Data Themes [[INSPIRE-THEMES]]</p>
 </td>
 <td>
 <p><a href="http://inspire.ec.europa.eu/theme">http://inspire.ec.europa.eu/theme</a></p>
 </td>
--->
 <td>
-<p>The use of this property for Catalogues and Data Services is a GeoDCAT-AP extension.</p>
+<p>Mapping INSPIRE to GeoDCAT-AP</p>
+</td>
+<td>
+<a href="#cv-d">MAY</a>
 </td>
 </tr>
 
