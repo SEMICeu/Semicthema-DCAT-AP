@@ -39,6 +39,26 @@
 
 <tr>
 <td>
+<p><code>adms:representationTechnique</code></p>
+</td>
+<td>
+<p><a href="#Distribution.representationtechnique">Distribution</a></p>
+</td>
+<td>
+<p>INSPIRE Spatial Representation Type [[INSPIRE-SRT]]</p>
+</td>
+<td>
+<p><a href="http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType">http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType</a></p>
+</td>
+<td>
+<p>GeoDCAT-AP extension.</p>
+</td>
+<td>
+<a href="#cv-a">MUST</a>
+</td>
+</tr>
+<tr>
+<td>
 <p><code>adms:status</code></p>
 </td>
 <td>
@@ -52,6 +72,26 @@
 </td>
 <td>
 Inherited from DCAT-AP [[DCAT-AP]]
+</td>
+<td>
+<a href="#cv-a">MUST</a>
+</td>
+</tr>
+<tr>
+<td>
+<p><code>dcat:hadRole</code></p>
+</td>
+<td>
+<p><a href="#Attribution.hadrole">Attribution</a></p>
+</td>
+<td>
+<p>INSPIRE Responsible Party Roles [[INSPIRE-RPR]]</p>
+</td>
+<td>
+<p><a href="http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole">http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole</a></p>
+</td>
+<td>
+<p>GeoDCAT-AP extension.</p>
 </td>
 <td>
 <a href="#cv-a">MUST</a>
@@ -320,6 +360,39 @@ Inherited from DCAT [[DCAT]]
 </td>
 </tr>
 
+<!-- Publisher -->
+
+<tr>
+<td>
+<p><code>dct:publisher</code></p>
+</td>
+<td>
+<p><a href="#Catalogue.publisher">Catalogue</a></p>
+<p><a href="#Dataset.publisher">Dataset</a></p>
+<p><a href="#DatasetSeries.publisher">Dataset Series</a></p>
+</td>
+<td rowspan="2">
+<p>EU Vocabularies Corporate bodies Named Authority List [[EUV-CB]]</p>
+</td>
+<td rowspan="2">
+<p><a href="http://publications.europa.eu/resource/authority/corporate-body">http://publications.europa.eu/resource/authority/corporate-body</a></p>
+</td>
+<td>
+<p>The Corporate bodies NAL must be used for European institutions and a small set of international organisations. In case of other types of organisations, national, regional or local vocabularies should be used.</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<p>+<code>dct:publisher</code></p>
+</td>
+<td>
+<p><a href="#DataService.publisher">Data Service</a></p>
+</td>
+<td>
+<p>The use of this property for Data Services is a GeoDCAT-AP extension.</p>
+</td>
+</tr>
 
 <!-- Reference system -->
 
