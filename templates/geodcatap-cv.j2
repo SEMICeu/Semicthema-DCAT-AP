@@ -30,26 +30,26 @@ This kind of restriction may be subject to a varying interpretation on what the 
 To ensure a common interpretation the following expectations are defined:
 
 <ul>
-<li> The property MUST use as range values codes from {codelist} <br/>
+<li id="cv-a"> The property MUST use as range values codes from {codelist} <br/>
 This expectation results in that the value space is closed under the codelist. 
 Validation systems SHOULD produce errors.
 All profiles in the ecosystem MUST avoid conflicts by creating subproperties.
 
 </li>
-<li> The property MUST have at least one value from {codelist} <br/>
+<li id="cb-b"> The property MUST have at least one value from {codelist} <br/>
 This expectation makes the value space minimally constrained.
 Validation systems SHOULD produce warnings.
 All profiles in the ecosystem MUST adopt this interpretation in case they want to restrict the value space.
 Adopting the former expectation will lead to cross-profile interpretations challenges.
 
 </li>
-<li> The property IS RECOMMENDED to use as range values codes from {codelist} <br/>
+<li id="cb-c"> The property IS RECOMMENDED to use as range values codes from {codelist} <br/>
 The value space is closed under the codelist, but other values are tolerated. 
 Recommending means expressing a strong preference. 
 To make this stronger direction towards harmonisation visible in the data exchanges, validation systems SHOULD produce warnings.
 
 </li>
-<li>The property MAY use as range values codes from {codelist} <br/>
+<li id="cb-d">The property MAY use as range values codes from {codelist} <br/>
 The value space is closed under the codelist, but other values are accepted.
 This expectation is more a hint to be used. 
 As there is no obligation nor strongly suggestion expressed here, the use of other codelists is valid is all cases.
@@ -65,6 +65,7 @@ No validation in this case is also acceptable.
 <p>For two of these controlled vocabularies, namely the INSPIRE spatial data themes [[INSPIRE-THEMES]] and the ISO topic categories [[INSPIRE-TC]], the GeoDCAT-AP Working Group has defined a set of harmonised mappings to the EU Vocabularies Data Themes [[EUV-THEMES]], in order to facilitate the identification of the relevant theme in [[EUV-THEMES]] for geospatial metadata. The status of this work, along with links to a machine readable representation of the mappings, is documented on a dedicated page in Joinup [[?GeoDCAT-ACV]].</p>
 
 <div data-include-format="html" data-include-replace="true" data-include="./html/tables/controlled-vocabularies-to-be-used.html"></div>
+  {% include "controlled-vocabularies-to-be-used.j2" ignore missing %}
 
 
 <h3 id="other-controlled-vocabularies">Other controlled vocabularies</h3>
