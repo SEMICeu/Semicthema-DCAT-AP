@@ -16,15 +16,15 @@ This changelog provides an overview of the changes incorporated in GeoDCAT-AP 3.
 ## **Data model adaptations**
 
 - Issue [82](https://github.com/SEMICeu/GeoDCAT-AP/issues/82): Relaxed the cardinality of Distribution.rights.
-- Issue [77](http://77): Introduction geodcatap:serviceCategory, geodcatap:serviceType, and geodcatap:resourceType as subproperties of dct:type.
-- Issue [78](https://github.com/SEMICeu/GeoDCAT-AP/issues/78): Introduction of geodcatap:topicCategory as subproperty of dct:subject.
+- Issue [77](http://77): Introduction geodcat:serviceCategory, geodcat:serviceType, and geodcat:resourceType as subproperties of dct:type.
+- Issue [78](https://github.com/SEMICeu/GeoDCAT-AP/issues/78): Introduction of geodcat:topicCategory as subproperty of dct:subject.
 - Issue [72](https://github.com/SEMICeu/GeoDCAT-AP/issues/72): The properties from dcat:Dataset were added to dcat:DatasetSeries.
 - Issue [99](https://github.com/SEMICeu/GeoDCAT-AP/issues/99): Limit the range of vcard:hasEmail to vcard:Email. Add vcard:Email.
 - Issue [88](https://github.com/SEMICeu/GeoDCAT-AP/issues/88) & [103](https://github.com/SEMICeu/GeoDCAT-AP/issues/103): Update usage note of Distribution.characterEncoding and CatalogueRecord.characterEncoding was dropped.
 - Issue [105](https://github.com/SEMICeu/GeoDCAT-AP/issues/105): Usage notes are split into definitions and usage notes.
 - Issue [104](https://github.com/SEMICeu/GeoDCAT-AP/issues/104): The cardinality on Location.geographicName was relaxed.
 - Issue [100](https://github.com/SEMICeu/GeoDCAT-AP/issues/100): Updated cardinality of spatial resolution across Distribution, Data Service, Dataset and Dataset Series to be in line with its meaning in each case.
-- Issue [114](https://github.com/SEMICeu/GeoDCAT-AP/issues/114): Introduction of geodcatap:serviceProtocol as subproperty of dct:conformsTo on dcat:DataService.
+- Issue [114](https://github.com/SEMICeu/GeoDCAT-AP/issues/114): Introduction of geodcat:serviceProtocol as subproperty of dct:conformsTo on dcat:DataService.
 
 # **Alignment with DCAT-AP 3.0.0**
 
@@ -62,8 +62,8 @@ Further the changes of DCAT-AP 2.1.1 to DCAT-AP 3.0.0 have been adopted in GeoDC
 
 # **Alignment with the SEMIC Style Guide**
 
-- Issue [94](https://github.com/SEMICeu/GeoDCAT-AP/issues/94): Introduction of geodcatap:referenceSystem as subproperty of dct:conformsTo.
-- Issue [95](https://github.com/SEMICeu/GeoDCAT-AP/issues/95): Introduction of geodcatap:spatialResolutionAsText.
+- Issue [94](https://github.com/SEMICeu/GeoDCAT-AP/issues/94): Introduction of geodcat:referenceSystem as subproperty of dct:conformsTo.
+- Issue [95](https://github.com/SEMICeu/GeoDCAT-AP/issues/95): Introduction of geodcat:spatialResolutionAsText.
 
 # **Bug fixes**
 
@@ -87,10 +87,10 @@ The following changes were done to the reference XSLT implementation:
 - Update mapping to DCAT Dataset Series
 - Issue [56](https://github.com/SEMICeu/GeoDCAT-AP/issues/56) adding mapping to 2 new concepts of the Frequency European NAL
 - Issue [77](https://github.com/SEMICeu/GeoDCAT-AP/issues/77), [78](https://github.com/SEMICeu/GeoDCAT-AP/issues/78), [94](https://github.com/SEMICeu/GeoDCAT-AP/issues/94) and [114](https://github.com/SEMICeu/GeoDCAT-AP/issues/114) introducing specific subproperties of dct:conformsTo, dct:subject and dct:type
-- Issue [95](https://github.com/SEMICeu/GeoDCAT-AP/issues/95) mapping spatial resolution as text to geodcatap:spatialResolutionAsText instead of rdfs:comment
+- Issue [95](https://github.com/SEMICeu/GeoDCAT-AP/issues/95) mapping spatial resolution as text to geodcat:spatialResolutionAsText instead of rdfs:comment
 - Issue [108](https://github.com/SEMICeu/GeoDCAT-AP/issues/108) changing rdfs:label to dct:description for describing RightsStatements
 - Issue [113](https://github.com/SEMICeu/GeoDCAT-AP/issues/113) changing handling of free-text licence and access rights statements
-- Change output prefix from geodcat to geodcatap to avoid confusion with the upcoming OGC GeoDCAT
+- Change output prefix from geodcat to geodcat to avoid confusion with the upcoming OGC GeoDCAT
 - Accepted community pull requests
   - Avoid error on multilingual organisation name (PR [#41](https://github.com/SEMICeu/iso-19139-to-dcat-ap/pull/41))
   - Update to XSLT v2 (PR [#42](https://github.com/SEMICeu/iso-19139-to-dcat-ap/pull/42))
