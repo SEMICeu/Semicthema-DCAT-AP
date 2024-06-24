@@ -17,7 +17,7 @@ This changelog provides an overview of the changes incorporated in GeoDCAT-AP 3.
 
 - Issue [82](https://github.com/SEMICeu/GeoDCAT-AP/issues/82): Relaxed the cardinality of Distribution.rights.
 - Issue [77](http://77): Introduction geodcatap:serviceCategory, geodcatap:serviceType, and geodcatap:resourceType as subproperties of dct:type.
-- Issue [78](https://github.com/SEMICeu/GeoDCAT-AP/issues/78): Introduction of gedcat-ap:topicCategory as subproperty of dct:subject.
+- Issue [78](https://github.com/SEMICeu/GeoDCAT-AP/issues/78): Introduction of geodcatap:topicCategory as subproperty of dct:subject.
 - Issue [72](https://github.com/SEMICeu/GeoDCAT-AP/issues/72): The properties from dcat:Dataset were added to dcat:DatasetSeries.
 - Issue [99](https://github.com/SEMICeu/GeoDCAT-AP/issues/99): Limit the range of vcard:hasEmail to vcard:Email. Add vcard:Email.
 - Issue [88](https://github.com/SEMICeu/GeoDCAT-AP/issues/88) & [103](https://github.com/SEMICeu/GeoDCAT-AP/issues/103): Update usage note of Distribution.characterEncoding and CatalogueRecord.characterEncoding was dropped.
