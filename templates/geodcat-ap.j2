@@ -5,7 +5,9 @@
     var respecConfig = {
       postProcess: [quickreference],
       edDraftURI: "{{metadata.navigation.next}}",
-      latestVersion: "{{metadata.navigation.prev}}",
+      thisVersionURI: "{{metadata.navigation.self}}",
+      prevVersionURI: "{{metadata.navigation.prev}}",
+      latestVersion: "{{metadata.navigation.next}}",
       specStatus: "base",
       publishDate: "{{ metadata.issued }}",
       editors: myeditors,
