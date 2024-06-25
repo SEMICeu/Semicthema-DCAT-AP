@@ -1,70 +1,140 @@
 Voornaam;Naam;Affiliatie;E-mail;Website;DCAT-AP
-Ã˜ystein;Ã…snes;;;;C
-Adina;Dragan;;;;C
-Agnieszka;Jasiczek;;;;C
-Agnieszka;Zajac;;;;C
-Anastasia;Sofou;Trasys International;;;C
-Anastasija;Nikiforova;;;;C
-Andrea;Perego;European Parliament;;;E
-Andrea;Perego;;;;C
-Andreas;Kuckartz;;;;C
-Anja;Loddenkemper;;;;C
-Anssi;Ahlberg;;;;C
+SEMIC;;;https://joinup.ec.europa.eu/collection/semic-support-centre;;O
+Pavlina ;Fragkou;DIGIT;;;O
+Pavlina;Fragkou;DIGIT;;;E
+Joeri;Robberecht;DG ENV;;;O
+Jordi;Escriu;JRC;;;O
 Arthur;Schiltz;PwC EU Services;;;E
-Bart;Hanssens;;;;C
-Bert;Van Nuffelen;Digitaal Vlaanderen;bert.vannuffelen@vlaanderen.be;;E
-Bert;Van Nuffelen;;;;C
-Casper;Gras;;;;C
-Christian;Wittig;;;;C
-Christine;Laaboudi-Spoiden;;;;C
-Christoph;Lange;;;;C
-Daniele;Rizzi;;;;C
-Dietmar;Gattwinkel;;;;C
-Emidio;Stani;;;;C
-Fabian;Kirstein;;;;C
-Fabian;Santi;;;;C
-Frederik;Nordlander;;;;C
-Geraldine;Nolf;;;;C
-Giampaolo;Sellitto;;;;C
-Giorgia;Lodi;;;;C
-Hagar;Lowenthal;;;;C
-Igor;Stefelin;;;;C
-Ine;De Visser;;;;C
-Jakub;KlÃ­mek;CUIT;jakub@cuit.cz;;A
-Jean;Delahousse;;;;C
 Jitse;De Cock;PwC EU Services;;;E
-Joeri;van der Velde;;;;C
-Kees;Trautwein;;;;C
-Kristine;Ulander;;;;C
-Kuldar;Aasaga;;;;C
-Lina;Molinas Comet;;;;C
-Ludger;A. Rinsche;;;;C
-Ludger;Rinsche;;;;C
-Luis;Daniel IbÃ¡Ã±ez;;;;C
-Maik;Roth;;;;C
-Makx;Dekkers;;;;C
-Makx;Dekkers;;;;C
-Martin;Alvarez-Espinar;;;;C
-Matej;Alic;;;;C
-Matthias;Palmer;;;;C
-Maxime;Servais;;;;C
-Michele;Spichtig;;;;C
-Miguel;Alvarez;;;;C
-Nataliia;Kovalchuk;;;;C
-Oystein;Asnes;;;;C
-Pavlina;Fragkou;DG DIGIT;;;O
-Pavlina;Fragkou;DG DIGIT;;;E
-Peter;Lubrich;;;;C
-Peter;Burian;;;;C
-Petros;Likidis;;;;C
-Sander;Van Dooren;;;;C
-Sebastian;SklarÃŸ;;;;C
-SEMIC;;;;;O
-Stefano;Ambrogio;;;;C
-Stijn;Goedertier;;;;C
-Suzanne;Wigard;;;;C
-Taavi;Ploompuu;;;;C
-Thomas;Tursics;;;;C
-Thomas;Weber;;;;C
-Ulrika;DomellÃ¶f Mattsson;;;;C
-William;Verbeeck;;;;C
+Bert;Van Nuffelen;Digitaal Vlaanderen;bert.vannuffelen@vlaanderen.be;;E
+Jakub;Klímek;CUIT;jakub@cuit.cz;;A
+Andrea;Perego;European Parliament;;;E
+Age;Sild ;;;;C
+Andreas;Kuckartz;;;;C
+Aniko;Gerencser ;;;;C
+Anja;Litka ;;;;C
+Anja;Loddenkemper ;;;;C
+Anssi;Ahlberg ;;;;C
+Antoine;Jacques ;;;;C
+Antonio;Rotundo;;;;C
+Athina;Rapsomaniki ;;;;C
+August;Edström ;;;;C
+Aurelija;Šturait? ;;;;C
+Barbara;Phiesel ;;;;C
+Bart;Cosyn ;;;;C
+Benoît;Fricheteau ;;;;C
+Bjorn;Hagstrom ;;;;C
+Byron;Cochrane ;;;;C
+Christoph;Mikula ;;;;C
+Claudia;Attard ;;;;C
+Corinne;Straub ;;;;C
+Danica;Saponja ;;;;C
+Daniel;Gómez ;;;;C
+Danny;Vandenbroucke;;;;C
+Darius;Amilevicius ;;;;C
+Darja;Lihteneger ;;;;C
+David;Robberechts ;;;;C
+Dominique;Buffet ;;;;C
+Elena;Grigoriou ;;;;C
+Emilio;López ;;;;C
+Erik;Edberg ;;;;C
+Erik;Obersteiner ;;;;C
+Eugeniu;Costetchi ;;;;C
+Fabian;Kirstein;;;;C
+Fabio;Vinci ;;;;C
+Floor;Van Damme;;;;C
+Franck;Cotton;;;;C
+Francois;Prunayre ;;;;C
+Frithjof;Lemmel ;;;;C
+Gérald;Henskens ;;;;C
+Geraldine;Nolf  ;;;;C
+Gery;Nicolay ;;;;C
+Giampaolo;Sellitto ;;;;C
+Hanna;Horppila ;;;;C
+Hannes;Reuter;;;;C
+Ilias;Dimopoulos ;;;;C
+Ine;de Visser;;;;C
+Inês;Quintanilha ;;;;C
+Inga;Andriuskeviciute ;;;;C
+Ivana;Svatá ;;;;C
+James;Passmore;;;;C
+Jan;Skornsek  ;;;;C
+Jana;Hojsáková ;;;;C
+Jeff;Konnen ;;;;C
+Jesper;Zedlitz ;;;;C
+Jim;Yang ;;;;C
+Ji?í;Kocourek ;;;;C
+Jitka;Faugnerová ;;;;C
+Joachim;Nielandt ;;;;C
+Joel;Plana ;;;;C
+Jonas;Gottschlich ;;;;C
+Jose;Vicente Calle;;;;C
+Juliana;Karciauskiene ;;;;C
+Julius;Belickas ;;;;C
+Kate;Lyndegaard ;;;;C
+Kety;Giuliacci ;;;;C
+Kim;Hoang ;;;;C
+Kim;Lan Vu;;;;C
+Klaus-Peter;Wenz ;;;;C
+K?sová;Veronika ;;;;C
+Laima;Amatniece ;;;;C
+Lars-Inge;Arnevik ;;;;C
+Laura;Bolocan ;;;;C
+Lena;Hallin-Pihlatie ;;;;C
+Lenka;Kovacova ;;;;C
+Lenka;Rejentova ;;;;C
+Loes;Deventer ;;;;C
+Ludger;Rinsche  ;;;;C
+Maik;Roth ;;;;C
+Mantas;Zimnickas ;;;;C
+Marceau;Louis ;;;;C
+Markus;Jobst ;;;;C
+Mart;Randmäe ;;;;C
+Martin;Alvarez ;;;;C
+Martin;Hons  ;;;;C
+Martin;Koska ;;;;C
+Martin;Tuchyna  ;;;;C
+Martynas;Mockus ;;;;C
+Mathieu;Chaussier ;;;;C
+Matthias;Grönewald ;;;;C
+Matthias;Palmér;;;;C
+Mayte;Toscano ;;;;C
+Melissa;Wittens ;;;;C
+Michal;Kuban ;;;;C
+Michal;Tichý  ;;;;C
+Michèle;Spichtig ;;;;C
+Mihai;Paunescu  ;;;;C
+Naomi;Thiru ;;;;C
+Olga;Moravcova ;;;;C
+Ouns;Kissiyar ;;;;C
+Paloma;Abad ;;;;C
+Pascal;Derycke ;;;;C
+Pavla;Kramolisova ;;;;C
+Pawe?;Soczewski ;;;;C
+Peter;Bruhn Andersen ;;;;C
+Peter;Kochmann  ;;;;C
+Peter;Lubrich  ;;;;C
+Petr;Bureš ;;;;C
+Petr;Sou?ek ;;;;C
+Radoslav;Chudý ;;;;C
+Raphaëlle;Arnaud ;;;;C
+Riccardo;Albertoni;;;;C
+Riikka;Repo ;;;;C
+Rodolfo;Da Silva;;;;C
+Rossana;Paciello ;;;;C
+Silvie;Semerádová ;;;;C
+Simon;Steuer ;;;;C
+Simon;Cox;;;;C
+Stefanie;Nadler ;;;;C
+Št?pán;Kafka ;;;;C
+Stijn;Tallir ;;;;C
+Svetlogor;Kirov ;;;;C
+Tamas;Palya ;;;;C
+Tamás;L?rincz ;;;;C
+Teresa;Barrueco ;;;;C
+Thomas;Ruhl ;;;;C
+Thomas;Tursics  ;;;;C
+Ulrika;Domellöf Mattsson;;;;C
+Uwe;Voges ;;;;C
+Vendula;Dastychová ;;;;C
+Veronika;K?sová ;;;;C
