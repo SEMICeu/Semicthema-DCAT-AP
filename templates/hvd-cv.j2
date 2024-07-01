@@ -3,15 +3,16 @@
 
 
 The usage of controlled vocabularies in DCAT-AP HVD conforms and extends the usage defined by DCAT-AP.
-In addition, the following controlled vocabularies are defined to be used:
+In addition, the following controlled vocabularies MUST be used for the properties listed in the table below. 
+The <i>MUST be used</i> interpretation means that the range value space of the property is closed under the controlled vocabulary. 
+Validation systems SHOULD produce errors.
 
-<h3>Controlled vocabularies to be used</h3>
-In the table below, a number of properties are listed with controlled vocabularies that MUST be used for the listed properties. The declaration of the following controlled vocabularies as mandatory ensures a minimum level of interoperability.
         <table id="table-cv" class="simple">
             <thead><tr><th>Property URI</th><th>Used for Class</th><th>Vocabulary name</th><th>Vocabulary URI</th><th>Usage note</th></tr></thead>
             <tbody>
 <tr><td>dcatap:hvdCategory</td><td><a href="#{{ "Dataset" | urlencode}}">Dataset</a></td><td><a href="https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/high-value-dataset-category">EU Vocabularies HVD Categories</a></td><td><a href="http://data.europa.eu/bna/asd487ae75">http://data.europa.eu/bna/asd487ae75</a></td><td></td></tr>
 <tr><td>dcatap:hvdCategory</td><td><a href="#{{ "DataService" | urlencode}}">Data Service</a></td><td><a href="https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/high-value-dataset-category">EU Vocabularies HVD Categories</a></td><td><a href="http://data.europa.eu/bna/asd487ae75">http://data.europa.eu/bna/asd487ae75</a></td><td></td></tr>
+<tr><td>dcatap:hvdCategory</td><td><a href="#{{ "DatasetSeries" | urlencode}}">Dataset Series </a></td><td><a href="https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/high-value-dataset-category">EU Vocabularies HVD Categories</a></td><td><a href="http://data.europa.eu/bna/asd487ae75">http://data.europa.eu/bna/asd487ae75</a></td><td></td></tr>
             </tbody>
             </table>
 
