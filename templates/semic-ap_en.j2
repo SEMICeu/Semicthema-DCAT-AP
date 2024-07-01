@@ -72,6 +72,16 @@
         {% endif %}
 	{% endfor %}
 		]
+    var myowners = [
+            
+            {
+                value: "Pavlina Fragkou (DIGIT)",
+            },
+            {
+                value: "SEMIC",
+                href: "https://joinup.ec.europa.eu/collection/semic-support-centre",
+            },
+		]
 
   function quickreference() {
 	$('#table-quickoverview').DataTable();
@@ -81,9 +91,9 @@
 {% block respecconfig %}
     var respecConfig = {
       postProcess: [quickreference],
-      edDraftURI: "https://semiceu.github.io/DCAT-AP/releases/2.2.0-hvd",
-      latestVersion: "https://semiceu.github.io/DCAT-AP/releases/2.2.0-hvd",
-      specStatus: "unofficial",
+      edDraftURI: "{{metadata.navigation.self}}",
+      latestVersion: "{{metadata.navigation.prev}}",
+      specStatus: "LS",
       publishDate: "{{ metadata.issued }}",
       editors: myeditors,
       authors: myauthors,
@@ -139,7 +149,7 @@
        Copyright must be specified otherwise Respec generates a value
      #} 
     <p class="copyright">
-        Copyright © 2022
+        Copyright © 2024
     </p>
     {# <p id="w3c-state"><a href="https://www.w3.org/standards/types#ED">SEMIC Editor's Draft</a><time class="dt-published" datetime="2022-11-07">07 November 2022</time></p> #}
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
@@ -288,7 +298,7 @@
 		  This specification </span> of <a rel="cc:attributionURL" property="cc:attributionName" href="ORGANISATION" xmlns:cc="http://creativecommons.org/ns#">ORGANISATION </a> 
 	          is published under <a href="{{ metadata.license }}" rel="license">"CC0"</a>.
 	-->
-             Copyright © 2023 European Union. All material in this repository is published under the license CC-BY 4.0, unless explicitly otherwise mentioned.
+             Copyright © 2024 European Union. All material in this repository is published under the license CC-BY 4.0, unless explicitly otherwise mentioned.
         </p>
     {% endblock %}
 </section>
@@ -376,14 +386,14 @@
                     Definition
                 </dt>
                 <dd>
-                    {{ entity.description[language] }}
+                    {{ entity.description[language] | safe }}
                 </dd>
-                {% if entity.rawTags['DCAT'] %}
+                {% if entity.rawTags['DCAT-AP'] %}
 		<dt>
-		   Reference in DCAT
+		   Reference in DCAT-AP
 		</dt>
 		    <dd>
-		    <a href="{{ entity.rawTags['DCAT'] }}">Link</a>
+		    <a href="{{ entity.rawTags['DCAT-AP'] }}">Link</a>
 		    </dd>
 		{% endif %}
                 {% if entity.usage[language] %}
@@ -449,9 +459,11 @@
                                 Codelist
                             </th>
 			    -->
+			    <!--
                             <th class="data-table__header-title--sortable" style="width:3%">
                                 DCAT
                             </th>
+			    -->
                             <th class="data-table__header-title--sortable" style="width:3%">
                                 Reuse
                             </th>
@@ -493,7 +505,7 @@
                                     {{ prop.cardinality }}
                                 </td>
                                 <td property="rdfs:comment">
-                                    {{ prop.description[language] }}
+                                    {{ prop.description[language] | safe }}
                                 </td>
                                 <td property="skos:scopeNote">
                                     {{ prop.usage[language] | safe }}
@@ -514,7 +526,15 @@
 				        <a href="{{ prop.rawTags['DCAT-AP'] }}">E</a>
 				       {% endif %}
                                     {% else %}
-				       P
+                                       {% if prop.rawTags['DCAT'] %}
+				           {% if prop.rawTags['reuse'] == "asis"   %}
+				           <a href="{{ prop.rawTags['DCAT'] }}">A</a>
+                                           {% else %}
+				           <a href="{{ prop.rawTags['DCAT'] }}">E</a>
+				           {% endif %}
+                                       {% else %}
+				        P
+				       {% endif %}
 				    {% endif %}
                                 </td>
                             </tr>
@@ -523,6 +543,14 @@
                 </table>
             </div>
         {% endif %}
+
+                   {% include "example." +  entity.label[language]| replace(" ","") |urlencode  + ".j2" ignore missing %}
+
+	{% if entity.rawTags['example'] %} 
+                   {% include "example." +  entity.label[language]| replace(" ","") |urlencode  + ".j2" ignore missing %}
+	{% endif %}  
+
+
     </div>
 </section>
 
@@ -531,6 +559,7 @@
 <h2>
    Main Entities
 </h2>
+<p>
 The main entities are those that form the core of the Application Profile. 
 The properties and their associated constraints that apply in the context of this profile are listed in a tabular form.
 Each row corresponds to one property. 
@@ -611,7 +640,7 @@ They are included in the Application Profile because they form the range of prop
                     </div>
                 {% endif %}
 		</td><td>
-                    {{ entity.description[language] }}
+                    {{ entity.description[language] | safe }}
 		</td></tr>
             {%- endfor %}
             </tbody>
@@ -756,8 +785,8 @@ The properties are grouped under headings <it>mandatory, recommended, optional</
 The editors gratefully acknowledge the contributions made to this document by all members of the working group.
 
 This work was elaborated by a Working Group under SEMIC by Interoperable Europe.
-Interoperable Europe of the European Commission was represented by Pavlina Fragkou and Seth Van Hooland.
-Natasa Sofou, Makx Dekkers and Bert Van Nuffelen were the editors of the specification.
+Interoperable Europe of the European Commission was represented by Pavlina Fragkou.
+Natasa Sofou, Bert Van Nuffelen were the editors of the specification.
 
 Past and current contributors are :
 {% for role, contributors in contributors | groupby("role") %}
@@ -884,6 +913,30 @@ Past and current contributors are :
 		background-color:dodgerblue;
 		color:white;
 	}
+	table.simple {
+		font-size: small;
+			border-spacing:0;
+			border-collapse:collapse;
+			border-bottom:3px solid #005a9c
+	}
+
+    body.darkmode .simple th{background:#005a9c94;color:#ddd}
+	body.darkmode .simple th a{color:#ddd}
+	body.darkmode .simple tr:nth-child(even){background:#f0f6ff26}
+
+    body.darkmode :is(h4,h5,h6)+a.self-link::before {
+        color: var(--heading-text);
+    }
+    body.darkmode img {
+        background: none;
+    }
+    
+    .simple th{background:#005a9c;color:#fff;padding:3px 5px;text-align:left}
+	.simple th a{color:#fff;padding:3px 5px;text-align:left}
+	.simple th[scope=row]{background:inherit;color:inherit;border-top:1px solid #ddd}
+	.simple td{padding:3px 10px;border-top:1px solid #ddd}
+	.simple tr:nth-child(even){background:#f0f6ff}
+    
   </style>
 
     	<link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css">
