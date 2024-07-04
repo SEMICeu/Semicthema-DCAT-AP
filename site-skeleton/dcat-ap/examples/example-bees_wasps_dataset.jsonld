@@ -17,6 +17,9 @@
           "@id": "http://data.europa.eu/eli/dir/2007/2/2019-06-26"
         }
       ],
+      "dcatap:hvdCategory": {
+           "@id" :  "http://data.europa.eu/bna/c_b7f6a4f3"
+      },
       "dcterms:description": {
         "@language": "en",
         "@value": "This dataset provides the population of bees based on a yearly inquiry held among beekeepers and farmers in spring."
@@ -31,6 +34,9 @@
       "@type": "dcat:Dataset",
       "dcatap:applicableLegislation": {
         "@id": "http://data.europa.eu/eli/dir/2007/2/2019-06-26"
+      },
+      "dcatap:hvdCategory": {
+           "@id" :  "http://data.europa.eu/bna/c_b7f6a4f3"
       },
       "dcterms:description": {
         "@language": "en",
