@@ -7,7 +7,6 @@
       edDraftURI: "{{metadata.navigation.next}}",
       thisVersionURI: "{{metadata.navigation.self}}",
       prevVersionURI: "{{metadata.navigation.prev}}",
-      latestVersion: "{{metadata.navigation.next}}",
       specStatus: "base",
       publishDate: "{{ metadata.issued }}",
       editors: myeditors,
@@ -17,10 +16,24 @@
           key: "Owners:",
           data: myowners
         },
-        { key: "Previous version:",
+        { key: " Previous version:",
           data: [
             { value: "{{metadata.navigation.prev}}",
               href: "{{metadata.navigation.prev}}"
+            }
+          ]
+        },
+        { key: " This version:",
+          data: [
+            { value: "{{metadata.navigation.self}}",
+              href: "{{metadata.navigation.self}}"
+            }
+          ]
+        },
+        { key: " Next version:",
+          data: [
+            { value: "{{metadata.navigation.next}}",
+              href: "{{metadata.navigation.next}}"
             }
           ]
         }
@@ -37,7 +50,7 @@
         height: 140,
         id: "semic-logo",
       },],
-      subtitle: "{{ metadata.documentconfig.statuslabel if metadata.documentconfig.statuslabel else metadata.statuslabel }} published at {{ metadata.issued }}",
+      subtitle: "{{ metadata.documentconfig.statuslabel if metadata.documentconfig.statuslabel else metadata.statuslabel }}",
       generatedSubtitle: "",
       additionalCopyrightHolders: "",
       localBiblio: {
