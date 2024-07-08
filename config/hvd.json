@@ -24,7 +24,7 @@
   "toolchainversion" : "3",
   "documentconfig": {
           "editorDocumentroot" : "https://semiceu.github.io/uri.semic.eu-generated/DCAT-AP/releases/3.0.0-hvd/",
-	  "statuslabel" : "SEMIC Candidate Recommendation
+	  "statuslabel" : "SEMIC Candidate Recommendation"
   }
 }
 ]
