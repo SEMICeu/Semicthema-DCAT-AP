@@ -9,6 +9,14 @@ To support the assessment if a Catalogue satisfies DCAT-AP HVD, the following SH
 <li><a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/hvd-SHACL-full.ttl">full.ttl</a>: the previous two combined.</li>
 </ul>
 
+In addition to these SHACL templates the following additional ones are to be considered:
+<ul>
+<li><a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/hvd-SHACL-cv.ttl">cv.ttl</a>: the validation of the mandatory codelist for the HVD categories</li>
+<li><a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/hvd-SHACL-api.ttl">api.ttl</a>: the validation whether each HVD Dataset has an Data Service (API) either direct or indirectly specified.</li>
+</ul>
+
+
+
 At this moment the SHACL templates assume that all resources are subject to DCAT-AP HVD. 
 It is future work to provide a conditional approach which would support catalogues mixing HVD datasets and non-HVD datasets.
 
