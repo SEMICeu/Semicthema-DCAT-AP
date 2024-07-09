@@ -1,8 +1,8 @@
 <p>This document contains version 3.0.0 of the specification for GeoDCAT-AP, an extension of the DCAT application profile for data portals in Europe [[DCAT-AP-3]] for describing geospatial datasets, dataset series, and services.</p>
 
-<p>Its basic use case is to make spatial datasets, dataset series, and services searchable on general data portals, thereby making geospatial information better findable across borders and sectors. For this purpose, GeoDCAT-AP provides an RDF vocabulary and the corresponding RDF syntax binding for the union of metadata elements of the core profile of ISO 19115:2003 [[ISO-19115]] and those defined in the framework of the INSPIRE Directive [[INSPIRE-DIR]].</p>
+<p>Its basic use case is to make spatial datasets, dataset series, and services searchable on general data portals, thereby making geospatial information better findable across borders and sectors. For this purpose, GeoDCAT-AP provides an RDF vocabulary and the corresponding RDF syntax binding for the union of metadata elements of the core profile of ISO 19115:2003 [[ISO-19115]], its XML metadata encoding standard, ISO/TS 19139:2007 [[ISO-19139]], and those defined in the framework of the INSPIRE Directive [[INSPIRE-DIR]].</p>
 
-<p><strong>The GeoDCAT-AP specification does not replace the INSPIRE Metadata Regulation</strong> [[?INSPIRE-MD-REG]] <strong>nor the INSPIRE Metadata technical guidelines</strong> [[INSPIRE-MD]] <strong>based on ISO 19115 and ISO 19119.</strong> Its purpose is to give owners of geospatial metadata the possibility to achieve more by providing the means of an <em>additional</em> implementation through harmonised RDF syntax bindings. Conversion rules to RDF syntax would allow Member States to maintain their collections of INSPIRE-relevant datasets following the INSPIRE Metadata technical guidelines based on [[ISO-19115]] and [[ISO-19119]], while at the same time publishing these collections on [[DCAT-AP-3]]-conformant data portals. A conversion to an RDF representation allows additional metadata elements to be displayed on general-purposed data portals, provided that such data portals are capable of displaying additional metadata elements. Additionally, data portals may be capable of providing machine-to-machine interfaces where additional metadata could be provided.</p>
+<p><strong>The GeoDCAT-AP specification does not replace the INSPIRE Metadata Regulation</strong> [[?INSPIRE-MD-REG]] <strong>nor the INSPIRE Metadata technical guidelines</strong> [[INSPIRE-MD]] <strong>based on ISO 19115 and ISO 19119.</strong> Its purpose is to give producers and maintainers of geospatial metadata the possibility to achieve more by providing the means of an <em>additional</em> implementation through harmonised RDF syntax bindings used in the Open Data community. Conversion rules to RDF syntax would allow Member States to maintain their collections of INSPIRE-relevant datasets following the INSPIRE Metadata technical guidelines based on [[ISO-19115]] and [[ISO-19119]], while at the same time publishing these collections on [[DCAT-AP-3]]-conformant data portals. A conversion to an RDF representation allows additional metadata elements to be displayed on general-purposed open data portals, provided that such data portals are capable of displaying additional metadata elements. Additionally, data portals may be capable of providing machine-to-machine interfaces where additional metadata could be provided.</p>
 
 <section id="context">
 
@@ -16,9 +16,9 @@
 
 <p>With this regard, the wide range of (open) data portals developed by European public administrations is the result of this mission. These Web-based interfaces allow access to data by providing users means to explore a catalogue of datasets. To facilitate the sharing, discovery and re-use of the data beyond the (open) data portal, common agreements for the exchange of catalogues of datasets are needed. These interoperability agreements enable to connect (open) data catalogues into a pan-european catalogue of datasets.</p>
 
-<p>The DCAT Application Profile specifies the generic agreements for (open) data portals operated by public administrations in Europe. This specification extends DCAT-AP with additional requirements for geospatial data.</p>
+<p>The DCAT Application Profile specifies the generic agreements for (open) data portals operated by public administrations in Europe. This specification extends DCAT-AP with additional requirements for describing geospatial data.</p>
 
-<p>The current document is the result of the major semantic change release process described in the Change and Release Management Policy for DCAT-AP [[DCAT-AP-CRMP]] and was built starting from GeoDCAT-AP version 2.0.0 [[GeoDCAT-AP-20201223]], with the purpose of aligning it with DCAT-AP version 3.x.x [[DCAT-AP-3]] and with version 2.1.3 of the INSPIRE Metadata Technical Guidelines [[INSPIRE-MD-20230731]].</p>
+<p>The current document is the result of the major semantic change release process described in the Change and Release Management Policy for DCAT-AP [[DCAT-AP-CRMP]] and was built starting from GeoDCAT-AP version 2.0.0 [[GeoDCAT-AP-20201223]], with the purpose of aligning it with DCAT-AP version 3.x.x [[DCAT-AP-3]] and with version 2.2.0 of the INSPIRE Metadata Technical Guidelines for the implementation of INSPIRE dataset and service metadata based on ISO/TS 19139:2007 [[INSPIRE-MD]].</p>
 
 <p>This work has been carried out in the context of the European Commission’s <q>Interoperable Europe</q> initiative [[INTEROPERABLE-EUROPE]].</p>
 
@@ -33,7 +33,7 @@
 <p>As [[[DCAT-AP-3]]], the Application Profile specified in this document is based on the specification of the <strong>Data Catalog Vocabulary</strong> (DCAT). DCAT is originally developed under the responsibility of the Government Linked Data Working Group [[GLD]] at W3C, and was significantly revised in 2020 by the W3C Dataset Exchange Working Group [[DXWG]]. DCAT is an RDF [[RDF11-CONCEPTS]] vocabulary designed to facilitate interoperability between data catalogues published on the Web.
 </p> 
 
-<p>The objective of this work is to produce an extension of [[DCAT-AP-3]] based on numerous requests for change coming from real-world implementations of the specification listed on the <a href="https://github.com/SEMICeu/geoDCAT-AP/issues/">GitHub issues section</a> since the previous release [[GeoDCAT-AP-20201223]]. For that purpose the [[DCAT-AP-3]] specification is extended with improved definitions, usage notes and usages constraints such as cardinalities for properties and the usage of controlled vocabularies. Additional classes and properties are re-used or introduced where necessary.
+<p>The objective of this work is to produce an extension of [[DCAT-AP-3]] based on numerous requests for change coming from real-world implementations of the specification listed on the <a href="https://github.com/SEMICeu/geoDCAT-AP/issues/">GitHub issues section</a> since the previous release [[GeoDCAT-AP-20201223]]. For that purpose the [[DCAT-AP-3]] specification is extended with improved definitions, usage notes and usage constraints such as cardinalities for properties and the usage of controlled vocabularies. Additional classes and properties are re-used or introduced where necessary.
 </p>
 
 <p>The work does not cover implementation issues like mechanisms for exchange of data and expected behaviour of systems implementing the Application Profile other than what is defined in the Conformance Statement in section [[[#conformance]]].
@@ -42,9 +42,6 @@
 
 <p>The Application Profile is intended to facilitate data exchange and therefore the classes and properties defined in this document are only relevant for the data to be exchanged; there are no requirements for communicating systems to implement specific technical environments. The only requirement is that the systems can export and import data in RDF in conformance with this Application Profile.
 </p>
-
-<p>The work does not cover implementation issues like mechanisms for exchange of data and expected behaviour of systems implementing the Application Profile other than what is defined in the Conformance Statement in <a class="no-sectionRef" href="#conformance"></a>.
-</p> 
 
 <p>The Application Profile is intended to facilitate data exchange and therefore the classes and properties defined in this document are only relevant for the data to be exchanged; there are no requirements for communicating systems to implement specific technical environments. The only requirement is that the systems can export and import data in RDF in conformance with this Application Profile.
 </p> 
@@ -73,8 +70,8 @@ Therefore, to overcome these hurdles, the European Commission invested in polici
 
 <p>Interoperable Europe, within its mission to stimulate the data interoperability in Europe, manages this specification on the metadata agreements for sharing dataset descriptions between data portals. 
 The governance is taken care by the SEMIC action within Interoperable Europe. 
-Initially, the scope of the specification was the exchange between Open Data Portals in Europa.
-Although this is still at the core of the specification, DCAT-AP is not limited to public accessible Open Data, but can be applied to any kind of datasets.
+Initially, the scope of the specification was the exchange between Open Data Portals in Europe.
+Although this is still at the core of the specification, DCAT-AP is not limited to publicly accessible Open Data, but can be applied to any kind of datasets.
 In the past decade, DCAT-AP has grown from a single specification to a whole ecosystem of related and interconnected specifications.
 </p>
 
@@ -110,16 +107,16 @@ These are addressed with the aim to facilitate effective data reuse, allowing us
 <h3>Revision history</h3>
 The first GeoDCAT-AP specification was released in December 2015. The subsequent release 1.0.1 improved the specification. These specifications are aligned with the core profile of ISO 19115:2003 [[ISO-19115]] and those defined in the framework of the INSPIRE Directive [[INSPIRE-DIR]].
 Five years later in December 2020 the second version of GeoDCAT-AP was released. W3C DCAT 2 restructured DCAT by introducing the notions of a generic Catalogued Resource of which Datasets and Data Services are special cases. As a consequence both DCAT-AP and GeoDCAT-AP required a major revision ensuring alignment between the different specifications.
-In 2023, the adoption of W3C DCAT 3 [[vocab-dcat-3]] triggered a new alignment for DCAT-AP, and consquently for GeoDCAT-AP.
+In 2023, the adoption of W3C DCAT 3 [[vocab-dcat-3]] triggered a new alignment for DCAT-AP, and consequently for GeoDCAT-AP.
 W3C DCAT 3 extends the profile with the Dataset Series notion.
-This document is the combination of addressing issues raised by the community and this alignment.
+This document is the combination of this alignment and addressing issues raised by the community.
 
 <h4>Notes on alignment with DCAT 3</h4>
 Being an extension of [[DCAT-AP-3]], GeoDCAT-AP inherits the changes that were introduced in [[[DCAT-AP-3]]] due to the aligment with [[[vocab-dcat-3]]]. The introduction of Dataset Series in DCAT is an additive operation from semantical, data modeling perspective. 
 Therefore the impact on existing GeoDCAT-AP 2.x, exchanges is limited. 
 Nevertheless, publishers may face substantial impact on the existing catalogues as the new terminology for Dataset Series may require to revisit the publisher's metadata guidelines.
 For instance, if the publisher had chosen to document a Dataset Series as a Dataset with multiple Distributions, then the alignment with Dataset Series as expressed in this specification will require a substantial effort. 
-This impact goes beyond the specification and dependent on the usage of the shared information.
+This impact goes beyond the specification and is dependent on the usage of the shared information.
 In the context of GeoDCAT-AP and in line with the conformance expectations and [[DCAT-AP-3]], the term Dataset Series will be solely used for resources that are explicitly identified by the class Dataset Series. 
 The situation, as mentioned, where a Dataset has multiple Distributions, will be considered as a Dataset with multiple Distributions and not as a Dataset Series. 
 This way, receivers of GeoDCAT-AP metadata can rely on the classes to process the metadata.
@@ -150,7 +147,7 @@ The following webinars have been held for the creation of this release
       <li>Webinar 20 February 2024 (<a href="https://joinup.ec.europa.eu/sites/default/files/event/attachment/2024-03/20240220%20MM%20Introductory%20Webinar%20GeoDCAT-AP.pdf">Meeting Minutes</a>, <a href="https://www.youtube.com/watch?v=mR56-TPyX6U">recording</a>, <a href="https://joinup.ec.europa.eu/sites/default/files/event/attachment/2024-02/20240220%20GeoDCAT-AP%20Introductionary%20webinar.pdf">slides</a>) </li>
       <li>Webinar 12 March 2024 (<a href="https://joinup.ec.europa.eu/sites/default/files/event/attachment/2024-03/20240312%20Second%20Working%20Group%20webinar%20GeoDCAT-AP.pdf">Meeting Minutes</a>, <a href="https://www.youtube.com/watch?v=JgdIDdYYao8">recording</a>, <a href="https://joinup.ec.europa.eu/sites/default/files/event/attachment/2024-03/20240312%20GeoDCAT-AP%20WG2%20Webinar.pdf">slides</a>) </li>
       <li>Webinar 23 April 2024 (<a href="https://joinup.ec.europa.eu/sites/default/files/event/attachment/2024-05/20240423%20GeoDCAT-AP%20WG3.pdf">Meeting Minutes</a>, <a href="https://www.youtube.com/watch?v=h8pTTXyjxHk">recording</a>, <a href="https://joinup.ec.europa.eu/sites/default/files/event/attachment/2024-04/20240423%20GeoDCAT-AP%20WG3%20Webinar_0.pdf">slides</a>) </li>
-      <li>Webinar 14 May 2024 (<a href="">Meeting Minutes</a>, <a href="https://www.youtube.com/watch?v=G6ohOIXo-cE">recording</a>, <a href="https://joinup.ec.europa.eu/sites/default/files/event/attachment/2024-05/20240514%20GeoDCAT-AP%20%20Fourth%20WG%20Webinar.pdf">slides</a>) </li>
+      <li>Webinar 14 May 2024 (<a href="https://joinup.ec.europa.eu/sites/default/files/event/attachment/2024-06/20240514%20Meeting%20Minutes%20GeoDCAT-AP%20WG4.docx.pdf">Meeting Minutes</a>, <a href="https://www.youtube.com/watch?v=G6ohOIXo-cE">recording</a>, <a href="https://joinup.ec.europa.eu/sites/default/files/event/attachment/2024-05/20240514%20GeoDCAT-AP%20%20Fourth%20WG%20Webinar.pdf">slides</a>) </li>
    </ul>
 
 

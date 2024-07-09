@@ -309,12 +309,6 @@
         "publisher":"European Commission",
         "date":"31 January 2024"
       },
-      "INSPIRE-MD-20240131": {
-        "href":"https://inspire-mif.github.io/technical-guidelines/metadata/",
-        "title":"Technical Guidance for the implementation of INSPIRE dataset and service metadata based on ISO/TS 19139:2007. Version 2.2.0",
-        "publisher":"European Commission",
-        "date":"31 January 2024"
-      },
       "INSPIRE-MD-REG": {
         "href":"http://data.europa.eu/eli/reg/2008/1205",
         "title":"Commission Regulation (EC) No 1205/2008 of 3 December 2008 implementing Directive 2007/2/EC of the European Parliament and of the Council as regards metadata",
@@ -822,7 +816,27 @@
         "publisher": "European Commission, Joint Research Centre (JRC)",
         "date": "2019",
         "id": "locn-mapping"
-      }
+      },
+      "AGRI-POLICY" : {
+        "href":" https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX:32013R1306",
+        "title":"Regulation (EU) No 1306/2013 of the European Parliament and of the Council of 17 December 2013 on the financing, management and monitoring of the common agricultural policy and repealing Council Regulations (EEC) No 352/78, (EC) No 165/94, (EC) No 2799/98, (EC) No 814/2000, (EC) No 1290/2005 and (EC) No 485/2008",
+        "publisher":"European Union"
+      },
+      "AGRI-POLICY-FARMERS" : {
+        "href":"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013R1307",
+        "title":"Regulation (EU) No 1307/2013 of the European Parliament and of the Council of 17 December 2013 establishing rules for direct payments to farmers under support schemes within the framework of the common agricultural policy and repealing Council Regulation (EC) No 637/2008 and Council Regulation (EC) No 73/2009",
+        "publisher":"European Union"
+      },
+      "IACS" : {
+        "href":"https://publications.jrc.ec.europa.eu/repository/handle/JRC121450",
+        "title":"Technical guidelines on IACS spatial data sharing. Part 1 - Data discovery",
+        "publisher":"JRC"
+      },
+      "A2.5" : {
+        "href":"https://wikis.ec.europa.eu/display/InspireMIG/Action+2.5+Alignment+of+INSPIRE+and+high-value+dataset+implementation",
+        "title":"Action 2.5 Alignment of INSPIRE and high-value dataset implementation",
+        "publisher":"European Commission - INSPIRE Maintenance and Implementation Group (MIG)"
+      }    
     }
 
     };
@@ -837,7 +851,7 @@
 {% block summary %}
 <section id="abstract">
     <h2>Abstract</h2>
-GeoDCAT-AP is an extension of the DCAT application profile for data portals in Europe ([[[DCAT-AP-3]]]) for describing geospatial datasets, dataset series, and services. Its basic use case is to make spatial datasets, dataset series, and services searchable on general data portals, thereby making geospatial information better findable across borders and sectors. For this purpose, GeoDCAT-AP provides an RDF vocabulary and the corresponding RDF syntax binding for the union of metadata elements of the core profile of ISO 19115:2003 [[ISO-19115]] and those defined in the framework of the INSPIRE Directive [[INSPIRE-DIR]] of the European Union.
+GeoDCAT-AP is an extension of the DCAT application profile for data portals in Europe ([[[DCAT-AP-3]]]) for describing geospatial datasets, dataset series, and services. Its basic use case is to make spatial datasets, dataset series, and services searchable on general data portals, thereby making geospatial information better findable across borders and sectors. For this purpose, GeoDCAT-AP provides an RDF vocabulary and the corresponding RDF syntax binding for the union of metadata elements of the core profile of ISO 19115:2003 [[ISO-19115]], those defined in the framework of the INSPIRE Directive [[INSPIRE-DIR]] of the European Union and those defined in the Technical Guidance for the implementation of INSPIRE dataset and service metadata based on ISO/TS 19139:2007 [[INSPIRE-MD]].
 </section>
 {% endblock %}
 
@@ -900,11 +914,14 @@ The current specification does not change the set of geospatial metadata element
 
 An overview of GeoDCAT-AP is shown by the UML diagram below. The UML diagram illustrates the specification described in this document. For readability purposes, the representation has been condensed as follows:
 <ul>
-<li> no ranges for data properties are shown, because some of them are expressed as unions of XSD types</li>
-<li> The figure contain the key classes with some important supporting classes. Other object properties (relationships) are listed as properties on the UML class with their target range.</li>
-<li> The class dcat:Resource has been included to ease to see the connection with W3C DCAT. GeoDCAT-AP treats it as an abstract notion. </li>
+<!--<li> no ranges for data properties are shown, because some of them are expressed as unions of XSD types</li>-->
+<li> The figure contains the key classes with some important supporting classes. Other object properties (relationships) are listed as properties on the UML class with their target range.</li>
+<li> The class <code>dcat:Resource</code> has been included to ease to see the connection with W3C DCAT. GeoDCAT-AP treats it as an abstract notion. </li>
 </ul>
 The cardinalities and qualifications are included in the figure.
+
+This specification distinguishes between main entities, i.e. classes in the core of the application profile, supporting entities, i.e. classes used for representation of less crucial aspects of the application profile, and datatypes used for typing literal values.
+
 {% endblock %}
 
 

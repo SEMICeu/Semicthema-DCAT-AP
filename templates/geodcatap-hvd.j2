@@ -3,7 +3,7 @@
 
 <p>
 In light of the growing importance of data, the European Commission has adopted an <href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138">implementing regulation</a> focused on high-value datasets on 21 December 2022 [[HVD]]. 
-The ambition of the High-Value Datasets implementing regulation (HVD IR) is to improve the quality, the accessibility and use of a selective number of core datasets within the public sector.
+The ambition of the High-Value Datasets implementing regulation (HVD IR) is to improve the availability, accessibility, quality and reuse of a selective set of core datasets from the public sector whose re-use is associated with important socio-economic benefits.
 To achieve this the HVD IR sets, among others, requirements on the metadata associated with the disclosed datasets.
 </p>
 <p>
@@ -12,12 +12,26 @@ The requirements expressed in DCAT-AP HVD are additional constraints and usages 
 </p>
 <p>
 Because GeoDCAT-AP is also applicable for datasets that are not within the scope of the HVD IR, the constraints of DCAT-AP HVD are not included in this specification. 
-Implementers of the HVD IR should consult DCAT-AP HVD for the specific requirements of the HVD IR.
+Implementers of the HVD IR should consult DCAT-AP HVD to check the specific requirements of the HVD IR and the adherence to them.
 However, since GeoDCAT-AP is mainly used as the DCAT view derived from the INSPIRE ISO metadata [[[#inspire-and-iso-19115-mappings]]], 
-the implementation of the DCAT-AP HVD in the context of a GeoDCAT-AP mapping requires to implement additional mapping rules.
-Currently the metadata guidelines for HVD in INSPIRE are under design by the INSPIRE Action 2.5 subgroup. 
-When the guidelines become available a reference implementation will be shared here.
+the implementation of the DCAT-AP HVD in the context of a GeoDCAT-AP mapping requires to implement additional mapping rules, specified in [[[#inspire-and-iso-19115-mappings]]].
 
+A clear mapping between HVD categories and INSPIRE data themes has been early defined by this community during the process of drafting the High-Value Datasets implementing regulation [[HVD]], as illustrated in the figure below:
 
+<figure>
+    <a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/mapping-HVD-categories-to-INSPIRE-themes.webp"
+           target="_blank">
+            <img src="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/mapping-HVD-categories-to-INSPIRE-themes.webp"/>
+    </a>
+    <figcaption>Mapping between HVD categories and INSPIRE data themes</figcaption>
+</figure>
+
+For this reason, the identification of HVD in the scope of INSPIRE is currently relying on this mapping. No additional generic requirements for tagging these datasets are provisioned, except in the case of Integrated Administration and Control System (IACS) agricultural datasets in the scope of the European Common Agricultural Policy (CAP), mainly represented by the Land Parcel Identification System (LPIS) and the Geospatial Aid application (GSAA) datasets.
+
+Despite IACS datasets are in the scope of either the Land cover, Land use, Cadastral parcels, Agricultural facilities and/or Area management zones INSPIRE themes, there is a need to further facilitate their discoverability among other datasets belonging to the Geospatial HVD category (See the Annex of the Implementing Regulation focused on high-value datasets on 21 December 2022 [[HVD]]). Additionally, a need to classify them as Reference parcels or Agricultural parcels as defined in Regulation (EU) No 1306/2013 of the European Parliament and of the Council [[AGRI-POLICY]] and of Regulation (EU) No 1307/2013 of the European Parliament and of the Council [[AGRI-POLICY-FARMERS]], respectively.
+
+To satisfy these needs, the "INSPIRE Technical guidelines on IACS spatial data sharing. Part 1 - Data discovery" [[IACS]] sets specific requirements and recommendations for describing IACS datasets through the INSPIRE infrastructure.
+
+The INSPIRE Maintenance and Implementation Group (MIG) is discussing potential additional requirements and recommendations for the provision of INSPIRE HVD datasets and their corresponding metadata (e.g. on metadata tagging) as part of the ongoing activities of its Ad-hoc Subgroup on the Alignment of INSPIRE and High-Value Datasets implementation (MIG Action 2.5) [[A2.5]]. This specification will be duly updated in case additional provisions enter into force in the future.
 
 </section>
