@@ -6,16 +6,10 @@ To support the assessment if a Catalogue satisfies DCAT-AP HVD, the following SH
 <ul>
 <li><a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/hvd-SHACL-base.ttl">base.ttl</a>: all base constraints expressed in this document.</li>
 <li><a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/hvd-SHACL-ranges.ttl">ranges.ttl</a>: all the class range constraints expressed in this document.</li>
-<li><a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/hvd-SHACL-full.ttl">full.ttl</a>: the previous two combined.</li>
+<li><a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/hvd-SHACL-usagenotes.ttl">usagenotes.ttl</a>: additional constraints that are expressed as usagenotes or recommendations. Including controlled vocabularies, and the presence of an API for a dataset.</li>
 </ul>
 
-In addition to these SHACL templates the following additional ones are to be considered:
-<ul>
-<li><a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/hvd-SHACL-cv.ttl">cv.ttl</a>: the validation of the mandatory codelist for the HVD categories</li>
-<li><a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/hvd-SHACL-api.ttl">api.ttl</a>: the validation whether each HVD Dataset has an Data Service (API) either direct or indirectly specified.</li>
-</ul>
-
-
+The file <a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/hvd-SHACL-full.ttl">full.ttl</a> combines them all.</li>
 
 At this moment the SHACL templates assume that all resources are subject to DCAT-AP HVD. 
 It is future work to provide a conditional approach which would support catalogues mixing HVD datasets and non-HVD datasets.
