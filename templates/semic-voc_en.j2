@@ -271,7 +271,7 @@
 <section id="specstatus">
     <h2>Status</h2>
         <p>
-            This vocabulary has the status {{ metadata.documentconfig.statuslabel if metadata.documentconfig.statuslabel else metadata.statuslabel }} published at {{ metadata.issued }}.
+            This vocabulary has the status {{ metadata.documentconfig.statuslabel if metadata.documentconfig.statuslabel else metadata.statuslabel }} published on {{ metadata.issued }}.
         </p>
         <p>
             Information about the process and the decisions involved in the creation of this specification are consultable at the <a href="{{ metadata.standaardregisterurl }}">Changelog</a>.
@@ -657,10 +657,13 @@
                 {% endif %}
     </div>
     <div>
-        <a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.jpg"
-           target="_blank">
-            <img src="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.jpg"/>
-        </a>
+        <figure>
+            <a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.jpg"
+            target="_blank">
+                <img src="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.jpg"/>
+            </a>
+            <figcaption>UML diagram overview of the terms defined in the 930 namespace</figcaption>
+        </figure>
     </div>
 
 
@@ -678,6 +681,10 @@ This section lists the classes matching the base namespace of this vocabulary.
 </h2>
 This section lists the properties matching the base namespace of this vocabulary.
 
+<div class="note">
+    ISO 19115:2003 [[!ISO-19115]] is currently withdrawn.
+    However, it is pragmatically considered as a reference standard since most geospatial metadata implementations and software tools are still using it as such, instead of ISO 19115-1:2014 [[!ISO-19115-1]].
+</div>
 
 {% for entity in properties | sort(attribute=sortattr) %}
    {{ renderproperty(entity) }}
@@ -713,12 +720,12 @@ Either these are reused as-is, i.e. with no formal additional constraints compar
 <h2>Acknowledgments</h2>
 <p>
 The editors gratefully acknowledge the contributions made to this document by all members of the working group.
-Especially we would like to express our gratetude for the former editor and author Andrea Perego.
+Especially we would like to express our gratitude for the former editor and author Andrea Perego.
 </p><p>
 This work was elaborated by a Working Group under SEMIC by Interoperable Europe in collaboration with DG Environment and JRC.
 Interoperable Europe of the European Commission was represented by Pavlina Fragkou.
 DG Environment was represented by Joeri Robbrecht and JRC by Jordi Escriu. 
-Jakub Klimek and Bert Van Nuffelen are the authors of this specification.
+Jakub Klímek and Bert Van Nuffelen are the authors of this specification.
 </p><p>
 
 Past and current contributors are :
