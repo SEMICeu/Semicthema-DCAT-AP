@@ -364,10 +364,13 @@
                 {% endif %}
     </div>
     <div>
-        <a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.jpg"
-           target="_blank">
-            <img src="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.jpg"/>
-        </a>
+        <figure>
+            <a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.jpg"
+            target="_blank">
+             <img src="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.jpg"/>
+         </a>
+        <figcaption>UML diagram overview of the GeoDCAT-AP 3.0.0 Application profile</figcaption>             
+        </figure>
     </div>
 </section>
 
