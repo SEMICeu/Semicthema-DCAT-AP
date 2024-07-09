@@ -16,21 +16,27 @@
         {
           key: "Owners:",
           data: myowners
-        },
+        }
+        {% if metadata.navigation.next %}
+        ,
         { key: " Previous version:",
           data: [
             { value: "{{metadata.navigation.prev}}",
               href: "{{metadata.navigation.prev}}"
             }
           ]
-        },
+        }
+        {% endif %}
+        ,
         { key: " This version:",
           data: [
             { value: "{{metadata.navigation.self}}",
               href: "{{metadata.navigation.self}}"
             }
           ]
-        },
+        }
+        {% if metadata.navigation.next %}
+        ,
         { key: " Next version:",
           data: [
             { value: "{{metadata.navigation.next}}",
@@ -38,6 +44,7 @@
             }
           ]
         }
+        {% endif %}
       ],
       github: "SEMICeu/DCAT-AP",
       shortName: "{{metadata.title}}",
