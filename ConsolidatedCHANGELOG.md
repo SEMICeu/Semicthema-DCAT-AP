@@ -14,6 +14,7 @@ This Changelog provides an overview of the changes incorporated in DCAT-AP HVD 3
 - update [section 10](#mapping-the-hvd-ir-to-dcat-ap) with extended insights on the mapping from HVD IR to DCAT-AP 
 - add [section 10.1.1](#guidelines-datasetseries) with a guidelines on the use of Dataset Series
 - update [section 10.3](#c2) the usage note on HVD Categories to use the most detailed level.
+- add [section 10.5.1](#assessment-support-for-licences) with a guidelines on mapping licences to EU NAL Licencea. 
 - include a [section 10.8](#apis-are-mandatory) on the obligation to provide an API and how this can be expressed in DCAT-AP (HVD)
 - reword the [section 10.9](#c8) on reporting to align with the most recent recommendations on the Common HVD Reporting.
 - add in the  [section 11](#example) an example of the HVD Categories
