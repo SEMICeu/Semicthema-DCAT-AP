@@ -104,22 +104,26 @@ In addition, the API platform can also indicate the SLA it offers.
 <h3>Reporting</h3>
 
 <p>The MS reports its HVD conformance status by providing a catalogue containing all metadata in scope of HVD.
-To facilitate the conformance assessment, it will only include the Datasets, Data Services and Distributions that are in scope of HVD.
+To facilitate the conformance assessment, it will only include the Datasets, Dataset Series, Data Services and Distributions that are in scope of HVD.
 The catalogue will also contain any additional supportive information such as ContactPoints, Agents and the mapping for the licences to the EU Licences.</p>
 
 <div class="h3 examples" id="example-ms_catalogue">Example 13 - MS Catalogue</div>
 
-<p>To reduce the risk of misinterpretation, the Catalogue Resource connecting properties such as <code>dcat:servesDataset</code> and <code>dcat:distribution</code> should be inspected to not refer to Catalogued Resources outside the scope of HVD. In the example below, the reference to the RDF distribution for the "bee population" and the "wasp population" dataset are removed from the reporting catalogue.</p>
+<p>To reduce the risk of misinterpretation, the Catalogue Resource connecting properties such as <code>dcat:servesDataset</code> and <code>dcat:distribution</code> 
+should be inspected to not refer to Catalogued Resources outside the scope of HVD. In the example below, the reference to the RDF distribution for the "bee population" 
+and the "wasp population" dataset are removed from the reporting catalogue. During the collection stage of the common reporting approach a sparql query will perform 
+this scoping.
+</p>
 
 <div class="h3 examples" id="example-ms_catalogue_hvd">Example 14 - MS Catalogue in HVD scope</div>
 
 <p>Based on this catalogue the MS can be audited for its conformance. During the assessment it might occur that the supplied information is not sufficient, and that the assessment must follow the references outside the supplied catalogue. E.g., when assessing the permissiveness of the licences the details of the referenced EU Licence must be consulted.
 Crossing these boundaries is a regular occurrence and it can be done during the assessment without impacting the results when the supplied data is based on persistent identifiers (PURIs).</p><p>
 The use of dereferenceable persistent identifiers could also lead to another agreement to supply a more condensed representation of the reporting catalogue.
-Under the condition that all catalogued resources in scope of HVD are in the Portal for European Data [[DEU]], then the MS could simply supply the reduced catalogue as:</p>
+Under the condition that all catalogued resources in scope of HVD are in the Portal for European Data [[DEU]], 
+the reporting by an MS could be reduced to sharing the minimal information how to collect these resources. 
+In the common reporting approach the set of harvested MS catalogues containing HVD information is requested.
+With that all the necessary information for the reporting is extracted from the DEU.</p>
 
-<div class="h3 examples" id="example-ms_catalogue_simple">Example 15 - MS Catalogue reduced</div>
-
-This illustrates that when the dataset publishers provide the necessary information and this is well integrated in the network of sharing metadata through the MS to the Portal for European Data, the data exchange for the reporting can be reduced to a minimum.
 
 </section>
