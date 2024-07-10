@@ -225,11 +225,11 @@ From the definition of the <a href="https://www.w3.org/TR/skos-reference/#semant
 <a href="https://www.w3.org/TR/skos-reference/#mapping">SKOS mapping relations</a>, a MS specific licence will be expressed as follows as more permissive than CC-BY-4.0.
 
 <aside class="example" title="Encoding a more permissive licence than CC-BY-4.0">
-  <pre>
-<https://data.exampleMS.gov/resource/FreeAndOpen> a dct:LicenseDocument .
+  <pre class="turtle">
+&lt;https://data.exampleMS.gov/resource/FreeAndOpen&gt; a dct:LicenseDocument .
 
-<https://data.exampleMS.gov/resource/FreeAndOpen>                    skos:narrowMatch <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>.
-<http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> skos:broadMatch <https://data.exampleMS.gov/resource/FreeAndOpen>.
+&lt;https://data.exampleMS.gov/resource/FreeAndOpen&gt;                    skos:narrowMatch &lt;http://publications.europa.eu/resource/authority/licence/CC_BY_4_0&gt;.
+&lt;http://publications.europa.eu/resource/authority/licence/CC_BY_4_0&gt; skos:broadMatch &lt;https://data.exampleMS.gov/resource/FreeAndOpen&gt;.
   </pre>
 </aside>
 Because skos:closeMatch is an indication that one concept is  marginally more general or more precise than the other, it cannot be used to indicate the level op permissiveness.
