@@ -57,7 +57,24 @@
 
 <h2>Supported tooling</h2>
 
-<p>To support the transformation from INSPIRE metadata to GeoDCAT-AP compliant metadata an XSLT tool was developed. This tool has been updated to transform data to be compliant with GeoDCAT-AP 3.0.0. The GeoDCAT-AP XSLT can be found on <a href="https://github.com/SEMICeu/iso-19139-to-dcat-ap">the ISO to DCAT-AP GitHub repository</a>. The XSLT can be run directly on the output of a CSW or on single metadata records, by using any of the programming languages supporting XSLT conversion. Additionally, a proof-of-concept API has been developed to facilitate the testing of the XSLT on single metadata records or on top of a CSW endpoint.</p>
+<p>
+  To support the transformation from INSPIRE metadata to GeoDCAT-AP compliant metadata, a reference XSLT transformation was developed.
+  This transformation has been updated to transform data to be compliant with GeoDCAT-AP 3.0.0.
+  The reference XSLT can be found in a <a href="https://github.com/SEMICeu/iso-19139-to-dcat-ap">GitHub repository</a>.
+  The XSLT can be run directly on the output of a CSW or on single metadata records, by using any of the programming languages supporting XSLT conversion.
+</p>
+
+<p class="note" title="Reference XSLT limitations">
+  The reference XSLT is not meant to be used in production directly.
+  It serves as a reference which needs to be adjusted according to the specific needs and practice of the individual metadata publishers, as the practice is currently not coherent across publishers in certain aspects.
+  These aspects include:
+  <ul>
+    <li>Identifiers of datasets, dataset series, distributions and data services, and their persistence for HVD. The method for establishing the identifiers needs to be provided.</li>
+    <li>Licenses for HVD in cases where they are identified by IRIs, but do not use the <a href="https://op.europa.eu/en/web/eu-vocabularies/concept-scheme/-/resource?uri=http://publications.europa.eu/resource/authority/licence">EU Vocabularies Licence NAL</a>directly. See [[DCAT-AP-HVD]]. A mapping needs to be implemented.</li>
+    <li>Representation of Data Services and their connection to Datasets due to the INSPIRE metadata simplification. Identification of Data Services and a method for their connection to Datasets needs to be implemented.</li>
+    <li></li>
+  </ul>
+</p>
 
 </section>
 
