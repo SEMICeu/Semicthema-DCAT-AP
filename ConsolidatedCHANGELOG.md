@@ -13,6 +13,9 @@ This changelog provides an overview of the changes incorporated in GeoDCAT-AP 3.
 - New document for GeoDCAT-AP vocabulary (<https://data.europa.eu/930>).
 - Added links to individual re-used classes and properties from DCAT-AP and DCAT for easier navigation through the profile hierarchy.
 
+Over the public review the following editorial changes were applied:
+- A.3 Supported Tooling: Add clarification on the capabilities and limitations of the XSLT.
+
 ## **Data model adaptations**
 
 - Issue [82](https://github.com/SEMICeu/GeoDCAT-AP/issues/82): Relaxed the cardinality of Distribution.rights.
@@ -79,6 +82,13 @@ These are issues that point out editorial improvements.
 - Issue [107](https://github.com/SEMICeu/GeoDCAT-AP/issues/107): Usage note of dct:spatial was updated.
 - Issue [98](https://github.com/SEMICeu/GeoDCAT-AP/issues/98): Removed note on Kind.
 - Issue [129](https://github.com/SEMICeu/GeoDCAT-AP/issues/129): A section on usage of DCAT-AP for HVD in relation to GeoDCAT-AP 3.0.0 was added to the spec.
+
+Over the public review the following bug fixes were applied:
+- Change reference to DCAT-AP HVD 3.0.0 throughout the specification.
+- Change reference to Core Location Vocabulary 2.1.0 and adjusted names of adminUnitL1 and adminUnitL2 accordingly (there was actually also a bug where adminUnitL1 was described as L2).
+- Removal of superfluous "tab" and "newline" characters from descriptions of properties (affects mainly SHACL)
+- Issue [130](https://github.com/SEMICeu/GeoDCAT-AP/issues/130): Changed 'Catalogued Record' to 'Catalogued Resource' in usage note of Catalogued Resource.
+- Issue [132](https://github.com/SEMICeu/GeoDCAT-AP/issues/132): Changed reference to data.europa.eu.
 
 # **XSLT changes**
 
