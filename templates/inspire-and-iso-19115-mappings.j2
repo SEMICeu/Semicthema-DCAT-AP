@@ -58,7 +58,7 @@
 <h2>Supported tooling</h2>
 
 <p>
-  To support the transformation from INSPIRE metadata to GeoDCAT-AP compliant metadata, a reference XSLT transformation was developed.
+  To support the transformation from INSPIRE metadata to GeoDCAT-AP compliant metadata, a reference XSLT transformation was developed, and is being maintained.
   This transformation has been updated to transform data to be compliant with GeoDCAT-AP 3.0.0.
   The reference XSLT can be found in a <a href="https://github.com/SEMICeu/iso-19139-to-dcat-ap">GitHub repository</a>.
   The XSLT can be run directly on the output of a CSW or on single metadata records, by using any of the programming languages supporting XSLT conversion.
@@ -71,10 +71,10 @@
     These aspects include:
   </p>
   <ul>
-    <li>Identifiers of datasets, dataset series, distributions and data services, and their persistence for HVD. The method for establishing the identifiers needs to be provided.</li>
-    <li>Licenses for HVD in cases where they are identified by IRIs, but do not use the <a href="https://op.europa.eu/en/web/eu-vocabularies/concept-scheme/-/resource?uri=http://publications.europa.eu/resource/authority/licence">EU Vocabularies Licence NAL</a>directly. See [[DCAT-AP-HVD]]. A mapping needs to be implemented.</li>
+    <li>Identifiers of datasets, dataset series, distributions and data services, and their persistence for HVD. A method for establishing the identifiers needs to be implemented.</li>
+    <li>Licenses for HVD in cases where they are identified by IRIs, but do not use the <a href="https://op.europa.eu/en/web/eu-vocabularies/concept-scheme/-/resource?uri=http://publications.europa.eu/resource/authority/licence">EU Vocabularies Licence NAL</a> directly. See [[DCAT-AP-HVD]]. A mapping needs to be implemented.</li>
     <li>Representation of Data Services and their connection to Datasets due to the INSPIRE metadata simplification. Identification of Data Services and a method for their connection to Datasets needs to be implemented.</li>
-    <li></li>
+    <li>Mapping of INSPIRE themes to <a href="https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/data-theme">EU Vocabularies Data themes</a> for cases where the Data themes are not included in the source metadata.</li>
   </ul>
 </div>
 
