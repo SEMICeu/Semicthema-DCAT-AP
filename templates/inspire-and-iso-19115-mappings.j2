@@ -45,7 +45,7 @@
 <dt>Datasets on national <abbr title="Spatial Data Infrastructures">SDIs</abbr></dt>
 <dd><p>GeoDCAT-AP would facilitate the integration of SDIs operated by EU Member States with any data catalogue able to consume [[DCAT-AP-3]]-compliant metadata.</p></dd>
 <dt>General geospatial datasets</dt>
-<dd><p>The geospatial community shares a common background and makes consistent use of consolidated standards and technologies. In particular, as far as metadata are concerned, it is widespread to use standards like [[ISO-19115]] / [[ISO-19139]], for the representation and encoding of metadata, and OGC’s [[?CSW]] (Catalog Service for the Web) for accessing and querying metadata records. These standards are also those currently recommended in INSPIRE.</p></dd>
+<dd><p>The geospatial community shares a common background and makes consistent use of consolidated standards and technologies. In particular, as far as metadata are concerned, it is widespread to use standards like [[ISO-19115]] / [[ISO-19139]], for the representation and encoding of metadata, and OGC’s [[?CSW]] (Catalog Service for the Web) for accessing and querying metadata records. These standards are also those required in INSPIRE.</p></dd>
 </dl>
 
 <p>An additional RDF syntax for INSPIRE and ISO 19115 metadata elements is beneficial, especially when other data portals support the [[DCAT-AP-3]] metadata elements only.</p>
@@ -96,7 +96,7 @@
 
 <h2>Alignment criteria and requirements</h2>
 
-<p>The overall objective of GeoDCAT-AP is twofold:</p>
+<p>The overall objectives of GeoDCAT-AP are:</p>
 
 <ol>
 <li><p>Provide a [[DCAT-AP-3]]-conformant representation of geospatial metadata.</p></li>
@@ -125,11 +125,11 @@
 
 <h2>Metadata elements to be covered by GeoDCAT-AP</h2>
 
-<p>The general criterion used for this task was that GeoDCAT-AP would ideally cover <em>all</em> the metadata elements of the core profile of [[ISO-19115]] and those defined in INSPIRE, with the requirement that only <em>optional</em> elements MAY be excluded.</p>
+<p>The general criterion used for this task was that GeoDCAT-AP would ideally cover <em>all</em> the metadata elements of the core of [[ISO-19115]] and those defined in INSPIRE, with the requirement that only <em>optional</em> elements MAY be excluded.</p>
 <p>Based on this, the current version of GeoDCAT-AP covers the following set of metadata elements:</p>
 
 <ul>
-<li><p>All the metadata elements in the core profile of [[ISO-19115]].</p></li>
+<li><p>All the metadata elements in the core of [[ISO-19115]].</p></li>
 <li><p>All the metadata elements defined in INSPIRE, with the exclusion of those not common to all the INSPIRE spatial data themes.</p></li>
 </ul>
 <p>More precisely, the supported INSPIRE metadata elements include:</p>
@@ -200,7 +200,7 @@
 
 <h1>RDF syntax bindings for INSPIRE and ISO 19115 metadata elements </h1>
 
-<p>The following sections provide the list of the bindings defined in GeoDCAT-AP for the RDF representation of INSPIRE metadata and the core profile of [[ISO-19115]].</p>
+<p>The following sections provide the list of the bindings defined in GeoDCAT-AP for the RDF representation of INSPIRE metadata and the core of [[ISO-19115]].</p>
 
 <p>For detailed usage notes and examples of each of the metadata elements covered by GeoDCAT-AP, we refer the reader to <a href="#detailed-usage-notes-and-examples"></a> (the relevant section is specified in the “comments” column of the mapping table).</p>
 
@@ -208,11 +208,11 @@
 
 <h2>Overview of bindings for GeoDCAT-AP Core</h2>
 
-<p>This section provides an overview of <strong>GeoDCAT-AP Core</strong>. This includes bindings for metadata elements of the INSPIRE metadata and metadata elements in the core profile of [[ISO-19115]] core <em>for which DCAT-AP provides an RDF syntax binding</em>. Those metadata elements for which [[DCAT-AP-3]] does not provide a binding are part of the GeoDCAT-AP Extended mapping profile described in <a href="#overview-of-bindings-for-geodcat-ap-extended"></a>.</p>
+<p>This section provides an overview of <strong>GeoDCAT-AP Core</strong>. This includes bindings for metadata elements of the INSPIRE metadata and metadata elements in the core of [[ISO-19115]] core <em>for which DCAT-AP provides an RDF syntax binding</em>. Those metadata elements for which [[DCAT-AP-3]] does not provide a binding are part of the GeoDCAT-AP Extended mapping profile described in <a href="#overview-of-bindings-for-geodcat-ap-extended"></a>.</p>
 
 <p>GeoDCAT-AP Core is meant to enable the harvesting and re-use of spatial metadata records through [[DCAT-AP-3]]-conformant applications and services, including data portals and APIs. The alignments for INSPIRE and [[ISO-19115]] metadata elements that are not included in GeoDCAT-AP Core are defined in GeoDCAT-AP Extended, see <a href="#overview-of-bindings-for-geodcat-ap-extended"></a>.</p>
 
-<p>In the following table, the starred elements (*) are used to indicate the corresponding metadata element in the core profile of [[ISO-19115]]. For each element, it is indicated whether the element is mandatory (<abbr title="mandatory">M</abbr>), optional (<abbr title="optional">O</abbr>), conditional (<abbr title="conditional">C</abbr>), or recommended (<abbr title="recommended">R</abbr>) in either specification.</p>
+<p>In the following table, the starred elements (*) are used to indicate the corresponding metadata element in the core of [[ISO-19115]]. For each element, it is indicated whether the element is mandatory (<abbr title="mandatory">M</abbr>), optional (<abbr title="optional">O</abbr>), conditional (<abbr title="conditional">C</abbr>), or recommended (<abbr title="recommended">R</abbr>) in either specification.</p>
 
 <table id="table-overview-of-bindings-for-geodcat-ap-core" class="simple">
 <!--
@@ -739,9 +739,9 @@
 
 <h2>Overview of bindings for GeoDCAT-AP Extended</h2>
 
-<p>This section provides an overview of the RDF syntax bindings in GeoDCAT-AP Extended. This GeoDCAT-AP mapping profile covers elements defined in INSPIRE and the core profile of [[ISO-19115]], for which [[DCAT-AP-3]] does not provide a syntax binding. GeoDCAT-AP Extended is a <em>superset</em> of GeoDCAT-AP Core.</p>
+<p>This section provides an overview of the RDF syntax bindings in GeoDCAT-AP Extended. This GeoDCAT-AP mapping profile covers elements defined in INSPIRE and the core of [[ISO-19115]], for which [[DCAT-AP-3]] does not provide a syntax binding. GeoDCAT-AP Extended is a <em>superset</em> of GeoDCAT-AP Core.</p>
 
-<p>The following table contains the defined RDF syntax binding for INSPIRE metadata. In the table below, the starred elements (*) are used to indicate the corresponding metadata element in the core profile of [[ISO-19115]]. For each metadata element, it is indicated whether the element is mandatory (M), optional (O), conditional (C), or recommended (R) in either specification.</p>
+<p>The following table contains the defined RDF syntax binding for INSPIRE metadata. In the table below, the starred elements (*) are used to indicate the corresponding metadata element in the core of [[ISO-19115]]. For each metadata element, it is indicated whether the element is mandatory (M), optional (O), conditional (C), or recommended (R) in either specification.</p>
 
 <p>Please note that some metadata elements have an RDF syntax binding in both the GeoDCAT-AP Core and Extended mapping profile. These elements fall in one of these categories:</p>
 
@@ -1225,7 +1225,7 @@
 
 <h1>Overview of metadata elements covered by GeoDCAT-AP</h1>
 
-<p>The following table provides an overview of the metadata elements in the INSPIRE metadata schema and in the core profile of [[ISO-19115]], and the available mappings in [[DCAT-AP-3]] and GeoDCAT-AP. Columns titled with “obligation” specify whether the corresponding metadata elements are mandatory (M), conditional (C), and optional (O) (where “conditional” means “mandatory under given conditions”).</p>
+<p>The following table provides an overview of the metadata elements in the INSPIRE metadata schema and in the core of [[ISO-19115]], and the available mappings in [[DCAT-AP-3]] and GeoDCAT-AP. Columns titled with “obligation” specify whether the corresponding metadata elements are mandatory (M), conditional (C), and optional (O) (where “conditional” means “mandatory under given conditions”).</p>
 <p>Note that the mappings covered by [[DCAT-AP-3]] correspond to those defined in GeoDCAT-AP <em>core</em>, whereas those covered only by GeoDCAT-AP correspond to those defined in the GeoDCAT-AP <em>extended</em>.</p>
 
 <table id="table-overview-of-metadata-elements-covered-by-geodcat-ap" class="simple">
@@ -2557,7 +2557,7 @@
 </ul>
 </aside>
 -->
-<p>In the core profile of [[ISO-19115]], spatial coverage can be specified either with a bounding box (a geometry) or a geographic identifier. INSPIRE is more restrictive, in that it requires using a bounding box</p>
+<p>In the core of [[ISO-19115]], spatial coverage can be specified either with a bounding box (a geometry) or a geographic identifier. INSPIRE is more restrictive, in that it requires using a bounding box</p>
 
 <p>Based on that, GeoDCAT-AP specified spatial coverage as illustrated in the following sections.</p>
 
