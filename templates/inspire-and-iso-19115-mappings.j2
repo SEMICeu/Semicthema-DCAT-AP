@@ -372,6 +372,7 @@
       </td>
       <td></td>
       <td></td>
+      <td></td>
       <td>See <a href="#resource-locator---on-line-resource"></a>. The defined encoding depends whether the resource is a service or a dataset or dataset series. Also, the value of the function code (<code>CI_OnlineFunctionCode</code>) is to be taken into account.</td>
     </tr>
 
@@ -925,6 +926,9 @@
       <td>
         <p>Conditions for access and use (M)</p>
         <p>* Restrictions on the access and use of the resource (O) (not in ISO&nbsp;19115 core)</p>
+        <p>either: <code>./identificationInfo/resourceConstraints/accessConstraints (gmd:MD_RestrictionCode = 'otherRestrictions')</code></p>
+        <p>Or: <code>./identificationInfo/resourceConstraints/useConstraints (gmd:MD_RestrictionCode = 'otherRestrictions')</code></p>
+        <p>And: <code>./identificationInfo/resourceConstraints/otherConstraints</code></p>
       </td>
       <td>
         <p>Datasets</p>
@@ -1233,7 +1237,9 @@
       <th>
         <p>INSPIRE metadata</p>
         <p>*ISO&nbsp;19115:2003 Core Profile</p>
+        <p>ISO&nbsp;19115 path</p>
       </th>
+      <th>Required in INSPIRE</th>
       <th>Property</th>
       <th>Domain</th>
       <th>Range</th>
@@ -1245,7 +1251,13 @@
     <tr>
       <td>
         <p>Resource type (M)</p>
-        <p>*not in ISO&nbsp;19115 core</p>
+        <p>* Hierarchy Level (C) (not in ISO&nbsp;19115 core)</p>
+        <p><code>./hierarchyLevel</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
+        <p>Services</p>
       </td>
       <td>
         <code>geodcatap:resourceType</code>
@@ -1275,7 +1287,12 @@
     <tr>
       <td>
         <p>Unique resource identifier (M)</p>
-        <p>*not in ISO&nbsp;19115 core</p>
+        <p>* Dataset identifier (O) (not in ISO&nbsp;19115 core)</p>
+        <p><code>./identificationInfo/citation/identifier</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
       </td>
       <td>
         <code>dct:identifier</code>
@@ -1303,6 +1320,10 @@
         <p>*Dataset language (M)</p>
       </td>
       <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
+      </td>
+      <td>
         <code>dct:language</code>
       </td>
       <td>
@@ -1324,6 +1345,11 @@
       <td>
         <p>Topic category (M)</p>
         <p>*Dataset topic category (M)</p>
+        <p><code>./identificationInfo/topicCategory</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
       </td>
       <td>
         <code>geodcatap:topicCategory</code>
@@ -1354,7 +1380,10 @@
     <tr>
       <td>
         <p>Spatial data service type (M)</p>
-        <p>*not in ISO&nbsp;19115 core</p>
+        <p>* Service type (not in ISO&nbsp;19115 core)</p>
+      </td>
+      <td>
+        <p>Services</p>
       </td>
       <td>
         <code>geodcatap:serviceType</code>
@@ -1375,8 +1404,15 @@
 
     <tr>
       <td>
-        <p>Keyword value (M)</p>
-        <p>*not in ISO&nbsp;19115 core</p>
+        <p>Keyword (M)</p>
+        <p>* Keyword (O) (not in ISO&nbsp;19115 core)</p>
+        <p><code>./identificationInfo/descriptiveKeywords/keyword</code></p>
+        <p><code>./identificationInfo/descriptiveKeywords/Type</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
+        <p>Services</p>
       </td>
       <td>
         <p>
@@ -1415,7 +1451,13 @@
     <tr>
       <td>
         <p>Originating controlled vocabulary (C)</p>
-        <p>*not in ISO&nbsp;19115 core</p>
+        <p>* Thesaurus name (not in ISO&nbsp;19115 core)</p>
+        <p><code>./identificationInfo/descriptiveKeywords/thesaurusName</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
+        <p>Services</p>
       </td>
       <td>
         <code>skos:inScheme</code>
@@ -1433,7 +1475,17 @@
     <tr>
       <td>
         <p>Geographic bounding box (M)</p>
-        <p>*Geographic location of the dataset (by four coordinates or by geographic identifier) (C)</p>
+        <p>* Geographic location of the resource (C)</p>
+        <p><code>./identificationInfo/extent/geographicElement/westBoundLongitude</code></p>
+        <p><code>./identificationInfo/extent/geographicElement/eastBoundLongitude</code></p>
+        <p><code>./identificationInfo/extent/geographicElement/southBoundLatitude</code></p>
+        <p><code>./identificationInfo/extent/geographicElement/northBoundLatitude</code></p>
+        <p><code>./identificationInfo/extent/geographicElement/geographicIdentifier</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
+        <p>Services</p>
       </td>
       <td>
         <code>dct:spatial</code> (O)</td>
@@ -1450,8 +1502,14 @@
 
     <tr>
       <td>
-        <p>Temporal extent (C)</p>
-        <p>*Additional extent information for the dataset (vertical and temporal) (O)</p>
+        <p>Temporal reference (C)</p>
+        <p>* Temporal extent (O)</p>
+        <p><code>./identificationInfo/extent/temporalElement/extent</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
+        <p>Services</p>
       </td>
       <td>
         <code>dct:temporal</code> (O)</td>
@@ -1472,8 +1530,14 @@
 
     <tr>
       <td>
-        <p>Date of publication (C)</p>
+        <p>Temporal reference - Date of publication (C)</p>
         <p>*Dataset reference date (M) – publication</p>
+        <p><code>./identificationInfo/citation/date (date type = 'publication')</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
+        <p>Services</p>
       </td>
       <td>
         <code>dct:issued</code>
@@ -1492,8 +1556,14 @@
 
     <tr>
       <td>
-        <p>Date of last revision (C)</p>
+        <p>Temporal reference - Date of last revision (C)</p>
         <p>*Dataset reference date (M) – revision</p>
+        <p><code>./identificationInfo/citation/date (date type = 'revision')</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
+        <p>Services</p>
       </td>
       <td>
         <code>dct:modified</code>
@@ -1512,8 +1582,14 @@
 
     <tr>
       <td>
-        <p>Date of creation (C)</p>
-        <p>*Dataset reference date (M) - creation</p>
+        <p>Temporal reference - Date of creation (C)</p>
+        <p>* Resource reference date (M) - creation</p>
+        <p><code>./identificationInfo/citation/date (date type = 'creation')</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
+        <p>Services</p>
       </td>
       <td>
         <code>dct:created</code>
@@ -1542,7 +1618,14 @@
     <tr>
       <td rowspan="3">
         <p>Spatial resolution (C)</p>
-        <p>*Spatial resolution of the dataset (O)</p>
+        <p>*Spatial resolution (O)</p>
+        <p><code>./identificationInfo/spatialResolution/equivalentScale/denominator</code></p>
+        <p><code>./identificationInfo/spatialResolution/distance</code></p>
+      </td>
+      <td rowspan="3">
+        <p>Datasets</p>
+        <p>Dataset series</p>
+        <p>Services</p>
       </td>
       <td>
         <p>
@@ -1599,7 +1682,13 @@
     <tr>
       <td>
         <p>Conformity (M)</p>
-        <p>*not in ISO&nbsp;19115 core</p>
+        <p>* Report result (O) (not in ISO&nbsp;19115 core)</p>
+        <p><code>./dataQualityInfo/report/result (applied to DQ_DomainConsistency)</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
+        <p>Services</p>
       </td>
       <td>
         <code>prov:wasUsedBy</code>
@@ -1628,7 +1717,13 @@
     <tr>
       <td>
         <p>Conformity Specification (M)</p>
-        <p>*not in ISO&nbsp;19115 core</p>
+        <p>* Report result - Specification (O) (not in ISO&nbsp;19115 core)</p>
+        <p><code>./dataQualityInfo/report/result/specification (applied to DQ_DomainConsistency)</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
+        <p>Services</p>
       </td>
       <td>
         <code>prov:wasDerivedFrom</code>
@@ -1646,7 +1741,13 @@
     <tr>
       <td>
         <p>Conformity degree (M)</p>
-        <p>*not in ISO&nbsp;19115 core</p>
+        <p>* Conformance Indication (M) (not in ISO&nbsp;19115 core)</p>
+        <p><code>./dataQualityInfo/report/result/pass(applied to DQ_DomainConsistency)</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
+        <p>Services</p>
       </td>
       <td>
         <code>prov:generated</code>
@@ -1664,7 +1765,12 @@
     <tr>
       <td>
         <p>Topological Consistency (C)</p>
-        <p>*not in ISO&nbsp;19115 core</p>
+        <p>* Topological consistency (O) (not in ISO&nbsp;19115 core)</p>
+        <p><code>./dataQualityInfo/report (applied to DQ_TopologicalConsistency)</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
       </td>
       <td>-</td>
       <td>-</td>
@@ -1675,7 +1781,13 @@
     <tr>
       <td>
         <p>Data Quality – Logical Consistency – Conceptual Consistency, Domain Consistency – (R)</p>
-        <p>*not in ISO&nbsp;19115 core</p>
+        <p>* Domain consistency (O) (not in ISO&nbsp;19115 core)</p>
+        <p><code>./dataQualityInfo/report (applied to DQ_DomainConsistency)</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
+        <p>Services</p>
       </td>
       <td>-</td>
       <td>-</td>
@@ -1686,7 +1798,13 @@
     <tr>
       <td>
         <p>Limitations on public access (C)</p>
-        <p>*not in ISO&nbsp;19115 core</p>
+        <p>* Restrictions on the access and use of the resource (O) (not in ISO&nbsp;19115 core)</p>
+        <p><code>./identificationInfo/resourceConstraints/accessConstraints (gmd:MD_RestrictionCode = 'otherRestrictions')</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
+        <p>Services</p>
       </td>
       <td>
         <code>dct:accessRights</code> (O), <code>dct:rights</code> (O)</td>
@@ -1711,9 +1829,15 @@
     <tr>
       <td rowspan="4">
         <p>Responsible party (M)</p>
-        <p>*Dataset responsible party (O)</p>
+        <p>* Responsible party (O)</p>
+        <p><code>./identificationInfo/pointOfContact</code></p>
       </td>
-      <td>
+      <td rowspan="4">
+        <p>Datasets</p>
+        <p>Dataset series</p>
+        <p>Services</p>
+      </td>
+        <td>
         <p>
           <code>dct:publisher</code>
         </p>
@@ -1835,7 +1959,16 @@
     </tr>
 
     <tr>
-      <td>Responsible party role (M)</td>
+      <td>
+        <p>Responsible party role (M)</p>
+        <p>* Responsible party role</p>
+        <p><code>./identificationInfo/pointOfContact/role</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
+        <p>Services</p>
+      </td>
       <td>
         <code>dcat:hadRole</code>
       </td>
@@ -1852,7 +1985,12 @@
     </tr>
 
     <tr>
-      <td>*Metadata file identifier (O)</td>
+      <td>
+        <p>- not in [[INSPIRE-MD-REG]] -</p>
+        <p>* Metadata file identifier (O)</p>
+        <p><code>./fileIdentifier</code></p>
+      </td>
+      <td></td>
       <td>
         <code>dct:identifier</code>
       </td>
@@ -1871,7 +2009,13 @@
       <td rowspan="2">
         <p>Metadata point of contact (M)</p>
         <p>*Metadata point of contact (M)</p>
+        <p><code>./contact</code></p>
       </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
+        <p>Services</p>
+      </td>      
       <td>
         <code>dcat:contactPoint</code>
       </td>
@@ -1903,7 +2047,12 @@
 
     <!--removed in GeoDCAT-AP 3.0.0 -->
     <tr>
-      <td>*Metadata character set (C)</td>
+      <td>
+        <p>- not in [[INSPIRE-MD-REG]] -</p>
+        <p>* Metadata character set (C)</p>
+        <p><code>./characterSet</code></p>
+      </td>
+      <td></td>
       <td>
         <p>-</p>
       </td>
@@ -1920,7 +2069,13 @@
     <tr>
       <td>
         <p>Coordinate Reference System (M)</p>
-        <p>*Reference System (0)</p>
+        <p>*Reference System (O) (spatial component)</p>
+        <p><code>./referenceSystemInfo</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
+        <p>Services</p>
       </td>
       <td>
         <code>geodcatap:referenceSystem</code>
@@ -1952,7 +2107,12 @@
     <tr>
       <td>
         <p>Temporal Reference System (C)</p>
-        <p>*Reference System (0)</p>
+        <p>* Reference System (O) (temporal component)</p>
+        <p><code>./referenceSystemInfo</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
       </td>
       <td>
         <code>geodcatap:referenceSystem</code>
@@ -1984,7 +2144,12 @@
     <tr>
       <td>
         <p>Character Encoding (C)</p>
-        <p>*Dataset character set (C)</p>
+        <p>* Dataset character set (C)</p>
+        <p><code>./identificationInfo/characterSet</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
       </td>
       <td>
         <code>cnt:characterEncoding</code>
@@ -2004,7 +2169,12 @@
     <tr>
       <td>
         <p>Spatial representation type – (M)</p>
-        <p>*Spatial representation type (O)</p>
+        <p>* Spatial representation type (O)</p>
+        <p><code>./identificationInfo/spatialRepresentationType</code></p>
+      </td>
+      <td>
+        <p>Datasets</p>
+        <p>Dataset series</p>
       </td>
       <td>
         <code>adms:representationTechnique</code>
