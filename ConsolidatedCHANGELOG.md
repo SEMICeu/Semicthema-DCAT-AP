@@ -14,7 +14,10 @@ This changelog provides an overview of the changes incorporated in GeoDCAT-AP 3.
 - Added links to individual re-used classes and properties from DCAT-AP and DCAT for easier navigation through the profile hierarchy.
 
 Over the public review the following editorial changes were applied:
-- A.3 Supported Tooling: Add clarification on the capabilities and limitations of the XSLT.
+- A.3: Supported Tooling: Add clarification on the capabilities and limitations of the XSLT.
+- A.5: Additional clarification on each situation for the binding defined in GeoDCAT-AP for the RDF representation of INSPIRE metadata and the core of ISO-19115.
+- A.5.1: Additional clarification on what is included in GeoDCAT-AP Core.
+- A.5.1 & A.5.2: Updating both tables to improve their readability.
 
 ## **Data model adaptations**
 
