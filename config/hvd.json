@@ -5,7 +5,7 @@
   "eap": "DCAT-AP.eap",
   "diagram": "DCAT-AP-hvd",
   "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsW3C",
-  "publication-date": "2023-07-09",
+  "publication-date": "2024-10-16",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "contributors-file": "stakeholders.csv",
   "contributors-column": "DCAT-AP",
@@ -24,7 +24,7 @@
   "toolchainversion" : "3",
   "documentconfig": {
           "editorDocumentroot-old" : "https://semiceu.github.io/uri.semic.eu-generated/DCAT-AP/releases/3.0.0-hvd/",
-	  "statuslabel" : "SEMIC Candidate Recommendation"
+	  "statuslabel" : "SEMIC Recommendation"
   }
 }
 ]
