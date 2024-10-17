@@ -47,8 +47,8 @@ One response to this question could be by providing the relevant HVD Dataset cor
 </p><p>
 It is important to note that the identification of a dataset to be a HVD Dataset is an action that has to be approved by its Member State representative responsible for the implementation of the HVD IR.
 The official reporting and the metadata shared to the public SHOULD coincide. 
-Member States therefore must coordinate their activities to avoid unintented deviations.
-Consequenty, the application of DCAT-AP HVD is only necessary if the intention is to comply with the HVD IR and DCAT-AP metadata is being exchanged. 
+Member States therefore must coordinate their activities to avoid unintended deviations.
+Consequently, the application of DCAT-AP HVD is only necessary if the intention is to comply with the HVD IR and DCAT-AP metadata is being exchanged. 
 As stated in the introduction, the use of DCAT-AP HVD is not obliged by the HVD IR, but in the case of exchanging DCAT-AP metadata of HVD Datasets this specification should be followed.  
 </p>
 
@@ -175,7 +175,7 @@ Furthermore, it should be possible to investigate whether the legal conditions a
 Despite these strong requirements, the HVD IR does not alter the recommendations and practice of expressing <a href="https://semiceu.github.io/DCAT-AP/releases/3.0.0/#legal-information">legal information in DCAT-AP</a>. 
 The HVD requirements do extend or precise how the legal information technically should be provided. 
 
-In the DCAT-AP legal information corresponds to licences and aswell to rights expressions. 
+In the DCAT-AP legal information corresponds to licences and as well to rights expressions. 
 In currently allowed practice, licence information may thus be supplied by a collection of rights statements, in cases that national legislation does not allow to provide a licence document. 
 This is compatible with the HVD IR, and in that case, the HVD requirements will also apply to the rights statements. 
 HVD IR also does not force to adapt the current DCAT-AP principle to indicate the legal information at the most precise level in the metadata description: i.e., Data Service and Distribution, therefore this principle is maintained.
@@ -208,7 +208,7 @@ It has been agreed, by the Working Group for DCAT-AP HVD, that providing terms o
 
 <h4>Assessment support for  licences</h4>
 To support the assessment whether the assigned legal conditions are equal or more permissive than the reference CC-BY 4.0, the recommendation is to augment the machine-readable publication of MS-specific or publisher-specific licences with mapping information on the EU Vocabularies Licence NAL [[NAL-Licence]].
-It is recommended to express this mapping in the first place using properties that express exquivalence. 
+It is recommended to express this mapping in the first place using properties that express equivalence. 
 In order of preference 
 <ul>
 <li>use properties that express a strong equality: <code>skos:exactMatch</code> or <code>owl:sameAs</code> </li>
@@ -250,7 +250,7 @@ The HVD implementation regulation describes, in its Annex, precisely the data el
 A HVD Dataset must conform to the rules defined in the HVD IR. 
 </p><p>
 It is recommended to provide a reference to a public document (for instance: data standards) that describes the internals of the Dataset (or Distribution) using the property conforms to.
-This ensures that the information  is made publicly accessible for reusers.
+This ensures that the information  is made publicly accessible for re-users.
 It can be used by experts to verify if the Dataset matches the HVD requirements. 
 
 </p><p>
@@ -276,7 +276,7 @@ This is a natural consequence from the HVD IR wording: the dataset shall be avai
 Technically it corresponds to the following closure: the APIs for a HVD Dataset are the Data Servies that are directly or indirectly connected with the HVD Dataset.
 <p/>
 Data publishers that solely use the indirect approach might face a undesired side effect of their choice: namely that they must encode a HVD Distribution even that is not required nor necessary.
-That is a consequence of the local publishers agreements but it might have policy impacts: namely also that superflous Distribution becomes subject to the HVD IR.
+That is a consequence of the local publishers agreements but it might have policy impacts: namely also that superfluous Distribution becomes subject to the HVD IR.
 <p/>
 Having two routes to declare the presence of a API makes the expression of the obligation as a single cardinality in the specification non trivial.
 To ensure that at least an API is present for a HVD Dataset the SHACL validation rules have been extended.
@@ -291,11 +291,11 @@ But relaxing the minimum cardinality may be an opening to not provide this infor
 Reviewers have pointed out this challenge.
 Therefore the following approach has been applied in this specification to ensure that publishers consider this need.
 The formal constraints have been relaxed, the usage qualification has been set to recommendation, and additional usage notes 
-includeing this explanation have been added.
+including this explanation have been added.
 In addition the SHACL validation rules have been extended with a check to validate if each HVD dataset has a HVD Distribution.
 This check has severity Violation, to force publishers to reconsider in case of missing distributions their provided information.
 <p/>
-Forcing the presence of at least one distibution or data service for a Dataset, is also implicitely the result of the need for providing legal information. 
+Forcing the presence of at least one distribution or data service for a Dataset, is also implicitly the result of the need for providing legal information. 
 As DCAT-AP mandates this to be expressed at the level of Distributions or Data Services, a Dataset will have 
 no legal information associated if none of them is present.
 This supports the case for a strong validation check.
