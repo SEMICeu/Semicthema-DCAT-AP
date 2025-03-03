@@ -22,6 +22,8 @@ The list below indicates all changes and differences compared to DCAT-AP 3.0.0.
 - Issue [389](https://github.com/SEMICeu/dcat-ap/issues/389): Fix the typo "Catalogue Record" in the class Catalogue Resource
 - Issue [368](https://github.com/SEMICeu/dcat-ap/issues/368): Ensure that the reference to DCAT is correct. Provide motivation for the reference.
 - Issue [395](https://github.com/SEMICeu/dcat-ap/issues/395): Replace abbreviation with expanded version.
+- Issue [415](https://github.com/SEMICeu/dcat-ap/issues/415): Remove duplicate Media Type
+- Issue [416](https://github.com/SEMICeu/dcat-ap/issues/415): Use British english spelling for Catalogue.
 
 
  
