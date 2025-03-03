@@ -25,6 +25,7 @@ The list below indicates all changes and differences compared to DCAT-AP 3.0.0.
 - Issue [415](https://github.com/SEMICeu/dcat-ap/issues/415): Remove duplicate Media Type
 - Issue [416](https://github.com/SEMICeu/dcat-ap/issues/416): Use British english spelling for Catalogue.
 - Issue [418](https://github.com/SEMICeu/dcat-ap/issues/418): Data Service property conforms to link to DCAT corrected.
+- Issue [419](https://github.com/SEMICeu/dcat-ap/issues/419): Add reference to DCAT for Dataset property has version.
 
 
  
