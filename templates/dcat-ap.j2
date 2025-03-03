@@ -14,7 +14,15 @@
         {
           key: "Owners:",
           data: myowners
-        }
+        },
+        {
+	  key: "Previous version:",
+	  data: [ { value : "{{metadata.navigation.prev}}", href : "{{metadata.navigation.prev}}" } ]
+	},
+        {
+	  key: "This version:",
+	  data: [ { value : "{{metadata.navigation.self}}", href : "{{metadata.navigation.self}}" } ]
+	}
       ],
       github: "SEMICeu/DCAT-AP",
       shortName: "{{metadata.title}}",
