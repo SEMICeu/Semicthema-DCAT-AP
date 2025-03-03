@@ -4,6 +4,8 @@ This Changelog provides an overview of the changes incorporated in DCAT-AP 3.0.1
 
 # **Editorial changes**
 
+- Improved navigation to point to previous version and current version.
+- TODO: update affiliations
 
 # **Adaptations to the different sections**
 
@@ -20,4 +22,6 @@ The list below indicates all changes and differences compared to DCAT-AP 3.0.0.
 - Issue [389](https://github.com/SEMICeu/dcat-ap/issues/389): Fix the typo "Catalogue Record" in the class Catalogue Resource
 - Issue [368](https://github.com/SEMICeu/dcat-ap/issues/368): Ensure that the reference to DCAT is correct. Provide motivation for the reference.
 - Issue [395](https://github.com/SEMICeu/dcat-ap/issues/395): Replace abbreviation with expanded version.
+
+
  
