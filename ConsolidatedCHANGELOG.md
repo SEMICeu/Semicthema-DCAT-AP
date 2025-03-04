@@ -6,6 +6,8 @@ This Changelog provides an overview of the changes incorporated in DCAT-AP 3.0.1
 
 - Improved navigation to point to previous version and current version.
 - TODO: update affiliations
+- removed the deprecated owl:versionInfo from the UML figure
+- validated the property reuse qualifications for the class Dataset.
 
 # **Adaptations to the different sections**
 
@@ -15,7 +17,8 @@ This Changelog provides an overview of the changes incorporated in DCAT-AP 3.0.1
 The list below indicates all changes and differences compared to DCAT-AP 3.0.0. 
 - Issue [370](https://github.com/SEMICeu/dcat-ap/issues/370): Relaxing the cardinality of dct:rights to 0..n for the existing occurrances in the classes Catalogue and Distribution. 
     As consequence the reuse qualification changes from extended to as-is.
-
+- Issue [380](https://github.com/SEMICeu/dcat-ap/issues/380): Relaxing the cardinality of dcat:spatialresolution to 0..n for the classes Dataset. 
+    Adapted the reuse qualification.
 
 ## **Detailed issue feedback**
 
