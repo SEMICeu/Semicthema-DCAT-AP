@@ -8,6 +8,9 @@ This Changelog provides an overview of the changes incorporated in DCAT-AP 3.0.1
 - TODO: update affiliations
 - removed the deprecated owl:versionInfo from the UML figure
 - validated the property reuse qualifications for the class Dataset.
+- removed the redundant link column in the properties table as the link used in the reuse table is the same.
+  This creates more space for additional documentation.
+- removed the supporting annotation for posting issues on specific datatypes.
 
 # **Adaptations to the different sections**
 

@@ -593,8 +593,10 @@ They are included in the Application Profile because they form the range of prop
 	<table class="data-table simple" id="table-mandatory-classes">
 	    <thead>
 		<tr class="data-table__header">
+			<!--
 		    <th class="data-table__header-title--sortable">
 		    </th>
+			-->
 		    <th class="data-table__header-title--sortable data-table__header-title--sortable-active">
 			Class
 		    </th>
@@ -605,11 +607,15 @@ They are included in the Application Profile because they form the range of prop
 	    </thead>
 	    <tbody class="supertype">
             {% for entity in datatypes | sort(attribute=sortattr)%}
-		<tr><td>
+		<tr>
+			<!--
+		<td>
                    <a href="{{ metadata.feedbackurl }}/new?title=Issue%20for%20{{ entity.name }}&body=Explain%20your%20issue"}}>
                      <img src="html/callout.png" loading="lazy" alt="(create issue)" width="50" height="50"/>
 		   </a>
-		</td><td>
+		</td>
+			-->
+		<td>
                 {% if entity.scopeduri %}
                     <div id="{{ entity.label[language] | replace(" ","") | urlencode }}">
                         <a href="{{ entity.scopeduri }}"
