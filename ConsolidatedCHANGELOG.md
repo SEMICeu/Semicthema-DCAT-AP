@@ -4,6 +4,7 @@ This Changelog provides an overview of the changes incorporated in DCAT-AP 3.0.1
 
 # **Editorial changes**
 
+- fixed the styling of the tables.
 - Improved navigation to point to previous version and current version.
 - TODO: update affiliations
 - removed the deprecated owl:versionInfo from the UML figure
@@ -11,6 +12,8 @@ This Changelog provides an overview of the changes incorporated in DCAT-AP 3.0.1
 - removed the redundant link column in the properties table as the link used in the reuse table is the same.
   This creates more space for additional documentation.
 - removed the supporting annotation for posting issues on specific datatypes.
+- Adapted the version history text.
+
 
 # **Adaptations to the different sections**
 

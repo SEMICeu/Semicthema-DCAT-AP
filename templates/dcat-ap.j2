@@ -170,57 +170,17 @@ The years after this specification was further elaborated in new release 2.0.1, 
 W3C DCAT 2 restructured DCAT by introducing the notions of a generic Catalogued Resource of which Datasets and Data Services are special cases.
 In 2023, the adoption of W3C DCAT 3 [[vocab-dcat-3]] triggered a new alignment for DCAT-AP.
 W3C DCAT 3 extends the profile with the Dataset Series notion.
-This document is the combination of addressing issues raised by the community and this alignment.
-
-<h4>Notes on alignment with DCAT 3</h4>
-The introduction of Dataset Series in DCAT is an additive operation from semantical, data modeling perspective. 
-Therefore the impact on existing DCAT-AP 2.x exchanges is limited. 
-Nevertheless, publishers may face substantial impact on the existing catalogues as the new terminology for Dataset Series may require to revisit the publisher's metadata guidelines.
-For instance, if the publisher had chosen to document a Dataset Series as a Dataset with multiple Distributions, then the alignment with Dataset Series as expressed in this specification will require a substantial effort. 
-This impact goes beyond the specification and dependent on the usage of the shared information.
-In the context of DCAT-AP and in line with the conformance expectations, the term Dataset Series will be solely used for resources that are explicitly identified by the class Dataset Series. 
-The situation, as mentioned, where a Dataset has multiple Distributions, will be considered as a Dataset with multiple Distributions and not as a Dataset Series. 
-This way, receivers of DCAT-AP metadata can rely on the classes to process the metadata.
+In the release <a href="">DCAT-AP 3.0</a> the alignment was made together with a number of community requests. 
+More information on the alignment and the applied changes in that context are found in that document.
 <p/>
-The sole data model impact DCAT 3 creates, is by deprecating the use of some URIs and introducing new URIs in the DCAT namespace for the use case of Dataset versioning.
-As these properties are optional and since there is an equivalence between the deprecated and the new ones, catalogue owners can easily realign.
-
-<div class="ednote" title="Data model adaptations">
-<ul>
-<li>Added class Dataset Series, alignment with DCAT 3.0</li>
-<li>Replaced the URI mapping for the Dataset properties hasVersion, isVersionOf and version, alignment with DCAT 3.0</li>
-<li>Fixed the range for Distribution bytesize, alignment with DCAT 3.0</li>
-<li>Changed the range for Location geometry, alignment with DCAT 3.0</li>
-<li>Add the properties publisher and format to Data Service</li>
-<li>Replaced mandatory Distribution status controlled vocabulary</li>
-<li>Adapted the definition for property type of Agent</li>
-<li>Adapted the definition for property access rights for Dataset</li>
-<li>Lift the max cardinality for property application profile for Catalogue Record</li>
-<li>Add new property applicable legislation as generic approach to indicate the legislation under which a dataset is made available.</li>
-</ul>
-
-To support the review, the changes are also highlighted on the diagram below.
-
-    <div>
-        <a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview-annotated.jpg"
-           target="_blank">
-            <img src="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview-annotated.jpg"/>
-        </a>
-    </div>
-</div>
-
-
+This release addresses identified bugfixes and issues that have been identified. 
+For an overview we refer to the <a href="{{ metadata.standaardregisterurl }}">Changelog</a>.
 
 
 <h3>Meeting minutes</h3>
 The following webinars have been held for the creation of this release
     <ul>
-	    <li>Webinar 25 November 2022 (<a href="https://joinup.ec.europa.eu/sites/default/files/inline-files/MeetingMinutes.pdf">Meeting Minutes</a>, <a href="https://www.youtube.com/watch?v=vpCu3wrBeso">recording</a>, <a href="https://joinup.ec.europa.eu/sites/default/files/inline-files/Slides.pdf">slides</a>) </li>
-      <li>Webinar 2 February 2023 (<a href="https://joinup.ec.europa.eu/sites/default/files/inline-files/20230202%20Webinar%20DCAT-AP.pdf">Meeting Minutes</a>, <a href="https://www.youtube.com/watch?v=teUeMLwv4Ks">recording</a>, <a href="https://joinup.ec.europa.eu/sites/default/files/inline-files/webinar_2_feb_2022_DCAT-AP_v.0.3.pdf">slides</a>) </li>
-      <li>Webinar 4 October 2023 (<a href="https://joinup.ec.europa.eu/sites/default/files/inline-files/20231004%20Webinar%20DCAT-AP%20for%20Data%20Spaces_Incorporated_Comments.pdf">Meeting Minutes</a>, <a href="https://youtu.be/HIQ-xFtZcxY">recording</a>, <a href="https://joinup.ec.europa.eu/sites/default/files/event/attachment/2023-10/DCAT-AP%20for%20Data%20Spaces%20Webinar.pdf">slides</a>) </li>
-      <li>Webinar 7 November 2023 (<a href="https://joinup.ec.europa.eu/sites/default/files/event/attachment/2023-12/20231107%20Webinar%20dedicated%20to%20the%20status%20and%20governance%20of%20DCAT-AP%20%281%29.pdf">Meeting Minutes</a>, <a href="https://www.youtube.com/watch?v=lMMaUa4mrQE">recording</a>, <a href="https://joinup.ec.europa.eu/sites/default/files/event/attachment/2023-11/Webinar%20DCAT-AP%20Status%20%26%20Governance_0.pdf">slides</a>) </li>
-      <li>Webinar 21 November 2023 (<a href="https://joinup.ec.europa.eu/sites/default/files/event/attachment/2023-12/20231121%20Webinar%20DCAT-AP%20Technical%20Issues.pdf">Meeting Minutes</a>, <a href="https://www.youtube.com/watch?v=X2rw2HWm23w">recording</a>, <a href="https://joinup.ec.europa.eu/sites/default/files/event/attachment/2023-11/Webinar%20DCAT-AP%2020231121%20v1.0.pdf">slides</a>) </li>
-      <li>Webinar 16 January 2024 (<a href="https://joinup.ec.europa.eu/sites/default/files/event/attachment/2023-12/20231107%20Webinar%20dedicated%20to%20the%20status%20and%20governance%20of%20DCAT-AP%20%281%29.pdf">Meeting Minutes</a>, <a href="https://www.youtube.com/watch?v=lMMaUa4mrQE">recording</a>, <a href="https://joinup.ec.europa.eu/sites/default/files/event/attachment/2023-11/Webinar%20DCAT-AP%20Status%20%26%20Governance_0.pdf">slides</a>) </li>
+	    <li>Webinar 4 February 2025 (<a href="https://interoperable-europe.ec.europa.eu/sites/default/files/event/attachment/2025-03/20250204%20Meeting%20Minutes%20webinar%20on%20DCAT-AP_1.pdf">Meeting Minutes</a>, <a href="https://youtu.be/G2G5MrA5jp0?feature=shared">recording</a>, <a href="https://interoperable-europe.ec.europa.eu/sites/default/files/event/attachment/2025-03/Webinar%20DCAT-AP%2020250204%20v1.0.pdf">slides</a>) </li>
    </ul>
 
 
