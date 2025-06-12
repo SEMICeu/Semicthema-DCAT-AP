@@ -39,6 +39,8 @@ The list below indicates all changes and differences compared to DCAT-AP 3.0.0.
 - Issue [418](https://github.com/SEMICeu/dcat-ap/issues/418): Data Service property conforms to link to DCAT corrected.
 - Issue [419](https://github.com/SEMICeu/dcat-ap/issues/419): Add reference to DCAT for Dataset property has version.
 - Issue [426](https://github.com/SEMICeu/dcat-ap/issues/426): fixed the diagram
+- Issue [432](https://github.com/SEMICeu/dcat-ap/issues/432): TODO: add the Iana codelists to the codelist tables
+- Issue [436](https://github.com/SEMICeu/dcat-ap/issues/432): Remove catalogue from the classes that use dcat:theme in section 10
 
 
  
