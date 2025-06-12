@@ -13,6 +13,7 @@ This Changelog provides an overview of the changes incorporated in DCAT-AP 3.0.1
   This creates more space for additional documentation.
 - removed the supporting annotation for posting issues on specific datatypes.
 - Adapted the version history text.
+- fixed the diagram to the correct version
 
 
 # **Adaptations to the different sections**
@@ -37,6 +38,7 @@ The list below indicates all changes and differences compared to DCAT-AP 3.0.0.
 - Issue [416](https://github.com/SEMICeu/dcat-ap/issues/416): Use British english spelling for Catalogue.
 - Issue [418](https://github.com/SEMICeu/dcat-ap/issues/418): Data Service property conforms to link to DCAT corrected.
 - Issue [419](https://github.com/SEMICeu/dcat-ap/issues/419): Add reference to DCAT for Dataset property has version.
+- Issue [426](https://github.com/SEMICeu/dcat-ap/issues/426): fixed the diagram
 
 
  
