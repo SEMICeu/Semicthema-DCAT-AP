@@ -11,7 +11,7 @@
   "contributors-column": "DCAT-AP",
   "site": "site-skeleton/dcat-ap",
   "feedbackurl": "https://github.com/SEMICeu/DCAT-AP/issues",
-  "standaardregisterurl": "https://semiceu.github.io/DCAT-AP/releases/3.0.1-draft/CHANGELOG.html",
+  "standaardregisterurl": "https://semiceu.github.io/DCAT-AP/releases/3.0.1/CHANGELOG.html",
   "translation": [
     {
       "language":"en",
@@ -23,7 +23,7 @@
   ],
   "toolchainversion" : "3",
   "documentconfig": {
-	  "editorDocumentroot" : "https://semiceu.github.io/DCAT-AP/releases/3.0.1-draft",
+	  "editorDocumentroot" : "https://semiceu.github.io/DCAT-AP/releases/3.0.1",
 	  "statuslabel" : "SEMIC Draft Specification"
   }
 }
