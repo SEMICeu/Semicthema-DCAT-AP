@@ -26,7 +26,7 @@ The organisation and meaning of the git branches are documented in this table.
 | voc    | r5r namespace | y |
 | 3.0    | new major release alignment with DCAT 3.0 | y |
 | hvd    | annex for HVD | y |
-| geoDCAT-AP | GeoDCAT-AP profile 3.0.0 | y |
+| geoDCAT-AP | GeoDCAT-AP profile 3.0.1 | y |
 
 
 ### TODO
