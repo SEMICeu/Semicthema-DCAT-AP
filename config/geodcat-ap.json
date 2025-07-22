@@ -5,28 +5,28 @@
   "eap": "GEODCAT-AP.eap",
   "diagram": "GeoDCAT-AP",
   "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsCR",
-  "publication-date": "2024-10-04",
+  "publication-date": "2025-07-22",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "contributors-file": "stakeholders.csv",
   "contributors-column": "DCAT-AP",
   "site": "site-skeleton/geodcat-ap",
-  "repourl":"https://github.com/SEMICeu/GeoDCAT-AP/tree/gh-pages/releases/3.0.0",
-  "versionurl": "https://semiceu.github.io/GeoDCAT-AP/releases/3.0.0/",
+  "repourl":"https://github.com/SEMICeu/GeoDCAT-AP/tree/gh-pages/drafts/3.0.1",
+  "versionurl": "https://semiceu.github.io/GeoDCAT-AP/drafts/3.0.1/",
   "feedbackurl": "https://github.com/SEMICeu/GeoDCAT-AP/issues",
-  "standaardregisterurl": "https://semiceu.github.io/GeoDCAT-AP/releases/3.0.0/CHANGELOG.html",
+  "standaardregisterurl": "https://semiceu.github.io/GeoDCAT-AP/drafts/3.0.1/CHANGELOG.html",
   "translation": [
     {
       "language":"en",
       "template":"geodcat-ap.j2",
-      "title": "GeoDCAT-AP 3.0.0",
+      "title": "GeoDCAT-AP 3.0.1 draft",
       "translationjson":"geodcat-ap_en.json",
       "mergefile":"geodcat-ap_en_merged.jsonld"
     }
   ],
   "toolchainversion" : "3",
   "documentconfig": {
-	  "editorDocumentroot" : "https://semiceu.github.io/GeoDCAT-AP/releases/3.0.0",
-	  "statuslabel" : "Candidate Recommendation"
+	  "editorDocumentroot" : "https://semiceu.github.io/GeoDCAT-AP/drafts/3.0.1",
+	  "statuslabel" : "Draft"
   }
 }
 ]
