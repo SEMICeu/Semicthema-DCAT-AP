@@ -13,13 +13,17 @@
 <h3 id="controlled-vocabularies-to-be-used">Controlled vocabularies to be used</h3>
 
 <p>
-The table is organised per property and then per class. 
-This is because mostly the used controlled vocabulary is connected with the property and not with the usage context in a class.
-However this is not mandatory, and it may happen (as it is the case for dct:type) that the same property uses a different controlled vocabulary per class.
-To disambiguate the usage multiple rows are created.
-In some cases controlled vocabulary usage is more complicated.  
-For instance in the case of dct:spatial and dct:publisher the usage of the controlled vocabulary is dependent on the actual value used. 
-The value space these properties encompass is very large and there is no universal EU controlled vocabulary at hand that covers the whole value space.
+    The tables below show the usage of the codelists with the expected qualification.
+</p>
+
+<p>
+    The tables are organised per property and then per class. 
+    This is because mostly the used controlled vocabulary is connected with the property and not with the usage context in a class.
+    However this is not mandatory, and it may happen (as it is the case for dct:type) that the same property uses a different controlled vocabulary per class.
+    To disambiguate the usage multiple rows are created.
+    In some cases controlled vocabulary usage is more complicated.  
+    For instance in the case of dct:spatial and dct:publisher the usage of the controlled vocabulary is dependent on the actual value used. 
+    The value space these properties encompass is very large and there is no universal EU controlled vocabulary at hand that covers the whole value space.
 </p>
 
 <div class="ednote" title="Initial assessment of expected codelist usage">
@@ -29,11 +33,11 @@ The last column is a first assessment of the usage of the controlled vocabularie
 </li>
 <li>MUST is applied where DCAT-AP also expects the controlled vocabulary and it was adopted by GeoDCAT-AP.
 </li>
-<li>AT-LEAST is applied on cases where instances of supporting classes are created and it is possible that other profiles would apply a different choice for this supporting class.
+<li>AT-LEAST 1 is applied on cases where instances of supporting classes are created and it is possible that other profiles would apply a different choice for this supporting class.
 </li>
-<li>MAY is applied to dct:publisher and dct:spatial as the controlled vocabularies do not cover the whole value space and a correct application cannot be verified by a machine.
+<li>MAY is applied to <code>dct:publisher</code> and <code>dct:spatial</code> as the controlled vocabularies do not cover the whole value space and a correct application cannot be verified by a machine.
 </li>
-<li>dcat:theme, dct:accrualPeriodicity and dct:accessRights are to addressed in collaboration with DCAT-AP. There are specific INSPIRE codelists which are mappable to the DCAT-AP codelists.    Therefore the suggestion is to keep a MUST for the DCAT-AP requirements and provide a mapping table for the INSPIRE codelists.
+<li><code>dcat:theme</code>, <code>dct:accrualPeriodicity</code> and <code>dct:accessRights</code> are to addressed in collaboration with DCAT-AP. There are specific INSPIRE codelists which are mappable to the DCAT-AP codelists.    Therefore the suggestion is to keep a MUST for the DCAT-AP requirements and provide a mapping table for the INSPIRE codelists.
 </li>
 </ul>
 </div>
@@ -42,6 +46,21 @@ The last column is a first assessment of the usage of the controlled vocabularie
 
 <p>For two of these controlled vocabularies, namely the INSPIRE spatial data themes [[INSPIRE-THEMES]] and the ISO topic categories [[INSPIRE-TC]], the GeoDCAT-AP Working Group has defined a set of harmonised mappings to the EU Vocabularies Data Themes [[EUV-THEMES]], in order to facilitate the identification of the relevant theme in [[EUV-THEMES]] for geospatial metadata. The status of this work, along with links to a machine readable representation of the mappings, is documented on a dedicated page in Joinup [[?GeoDCAT-ACV]].</p>
 
+<section>
+    <h4>Properties with controlled vocabularies that MUST be used for the listed properties</h4>
+</section>
+
+<section>
+    <h4>Properties with AT LEAST 1 value from the controlled vocabularies</h4>
+</section>
+
+<section>
+    <h4>Properties with a RECOMMENDED use of controlled vocabularies</h4>
+</section>
+
+<section>
+    <h4>Properties with MAY use a controlled vocabularies</h4>
+</section>
 
 <table class="simple" id="table-must-cv">
 <thead>
