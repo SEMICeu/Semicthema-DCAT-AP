@@ -48,21 +48,8 @@ The last column is a first assessment of the usage of the controlled vocabularie
 
 <section>
     <h4>Properties with controlled vocabularies that MUST be used for the listed properties</h4>
-</section>
-
-<section>
-    <h4>Properties with AT LEAST 1 value from the controlled vocabularies</h4>
-</section>
-
-<section>
-    <h4>Properties with a RECOMMENDED use of controlled vocabularies</h4>
-</section>
-
-<section>
-    <h4>Properties with MAY use a controlled vocabularies</h4>
-</section>
-
-<table class="simple" id="table-must-cv">
+    
+    <table class="simple" id="table-must-cv">
 <thead>
 <tr>
 <th>
@@ -80,33 +67,10 @@ The last column is a first assessment of the usage of the controlled vocabularie
 <th>
 <p>Usage note</p>
 </th>
-<th>
-<p>Expected Usage</p>
-</th>
 </tr>
 </thead>
 <tbody>
 
-<tr>
-<td>
-<p><code>adms:representationTechnique</code></p>
-</td>
-<td>
-<p><a href="#Distribution.representationtechnique">Distribution</a></p>
-</td>
-<td>
-<p>INSPIRE Spatial Representation Type [[INSPIRE-SRT]]</p>
-</td>
-<td>
-<p><a href="http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType">http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType</a></p>
-</td>
-<td>
-<p>GeoDCAT-AP extension.</p>
-</td>
-<td>
-<a href="#cv-b">AT-LEAST</a>
-</td>
-</tr>
 <tr>
 <td>
 <p><code>adms:status</code></p>
@@ -123,31 +87,7 @@ The last column is a first assessment of the usage of the controlled vocabularie
 <td>
 Inherited from DCAT-AP [[DCAT-AP-3]]
 </td>
-<td>
-<a href="#cv-a">MUST</a>
-</td>
 </tr>
-<tr>
-<td>
-<p><code>dcat:hadRole</code></p>
-</td>
-<td>
-<p><a href="#Attribution.hadrole">Attribution</a></p>
-</td>
-<td>
-<p>INSPIRE Responsible Party Roles [[INSPIRE-RPR]]</p>
-</td>
-<td>
-<p><a href="http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole">http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole</a></p>
-</td>
-<td>
-<p>GeoDCAT-AP extension.</p>
-</td>
-<td>
-<a href="#cv-b">AT-LEAST</a>
-</td>
-</tr>
-
 
 <!-- Media type -->
 
@@ -167,9 +107,6 @@ Inherited from DCAT-AP [[DCAT-AP-3]]
 <td>
 Inherited from DCAT [[vocab-dcat-3]]
 </td>
-<td>
-<a href="#cv-a">MUST</a>
-</td>
 </tr>
 
 <tr>
@@ -187,9 +124,6 @@ Inherited from DCAT [[vocab-dcat-3]]
 </td>
 <td>
 Inherited from DCAT [[vocab-dcat-3]]
-</td>
-<td>
-<a href="#cv-a">MUST</a>
 </td>
 </tr>
 
@@ -209,18 +143,15 @@ Inherited from DCAT [[vocab-dcat-3]]
 <td>
 Inherited from DCAT [[vocab-dcat-3]]
 </td>
-<td>
-<a href="#cv-a">MUST</a>
-</td>
 </tr>
 
 <!-- Theme -->
 
 <tr>
-<td rowspan="2">
+<td>
 <p><code>dcat:theme</code></p>
 </td>
-<td rowspan="2">
+<td>
 <p><a href="#Dataset.theme">Dataset</a></p>
 <p><a href="#Catalogue.theme">Catalogue</a></p>
 <p><a href="#DataService.theme">Data Service</a></p>
@@ -235,26 +166,7 @@ Inherited from DCAT [[vocab-dcat-3]]
 <td>
 <p>Inherited from DCAT-AP [[DCAT-AP-3]]</p>
 </td>
-<td>
-<a href="#cv-a">MUST</a>
-</td>
 </tr>
-
-<tr>
-<td>
-<p>INSPIRE Spatial Data Themes [[INSPIRE-THEMES]]</p>
-</td>
-<td>
-<p><a href="http://inspire.ec.europa.eu/theme">http://inspire.ec.europa.eu/theme</a></p>
-</td>
-<td>
-<p>Mapping INSPIRE to GeoDCAT-AP</p>
-</td>
-<td>
-<a href="#cv-d">MAY</a>
-</td>
-</tr>
-
 
 <!-- Availability -->
 
@@ -274,18 +186,15 @@ Inherited from DCAT [[vocab-dcat-3]]
 <td>
 <p>Inherited from DCAT-AP [[DCAT-AP-3]]</p>
 </td>
-<td>
-<a href="#cv-a">MUST</a>
-</td>
 </tr>
 
 <!-- Access rights -->
 
 <tr>
-<td rowspan="2">
+<td>
 <p><code>dct:accessRights</code></p>
 </td>
-<td rowspan="2">
+<td>
 <p><a href="#Catalogue.accessrights">Catalogue</a></p>
 <p><a href="#Dataset.accessrights">Dataset</a></p>
 <p><a href="#DatasetSeries.accessrights">Dataset Series</a></p>
@@ -301,34 +210,15 @@ Inherited from DCAT [[vocab-dcat-3]]
 <td>
 <p>Inherited from DCAT-AP [[DCAT-AP-3]]</p>
 </td>
-<td>
-<a href="#cv-a">MUST</a>
-</td>
 </tr>
-
-<tr>
-<td>
-<p>INSPIRE Limitations on Public Access [[?INSPIRE-LPA]]</p>
-</td>
-<td>
-<p><a href="https://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess">http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess</a></p>
-</td>
-<td>
-<p>GeoDCAT-AP extension.</p>
-</td>
-<td>
-<a href="#cv-d">MAY</a>
-</td>
-</tr>
-
 
 <!-- Update frequency -->
 
 <tr>
-<td rowspan="2">
+<td>
 <p><code>dct:accrualPeriodicity</code></p>
 </td>
-<td rowspan="2">
+<td>
 <p><a href="#Dataset.frequency">Dataset</a></p>
 <p><a href="#DatasetSeries.frequency">Dataset Series</a></p>
 </td>
@@ -340,24 +230,6 @@ Inherited from DCAT [[vocab-dcat-3]]
 </td>
 <td>
 <p>Inherited from DCAT-AP [[DCAT-AP-3]]</p>
-</td>
-<td>
-<a href="#cv-a">MUST</a>
-</td>
-</tr>
-
-<tr>
-<td>
-<p>INSPIRE Maintenance Frequency [[INSPIRE-MF]]</p>
-</td>
-<td>
-<p><a href="http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequency">http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequency</a></p>
-</td>
-<td>
-<p>GeoDCAT-AP extension.</p>
-</td>
-<td>
-<a href="#cv-b">MAY</a>
 </td>
 </tr>
 
@@ -378,9 +250,6 @@ Inherited from DCAT [[vocab-dcat-3]]
 </td>
 <td>
 <p>Inherited from DCAT-AP [[DCAT-AP-3]]</p>
-</td>
-<td>
-<a href="#cv-a">MUST</a>
 </td>
 </tr>
 
@@ -407,8 +276,385 @@ Inherited from DCAT [[vocab-dcat-3]]
 <td>
 <p>Inherited from DCAT-AP [[DCAT-AP-3]]</p>
 </td>
+</tr>
+
+<!-- Reference system -->
+
+<tr>
 <td>
-<a href="#cv-a">MUST</a>
+<p><code>geodcatap:referenceSystem</code></p>
+</td>
+<td>
+<p><a href="#DataService.referencesystem">Data Service</a></p>
+<p><a href="#Dataset.referencesystem">Dataset</a></p>
+<p><a href="#DatasetSeries.referencesystem">Dataset Series</a></p>
+<p><a href="#Distribution.referencesystem">Distribution</a></p>
+</td>
+<td>
+<p>OGC EPSG Coordinate Reference Systems Register [[OGC-EPSG]]</p>
+</td>
+<td>
+<p><a href="http://www.opengis.net/def/crs/EPSG/0/">http://www.opengis.net/def/crs/EPSG/0/</a></p>
+</td>
+<td>
+<p>Defined by GeoDCAT-AP</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<p><code>geodcatap:resourceType</code></p>
+</td>
+<td>
+<p><a href="#Dataset.resourcetype">Dataset</a></p>
+<p><a href="#DatasetSeries.resourcetype">Dataset Series</a></p>
+<p><a href="#DataService.type">Data Service</a></p>
+</td>
+<td>
+<p>INSPIRE Resource Types [[INSPIRE-RT]]</p>
+</td>
+<td>
+<p><a href="http://inspire.ec.europa.eu/metadata-codelist/ResourceType">http://inspire.ec.europa.eu/metadata-codelist/ResourceType</a></p>
+</td>
+<td>
+<p>Defined by GeoDCAT-AP</p>
+</td>
+</tr>
+
+<!-- service Category -->
+<tr>
+<td>
+<p><code>geodcatap:serviceCategory</code></p>
+</td>
+<td>
+<p><a href="#DataService.servicecategory">Data Service</a></p>
+</td>
+<td>
+<p>INSPIRE Spatial Data Service Categories [[INSPIRE-SDSC]]</p>
+</td>
+<td>
+<p><a href="http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory">http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory</a></p>
+</td>
+<td>
+<p>GeoDCAT-AP extension.</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<p><code>geodcatap:serviceProtocol</code></p>
+</td>
+<td>
+<p><a href="#DataService.serviceprotocol">Data Service</a></p>
+</td>
+<td>
+<p>INSPIRE Protocol Values [[INSPIRE-PV]]</p>
+</td>
+<td>
+<p><a href="https://inspire.ec.europa.eu/metadata-codelist/ProtocolValue">https://inspire.ec.europa.eu/metadata-codelist/ProtocolValue</a></p>
+</td>
+<td>
+<p>GeoDCAT-AP extension.</p>
+</td>    
+</tr>
+
+<tr>
+<td>
+<p><code>geodcatap:serviceType</code></p>
+</td>
+<td>
+<p><a href="#DataService.type">Data Service</a></p>
+</td>
+<td>
+<p>INSPIRE Spatial Data Service Types [[INSPIRE-SDST]]</p>
+</td>
+<td>
+<p><a href="http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType">http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType</a></p>
+</td>
+<td>
+<p>GeoDCAT-AP extension.</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<p><code>geodcatap:topicCategory</code></p>
+</td>
+<td>
+<p><a href="#Catalogue.topiccategory">Catalogue</a></p>
+<p><a href="#DataService.topiccategory">Data Service</a></p>
+<p><a href="#Dataset.topiccategory">Dataset</a></p>
+<p><a href="#DatasetSeries.topiccategory">Dataset Series</a></p>
+</td>
+<td>
+<p>INSPIRE Topic Categories [[INSPIRE-TC]]</p>
+</td>
+<td>
+<p><a href="http://inspire.ec.europa.eu/metadata-codelist/TopicCategory">http://inspire.ec.europa.eu/metadata-codelist/TopicCategory</a></p>
+</td>
+<td>
+<p>GeoDCAT-AP extension.</p>
+</td>
+</tr>
+
+<!-- Type -->
+
+<tr>
+<td>
+<p><code>dct:type</code></p>
+</td>
+<td>
+<p><a href="#Agent.type">Agent</a></p>
+</td>
+<td>
+<p>ADMS publisher type [[ADMS-SKOS]] vocabulary</p>
+</td>
+<td>
+<p><a href="http://purl.org/adms/publishertype/">http://purl.org/adms/publishertype/</a></p>
+</td>
+<td>
+<p>Inherited from DCAT-AP [[DCAT-AP-3]]</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<p><code>dct:type</code></p>
+</td>
+<td>
+<p><a href="#LicenceDocument.type">Licence Document</a></p>
+</td>
+<td>
+<p>ADMS licence type [[ADMS-SKOS]] vocabulary</p>
+</td>
+<td>
+<p><a href="http://purl.org/adms/licencetype/">http://purl.org/adms/licencetype/</a></p>
+</td>
+<td>
+<p>Inherited from DCAT-AP [[DCAT-AP-3]]</p>
+</td>
+</tr>
+
+</tbody>
+</table>
+</section>
+
+<section>
+    <h4>Properties with AT LEAST 1 value from the controlled vocabularies</h4>
+    
+    <table class="simple" id="table-atleast-cv">
+<thead>
+<tr>
+<th>
+<p>Property URI</p>
+</th>
+<th>
+<p>Used for Class</p>
+</th>
+<th>
+<p>Vocabulary name</p>
+</th>
+<th>
+<p>Vocabulary URI</p>
+</th>
+<th>
+<p>Usage note</p>
+</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td>
+<p><code>adms:representationTechnique</code></p>
+</td>
+<td>
+<p><a href="#Distribution.representationtechnique">Distribution</a></p>
+</td>
+<td>
+<p>INSPIRE Spatial Representation Type [[INSPIRE-SRT]]</p>
+</td>
+<td>
+<p><a href="http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType">http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType</a></p>
+</td>
+<td>
+<p>GeoDCAT-AP extension.</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<p><code>dcat:hadRole</code></p>
+</td>
+<td>
+<p><a href="#Attribution.hadrole">Attribution</a></p>
+</td>
+<td>
+<p>INSPIRE Responsible Party Roles [[INSPIRE-RPR]]</p>
+</td>
+<td>
+<p><a href="http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole">http://inspire.ec.europa.eu/metadata-codelist/ResponsiblePartyRole</a></p>
+</td>
+<td>
+<p>GeoDCAT-AP extension.</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<p><code>dct:type</code></p>
+</td>
+<td>
+<p>Test Result (linked from a <code>prov:Activity</code>).</p>
+</td>
+<td>
+<p>INSPIRE Degree of Conformity [[INSPIRE-DoC]]</p>
+</td>
+<td>
+<p><a href="https://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity">https://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity</a></p>
+</td>
+<td>
+<p>GeoDCAT-AP extension.</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<p><code>sdmx-attribute:unitMeasure</code></p>
+</td>
+<td>
+<p><a href="#QualityMeasurement">Quality Measurement</a></p>
+</td>
+<td>
+<p>QUDT Units Vocabulary [[QUDT-UNITS]]</p>
+</td>
+<td>
+<p><a href="http://www.qudt.org/vocab/unit">http://www.qudt.org/vocab/unit</a></p>
+</td>
+<td>
+<p>GeoDCAT-AP extension.</p>
+</td>
+</tr>
+
+</tbody>
+</table>
+</section>
+
+<!-- No RECOMMENDED entries found 
+<section>
+    <h4>Properties with a RECOMMENDED use of controlled vocabularies</h4>
+    
+    <table class="simple" id="table-recommended-cv">
+<thead>
+<tr>
+<th>
+<p>Property URI</p>
+</th>
+<th>
+<p>Used for Class</p>
+</th>
+<th>
+<p>Vocabulary name</p>
+</th>
+<th>
+<p>Vocabulary URI</p>
+</th>
+<th>
+<p>Usage note</p>
+</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+</section> -->
+
+<section>
+    <h4>Properties with MAY use a controlled vocabularies</h4>
+    
+    <table class="simple" id="table-may-cv">
+<thead>
+<tr>
+<th>
+<p>Property URI</p>
+</th>
+<th>
+<p>Used for Class</p>
+</th>
+<th>
+<p>Vocabulary name</p>
+</th>
+<th>
+<p>Vocabulary URI</p>
+</th>
+<th>
+<p>Usage note</p>
+</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td>
+<p><code>dcat:theme</code></p>
+</td>
+<td>
+<p><a href="#Dataset.theme">Dataset</a></p>
+<p><a href="#Catalogue.theme">Catalogue</a></p>
+<p><a href="#DataService.theme">Data Service</a></p>
+<p><a href="#DatasetSeries.theme">Dataset Series</a></p>
+</td>
+<td>
+<p>INSPIRE Spatial Data Themes [[INSPIRE-THEMES]]</p>
+</td>
+<td>
+<p><a href="http://inspire.ec.europa.eu/theme">http://inspire.ec.europa.eu/theme</a></p>
+</td>
+<td>
+<p>Mapping INSPIRE to GeoDCAT-AP</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<p><code>dct:accessRights</code></p>
+</td>
+<td>
+<p><a href="#Catalogue.accessrights">Catalogue</a></p>
+<p><a href="#Dataset.accessrights">Dataset</a></p>
+<p><a href="#DatasetSeries.accessrights">Dataset Series</a></p>
+<p><a href="#DataService.accessrights">Data Service</a></p>
+<p><a href="#Distribution.accessrights">Distribution</a></p>
+</td>
+<td>
+<p>INSPIRE Limitations on Public Access [[?INSPIRE-LPA]]</p>
+</td>
+<td>
+<p><a href="https://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess">http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess</a></p>
+</td>
+<td>
+<p>GeoDCAT-AP extension.</p>
+</td>
+</tr>
+
+<!-- Update frequency -->
+
+<tr>
+<td>
+<p><code>dct:accrualPeriodicity</code></p>
+</td>
+<td>
+<p><a href="#Dataset.frequency">Dataset</a></p>
+<p><a href="#DatasetSeries.frequency">Dataset Series</a></p>
+</td>
+<td>
+<p>INSPIRE Maintenance Frequency [[INSPIRE-MF]]</p>
+</td>
+<td>
+<p><a href="http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequency">http://inspire.ec.europa.eu/metadata-codelist/MaintenanceFrequency</a></p>
+</td>
+<td>
+<p>GeoDCAT-AP extension.</p>
 </td>
 </tr>
 
@@ -432,59 +678,6 @@ Inherited from DCAT [[vocab-dcat-3]]
 </td>
 <td>
 <p>The Corporate bodies NAL MUST be used for European institutions and a small set of international organisations. In case of other types of organisations, national, regional or local vocabularies should be used.</p>
-</td>
-<td>
-<a href="#cv-d">MAY</a>
-</td>
-</tr>
-
-
-<!-- Reference system -->
-
-<tr>
-<td>
-<p><code>geodcatap:referenceSystem</code></p>
-</td>
-<td>
-<p><a href="#DataService.referencesystem">Data Service</a></p>
-<p><a href="#Dataset.referencesystem">Dataset</a></p>
-<p><a href="#DatasetSeries.referencesystem">Dataset Series</a></p>
-<p><a href="#Distribution.referencesystem">Distribution</a></p>
-</td>
-<td>
-<p>OGC EPSG Coordinate Reference Systems Register [[OGC-EPSG]]</p>
-</td>
-<td>
-<p><a href="http://www.opengis.net/def/crs/EPSG/0/">http://www.opengis.net/def/crs/EPSG/0/</a></p>
-</td>
-<td>
-<p>Defined by GeoDCAT-AP</p>
-</td>
-<td>
-<a href="#cv-a">MUST</a>
-</td>
-</tr>
-
-<tr>
-<td>
-<p><code>geodcatap:resourceType</code></p>
-</td>
-<td>
-<p><a href="#Dataset.resourcetype">Dataset</a></p>
-<p><a href="#DatasetSeries.resourcetype">Dataset Series</a></p>
-<p><a href="#DataService.type">Data Service</a></p>
-</td>
-<td>
-<p>INSPIRE Resource Types [[INSPIRE-RT]]</p>
-</td>
-<td>
-<p><a href="http://inspire.ec.europa.eu/metadata-codelist/ResourceType">http://inspire.ec.europa.eu/metadata-codelist/ResourceType</a></p>
-</td>
-<td>
-<p>Defined by GeoDCAT-AP</p>
-</td>
-<td>
-<a href="#cv-a">MUST</a>
 </td>
 </tr>
 
@@ -510,11 +703,7 @@ Inherited from DCAT [[vocab-dcat-3]]
 <p>Inherited from DCAT-AP [[DCAT-AP-3]]</p>
 <p>The EU Vocabularies Name Authority Lists must be used for continents, countries and places that are in those lists; if a particular location is not in one of the mentioned Named Authority Lists, [[GEONAMES]] URIs must be used.</p>
 </td>
-<td>
-<a href="#cv-d">MAY</a>
-</td>
 </tr>
-
 
 <tr>
 <td >
@@ -543,206 +732,6 @@ Inherited from DCAT [[vocab-dcat-3]]
 </td>
 </tr>
 
-<!-- service Category -->
-<tr>
-<td>
-<p><code>geodcatap:serviceCategory</code></p>
-</td>
-<td>
-<p><a href="#DataService.servicecategory">Data Service</a></p>
-</td>
-<td>
-<p>INSPIRE Spatial Data Service Categories [[INSPIRE-SDSC]]</p>
-</td>
-<td>
-<p><a href="http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory">http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceCategory</a></p>
-</td>
-<td>
-<p>GeoDCAT-AP extension.</p>
-</td>
-<td>
-<a href="#cv-a">MUST</a>
-</td>
-</tr>
-
-<tr>
-<td>
-<p><code>geodcatap:serviceProtocol</code></p>
-</td>
-<td>
-<p><a href="#DataService.serviceprotocol">Data Service</a></p>
-</td>
-<td>
-<p>INSPIRE Protocol Values [[INSPIRE-PV]]</p>
-</td>
-<td>
-<p><a href="https://inspire.ec.europa.eu/metadata-codelist/ProtocolValue">https://inspire.ec.europa.eu/metadata-codelist/ProtocolValue</a></p>
-</td>
-<td>
-<p>GeoDCAT-AP extension.</p>
-</td>    
-<td>
-<a href="#cv-a">MUST</a>
-</td>
-</tr>
-
-<tr>
-<td>
-<p><code>geodcatap:serviceType</code></p>
-</td>
-<td>
-<p><a href="#DataService.type">Data Service</a></p>
-</td>
-<td>
-<p>INSPIRE Spatial Data Service Types [[INSPIRE-SDST]]</p>
-</td>
-<td>
-<p><a href="http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType">http://inspire.ec.europa.eu/metadata-codelist/SpatialDataServiceType</a></p>
-</td>
-<td>
-<p>GeoDCAT-AP extension.</p>
-</td>
-<td>
-<a href="#cv-a">MUST</a>
-</td>
-</tr>
-
-<tr>
-<td>
-<p><code>geodcatap:topicCategory</code></p>
-</td>
-<td>
-<p><a href="#Catalogue.topiccategory">Catalogue</a></p>
-<p><a href="#DataService.topiccategory">Data Service</a></p>
-<p><a href="#Dataset.topiccategory">Dataset</a></p>
-<p><a href="#DatasetSeries.topiccategory">Dataset Series</a></p>
-</td>
-<td>
-<p>INSPIRE Topic Categories [[INSPIRE-TC]]</p>
-</td>
-<td>
-<p><a href="http://inspire.ec.europa.eu/metadata-codelist/TopicCategory">http://inspire.ec.europa.eu/metadata-codelist/TopicCategory</a></p>
-</td>
-<td>
-<p>GeoDCAT-AP extension.</p>
-</td>
-<td>
-<a href="#cv-a">MUST</a>
-</td>
-</tr>
-
-<!-- Type -->
-
-<tr>
-<td>
-<p><code>dct:type</code></p>
-</td>
-<td>
-<p><a href="#Agent.type">Agent</a></p>
-</td>
-<td>
-<p>ADMS publisher type [[ADMS-SKOS]] vocabulary</p>
-</td>
-<td>
-<p><a href="http://purl.org/adms/publishertype/">http://purl.org/adms/publishertype/</a></p>
-</td>
-<td>
-<p>Inherited from DCAT-AP [[DCAT-AP-3]]</p>
-</td>
-<td>
-<a href="#cv-a">MUST</a>
-</td>
-</tr>
-
-<tr>
-<td>
-<p><code>dct:type</code></p>
-</td>
-<td>
-<p><a href="#LicenceDocument.type">Licence Document</a></p>
-</td>
-<td>
-<p>ADMS licence type [[ADMS-SKOS]] vocabulary</p>
-</td>
-<td>
-<p><a href="http://purl.org/adms/licencetype/">http://purl.org/adms/licencetype/</a></p>
-</td>
-<td>
-<p>Inherited from DCAT-AP [[DCAT-AP-3]]</p>
-</td>
-<td>
-<a href="#cv-a">MUST</a>
-</td>
-</tr>
-
-<!-- Type -->
-<!-- This is a value restriction should be included in the usage note of the property 
-<tr>
-<td>
-<p><code>dct:type</code></p>
-</td>
-<td>
-<p><a href="#Standard.type">Standard</a></p>
-</td>
-<td>
-<p>INSPIRE Glossary [[INSPIRE-GLOSSARY]]</p>
-</td>
-<td>
-<p><a href="http://inspire.ec.europa.eu/glossary/SpatialReferenceSystem">http://inspire.ec.europa.eu/glossary/SpatialReferenceSystem</a></p>
-<p><a href="http://inspire.ec.europa.eu/glossary/TemporalReferenceSystem">http://inspire.ec.europa.eu/glossary/TemporalReferenceSystem</a></p>
-</td>
-<td>
-<p>GeoDCAT-AP extension.</p>
-<p>When the Standard is a spatial or temporal reference system, the relevant URIs from the [[INSPIRE-GLOSSARY]] SHOULD be used.</p>
-</td>
-<td>
-<a href="#cv-a">MUST</a>
-</td>
-</tr>
--->
-
-
-<tr>
-<td>
-<p><code>dct:type</code></p>
-</td>
-<td>
-<p>Test Result (linked from a <code>prov:Activity</code>).</p>
-</td>
-<td>
-<p>INSPIRE Degree of Conformity [[INSPIRE-DoC]]</p>
-</td>
-<td>
-<p><a href="https://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity">https://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity</a></p>
-</td>
-<td>
-<p>GeoDCAT-AP extension.</p>
-</td>
-<td>
-<a href="#cv-b">AT-LEAST</a>
-</td>
-</tr>
-
-<tr>
-<td>
-<p><code>sdmx-attribute:unitMeasure</code></p>
-</td>
-<td>
-<p><a href="#QualityMeasurement">Quality Measurement</a></p>
-</td>
-<td>
-<p>QUDT Units Vocabulary [[QUDT-UNITS]]</p>
-</td>
-<td>
-<p><a href="http://www.qudt.org/vocab/unit">http://www.qudt.org/vocab/unit</a></p>
-</td>
-<td>
-<p>GeoDCAT-AP extension.</p>
-</td>
-<td>
-<a href="#cv-b">AT-LEAST</a>
-</td>
-</tr>
-
 </tbody>
 </table>
+</section>
