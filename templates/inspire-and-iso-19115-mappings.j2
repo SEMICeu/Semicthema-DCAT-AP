@@ -5084,7 +5084,7 @@ prov:wasUsedBy [
 
 <p>In [[ISO-19115]], element “Maintenance information” is meant mainly to describe how frequently a resource is updated.</p>
 
-<p>In [[DCAT-AP-3]], the update frequency is expressed through <code>dct:accrualPeriodicity</code>, with the frequency codes defined in the the EU Vocabularies Frequency Named Authority List [[EUV-FREQ]], which can be partially mapped to the ones used in [[ISO-19115]], as shown in the following table.</p>
+<p>In [[DCAT-AP-3]], the update frequency is expressed through <code>dct:accrualPeriodicity</code>, with the frequency codes defined in the the EU Vocabularies Frequency Named Authority List [[EUV-FREQ]], which can be fully mapped to the ones used in [[ISO-19115]], as shown in the following table.</p>
 
 <table class="simple">
 <thead>
@@ -5225,47 +5225,9 @@ prov:wasUsedBy [
 </tbody>
 </table>
 
-<!--
-<p>[[VOCAB-DCAT-2]] and [[DCAT-AP-20200608]], the update frequency is expressed through <code>dct:accrualPeriodicity</code>, with the frequency codes defined in the Dublin Core Collection Description Frequency Vocabulary [[?CLD-FREQ]], which can be partially mapped to the ones used in [[ISO-19115]], as shown in the following table (the missing alignments are in bold). A similar mapping was added for the EU Vocabularies Frequency Named Authority List [[EUV-FREQ]].</p>
--->
-
-<!--
-<p>The [[ISO-19115]] code list of maintenance frequency codes might be in the future available as a URI register from the INSPIRE Registry.</p>
--->
-
 <p>The [[ISO-19115]] code list of maintenance frequency codes is available as a URI register from the INSPIRE Registry [[INSPIRE-MF]].</p>
 
-<!--
-<div class="issue" data-number="56"></div>
--->
-
-<!-- TO BE RESTORED
-<aside class="ednote">
-<p>The relevant register has not been eventually created.</p>
-</aside>
--->
-
 <p>Based on this, maintenance frequency is specified in GeoDCAT-AP by using <code>dct:accrualPeriodicity</code> with the EU Vocabularies Frequency Named Authority List [[EUV-FREQ]].</p>
-
-<p>For the frequency codes not covered by the EU Vocabularies Frequency code list, the approach will be as follows:</p>
-
-<ul>
-<li><p>In the core mapping profile of GeoDCAT-AP these codes will be ignored.</p></li>
-<li><p>The extended mapping profile of GeoDCAT-AP will use the code list of ISO maintenance frequency codes operated by the INSPIRE Registry [[INSPIRE-MF]].</p></li>
-</ul>
-
-<!-- TO BE RESTORED
-<aside class="ednote">
-<p>A possible option to address this disalignment is to submit a request to have [[EUV-FREQ]] updated accordingly.</p>
-<p>Otherwise, the missing codes could be mapped to existing ones in [[EUV-FREQ]].</p>
-<p>Another option is to use the corresponding URIs from <a href="https://github.com/ISO-TC211/GOM/blob/master/isotc211_GOM_harmonizedOntology/iso19115/2003/MaintenanceInformation.rdf">the relevant ISO&nbsp;19115 ontology</a>, although they are not dereferenceable (as the ones currently used in GeoDCAT-AP) - namely:</p>
-<ul>
-<li><code>http://def.isotc211.org/iso19115/2003/MaintenanceInformation/code/MD_MaintenanceFrequencyCode/asNeeded</code></li>
-<li><code>http://def.isotc211.org/iso19115/2003/MaintenanceInformation/code/MD_MaintenanceFrequencyCode/notPlanned</code></li>
-</ul>
-<p>There is however some work in ISO to set up a linked data registry, so it may eventually provide dereferenceable URIs, although the URIs may not necessarily correspond to the ones above.</p>
-</aside>
--->
 
 <aside class="example" id="ex-mapping-maintenance-information" title="Maintenance information">
 <p>Resource metadata in GeoDCAT-AP:</p>
