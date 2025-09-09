@@ -6,15 +6,15 @@
   "diagram": "STR-AP",
   "template": "str-ap_en.j2",
   "publication-state": "Working Draft",
-  "publication-date": "2024-07-10",
+  "publication-date": "2025-09-10",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "contributors-file": "stakeholders.csv",
   "contributors-column": "STR",
   "site": "site-skeleton/strap",
-  "repourl": "https://github.com/SEMICeu/STR-AP/tree/master/releases/1.0.1",
-  "versionurl": "https://semiceu.github.io/STR-AP/releases/1.0.1",
+  "repourl": "https://github.com/SEMICeu/STR-AP/tree/master/releases/1.1.0",
+  "versionurl": "https://semiceu.github.io/STR-AP/releases/1.1.0",
   "feedbackurl": "https://github.com/SEMICeu/STR-AP/issues",
-  "standaardregisterurl": "https://github.com/SEMICeu/STR-AP/blob/master/releases/1.0.1/Changelog.md",
+  "standaardregisterurl": "https://github.com/SEMICeu/STR-AP/blob/master/releases/1.1.0/Changelog.md",
   "translation": [
     {
       "language":"en",
@@ -26,7 +26,7 @@
   ],
   "toolchainversion" : "3",
   "documentconfig": {
-	  "editorDocumentroot" : "https://semiceu.github.io/STR-AP/releases/1.0.1",
+	  "editorDocumentroot" : "https://semiceu.github.io/STR-AP/releases/1.1.0",
 	  "statuslabel" : "Working Draft"
   }
 }
