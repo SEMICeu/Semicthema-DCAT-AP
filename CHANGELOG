@@ -16,3 +16,6 @@ In addition to the initial version which was based on GeoDCAT-AP 2.0.0 additiona
   - service type
   - spatial resolution as text
   - topic category
+
+For GeoDCAT-AP 3.0.1, the following property was included:
+  - purpose
