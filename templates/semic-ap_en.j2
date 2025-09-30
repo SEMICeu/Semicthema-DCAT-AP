@@ -97,7 +97,7 @@
 
    {% block respecconfig %}
     var respecConfig = {
-      postProcess: [quickreference],
+      postProcess: [quickreference, setupTurtleHighlighting],
       edDraftURI: "{{metadata.navigation.self}}",
       latestVersion: "{{metadata.navigation.prev}}",
       specStatus: "LS",
@@ -146,6 +146,11 @@
     {% endblock %}
 
     </script>
+
+    <!-- RDF Turtle syntax highlighting -->
+    <link rel="stylesheet" href="turtle-highlighting/turtle-highlighting.css">
+    <script src='turtle-highlighting/turtle-highlighting.js' class='remove'></script>
+
     <style>
       .figure img, .sidefigure img, figure img, .figure object, .sidefigure object, figure object, img, .img {
       max-width: 100%;
