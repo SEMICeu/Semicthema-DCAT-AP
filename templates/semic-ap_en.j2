@@ -21,6 +21,11 @@
     <meta name="color-scheme" content="light dark">
     <title>{{ metadata.title }}</title>
     <script src="https://www.w3.org/Tools/respec/respec-w3c" class="remove" defer></script>
+
+    <!-- RDF Turtle syntax highlighting -->
+    <link rel="stylesheet" href="html/turtle-highlighting.css">
+    <script src='html/turtle-highlighting.js' class='remove'></script>
+
     <script class="remove">
     // All config options at https://respec.org/docs/
 
@@ -97,7 +102,7 @@
 
    {% block respecconfig %}
     var respecConfig = {
-      postProcess: [quickreference, setupTurtleHighlighting],
+      postProcess: [quickreference],
       edDraftURI: "{{metadata.navigation.self}}",
       latestVersion: "{{metadata.navigation.prev}}",
       specStatus: "LS",
@@ -146,10 +151,6 @@
     {% endblock %}
 
     </script>
-
-    <!-- RDF Turtle syntax highlighting -->
-    <link rel="stylesheet" href="html/turtle-highlighting.css">
-    <script src='html/turtle-highlighting.js' class='remove'></script>
 
     <style>
       .figure img, .sidefigure img, figure img, .figure object, .sidefigure object, figure object, img, .img {
