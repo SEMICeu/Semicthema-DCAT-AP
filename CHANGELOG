@@ -11,3 +11,4 @@
   - added `geodcatap:purpose` property (https://github.com/SEMICeu/GeoDCAT-AP/issues/154)
   - made Media Type and Media Type or Extent usage consistent with DCAT-AP (https://github.com/SEMICeu/GeoDCAT-AP/issues/155)
   - added `prov:Plan` and properties supporting Conformity specification (https://github.com/SEMICeu/GeoDCAT-AP/issues/146)
+  - mentioned the INSPIRE HVD tagging good practice in the HVD section
