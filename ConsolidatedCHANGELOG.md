@@ -10,6 +10,7 @@ This changelog provides an overview of the changes incorporated in GeoDCAT-AP 3.
 - Changed Data Service format reuse type to "as-is"
 - Adjusted A.7.13 Spatial resolution section (https://github.com/SEMICeu/GeoDCAT-AP/issues/144)
 - Restructured Controlled Vocabularies in alignment with DCAT-AP 3.0.1 and the new expected usage types
+- Fixed URLs for sources of geospatial values in CV section
 
 ## **Data model adaptations**
 
