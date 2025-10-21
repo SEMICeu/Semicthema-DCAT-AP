@@ -89,7 +89,7 @@
 <ol>
 <li><p>Provide a [[DCAT-AP-3]]-conformant representation of geospatial metadata.</p></li>
 <li><p>Provide an as much as possible comprehensive RDF-based representation of geospatial metadata, based on widely used vocabularies, trying, at the same time, to avoid semantic loss and to promote cross-domain re-use.</p></li>
-<li><p>Ensure backward compatibiliy with previous versions of GeoDCAT-AP.</p></li>
+<li><p>Ensure backward compatibility with previous versions of GeoDCAT-AP.</p></li>
 </ol>
 
 <p>The first two goals, having a different scope and applying to different use cases (see <a href="#motivation-and-use-cases"></a>), are reflected in the two mapping profiles of GeoDCAT-AP, core and extended, described in <a href="#rdf-syntax-bindings-for-inspire-and-iso19115-metadata-elements"></a>.</p>
@@ -3930,7 +3930,7 @@ To limit the impact, it was decided to only provide a partial mapping for Data Q
 <td rowspan="4">Specification (M)</td>
 <td colspan="2">Title</td>
 <td rowspan="6"><code>prov:wasUsedBy</code> (range <code>prov:Activity</code>)</td>
-<td rowspan="4"><code>prov:qualifiedAssociation</code> (range <code>prov:Assocation</code>) &gt; <code>prov:hadPlan</code> (range <code>prov:Plan</code>) &gt; <code>prov:wasDerivedFrom</code> (range: <code>prov:Entity</code>, <code>dct:Standard</code>)</td>
+<td rowspan="4"><code>prov:qualifiedAssociation</code> (range <code>prov:Association</code>) &gt; <code>prov:hadPlan</code> (range <code>prov:Plan</code>) &gt; <code>prov:wasDerivedFrom</code> (range: <code>prov:Entity</code>, <code>dct:Standard</code>)</td>
 <td><code>dct:title</code></td>
 </tr>
 
@@ -5289,7 +5289,7 @@ prov:wasUsedBy [
 <td>Dataset reference date (M)</td>
 <td>Part B 5 Temporal Reference</td>
 <td>Resource reference date (O/N)</td>
-<td><code>MD_Metadata.idenitificationInfo</code> &gt; <code>MD_DataIdentification.citation</code> &gt; <code>CI_Citation.date</code></td>
+<td><code>MD_Metadata.identificationInfo</code> &gt; <code>MD_DataIdentification.citation</code> &gt; <code>CI_Citation.date</code></td>
 </tr>
 
 <tr>
