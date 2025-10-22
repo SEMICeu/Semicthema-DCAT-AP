@@ -10,10 +10,10 @@
   "contributors-file": "stakeholders.csv",
   "contributors-column": "DCAT-AP",
   "site": "site-skeleton/930",
-  "repourl":"https://github.com/SEMICeu/GeoDCAT-AP/tree/gh-pages/releases/3.0.0",
-  "versionurl": "https://semiceu.github.io/GeoDCAT-AP/930/releases/3.0.0/",
+  "repourl":"https://github.com/SEMICeu/GeoDCAT-AP/tree/gh-pages/drafts/3.0.1",
+  "versionurl": "https://semiceu.github.io/GeoDCAT-AP/930/drafts/3.0.1/",
   "feedbackurl": "https://github.com/SEMICeu/GeoDCAT-AP/issues",
-  "standaardregisterurl": "https://semiceu.github.io/GeoDCAT-AP/930/releases/3.0.0/CHANGELOG.html",
+  "standaardregisterurl": "https://semiceu.github.io/GeoDCAT-AP/930/drafts/3.0.1/CHANGELOG.html",
   "translation": [
     {
       "language":"en",
