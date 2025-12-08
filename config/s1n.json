@@ -1,11 +1,11 @@
 [
 {
   "name": "s1n",
-  "type": "ap",
+  "type": "voc",
   "eap": "s1n.eap",
   "diagram": "s1n",
   "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsWD",
-  "publication-date": "2023-09-01",
+  "publication-date": "2025-09-01",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "contributors-file": "stakeholders.csv",
   "contributors-column": "DCAT-AP",
