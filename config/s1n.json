@@ -1,7 +1,7 @@
 [
 {
   "name": "s1n",
-  "type": "voc",
+  "type": "ap",
   "eap": "s1n.eap",
   "diagram": "s1n",
   "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsWD",
