@@ -75,12 +75,17 @@
 {% endblock %}
 
 {% block introduction %}
-<h3>Context</h3>
+  {% include "statdcatap-introduction.j2" ignore missing %}
+{% endblock %}
 
+{% block summary %}
+<section id="abstract">
+    <h2>Abstract</h2>
 This vocabulary is <strong>supporting</strong> STAT DCAT-AP, a specialisation of the DCAT application profile for European data portals [[DCAT-AP]] for statistical data. 
 The terms defined in this namespace are defined as broad as possible for wider reuse but are scoped to the needs of STAT DCAT-AP. 
 All terms in this vocabulary have therefore a strong connection with STAT DCAT-AP.
-<p/>
+</section>
+{% endblock %}
 
 
 <h3>Revision history</h3>
@@ -152,12 +157,23 @@ The namespace for this vocabulary is <code>http://data.europa.eu/s1n/</code> .
   {% include "statdcatap-deprecated.j2" ignore missing %}
 {% endblock %}
 
-{% block governance %}
-  {% include "statdcatap-governance.j2" ignore missing %}
+{% block usages %} 
+  {% include "statdcatap-cv.j2" ignore missing %}
+  {% include "statdcatap-agentroles.j2" ignore missing %}
+  {% include "statdcatap-multilingual.j2" ignore missing %}
+  {% include "statdcatap-guidelines.j2" ignore missing %}
+  {% include "statdcatap-hvd.j2" ignore missing %}
+  {% include "statdcatap-legal.j2" ignore missing %}
+  {% include "statdcatap-priv.j2" ignore missing %}
+  {% include "statdcatap-testresults.j2" ignore missing %}
+  {% include "statdcatap-implementation.j2" ignore missing %}
+  {% include "statdcatap-validation.j2" ignore missing %}
+  {% include "statdcatap-example.j2" ignore missing %}
+  {% include "statdcatap-inverse.j2" ignore missing %}
 {% endblock %}
 
-% block hvd %}
-  {% include "statdcatap-hvd.j2" ignore missing %}
+{% block governance %}
+  {% include "statdcatap-governance.j2" ignore missing %}
 {% endblock %}
 
 {% block usages %} 
