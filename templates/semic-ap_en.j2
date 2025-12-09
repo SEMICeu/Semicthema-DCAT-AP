@@ -292,7 +292,7 @@
 </section>
 
 {% block conformance %}
-<section>
+<section id="conformance" class="informative">> 
     <h2>
         Conformance
     </h2>
@@ -308,8 +308,15 @@
         Terminology
     </h2>
         <p>
-            section on terminology usage
+           An Application Profile (AP) is a specification that reuses terms from one or more base standards, adding more specificity by identifying mandatory,
+           recommended and optional elements to be used for a particular application, as well as recommendations for controlled vocabularies to be used. 
         </p>
+        <p>
+            A Core Vocabulary (CV) is a basic, reusable and extensible data specification that captures the fundamental characteristics of an entity in a context-neutral fashion. Its main objective is to provide terms to be reused in the broadest possible context.
+            More information can be found on the <a href="https://semiceu.github.io/style-guide/1.0.0/terminological-clarifications.html#sec:what-is-a-cv-specification">SEMIC Style Guide</a>.
+        </p>
+        {% block terminologyPrefixes %}
+    {% endblock %}
 </section>
 {% endblock %}
 
@@ -646,7 +653,6 @@ They are included in the Application Profile because they form the range of prop
 {% endblock %} 
 
 <section id="quick-reference" class="appendix">
-
 <h2>Quick Reference of Classes and Properties</h2>
 
 This section provides a condensed tabular overview of the mentioned classes and properties in this specification.

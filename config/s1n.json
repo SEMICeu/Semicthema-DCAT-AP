@@ -32,6 +32,8 @@
   "type": "ap",
   "eap": "s1n.eap",
   "diagram": "s1n",
+  "template": "statdcat-ap.j2",
+  "title": "StatDCAT-AP",
   "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsWD",
   "publication-date": "2025-12-09",
   "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -44,7 +46,7 @@
     {
       "language":"en",
       "template":"statdcat-ap.j2",
-      "title": "STAT DCAT-AP",
+      "title": "StatDCAT-AP",
       "translationjson":"statdcat-ap_en.json",
       "mergefile":"statdcat-ap_en_merged.jsonld"
     }
