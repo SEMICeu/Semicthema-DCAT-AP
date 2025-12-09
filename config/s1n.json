@@ -38,8 +38,8 @@
   "contributors-file": "stakeholders.csv",
   "contributors-column": "DCAT-AP",
   "site": "site-skeleton/s1n",
-  "feedbackurl": "https://github.com/SEMICeu/DCAT-AP/issues",
-  "standaardregisterurl": "https://semiceu.github.io/DCAT-AP/releases/3.0.0/CHANGELOG.html",
+  "feedbackurl": "https://github.com/SEMICeu/StatDCAT-AP/issues",
+  "standaardregisterurl": "https://semiceu.github.io/StatDCAT-AP/releases/3.0.0/CHANGELOG.html",
   "translation": [
     {
       "language":"en",
