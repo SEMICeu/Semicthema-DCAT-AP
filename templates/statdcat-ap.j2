@@ -923,7 +923,7 @@ This specification distinguishes between main entities, i.e. classes in the core
 
 
 {% block conformance %}
-  {% include "statdcatap-conformance.j2" ignore missing %}
+  {% include "s1n-conformance.j2" ignore missing %}
 {% endblock %}
 
 {% block deprecation %}
@@ -946,4 +946,9 @@ This specification distinguishes between main entities, i.e. classes in the core
 {% endblock %}
 
 {% block governance %}
-{% endblock %} 
+  {% include "statdcat-ap-governance.j2" ignore missing %}
+{% endblock %}
+
+{% block usages %} 
+{% endblock %}
+
