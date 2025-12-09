@@ -51,7 +51,7 @@
   ],
   "toolchainversion" : "3",
   "documentconfig": {
-	  "editorDocumentroot" : "https://semiceu.github.io/uri.semic.eu-generated/statdcat-ap/release/3.0.0",
+	  "editorDocumentroot" : "https://semiceu.github.io/uri.semic.eu-generated/StatDCAT-ap/release/3.0.0",
 	  "statuslabel" : "Working Draft"
   }
 }
