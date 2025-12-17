@@ -58,7 +58,7 @@
   }
 },
 {
-  "name": "statdcat-ap-copy",
+  "name": "statdcat-ap_copy",
   "type": "ap",
   "eap": "s1n.eap",
   "diagram": "s1n",
