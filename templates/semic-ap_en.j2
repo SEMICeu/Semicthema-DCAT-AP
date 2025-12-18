@@ -18,8 +18,14 @@
     {% set name = metadata.title|lower|replace(' ', '-') %}
 	
     <meta charset="utf-8" />
+    <meta name="color-scheme" content="light dark">
     <title>{{ metadata.title }}</title>
     <script src="https://www.w3.org/Tools/respec/respec-w3c" class="remove" defer></script>
+
+    <!-- RDF Turtle syntax highlighting -->
+    <link rel="stylesheet" href="html/turtle-highlighting.css">
+    <script src='html/turtle-highlighting.js' class='remove'></script>
+
     <script class="remove">
     // All config options at https://respec.org/docs/
 
@@ -72,7 +78,21 @@
         {% endif %}
 	{% endfor %}
 		]
-		
+	
+    var myowners = [
+            
+            {
+                value: "Georges Lobo (DIGIT)",
+            },
+            {
+                value: "Anastasia Sofou (DIGIT-EXT)",
+            },
+            {
+                value: "SEMIC",
+                href: "https://joinup.ec.europa.eu/collection/semic-support-centre",
+            },
+		]
+
 	function quickreference() {
 		$('#table-quickoverview').DataTable();
 	};
@@ -91,7 +111,7 @@
       xref: "web-platform",
       doJsonLd: true,
       logos: [{
-        src: "Semicthema-DCAT-AP\site-skeleton\s1n\semic-icon.png",
+        src: "https://github.com/SEMICeu/Core-Person-Vocabulary/blob/v2.0.0/releases/2.00/html/semic-icon.png",
         url: "https://semic.eu",
         alt: "SEMIC",
         width: 154,
@@ -128,6 +148,7 @@
     {% endblock %}
 
     </script>
+
     <style>
       .figure img, .sidefigure img, figure img, .figure object, .sidefigure object, figure object, img, .img {
       max-width: 100%;
@@ -262,7 +283,10 @@
 <section id="specstatus">
     <h2>Status</h2>
         <p>
-            This application profile has the status <a href="{{ metadata.status }}">{{ metadata.documentconfig.statuslabel if metadata.documentconfig.statuslabel else metadata.statuslabel }}</a> published at {{ metadata.issued }}.
+<!-- readd when SEMIC has a codelist about it process 
+	This application profile has the status <a href="{{ metadata.status }}">{{ metadata.documentconfig.statuslabel if metadata.documentconfig.statuslabel else metadata.statuslabel }}</a> published at {{ metadata.issued }}.
+-->
+	This application profile has the status {{ metadata.documentconfig.statuslabel if metadata.documentconfig.statuslabel else metadata.statuslabel }} published at {{ metadata.issued }}.
         </p>
         <p>
             Information about the process and the decisions involved in the creation of this specification are consultable at the <a href="{{ metadata.standaardregisterurl }}">Changelog</a>.
@@ -292,7 +316,7 @@
 </section>
 
 {% block conformance %}
-<section id="conformance" class="informative">> 
+<section>
     <h2>
         Conformance
     </h2>
@@ -308,15 +332,8 @@
         Terminology
     </h2>
         <p>
-           An Application Profile (AP) is a specification that reuses terms from one or more base standards, adding more specificity by identifying mandatory,
-           recommended and optional elements to be used for a particular application, as well as recommendations for controlled vocabularies to be used. 
+            section on terminology usage
         </p>
-        <p>
-            A Core Vocabulary (CV) is a basic, reusable and extensible data specification that captures the fundamental characteristics of an entity in a context-neutral fashion. Its main objective is to provide terms to be reused in the broadest possible context.
-            More information can be found on the <a href="https://semiceu.github.io/style-guide/1.0.0/terminological-clarifications.html#sec:what-is-a-cv-specification">SEMIC Style Guide</a>.
-        </p>
-        {% block terminologyPrefixes %}
-    {% endblock %}
 </section>
 {% endblock %}
 
@@ -350,10 +367,13 @@
                 {% endif %}
     </div>
     <div>
-        <a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.jpg"
-           target="_blank">
-            <img src="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.jpg"/>
-        </a>
+        <figure>
+            <a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.svg"
+            target="_blank">
+             <img src="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.svg"/>
+         </a>
+        <figcaption>UML diagram overview of the StatDCAT-AP 3.0.1 Application profile</figcaption>             
+        </figure>
     </div>
 </section>
 
@@ -381,14 +401,14 @@
                     Definition
                 </dt>
                 <dd>
-                    {{ entity.description[language] }}
+                    {{ entity.description[language] | safe }}
                 </dd>
-                {% if entity.rawTags['DCAT'] %}
+                {% if entity.rawTags['DCAT-AP'] %}
 		<dt>
-		   Reference in DCAT
+		   Reference in DCAT-AP
 		</dt>
 		    <dd>
-		    <a href="{{ entity.rawTags['DCAT'] }}">Link</a>
+		    <a href="{{ entity.rawTags['DCAT-AP'] }}">Link</a>
 		    </dd>
 		{% endif %}
                 {% if entity.usage[language] %}
@@ -430,8 +450,10 @@
                 <table class="data-table simple" id="table-mandatory-classes">
                     <thead>
                         <tr class="data-table__header">
+<!--
                             <th class="data-table__header-title--sortable" style="width:5%">
                             </th>
+--->
                             <th class="data-table__header-title--sortable data-table__header-title--sortable-active" style="width:12%">
                                 Property
                             </th>
@@ -452,8 +474,13 @@
                                 Codelist
                             </th>
 			    -->
+			    <!--
                             <th class="data-table__header-title--sortable" style="width:5%">
                                 DCAT
+                            </th>
+			    -->
+                            <th class="data-table__header-title--sortable" style="width:3%">
+                                Reuse
                             </th>
                         </tr>
                     </thead>
@@ -463,12 +490,13 @@
                                 typeof="rdf:Property"
                                 resource="{{ prop.uri }}"
                                 class="class mandatory">
+<!--
                                 <td>
 				    <a href="{{ metadata.feedbackurl }}/new?title=Issue%20for%20{{ prop.label[language] }}%20in%20{{ entity.label[language]}}&body=Explain%20your%20issue%20for%20{{ metadata.navigation.self }}%23{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}" target="_blank" rel="noopener noreferrer" >
-					    <!--                                        <i class="icon">[o]</i> -->
                                         <img src="html/callout.png" loading="lazy" alt="[o]" width="100" height="100"/>
                                     </a>
                                 </td>
+--->
                                 <td>
                                         <a href="{{ prop.uri }}"
                                            data-toggle="tooltip"
@@ -492,7 +520,7 @@
                                     {{ prop.cardinality }}
                                 </td>
                                 <td property="rdfs:comment">
-                                    {{ prop.description[language] }}
+                                    {{ prop.description[language] | safe }}
                                 </td>
                                 <td property="skos:scopeNote">
                                     {{ prop.usage[language] | safe }}
@@ -502,8 +530,29 @@
                                     {% if prop['codelist_uri'] %}<a href="{{ prop['codelist_uri'] }}">Link</a>{% endif %}
                                 </td>
 				-->
+				<!--
                                 <td>
                                     {% if prop.rawTags['DCAT'] %}<a href="{{ prop.rawTags['DCAT'] }}">Link</a>{% endif %}
+                                </td>
+				-->
+                                <td>
+                                    {% if prop.rawTags['DCAT-AP'] %}
+				       {% if prop.rawTags['reuse'] == "asis"   %}
+				        <a href="{{ prop.rawTags['DCAT-AP'] }}">A</a>
+                                       {% else %}
+				        <a href="{{ prop.rawTags['DCAT-AP'] }}">E</a>
+				       {% endif %}
+                                    {% else %}
+                                       {% if prop.rawTags['DCAT'] %}
+				           {% if prop.rawTags['reuse'] == "asis"   %}
+				           <a href="{{ prop.rawTags['DCAT'] }}">A</a>
+                                           {% else %}
+				           <a href="{{ prop.rawTags['DCAT'] }}">E</a>
+				           {% endif %}
+                                       {% else %}
+				        P
+				       {% endif %}
+				    {% endif %}
                                 </td>
                             </tr>
                         {% endfor %}
@@ -511,6 +560,14 @@
                 </table>
             </div>
         {% endif %}
+
+                   {% include "example." +  entity.label[language]| replace(" ","") |urlencode  + ".j2" ignore missing %}
+
+	{% if entity.rawTags['example'] %} 
+                   {% include "example." +  entity.label[language]| replace(" ","") |urlencode  + ".j2" ignore missing %}
+	{% endif %}  
+
+
     </div>
 </section>
 
@@ -519,7 +576,19 @@
 <h2>
    Main Entities
 </h2>
-The main entities are those that form the core of the Application Profile.
+<p>
+The main entities are those that form the core of the Application Profile. 
+The properties and their associated constraints that apply in the context of this profile are listed in a tabular form.
+Each row corresponds to one property. 
+In addition to the constraints also cross-references are provided to DCAT. To save space, the following abbreviations are used to indicate in short the difference with DCAT:
+<ul>
+	<li>A: reused as-is defined and expressed in DCAT-AP, or if it has been reused as-is from DCAT in case the property was not explicitly mentioned in DCAT-AP</li>
+	<li>E: reused with additional usage notes or additional restrictions compared to DCAT-AP (or DCAT)</li>
+	<li>P: StatDCAT-AP profile specific extension where DCAT-AP had no requirements earlier on specified</li>
+</ul>
+This reuse qualification assessement is w.r.t. a specific version of DCAT. 
+Therefore it may vary over time when new versions of DCAT-AP are created.
+
 
 {% for entity in classes | sort(attribute=sortattr) %}
 {% if entity.rawTags['class-usage-scope'] == "main"   %}
@@ -587,7 +656,7 @@ They are included in the Application Profile because they form the range of prop
                     </div>
                 {% endif %}
 		</td><td>
-                    {{ entity.description[language] }}
+                    {{ entity.description[language] | safe }}
 		</td></tr>
             {%- endfor %}
             </tbody>
@@ -652,11 +721,18 @@ They are included in the Application Profile because they form the range of prop
 </section>
 {% endblock %} 
 
+{% block governance %}
+<section class="informative">
+	<h2>Governance</h2>
+</section>
+{% endblock %} 
+
 <section id="quick-reference" class="appendix">
+
 <h2>Quick Reference of Classes and Properties</h2>
 
 This section provides a condensed tabular overview of the mentioned classes and properties in this specification.
-The properties are indicated as <it>mandatory, recommended, optional</it> and <it>deprecated</it>. These terms have the following meaning.
+The properties are grouped under headings <it>mandatory, recommended, optional</it> and <it>deprecated</it>. These terms have the following meaning.
 <ul>
 <li>Mandatory property: a receiver MUST be able to process the information for that property; a sender MUST provide the information for that property.</li>
 <li>Recommended property: a receiver MUST be able to process the information for that property; a sender SHOULD provide the information for that property if it is available.</li>
@@ -729,11 +805,13 @@ The properties are indicated as <it>mandatory, recommended, optional</it> and <i
 <h2>Acknowledgments</h2>
 
 The editors gratefully acknowledge the contributions made to this document by all members of the working group.
-
-This work was elaborated by a Working Group under SEMIC by Interoperable Europe.
-Interoperable Europe of the European Commission was represented by Pavlina Fragkou and Seth Van Hooland.
-Natasa Sofou, Makx Dekkers and Bert Van Nuffelen were the editors of the specification.
-
+Especially we would like to express our gratetude for the former editor and author Andrea Perego.
+</p><p>
+This work was elaborated by a Working Group under SEMIC by Interoperable Europe and EStat.
+Interoperable Europe of the European Commission was represented by X.
+EStat was represented by Joeri Robbrecht and JRC by Jordi Escriu. 
+Jakub Klímek, X and X were the editors of this specification.
+<p/>
 Past and current contributors are :
 {% for role, contributors in contributors | groupby("role") %}
 {% if role == "C" %}
@@ -772,7 +850,12 @@ Past and current contributors are :
 {'pref':'time:', 'ns': 'http://www.w3.org/2006/time#'},
 {'pref':'vcard:', 'ns': 'http://www.w3.org/2006/vcard/ns#'},
 {'pref':'eli:', 'ns' : 'http://data.europa.eu/eli/ontology#'},
-{'pref':'xsd:', 'ns': 'http://www.w3.org/2001/XMLSchema#'}
+{'pref':'xsd:', 'ns': 'http://www.w3.org/2001/XMLSchema#'},
+{'pref':'org:', 'ns': 'http://www.w3.org/ns/org#'},
+{'pref':'content:', 'ns': 'http://www.w3.org/2011/content#'},
+{'pref':'dqv:', 'ns': 'http://www.w3.org/ns/dqv#'},
+{'pref':'geodcatap:', 'ns': 'http://data.europa.eu/930/'},
+{'pref':'sdmx-attribute:', 'ns': 'http://purl.org/linked-data/sdmx/2009/attribute#'}
 				];
 
 	    function shorturl (url) {
@@ -859,6 +942,33 @@ Past and current contributors are :
 		background-color:dodgerblue;
 		color:white;
 	}
+	table.simple {
+		font-size: small;
+			border-spacing:0;
+			border-collapse:collapse;
+			border-bottom:3px solid #005a9c
+	}
+
+    body.darkmode .simple th{background:#005a9c94;color:#ddd}
+	body.darkmode .simple th a{color:#ddd}
+	body.darkmode .simple tr:nth-child(even){background:#f0f6ff26}
+
+    body.darkmode :is(h4,h5,h6)+a.self-link::before {
+        color: var(--heading-text);
+    }
+    body.darkmode img {
+        background: none;
+    }
+    body.darkmode section#references :target {
+        background: #04162d;
+    }
+    
+    .simple th{background:#005a9c;color:#fff;padding:3px 5px;text-align:left}
+	.simple th a{color:#fff;padding:3px 5px;text-align:left}
+	.simple th[scope=row]{background:inherit;color:inherit;border-top:1px solid #ddd}
+	.simple td{padding:3px 10px;border-top:1px solid #ddd}
+	.simple tr:nth-child(even){background:#f0f6ff}
+    
   </style>
 
     	<link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css">
