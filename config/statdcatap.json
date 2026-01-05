@@ -5,25 +5,25 @@
   "eap": "StatDCAT-AP.eap",
   "diagram": "StatDCAT-AP",
   "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsWD",
-  "publication-date": "2023-10-23",
+  "publication-date": "2026-01-05",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "contributors-file": "stakeholders.csv",
   "contributors-column": "DCAT-AP",
   "site": "site-skeleton/statdcatap",
-  "feedbackurl": "https://github.com/SEMICeu/DCAT-AP/issues",
-  "standaardregisterurl": "https://github.com/SEMICeu/STATDCAT-AP/blob/gh-pages/releases/2.2.0-bregdcatap/CHANGELOG",
+  "feedbackurl": "https://github.com/SEMICeu/StatDCAT-AP/issues",
+  "standaardregisterurl": "https://github.com/SEMICeu/StatDCAT-AP/drafts/3.0.0/CHANGELOG",
   "translation": [
     {
       "language":"en",
       "template":"statdcatap.j2",
-      "title": "DCAT-AP for Statistical Data",
+      "title": "StatDCAT-AP 3.0.0",
       "translationjson":"statdcatap_en.json",
       "mergefile":"statdcatap_en_merged.jsonld"
     }
   ],
   "toolchainversion" : "3",
   "documentconfig": {
-	  "editorDocumentroot" : "https://semiceu.github.io/uri.semic.eu-generated/StatDCAT-AP/releases/3.0.0",
+	  "editorDocumentroot" : "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0",
 	  "statuslabel" : "Working Draft"
   }
 }
