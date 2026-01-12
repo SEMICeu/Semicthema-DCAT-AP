@@ -1,4 +1,5 @@
-{
+[
+  {
   "name": "s1n",
   "type": "voc",
   "eap": "s1n.eap",
@@ -26,3 +27,4 @@
 	  "statuslabel" : "Working Draft"
   }
 }
+]
