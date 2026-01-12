@@ -373,14 +373,14 @@
                     Definition
                 </dt>
                 <dd>
-                    {{ entity.description[language] }}
+                    {{ entity.description[language] | safe }}
                 </dd>
-                {% if entity.rawTags['DCAT'] %}
+                {% if entity.rawTags['DCAT-AP'] %}
 		<dt>
-		   Reference in DCAT
+		   Reference in DCAT-AP
 		</dt>
 		    <dd>
-		    <a href="{{ entity.rawTags['DCAT'] }}">Link</a>
+		    <a href="{{ entity.rawTags['DCAT-AP'] }}">Link</a>
 		    </dd>
 		{% endif %}
                 {% if entity.usage[language] %}
@@ -422,8 +422,10 @@
                 <table class="data-table simple" id="table-mandatory-classes">
                     <thead>
                         <tr class="data-table__header">
+<!--
                             <th class="data-table__header-title--sortable" style="width:5%">
                             </th>
+--->
                             <th class="data-table__header-title--sortable data-table__header-title--sortable-active" style="width:12%">
                                 Property
                             </th>
@@ -444,8 +446,13 @@
                                 Codelist
                             </th>
 			    -->
+			    <!--
                             <th class="data-table__header-title--sortable" style="width:5%">
                                 DCAT
+                            </th>
+			    -->
+                            <th class="data-table__header-title--sortable" style="width:3%">
+                                Reuse
                             </th>
                         </tr>
                     </thead>
@@ -455,12 +462,13 @@
                                 typeof="rdf:Property"
                                 resource="{{ prop.uri }}"
                                 class="class mandatory">
+<!--
                                 <td>
 				    <a href="{{ metadata.feedbackurl }}/new?title=Issue%20for%20{{ prop.label[language] }}%20in%20{{ entity.label[language]}}&body=Explain%20your%20issue%20for%20{{ metadata.navigation.self }}%23{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}" target="_blank" rel="noopener noreferrer" >
-					    <!--                                        <i class="icon">[o]</i> -->
                                         <img src="html/callout.png" loading="lazy" alt="[o]" width="100" height="100"/>
                                     </a>
                                 </td>
+--->
                                 <td>
                                         <a href="{{ prop.uri }}"
                                            data-toggle="tooltip"
@@ -484,7 +492,7 @@
                                     {{ prop.cardinality }}
                                 </td>
                                 <td property="rdfs:comment">
-                                    {{ prop.description[language] }}
+                                    {{ prop.description[language] | safe }}
                                 </td>
                                 <td property="skos:scopeNote">
                                     {{ prop.usage[language] | safe }}
@@ -494,8 +502,29 @@
                                     {% if prop['codelist_uri'] %}<a href="{{ prop['codelist_uri'] }}">Link</a>{% endif %}
                                 </td>
 				-->
+				<!--
                                 <td>
                                     {% if prop.rawTags['DCAT'] %}<a href="{{ prop.rawTags['DCAT'] }}">Link</a>{% endif %}
+                                </td>
+				-->
+                                <td>
+                                    {% if prop.rawTags['DCAT-AP'] %}
+				       {% if prop.rawTags['reuse'] == "asis"   %}
+				        <a href="{{ prop.rawTags['DCAT-AP'] }}">A</a>
+                                       {% else %}
+				        <a href="{{ prop.rawTags['DCAT-AP'] }}">E</a>
+				       {% endif %}
+                                    {% else %}
+                                       {% if prop.rawTags['DCAT'] %}
+				           {% if prop.rawTags['reuse'] == "asis"   %}
+				           <a href="{{ prop.rawTags['DCAT'] }}">A</a>
+                                           {% else %}
+				           <a href="{{ prop.rawTags['DCAT'] }}">E</a>
+				           {% endif %}
+                                       {% else %}
+				        P
+				       {% endif %}
+				    {% endif %}
                                 </td>
                             </tr>
                         {% endfor %}
@@ -503,6 +532,14 @@
                 </table>
             </div>
         {% endif %}
+
+                   {% include "example." +  entity.label[language]| replace(" ","") |urlencode  + ".j2" ignore missing %}
+
+	{% if entity.rawTags['example'] %} 
+                   {% include "example." +  entity.label[language]| replace(" ","") |urlencode  + ".j2" ignore missing %}
+	{% endif %}  
+
+
     </div>
 </section>
 
@@ -511,7 +548,19 @@
 <h2>
    Main Entities
 </h2>
-The main entities are those that form the core of the Application Profile.
+<p>
+The main entities are those that form the core of the Application Profile. 
+The properties and their associated constraints that apply in the context of this profile are listed in a tabular form.
+Each row corresponds to one property. 
+In addition to the constraints also cross-references are provided to DCAT. To save space, the following abbreviations are used to indicate in short the difference with DCAT:
+<ul>
+	<li>A: reused as-is defined and expressed in DCAT-AP, or if it has been reused as-is from DCAT in case the property was not explicitly mentioned in DCAT-AP</li>
+	<li>E: reused with additional usage notes or additional restrictions compared to DCAT-AP (or DCAT)</li>
+	<li>P: GeoDCAT-AP profile specific extension where DCAT-AP had no requirements earlier on specified</li>
+</ul>
+This reuse qualification assessement is w.r.t. a specific version of DCAT. 
+Therefore it may vary over time when new versions of DCAT-AP are created.
+
 
 {% for entity in classes | sort(attribute=sortattr) %}
 {% if entity.rawTags['class-usage-scope'] == "main"   %}
