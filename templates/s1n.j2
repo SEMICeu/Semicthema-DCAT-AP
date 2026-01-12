@@ -5,7 +5,7 @@
     var respecConfig = {
       edDraftURI: "{{metadata.navigation.self}}",
       latestVersion: "{{metadata.navigation.prev}}",
-      specStatus: "LD",
+      specStatus: "base",
       publishDate: "{{ metadata.issued }}",
       editors: myeditors,
       authors: myauthors,
@@ -76,48 +76,50 @@
 {% endblock %}
 
 {% block introduction %}
-  {% include "statdcatap-introduction.j2" ignore missing %}
+<h3>Context</h3>
+    <p>
+        This vocabulary is <strong>supporting</strong> StatDCAT-AP, a specialisation of the DCAT application profile for European data portals [[DCAT-AP]] for statistical data. 
+        The terms defined in this namespace are defined as broad as possible for wider reuse but are scoped to the needs of StatDCAT-AP. 
+        All terms in this vocabulary have therefore a strong connection with StatDCAT-AP.
+    </p>
+
+<h3>Revision history</h3>
+
+  <p class="ednote" title="NAMESPACE ISSUE">
+    Issue https://github.com/SEMICeu/StatDCAT-AP/issues/3 has to addressed!
+    <br/>
+    In StatDCAT-AP document the namespace mentioned in the PDF document is a temporary one <code>http://data.europa.eu/(xyz)/statdcat-ap/</code>. But in the ttl the Core Vocabularies namespace is used. See https://github.com/SEMICeu/StatDCAT-AP/blob/master/Release%201.0.1/StatDCAT-AP_1.0.1.ttl#L293. 
+    <br/>
+    Proposal is to move it to this namespace as it was the intention and mentioned in the issue #3. 
+  </p>
+
+  <p class="ednote" title="DOMAIN">
+  The domain is set to rdfs:Resource while these properties are only meaningful with DCAT ecosystem. Suggestion to  change the domain to dcat:Resource. The problem is that dcat:Distribution not a subclass is from dcat:Resource. 
+  That would possibly limit the reuse.
+  </p>
+
+<h3>Meeting minutes</h3>
+  </p>
+
 {% endblock %}
 
 {% block summary %}
 <section id="abstract">
     <h2>Abstract</h2>
-This vocabulary is <strong>supporting</strong> StatDCAT-AP, a specialisation of the DCAT application profile for European data portals [[DCAT-AP]] for statistical data. 
-The terms defined in this namespace are defined as broad as possible for wider reuse but are scoped to the needs of StatDCAT-AP. 
-All terms in this vocabulary have therefore a strong connection with StatDCAT-AP.
+The StatDCAT-AP vocabulary supports the <a href="https://semiceu.github.io/StatDCAT-AP/releases/">StatDCAT-AP profile</a>.
+The namespace for this vocabulary is <code>http://data.europa.eu/s1n/</code> .
+It is under maintenance by the SEMIC action, Interoperable Europe.
 </section>
 {% endblock %}
-
-
-<h3>Revision history</h3>
-
-<p class="ednote" title="NAMESPACE ISSUE">
-  Issue https://github.com/SEMICeu/StatDCAT-AP/issues/3 has to addressed!
-<br/>
-  In StatDCAT-AP document the namespace mentioned in the PDF document is a temporary one <code>http://data.europa.eu/(xyz)/statdcat-ap/</code>. But in the ttl the Core Vocabularies namespace is used. See https://github.com/SEMICeu/StatDCAT-AP/blob/master/Release%201.0.1/StatDCAT-AP_1.0.1.ttl#L293. 
-<br/>
- Proposal is to move it to this namespace as it was the intention and mentioned in the issue #3. 
-</p>
-
-
-<p class="ednote" title="DOMAIN">
-The domain is set to rdfs:Resource while these properties are only meaningful with DCAT ecosystem. Suggestion to  change the domain to dcat:Resource. The problem is that dcat:Distribution not a subclass is from dcat:Resource. 
-That would possibly limit the reuse.
-</p>
-
-
-<h3>Meeting minutes</h3>
-</p>
-
 
 {% block terminology %}
 <section id="specterminology">
     <h2>Terminology</h2>
 
-The namespace for this vocabulary is <code>http://data.europa.eu/s1n/</code> . 
-<p>
-<h3>Used Prefixes</h3>
+    The namespace for this vocabulary is <code>http://data.europa.eu/s1n/</code> . 
+    <p>
 
+<h3>Used Prefixes</h3>
 
         <table id="table-namespaces" class="simple">
             <thead><tr><th>Prefix</th><th>Namespace IRI</th></tr></thead>
