@@ -1,17 +1,111 @@
 <section id="controlled-vocs" class="informative">
-  <h2>Controlled Vocabularies</h2>
+  <h2 >Controlled Vocabularies</h2>
+
+<h3 id="requirements-for-controlled-vocabularies">Requirements for controlled vocabularies</h3>
+
+<p>The following is a list of requirements that were identified for the controlled vocabularies to be recommended in this Application Profile. Controlled vocabularies SHOULD:</p>
+
+<ul>
+<li>Be published under an open licence.</li>
+<li>Be operated and/or maintained by an institution of the European Union, by a recognised standards organisation or another trusted organisation.</li>
+<li>Be properly documented.</li>
+<li>Have labels in multiple languages, ideally in all official languages of the European Union.</li>
+<li>Contain a relatively small number of terms (e.g. 10-25) that are general enough to enable a wide range of resources to be classified.</li>
+<li>Have terms that are identified by URIs with each URI resolving to documentation about the term.</li>
+<li>Have associated persistence and versioning policies.</li>
+</ul>
+
+<p>These criteria do not intend to define a set of requirements for controlled vocabularies in general; they are only intended to be used for the selection of the controlled vocabularies that are proposed for this Application Profile.</p>
 
 
-The usage of controlled vocabularies in BRegDCAT-AP conforms and extends the usage defined by DCAT-AP.
-In addition, the following controlled vocabularies are defined to be used:
 
-<h3>Controlled vocabularies to be used</h3>
-In the table below, a number of properties are listed with controlled vocabularies that MUST be used for the listed properties. The declaration of the following controlled vocabularies as mandatory ensures a minimum level of interoperability.
-        <table id="table-cv" class="simple">
-            <thead><tr><th>Property URI</th><th>Used for Class</th><th>Vocabulary name</th><th>Vocabulary URI</th><th>Usage note</th></tr></thead>
-            <tbody>
-            </tbody>
-            </table>
+
+
+<h3>Expected usage of controlled vocabularies</h3>
+
+To increase the interoperability, the value spaces of properties can be further harmonised using shared controlled vocabularies.
+This kind of restriction may be subject to a varying interpretation on what the expected usage of a controlled vocabulary is.
+To ensure a common interpretation the following expectations are defined:
+
+<ul>
+<li id="cv-a"> The property MUST use as range values codes from {codelist} <br/>
+This expectation results in that the value space is closed under the codelist. 
+Validation systems SHOULD produce errors.
+All profiles in the ecosystem MUST avoid conflicts by creating subproperties.
+
+</li>
+<li id="cv-b"> The property MUST have at least one value from {codelist} <br/>
+This expectation makes the value space minimally constrained.
+Validation systems SHOULD produce warnings.
+All profiles in the ecosystem MUST adopt this interpretation in case they want to restrict the value space.
+Adopting the former expectation will lead to cross-profile interpretations challenges.
+
+</li>
+<li id="cv-c"> The property IS RECOMMENDED to use as range values codes from {codelist} <br/>
+The value space is closed under the codelist, but other values are tolerated. 
+Recommending means expressing a strong preference. 
+To make this stronger direction towards harmonisation visible in the data exchanges, validation systems SHOULD produce warnings.
+
+</li>
+<li id="cv-d">The property MAY use as range values codes from {codelist} <br/>
+The value space is closed under the codelist, but other values are accepted.
+This expectation is more a hint to be used. 
+As there is no obligation nor strongly suggestion expressed here, the use of other codelists is valid is all cases.
+Therefore validation systems MAY produce warnings but users are free to ignore them.
+No validation in this case is also acceptable.
+</li>
+</ul>
+
+<p>
+The first two (and preferably also the others) SHOULD only be used for requirements that can be verified by a machine.
+If the validation can only be realised with the involvement of humans, then a less strong requirement (RECOMMMENDED or MAY) is used, 
+even if the intention is to be very strict.
+This is to ensure that the provided SHACL representations correspond closely to all use cases possible. 
+Stronger enforcements are left for implementations as they have control on actual data exchange.
+</p>
+
+
+
+{% include "controlled-vocabularies-to-be-used.j2" ignore missing %}
+
+
+<h3 id="other-controlled-vocabularies">Other controlled vocabularies</h3>
+
+<p>In addition to the proposed common vocabularies in <a class="no-sectionRef" href="#controlled-vocabularies-to-be-used"></a>, which are mandatory to ensure minimal interoperability, implementers are encouraged to publish and to use further region or domain-specific vocabularies that are available online. While those may not be recognised by general implementations of the Application Profile, they may serve to increase interoperability across applications in the same region or domain. Examples are the full set of concepts in EuroVoc [[?EUV-EUROVOC]], the CERIF standard vocabularies [[?CERIF-VOCS]], the Dewey Decimal Classification [[?DDC]] and numerous other schemes.</p>
+
+<p>For GEOspatial metadata, the working group has identified the following additional vocabularies:</p>
+
+<ul>
+<li><p><strong>Geographic identifiers</strong>:</p>
+<ul>
+<li><p><strong>For marine regions: </strong></p>
+<ul>
+<li><p><a href="https://www.marineregions.org/">Marine Regions </a></p></li>
+<li><p><a href="https://www.bodc.ac.uk/resources/vocabularies/seavox/#:~:text=SeaVoX%20Salt%20and%20Fresh%20Water%20Body%20Gazetteer">SeaVoX salt and fresh water body gazetteer</a></p></li>
+</ul></li>
+<li><p><strong>General:</strong></p>
+<ul>
+<li><p><a href="https://www.dbpedia.org/about/">DBpedia for Geographic Placenames</a></p></li>
+<li><p>National gazetteer vocabularies where feasible</p></li>
+<li><p><a href="https://www.bodc.ac.uk/resources/vocabularies/seavox/#:~:text=SeaVoX%20Salt%20and%20Fresh%20Water%20Body%20Gazetteer">SeaVoX salt and fresh water body gazetteer</a> for ‘marine geonames’</p></li>
+</ul></li>
+</ul></li>
+<li><p><strong>Keywords (with controlled vocabularies):</strong></p>
+<ul>
+<li><p><strong>For discipline</strong>: suggested vocabularies are</p>
+<ul>
+<li><p><a href="https://www.eionet.europa.eu/gemet/">General Multilingual Environmental Thesaurus (GEMET)</a></p></li>
+</ul></li>
+<li><p><strong>General: </strong></p>
+<ul>
+<li><p><a href="https://en.wikipedia.org/wiki/Societal_Benefit_Areas"><abbr title="Global Earth Observation System of Systems">GEOSS</abbr> Societal Benefit Areas</a></p></li>
+<li><p><a href="https://www.eionet.europa.eu/gemet/">General Multilingual Environmental Thesaurus (GEMET)</a></p></li>
+<li><p><a href="https://www.bodc.ac.uk/">British Oceanographic Data centre</a></p></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
 
 
 
