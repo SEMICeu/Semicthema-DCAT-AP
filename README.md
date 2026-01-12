@@ -10,5 +10,5 @@ All care has been taken by the author to ensure that s/he has obtained, where ne
 
 # s1n branch
 
-This branch contains the information about the http://data.europa.eu/s1n namespace.
+This branch contains the information about the `http://data.europa.eu/s1n` namespace.
 
