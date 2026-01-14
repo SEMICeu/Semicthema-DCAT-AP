@@ -28,14 +28,7 @@
   <h3>Diagrams</h3>
 
   <figure id="Schematic-map-of-SMDX-Classes-to-DCAT-AP">
-    <!-- Add image of schematic map of SMDX classes to DCAT-AP -->
-    <img
-      src="assets/img/sdmx-dcat-schematic.png"
-      alt="Schematic mapping between SDMX classes (Category Scheme, Categorisation, Dataflow, Provision Agreement, Registered Data Source, Agency) and DCAT-AP entities (Catalog, Dataset, Distribution, Category Scheme, Category, Agent), showing links via Categorisation and Provision Agreement."
-      width="760"
-      style="max-width:100%; height:auto; border:0;"
-      loading="lazy"
-      decoding="async"
+   {{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/appendices/annex-I-fig01.png
     />
     <figcaption>
       Schematic map of SDMX Classes to DCAT-AP.
@@ -70,14 +63,7 @@
   </ol>
 
   <figure id="fig-dcat-perspective">
-    <!-- Replace with actual figure -->
-    <img
-      src="assets/img/dcat-to-sdmx-perspective.png"
-      alt="Diagram showing the DCAT-AP model with classes Catalog, Dataset, Distribution, Category Scheme, Category, and Agent mapped to SDMX classes like Category Scheme, Categorisation, Dataflow, Provision Agreement, Registered Data Source, and Agency."
-      width="760"
-      style="max-width:100%; height:auto; border:0;"
-      loading="lazy"
-      decoding="async"
+    {{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/appendices/annex-I-fig02.png
     />
     <figcaption>
       DCAT-AP Model mapped to SDMX Model Classes.
@@ -97,14 +83,7 @@
   </p>
 
   <figure id="fig-example-metadata-overview">
-    <!-- Replace with actual image when available -->
-    <img
-      src="assets/img/sdmx-example-metadata-overview.png"
-      alt="Schematic diagram of the SDMX classes used in the example and a snapshot of their content: Category Schemes, Dataflows, Data Structure definition and Provision Agreement."
-      width="760"
-      style="max-width:100%; height:auto; border:0;"
-      loading="lazy"
-      decoding="async"
+    {{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/appendices/annex-I-fig03.png
     />
     <figcaption>
       Metadata Used in the Mapping Example.
@@ -160,14 +139,7 @@
   </p>
 
   <figure id="fig-sdmx-annotation-schema">
-    <!-- Replace with actual image -->
-    <img
-      src="assets/img/sdmx-annotation-schema.png"
-      alt="Extract of the SDMX XML schema showing the Annotation element structure and its children."
-      width="760"
-      style="max-width:100%; height:auto; border:0;"
-      loading="lazy"
-      decoding="async"
+   {{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/appendices/annex-I-fig04.png
     />
     <figcaption>
       SDMX XML schema specification for <code>Annotation</code>.
@@ -197,23 +169,17 @@
 
   <p>
     In all cases the mapping is shown between the DCAT-AP property and the location of the property in an SDMX XML message. Table 1 under the mapping diagram maps the DCAT-AP properties to the corresponding SDMX XML elements or attributes. In all cases the SDMX message is a &lt;Structure&gt; message (i.e. the start tag is the &lt;Structure&gt; element) 
-    <br/>e.g.  
+    <br/>e.g.  {{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/appendices/annex-I-fig05.png
     <br/>In Table 1 the additional StatDCAT-AP properties are shown in turquoise.
-    <br/>e.g.  
+    <br/>e.g.  {{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/appendices/annex-I-fig06.png
   </p>
-<!--confirm table number once table is included-->
-<!--insert two image paths after e.g.-->
   <h4 id="data-catalogue">Data Catalogue</h4>
 
-  <figure id="fig-11-dcat-catalogue-mapping">
-    <!-- Replace with the actual image path -->
-    <img
-      src="assets/img/fig11-sdmx-dcat-catalogue.png"
-      alt="SDMX-DCAT mapping example for the DCAT Catalogue"
-      width="760"
-      style="max-width:100%; height:auto; border:0;"
-      loading="lazy"
-      decoding="async"
+  
+  <figure id="fig-07-08-09-dcat-catalogue-mapping">
+  {{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/appendices/annex-I-fig07.png
+  {{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/appendices/annex-I-fig08.png
+  {{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/appendices/annex-I-fig09.png
     />
     <figcaption>
       SDMX-DCAT mapping example for the DCAT Catalogue
@@ -255,32 +221,16 @@
   <h4 id="linking-to-categories-using-categorisations">Linking to Categories using Categorisations</h4>
 
   <p>Schematic</p>
-  <figure id="fig-12-categorisations-schematic">
-    <!-- Replace with the actual image path -->
-    <img
-      src="assets/img/fig12-sdmx-categorisations-schematic.png"
-      alt="Schematic showing links between SDMX Categories and other SDMX objects"
-      width="760"
-      style="max-width:100%; height:auto; border:0;"
-      loading="lazy"
-      decoding="async"
-    />
+  <figure id="fig-10-categorisations-schematic">
+    {{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/appendices/annex-I-fig10.png
     <figcaption>
       Schematic showing links between SDMX Categories and other SDMX objects 
     </figcaption>
   </figure>
 
   <p>Example</p>
-  <figure id="fig-13-linking-catalogue-datasets-themes">
-    <!-- Replace with the actual image path  -->
-    <img
-      src="assets/img/fig13-linking-catalogue-datasets-and-themes.png"
-      alt="Linking Catalogue to DCAT Datasets and Category (Topic) Scheme"
-      width="760"
-      style="max-width:100%; height:auto; border:0;"
-      loading="lazy"
-      decoding="async"
-    />
+  <figure id="fig-11-linking-catalogue-datasets-themes">
+    {{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/appendices/annex-I-fig11.png
     <figcaption>
       Linking Catalogue to DCAT Datasets and Category (Topic) Scheme
     </figcaption>
@@ -323,16 +273,8 @@
 
   <h4 id="dataset">Dataset</h4>
 
-  <figure id="fig-14-dataset-mapping">
-    <!-- Replace with the actual image path if you have it -->
-    <img
-      src="assets/img/fig14-sdmx-to-dcat-dataset.png"
-      alt="SDMX to DCAT mapping example for the StatDCAT-AP Dataset"
-      width="760"
-      style="max-width:100%; height:auto; border:0;"
-      loading="lazy"
-      decoding="async"
-    />
+  <figure id="fig-12-dataset-mapping">
+    {{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/appendices/annex-I-fig12.png
     <figcaption>
       SDMX to DCAT mapping example for the StatDCAT-AP Dataset
     </figcaption>
@@ -357,16 +299,8 @@
     </tbody>
   </table>
 
-  <figure id="fig-15-dataflow-to-topic">
-    <!-- Replace with the actual image path if you have it -->
-    <img
-      src="assets/img/fig15-linking-dataflow-to-topic.png"
-      alt="Linking a Dataflow to the SDMX Category (Topic)"
-      width="760"
-      style="max-width:100%; height:auto; border:0;"
-      loading="lazy"
-      decoding="async"
-    />
+  <figure id="fig-13-dataflow-to-topic">
+    {{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/appendices/annex-I-fig13.png
     <figcaption>
       Linking a Dataflow to the SDMX Category (Topic)
     </figcaption>
@@ -383,16 +317,8 @@
     <br/>If required as SDMX structural metadata this will be an Annotation in the Dataflow
   </p>
 
-  <figure id="fig-16-annotation-mapping">
-    <!-- Replace with the actual image path -->
-    <img
-      src="assets/img/fig16-sdmx-to-dcat-annotation.png"
-      alt="SDMX to DCAT mapping example for the StatDCAT-AP Annotation"
-      width="760"
-      style="max-width:100%; height:auto; border:0;"
-      loading="lazy"
-      decoding="async"
-    />
+  <figure id="fig-14-annotation-mapping">
+    {{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/appendices/annex-I-fig14.png
     <figcaption>
       SDMX to DCAT mapping example for the StatDCAT-AP Annotation
     </figcaption>
@@ -400,16 +326,8 @@
 
   <h4 id="distribution">Distribution</h4>
 
-  <figure id="fig-17-provision-agreement">
-    <!-- Replace with the actual image path  -->
-    <img
-      src="assets/img/fig17-linking-distribution-to-provision-agreement.png"
-      alt="Linking a Distribution to the SDMX Provision Agreement"
-      width="760"
-      style="max-width:100%; height:auto; border:0;"
-      loading="lazy"
-      decoding="async"
-    />
+  <figure id="fig-15-provision-agreement">
+    {{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/appendices/annex-I-fig15.png
     <figcaption>
       Linking a Distribution to the SDMX Provision Agreement
     </figcaption>
@@ -429,16 +347,8 @@
     </tbody>
   </table>
 
-  <figure id="fig-18-accessurl-provision-agreement">
-    <!-- Replace with the actual image path -->
-    <img
-      src="assets/img/fig18-distribution-accessurl-provision-agreement.png"
-      alt="Linking a Distribution (accessURL) to the SDMX Provision Agreement"
-      width="760"
-      style="max-width:100%; height:auto; border:0;"
-      loading="lazy"
-      decoding="async"
-    />
+  <figure id="fig-16-accessurl-provision-agreement">
+    {{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/appendices/annex-I-fig16.png
     <figcaption>
       Linking a Distribution (accessURL) to the SDMX Provision Agreement
     </figcaption>
@@ -458,16 +368,8 @@
 
   <h4 id="agent">Agent</h4>
 
-  <figure id="fig-19-agent-mapping">
-    <!-- Replace with the actual image path  -->
-    <img
-      src="assets/img/fig19-linking-agent-to-agency.png"
-      alt="Linking an Agent to the SDMX Agency"
-      width="760"
-      style="max-width:100%; height:auto; border:0;"
-      loading="lazy"
-      decoding="async"
-    />
+  <figure id="fig-17-agent-mapping">
+    {{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/appendices/annex-I-fig17.png
     <figcaption>
      Linking an Agent to the SDMX Agency
     </figcaption>
