@@ -1,0 +1,166 @@
+<section id="annex-iv-rdf-examples" class="appendix">
+  <h2>EXAMPLES OF STATDCAT‑AP DESCRIPTIONS OF DATA CUBE DATASETS</h2>
+
+  <section id="annex-iv-example-1">
+    <h3>RDF Example 1</h3>
+    <p>Derived from <a href="https://www.w3.org/TR/vocab-data-cube/#full-example" target="_blank">https://www.w3.org/TR/vocab-data-cube/#full-example</a></p>
+
+    <details open>
+      <summary><strong>Show RDF Example 1</strong></summary>
+
+<pre><code class="language-turtle">@prefix dcat:     &lt;http://www.w3.org/ns/dcat#&gt; .
+@prefix dct:      &lt;http://purl.org/dc/terms/&gt; . 
+@prefix eg:       &lt;http://example.org/ns#&gt; .
+@prefix geonames: &lt;http://sws.geonames.org/&gt; . 
+@prefix sdmx-dimension:  &lt;http://purl.org/linked-data/sdmx/2009/dimension#&gt; .
+@prefix sdmx-attribute:  &lt;http://purl.org/linked-data/sdmx/2009/attribute#&gt; .
+@prefix stat:     &lt;http://data.europa.eu/(xyz)/statdcat-ap/&gt; .
+@prefix theme:    &lt;http://publications.europa.eu/resource/authority/data-theme/&gt; .
+@prefix xsd:      &lt;http://www.w3.org/2001/XMLSchema#&gt; .
+
+# -- Dataset --------------------------------------------
+
+eg:dataset-le3 a dcat:Dataset ;
+    dct:title       "Life expectancy"@en ;
+    dct:description "Life expectancy within Welsh Unitary authorities - extracted from Stats Wales"@en ;
+    dct:publisher   eg:organization ;
+    dct:issued      "2010-08-11"^^xsd:date ;
+
+# These four properties have been copied from the source metadata.
+
+    dcat:theme
+        theme:HEAL , # Health
+        theme:REGI ; # Regions and cities
+
+#   dct:subject 
+#       sdmx-subject:3.2 ,      # regional and small area statistics
+#       sdmx-subject:1.4 ,      # Health
+#
+# These subjects have been mapped to the MDR Data Theme NAL. Note that this is not a
+# trivial mapping but may require specific mapping tables or owl:sameAs assertions.
+
+    dct:spatial geonames:2634865 ; #Wales
+
+#       ex-geo:wales;           # Wales
+# The subject in the source mapped to dct:spatial and value from Geonames. Note again that 
+# this may require specific mapping tables or owl:sameAs assertions.
+
+    stat:dimension  eg:refArea ;
+    stat:dimension  eg:refPeriod ;
+    stat:dimension  sdmx-dimension:sex ;
+    stat:attribute  sdmx-attribute:unitMeasure ;
+
+# The values of these properties copied from the qb:attribute and qb:dimension properties
+# in the source metadata.
+
+    stat:statUnitMeasure &lt;http://dbpedia.org/resource/Year&gt; .
+
+# The value of this property copied from the sdmx-attribute:unitMeasure property
+# in the source metadata.
+
+# -- Distribution -----------------------------------------
+
+eg:distribution-le3 a dcat:Distribution ;
+    dcat:accessURL  &lt;http://example.org/file.rdf&gt; ;
+    dct:format      &lt;http://publications.europa.eu/mdr/authority/file-type/RDF_TURTLE&gt; .
+
+# The format is not specified in the source metadata but added here for completeness.
+# The URI for Distribution is declared in the eg: namespace – this was not specified in the 
+# the source metadata as this did not describe the distribution separately.
+# In addition, a link to a file is shown as value for dcat:accessURL which was not 
+# specified in the source metadata.
+
+# Note that the definitions of eg:organization, eg:refArea and eg:refPeriod have not been
+# reproduced here. They are defined in the source metadata.
+</code></pre>
+
+    </details>
+  </section>
+
+  <section id="annex-iv-example-2">
+    <h3>RDF Example 2</h3>
+    <p>Derived from <a href="https://digital-agenda-data.eu/datasets/digital_agenda_scoreboard_key_indicators/@@get_dataset_metadata" target="_blank">Digital Agenda Scoreboard Key Indicators metadata</a></p>
+
+<details open>
+  <summary><strong>Show RDF Example 2</strong></summary>
+
+<pre><code class="language-turtle">@prefix adms:     &lt;http://www.w3.org/ns/adms#&gt; .
+@prefix dad-prop: &lt;http://semantic.digital-agenda-data.eu/def/property/&gt; .
+@prefix dcat:     &lt;http://www.w3.org/ns/dcat#&gt; .
+@prefix dct:      &lt;http://purl.org/dc/terms/&gt; .
+@prefix ns22:     &lt;http://semantic.digital-agenda-data.eu/dataset/&gt; .
+@prefix ns25:     &lt;http://ec.europa.eu/geninfo/legal_notices_en.htm#&gt; .
+@prefix ns26:     &lt;http://publications.europa.eu/resource/authority/access-right/&gt; .
+@prefix ns27:     &lt;http://publications.europa.eu/resource/authority/language/&gt; .
+@prefix ns28:     &lt;http://publications.europa.eu/resource/authority/corporate-body/&gt; .
+@prefix ns29:     &lt;http://publications.europa.eu/resource/authority/country/&gt; .
+@prefix ns30:     &lt;http://semantic.digital-agenda-data.eu/dataset/digital-agenda-scoreboard-key-indicators/distribution/&gt; .
+@prefix ns31:     &lt;http://publications.europa.eu/resource/authority/data-theme/&gt; .
+@prefix ns33:     &lt;http://purl.org/adms/status/&gt; .
+@prefix ns35:     &lt;http://publications.europa.eu/resource/authority/frequency/&gt; .
+@prefix ns38:     &lt;http://publications.europa.eu/resource/authority/file-type/&gt; .
+@prefix ns39:     &lt;http://publications.europa.eu/resource/authority/distribution-type/&gt; .
+@prefix ns40:     &lt;http://digital-agenda-data.eu/datasets/digital_agenda_scoreboard_key_indicators#&gt; .
+@prefix ns41:     &lt;http://digital-agenda-data.eu/datasets/&gt; .
+@prefix stat:     &lt;http://data.europa.eu/(xyz)/statdcat-ap/&gt; .
+@prefix vcard:    &lt;http://www.w3.org/2006/vcard/ns#&gt; .
+@prefix xsd:      &lt;http://www.w3.org/2001/XMLSchema#&gt; .
+
+# ---- Dataset ----------------------------------------------------
+
+ns22:digital-agenda-scoreboard-key-indicators a dcat:Dataset ;
+
+    dct:title         "Digital Agenda Key Indicators" ;
+    dct:description   "European Commission services selected more than 100 indicators..." ;
+    dct:identifier    "digital-agenda-scoreboard-key-indicators" ;
+    dct:issued        "2011-05-01T00:00:00Z"^^xsd:dateTime ;
+    dct:modified      "2016-11-11T10:31:56+02:00"^^xsd:dateTime ;
+    dct:publisher     ns28:CNECT ;
+    dct:language      ns27:ENG ;
+    dct:accessRights  ns26:PUBLIC ;
+    dct:spatial       ns29:TUR , ns29:NOR , ns29:ISL , ns29:EUR , ns29:CHE ;
+    dcat:keyword      "ebusiness" , "broadband" , "internet" , "ICT research" , "ecommerce" , "digital agenda" , "telecom market" , "ICT skills" , "information-society" ;
+    dcat:theme        ns31:SOCI , ns31:TECH , ns31:GOVE ;
+    dct:temporal      [ schema:startDate "2002-01-01+03:00"^^xsd:date ] ;
+    dcat:distribution ns30:download ;
+    dcat:distribution ns30:visualisation ;
+    adms:status       ns33:Completed ;
+    dcat:landingPage  &lt;http://digital-agenda-data.eu/&gt; ;
+
+# Contact point
+    dcat:contactPoint [
+        vcard:fn "DG CONNECT - Digital Economy and Skills (Unit F.4)" ;
+        vcard:hasEmail &lt;mailto:CNECT-F4@ec.europa.eu&gt; ;
+        vcard:hasURL   &lt;https://ec.europa.eu/digital-single-market/en/&gt;
+    ] ;
+
+    dct:accrualPeriodicity ns35:ANNUAL_2 ;
+
+    stat:attribute          dad-prop:flag ;
+    stat:attribute          dad-prop:note ;
+    stat:dimension          dad-prop:breakdown ;
+    stat:dimension          dad-prop:indicator ;
+    stat:dimension          dad-prop:ref-area ;
+    stat:dimension          dad-prop:time-period ;
+    stat:dimension          dad-prop:unit-measure .
+
+# ---- Distributions ----------------------------------------------
+
+ns30:download a dcat:Distribution ;
+    dct:format      ns38:RDF_TURTLE ;
+    dct:type        ns39:DOWNLOADABLE_FILE ;
+    dcat:accessURL  ns40:download ;
+    dct:license     ns25:copyright .
+
+ns30:visualisation a dcat:Distribution ;
+    dct:type        ns39:VISUALIZATION ;
+    dcat:accessURL  ns41:digital_agenda_scoreboard_key_indicators ;
+    dct:license     ns25:copyright .
+</code></pre>
+
+</details>
+
+
+  </section>
+
+</section>
