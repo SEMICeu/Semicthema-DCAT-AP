@@ -1,0 +1,439 @@
+
+<section id="annex-III-sdmx-files" class="appendix">
+  <h2>SDMX FILES USED FOR THE EXAMPLES</h2>
+
+  <section id="annex-III-structural-metadata">
+    <h3>SDMX Structural Metadata</h3>
+
+    <p>
+      In the following example, to avoid any ambiguity, instead of using keywords e.g DCAT-AP, URIs are used. For DCAT-AP, the URI: http://www.w3.org/ns/dcat# is used. For StatDCAT-AP, the  fictitious URI http://data.europa.eu/xyz is used that  corresponds to the namespace URI of StatDCAT-AP.
+    </p>
+
+    <details open>
+      <summary><strong>SDMX Structure XML (full example)</strong></summary>
+      <pre><code class="language-xml">&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;mes:Structure xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns:mes="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:str="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common" xsi:schemaLocation="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
+&lt;mes:Header&gt;
+        &lt;mes:ID&gt;IDREF169&lt;/mes:ID&gt;
+        &lt;mes:Test&gt;false&lt;/mes:Test&gt;
+        &lt;mes:Prepared&gt;2016-05-05T15:11:56&lt;/mes:Prepared&gt;
+        &lt;mes:Sender id="FR"/&gt;
+        &lt;mes:Receiver id="not_supplied"/&gt;
+    &lt;/mes:Header&gt;
+    &lt;mes:Structures&gt;
+&lt;str:OrganisationSchemes&gt;
+
+DCAT Agent
+&lt;str:AgencyScheme id="AGENCIES" urn="urn:sdmx:org.sdmx.infomodel.base.AgencyScheme=SDMX:AGENCIES(1.0)" isExternalReference="false" agencyID="SDMX" isFinal="false" version="1.0"&gt;
+&lt;com:Name xml:lang="en"&gt;SDMX Agency Scheme&lt;/com:Name&gt;
+&lt;str:Agency id="ESTAT" urn="urn:sdmx:org.sdmx.infomodel.base.Agency=ESTAT"&gt;
+&lt;com:Name xml:lang="en"&gt;Eurostat&lt;/com:Name&gt;
+&lt;str:Contact&gt;
+&lt;com:Name xml:lang="en"&gt;Dissemination&lt;/com:Name&gt;
+&lt;str:Telephone&gt;+352431034320&lt;/str:Telephone&gt;
+&lt;str:Email&gt;dissemination@ec.europa.eu&lt;/str:Email&gt;
+&lt;/str:Contact&gt;
+&lt;/str:Agency&gt;
+&lt;/str:AgencyScheme&gt;
+&lt;/str:OrganisationSchemes&gt;
+&lt;str:Dataflows&gt;
+
+DCAT Dataset
+&lt;str:Dataflow id="cens_01neisco" agencyID="ESTAT" version="1.0"&gt;
+    &lt;com:Annotations&gt;
+        &lt;com:Annotation&gt;
+       &lt;com:AnnotationTitle&gt;http://www.w3.org/ns/dcat#distribution&lt;/com:AnnotationTitle&gt;
+       &lt;com:AnnotationType&gt; http://data.europa.eu/xyz&lt;/com:AnnotationType&gt;
+       &lt;com:AnnotationURL&gt;urn:sdmx:org.sdmx.infomodel.registry.ProvisionAgreement=ESTAT:AT-  NEISCO(1.0)&lt;/com:AnnotationURL&gt;
+      &lt;/com:Annotation&gt;
+  &lt;com:Annotation&gt;
+      &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#keyword&lt;/com:AnnotationTitle&gt;
+      &lt;com:AnnotationType&gt; http://data.europa.eu/xyz &lt;/com:AnnotationType&gt;
+      &lt;com:AnnotationText&gt;Population&lt;/com:AnnotationText&gt;
+&lt;/com:Annotation&gt;
+&lt;com:Annotation&gt;
+      &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#keyword&lt;/com:AnnotationTitle&gt;
+     &lt;com:AnnotationType&gt; http://data.europa.eu/xyz &lt;/com:AnnotationType&gt;
+     &lt;com:AnnotationText&gt;Austria&lt;/com:AnnotationText&gt;
+&lt;/com:Annotation&gt;
+&lt;com:Annotation&gt;
+     &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#keyword&lt;/com:AnnotationTitle&gt;
+    &lt;com:AnnotationType&gt; http://data.europa.eu/xyz &lt;/com:AnnotationType&gt;
+    &lt;com:AnnotationText&gt;Census&lt;/com:AnnotationText&gt;
+&lt;/com:Annotation&gt;
+&lt;com:Annotation&gt;
+     &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#theme&lt;/com:AnnotationTitle&gt;
+     &lt;com:AnnotationType&gt; http://data.europa.eu/xyz &lt;/com:AnnotationType&gt;     &lt;com:AnnotationURL&gt;urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).SOC&lt;/com:AnnotationURL&gt;
+&lt;/com:Annotation&gt;
+&lt;com:Annotation&gt;
+      &lt;com:AnnotationTitle&gt;stat:numSeries&lt;/com:AnnotationTitle&gt;
+      &lt;com:AnnotationType&gt; http://data.europa.eu/xyz &lt;/com:AnnotationType&gt;
+      &lt;com:AnnotationText&gt;106850&lt;/com:AnnotationText&gt;
+&lt;/com:Annotation&gt;
+&lt;com:Annotation&gt;
+      &lt;com:AnnotationTitle&gt;stat:statUnitMeasure&lt;/com:AnnotationTitle&gt;
+      &lt;com:AnnotationType&gt; http://data.europa.eu/xyz &lt;/com:AnnotationType&gt;
+      &lt;com:AnnotationURL&gt;http://example.com/measures/percentage&lt;/com:AnnotationURL&gt;
+&lt;/com:Annotation&gt;
+&lt;com:Annotation&gt;
+      &lt;com:AnnotationTitle&gt;dqv:hasQualityAnnotation&lt;/com:AnnotationTitle&gt;
+      &lt;com:AnnotationType&gt; http://data.europa.eu/xyz &lt;/com:AnnotationType&gt;
+      &lt;com:AnnotationURL&gt;http://qualifications.org/QualityCertificate1&lt;/com:AnnotationURL&gt;
+&lt;/com:Annotation&gt;
+&lt;com:Annotation&gt;
+      &lt;com:AnnotationTitle&gt;oa:hasBody&lt;/com:AnnotationTitle&gt;
+      &lt;com:AnnotationType&gt; http://data.europa.eu/xyz &lt;/com:AnnotationType&gt;
+      &lt;com:AnnotationURL&gt;http://qualifications.org/QualityCertificate1/body&lt;/com:AnnotationURL&gt;
+&lt;/com:Annotation&gt;
+&lt;/com:Annotations&gt;
+ &lt;com:Name xml:lang="de"&gt;Bevölkerung im Alter zwischen 15 und 74 Jahren nach Geschlecht, Altersklasse, erreichtes Bildungsniveau (ISCED 1997) und Beruf (ISCO-88)&lt;/com:Name&gt;
+  &lt;com:Name xml:lang="fr"&gt;Population âgée de 15 à 74 ans, par sexe, groupe d'âge, niveau d'instruction (ISCED 1997) et profession (CITP-88)&lt;/com:Name&gt;
+  &lt;com:Name xml:lang="en"&gt;Population by education and occupation&lt;/com:Name&gt;
+&lt;com:Description xml:lang="en"&gt;Population aged 15-74 by sex, age group, educational attainment (ISCED 1997) and occupation (ISCO 1988)&lt;/com:Description&gt;
+&lt;str:Structure&gt;
+&lt;Ref id="CENS_01_NEISCO" package="datastructure" class="DataStructure" agencyID="ESTAT" version="1.0"/&gt;
+&lt;/str:Structure&gt;
+&lt;/str:Dataflow&gt;
+
+DCAT Catalogue
+&lt;str:CategoryScheme id="DCAT_CATALOGUE" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.CategoryScheme=ESTAT:DCAT_CATALOGUE(1.0)" isExternalReference="false" agencyID="ESTAT" isFinal="false" version="1.0"&gt;
+&lt;com:Annotations&gt;
+    &lt;com:Annotation&gt;
+         &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#dataset&lt;/com:AnnotationTitle&gt;
+         &lt;com:AnnotationType&gt; http://data.europa.eu/xyz &lt;/com:AnnotationType&gt;
+&lt;com:AnnotationURL&gt;urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ESTAT:DF_HC58(1.0)&lt;/com:AnnotationURL&gt;
+&lt;/com:Annotation&gt;
+&lt;com:Annotation&gt;
+       &lt;com:AnnotationTitle&gt;foaf:homepage&lt;/com:AnnotationTitle&gt;
+       &lt;com:AnnotationType&gt; http://data.europa.eu/xyz &lt;/com:AnnotationType&gt;
+       &lt;com:AnnotationURL&gt;http://ec.europa.eu/DataCatalogue&lt;/com:AnnotationURL&gt;
+&lt;/com:Annotation&gt;
+&lt;com:Annotation&gt;
+        &lt;com:AnnotationTitle&gt;dct:license&lt;/com:AnnotationTitle&gt;
+       &lt;com:AnnotationType&gt; http://data.europa.eu/xyz &lt;/com:AnnotationType&gt;
+       &lt;com:AnnotationText xml:lang="en"&gt;Free to use provided Eurostat is acknowledged as the  source&lt;/com:AnnotationText&gt;
+&lt;/com:Annotation&gt;
+&lt;/com:Annotations&gt;
+ &lt;com:Name xml:lang="en"&gt;DCAT Catalogue for Eurostat Data Sets&lt;/com:Name&gt;
+&lt;str:Category id="DATASETS" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:DCAT_CATALOGUE(1.0).DATASETS"&gt;
+&lt;com:Name xml:lang="en"&gt;Links to Data Sets (Dataflows)&lt;/com:Name&gt;
+&lt;/str:Category&gt;
+&lt;str:Category id="TOPIC_THEMES" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:DCAT_CATALOGUE(1.0).TOPIC_THEMES"&gt;
+&lt;com:Name xml:lang="en"&gt;Links to Topic (Category) Schemes&lt;/com:Name&gt;
+&lt;/str:Category&gt;
+&lt;/str:CategoryScheme&gt;
+
+DCAT Category Scheme
+&lt;str:CategoryScheme id="MDR_THEMES" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.CategoryScheme=ESTAT:MDR_THEMES(1.0)" isExternalReference="false" agencyID="ESTAT" isFinal="false" version="1.0"&gt;
+&lt;com:Name xml:lang="en"&gt;MDR Themes&lt;/com:Name&gt;
+&lt;str:Category id="AGRI" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).AGRI"&gt;
+&lt;com:Name xml:lang="en"&gt;Agriculture, fisheries, forestry and food&lt;/com:Name&gt;
+&lt;com:Description xml:lang="en"&gt;This concept identifies datasets covering such domains as agriculture, fisheries, forestry or food.&lt;/com:Description&gt;
+&lt;/str:Category&gt;
+&lt;str:Category id="ECON" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).ECON"&gt;
+&lt;com:Name xml:lang="en"&gt;Economy and finance&lt;/com:Name&gt;
+&lt;com:Description xml:lang="en"&gt;This concept identifies datasets covering such domains as economy or finance.&lt;/com:Description&gt;
+&lt;/str:Category&gt;
+&lt;str:Category id="EDUC" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).EDUC"&gt;
+&lt;com:Name xml:lang="en"&gt;Education, culture and sport&lt;/com:Name&gt;
+&lt;com:Description xml:lang="en"&gt;This concept identifies datasets covering such domains as education, culture or sport.&lt;/com:Description&gt;
+&lt;/str:Category&gt;
+&lt;str:Category id="ENER" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).ENER"&gt;
+&lt;com:Name xml:lang="en"&gt;Energy&lt;/com:Name&gt;
+&lt;com:Description xml:lang="en"&gt;This concept identifies datasets covering the domain of energy.&lt;/com:Description&gt;
+&lt;/str:Category&gt;
+&lt;str:Category id="ENVI" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).ENVI"&gt;
+&lt;com:Name xml:lang="en"&gt;Environment&lt;/com:Name&gt;
+&lt;com:Description xml:lang="en"&gt;This concept identifies datasets covering the domain of environment&lt;/com:Description&gt;
+&lt;/str:Category&gt;
+&lt;str:Category id="GOVE" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).GOVE"&gt;
+&lt;com:Name xml:lang="en"&gt;Government and public sector&lt;/com:Name&gt;
+&lt;com:Description xml:lang="en"&gt;This concept identifies datasets covering such domains as government or public sector.&lt;/com:Description&gt;
+&lt;/str:Category&gt;
+&lt;str:Category id="HEAL" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).HEAL"&gt;
+&lt;com:Name xml:lang="en"&gt;Health&lt;/com:Name&gt;
+&lt;com:Description xml:lang="en"&gt;This concept identifies datasets covering the domain of health.&lt;/com:Description&gt;
+&lt;/str:Category&gt;
+&lt;str:Category id="INTR" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).INTR"&gt;
+&lt;com:Name xml:lang="en"&gt;International issues&lt;/com:Name&gt;
+&lt;com:Description xml:lang="en"&gt;This concept identifies datasets covering the domain of international issues.&lt;/com:Description&gt;
+&lt;/str:Category&gt;
+&lt;str:Category id="JUST" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).JUST"&gt;
+&lt;com:Name xml:lang="en"&gt;Justice, legal system and public safety&lt;/com:Name&gt;
+&lt;com:Description xml:lang="en"&gt;This concept identifies datasets covering such domains as justice, legal system or public safety.&lt;/com:Description&gt;
+&lt;/str:Category&gt;
+&lt;str:Category id="REGI" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).REGI"&gt;
+&lt;com:Name xml:lang="en"&gt;Regions and cities&lt;/com:Name&gt;
+&lt;com:Description xml:lang="en"&gt;This concept identifies datasets covering such domains as regions or cities.&lt;/com:Description&gt;
+&lt;/str:Category&gt;
+&lt;str:Category id="SOCI" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).SOCI"&gt;
+&lt;com:Name xml:lang="en"&gt;Population and society&lt;/com:Name&gt;
+&lt;com:Description xml:lang="en"&gt;This concept identifies datasets covering such domains as population or society.&lt;/com:Description&gt;
+&lt;/str:Category&gt;
+&lt;str:Category id="TECH" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).TECH"&gt;
+&lt;com:Name xml:lang="en"&gt;Science and technology&lt;/com:Name&gt;
+&lt;com:Description xml:lang="en"&gt;This concept identifies datasets covering such domains as science or technology.&lt;/com:Description&gt;
+&lt;/str:Category&gt;
+&lt;str:Category id="TRAN" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).TRAN"&gt;
+&lt;com:Name xml:lang="en"&gt;Transport&lt;/com:Name&gt;
+&lt;com:Description xml:lang="en"&gt;This concept identifies datasets covering such domains as transport&lt;/com:Description&gt;
+&lt;/str:Category&gt;
+&lt;/str:CategoryScheme&gt;
+&lt;/str:CategorySchemes&gt;
+&lt;str:Categorisations&gt;
+
+Link between Dataflow and Category in the MDR Scheme of Topics
+
+&lt;str:Categorisation id="4880e39f-585a-4452-2403-4ea6806df530" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.Categorisation=ESTAT:4880e39f-585a-4452-2403-4ea6806df530(1.0)" isExternalReference="false" agencyID="ESTAT" isFinal="false" version="1.0"&gt;
+&lt;com:Name xml:lang="en"&gt;4880e39f-585a-4452-2403-4ea6806df530&lt;/com:Name&gt;
+&lt;str:Source&gt;
+&lt;Ref id="cens_01neisco" package="datastructure" class="Dataflow" agencyID="ESTAT" version="1.0"/&gt;
+&lt;/str:Source&gt;
+&lt;str:Target&gt;
+&lt;Ref id="SOCI" maintainableParentID="MDR_THEMES" package="categoryscheme" class="Category" agencyID="ESTAT" maintainableParentVersion="1.0"/&gt;
+&lt;/str:Target&gt;
+&lt;/str:Categorisation&gt;
+
+Links between Dataflows and DATASET Category of the DCAT-Catalogue
+&lt;str:Categorisation id="5c96f6c8-67a3-805f-7a2b-81bee0e4f6f4" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.Categorisation=ESTAT:5c96f6c8-67a3-805f-7a2b-81bee0e4f6f4(1.0)" isExternalReference="false" agencyID="ESTAT" isFinal="false" version="1.0"&gt;
+&lt;com:Name xml:lang="en"&gt;5c96f6c8-67a3-805f-7a2b-81bee0e4f6f4&lt;/com:Name&gt;
+&lt;str:Source&gt;
+&lt;Ref id="DF_HC58" package="datastructure" class="Dataflow" agencyID="ESTAT" version="1.0"/&gt;
+&lt;/str:Source&gt;
+&lt;str:Target&gt;
+&lt;Ref id="DATASETS" maintainableParentID="DCAT_CATALOGUE" package="categoryscheme" class="Category" agencyID="ESTAT" maintainableParentVersion="1.0"/&gt;
+&lt;/str:Target&gt;
+&lt;/str:Categorisation&gt;
+&lt;str:Categorisation id="7ca03df9-a610-4cdc-3c1c-f8dbc7913cd4" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.Categorisation=ESTAT:7ca03df9-a610-4cdc-3c1c-f8dbc7913cd4(1.0)" isExternalReference="false" agencyID="ESTAT" isFinal="false" version="1.0"&gt;
+&lt;com:Name xml:lang="en"&gt;7ca03df9-a610-4cdc-3c1c-f8dbc7913cd4&lt;/com:Name&gt;
+&lt;str:Source&gt;
+&lt;Ref id="cens_01neisco" package="datastructure" class="Dataflow" agencyID="ESTAT" version="1.0"/&gt;
+&lt;/str:Source&gt;
+&lt;str:Target&gt;
+&lt;Ref id="DATASETS" maintainableParentID="DCAT_CATALOGUE" package="categoryscheme" class="Category" agencyID="ESTAT" maintainableParentVersion="1.0"/&gt;
+&lt;/str:Target&gt;
+&lt;/str:Categorisation&gt;
+
+Link between DCAT-Catalogue and Category Scheme of Topics
+
+&lt;str:Categorisation id="LINK_TO_MDR_TOPICS" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.Categorisation=ESTAT:LINK_TO_MDR_TOPICS(1.0)" isExternalReference="false" agencyID="ESTAT" isFinal="false" version="1.0"&gt;
+&lt;com:Name xml:lang="en"&gt;Link to MDR Topics&lt;/com:Name&gt;
+&lt;str:Source&gt;
+&lt;Ref id="MDR_THEMES" package="categoryscheme" class="CategoryScheme" agencyID="ESTAT" version="1.0"/&gt;
+&lt;/str:Source&gt;
+&lt;str:Target&gt;
+&lt;Ref id="TOPIC_THEMES" maintainableParentID="DCAT_CATALOGUE" package="categoryscheme" class="Category" agencyID="ESTAT" maintainableParentVersion="1.0"/&gt;
+&lt;/str:Target&gt;
+&lt;/str:Categorisation&gt;
+&lt;/str:Categorisations&gt;
+
+DCAT Distribution
+&lt;str:ProvisionAgreements&gt;
+&lt;str:ProvisionAgreement id="ESTAT-NEISCO" urn="urn:sdmx:org.sdmx.infomodel.registry.ProvisionAgreement=ESTAT:ESTAT-NEISCO(1.0)" isExternalReference="false" agencyID="ESTAT" isFinal="false" version="1.0"&gt;
+&lt;com:Annotations&gt;
+&lt;com:Annotation&gt;
+       &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#:license&lt;/com:AnnotationTitle&gt;
+       &lt;com:AnnotationType&gt; http://data.europa.eu/xyz &lt;/com:AnnotationType&gt;
+       &lt;com:AnnotationText&gt;Free to use provided Eurostat is acknowledged as the source&lt;/com:AnnotationText&gt;
+&lt;/com:Annotation&gt;
+&lt;com:Annotation&gt;
+       &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#:accessURL&lt;/com:AnnotationTitle&gt;
+       &lt;com:AnnotationType&gt; http://data.europa.eu/xyz &lt;/com:AnnotationType&gt;
+       &lt;com:AnnotationURL&gt;http://www.ec.europa.eu/eurostat/SDMX/diss-web/rest/&lt;/com:AnnotationURL&gt;
+ &lt;/com:Annotation&gt;
+&lt;/com:Annotations&gt;
+ &lt;com:Name xml:lang="en"&gt;Census by education and occupation&lt;/com:Name&gt;
+&lt;com:Description&gt;xml:lang="en"&gt;Census by education and occupation,sex, age (5-year groups)&lt;/com:Description&gt;
+&lt;str:StructureUsage&gt;
+&lt;Ref id="cens_01neisco" package="datastructure" class="Dataflow" agencyID="ESTAT" version="1.0"/&gt;
+&lt;/str:StructureUsage&gt;
+&lt;str:DataProvider&gt;
+&lt;Ref id="ESTAT" maintainableParentID="DATA_PROVIDERS" package="base" class="DataProvider" agencyID="ESTAT" maintainableParentVersion="1.0"/&gt;
+&lt;/str:DataProvider&gt;
+&lt;/str:ProvisionAgreement&gt;
+&lt;/str:ProvisionAgreements&gt;
+&lt;/mes:Structures&gt;
+&lt;/mes:Structure&gt;
+</code></pre>
+    </details>
+  </section>
+
+  <section id="annex-III-metadata-set">
+    <h3>SDMX Metadata Set</h3>
+
+    <h4>Content</h4>
+    <p>
+      The section below describes the content of the Metadata Set, first in a synthetic view, followed by its SDMX-ML detailed representation.
+    </p>
+
+    <p>Metadata Set - Start </p>
+
+    <details open>
+      <summary><strong>SDMX Metadata Set XML (full example)</strong></summary>
+
+      <!-- PART 1: From start to the first image anchor -->
+      <pre><code class="language-xml">&lt;mes:MetadataSet structureRef="MDS2" setID="ba70fc24-f95b-4f0f-a2e2-658d993c2078"&gt;
+    &lt;com:Name xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;DCAT_CATALOGUE_1&lt;/com:Name&gt;
+    &lt;gen:Report id="StatDCAT_Report" xmlns:gen="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/metadata/generic"&gt;
+        &lt;gen:Target id="CategorySchemeTARGET"&gt;
+            &lt;gen:ReferenceValue id="CategoryScheme"&gt;
+                &lt;gen:ObjectReference&gt;
+&lt;URN&gt;urn:sdmx:org.sdmx.infomodel.categoryscheme.CategoryScheme=ESTAT:DCAT_CATALOGUE(1.0)&lt;/URN&gt;
+                &lt;/gen:ObjectReference&gt;
+            &lt;/gen:ReferenceValue&gt;
+        &lt;/gen:Target&gt;
+        &lt;gen:AttributeSet&gt;
+
+Followed by the Reported Attributes for the properties of the various DCAT-AP classes
+</code></pre>
+
+      <!-- IMAGE 1 — after “Followed by the Reported Attributes …” -->
+      <figure id="annex3-img1">
+        assets/img/annex3-img1.png
+        <figcaption>Reported Attributes overview.</figcaption>
+      </figure>
+
+      <!-- PART 2: Continue until the end of the DCAT_CATALOGUE block (2nd anchor) -->
+      <pre><code class="language-xml">
+&lt;gen:ReportedAttribute id="DCAT_CATALOGUE"&gt;
+&lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.categoryscheme.CategoryScheme=ESTAT:DCAT_CATALOGUE(1.0)"&gt;urn:sdmx:org.sdmx.infomodel.categoryscheme.CategoryScheme=ESTAT:DCAT_CATALOGUE(1.0)&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
+&lt;gen:AttributeSet&gt;
+        &lt;gen:ReportedAttribute id="DATASET"&gt;
+        &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ESTAT:cens_01neisco(1.0"&gt;urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ESTAT:cens_01neisco(1.0&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
+        &lt;/gen:ReportedAttribute&gt;
+        &lt;gen:ReportedAttribute id="DATASET"&gt;
+        &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ESTAT:DF_HC58(1.0)"&gt;urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ESTAT:DF_HC58(1.0)&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
+        &lt;/gen:ReportedAttribute&gt;
+        &lt;gen:ReportedAttribute id="CATALOGUE_DESCRIPTION" value="Extended Description for DCAT Catalogue for Eurostat Data Sets"/&gt;
+        &lt;gen:ReportedAttribute id="CATALOGUE_PUBLISHER" value="urn:sdmx:org.sdmx.infomodel.base.Agency=ESTAT"/&gt;
+        &lt;gen:ReportedAttribute id="TITLE" value="DCAT Catalogue for Eurostat Data Sets"/&gt;
+        &lt;gen:ReportedAttribute id="CATALOGUE_HOMEPAGE"&gt;
+        &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="http://ec.europa.eu/DataCatalogue"&gt;http://ec.europa.eu/DataCatalogue&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
+        &lt;/gen:ReportedAttribute&gt;
+        &lt;gen:ReportedAttribute id="LANGUAGE" value="en"/&gt;
+        &lt;gen:ReportedAttribute id="CATALOGUE_LICENSE" value="Free to use provided Eurostat is acknowledged as the source"/&gt;
+        &lt;gen:ReportedAttribute id="CATALOGUE_THEME"&gt;
+        &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.categoryscheme.CategoryScheme=ESTAT:MDR_THEMES(1.0)"&gt;urn:sdmx:org.sdmx.infomodel.categoryscheme.CategoryScheme=ESTAT:MDR_THEMES(1.0)&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
+        &lt;/gen:ReportedAttribute&gt;
+    &lt;/gen:AttributeSet&gt;
+&lt;/gen:ReportedAttribute&gt;
+</code></pre>
+
+      <!-- IMAGE 2 — after the MDR_THEMES StructuredText + closing tags above -->
+      <figure id="annex3-img2">
+        assets/img/annex3-img2.png
+        <figcaption>Category Scheme mapping illustration (Catalogue theme).</figcaption>
+      </figure>
+
+      <!-- PART 3: DCAT_CATEGORY_SCHEME block up to ENER example -->
+      <pre><code class="language-xml">
+And so on….
+&lt;gen:ReportedAttribute id="DCAT_CATEGORY_SCHEME"&gt;
+&lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.categoryscheme.CategoryScheme=ESTAT:MDR_THEMES(1.0)"&gt;urn:sdmx:org.sdmx.infomodel.categoryscheme.CategoryScheme=ESTAT:MDR_THEMES(1.0)&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
+    &lt;gen:AttributeSet&gt;
+        &lt;gen:ReportedAttribute id="CATEGORY_SCHEME_TITLE" value="MDR Themes"/&gt;
+        &lt;gen:ReportedAttribute id="DCAT_CATEGORY" value="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).AGRI"&gt;
+            &lt;gen:AttributeSet&gt;
+            &lt;gen:ReportedAttribute id="PREFERRED_LABEL" value="Agriculture, fisheries, forestry and food"/&gt;
+            &lt;/gen:AttributeSet&gt;
+        &lt;/gen:ReportedAttribute&gt;
+        gen:ReportedAttribute id="DCAT_CATEGORY" value="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).ECON"&gt;
+            &lt;gen:AttributeSet&gt;
+            &lt;gen:ReportedAttribute id="PREFERRED_LABEL" value="Economy and finance"/&gt;
+            &lt;/gen:AttributeSet&gt;
+        &lt;/gen:ReportedAttribute&gt;
+        &lt;gen:ReportedAttribute id="DCAT_CATEGORY" value="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).EDUC"&gt;
+            &lt;gen:AttributeSet&gt;
+            &lt;gen:ReportedAttribute id="PREFERRED_LABEL" value="Education, culture and sport"/&gt;
+            &lt;/gen:AttributeSet&gt;
+        &lt;/gen:ReportedAttribute&gt;
+        &lt;gen:ReportedAttribute id="DCAT_CATEGORY" value="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).ENER"&gt;
+            &lt;gen:AttributeSet&gt;
+            &lt;gen:ReportedAttribute id="PREFERRED_LABEL" value="Energy"/&gt;
+            &lt;/gen:AttributeSet&gt;
+        &lt;/gen:ReportedAttribute&gt;
+</code></pre>
+
+      <!-- IMAGE 3 — after ENER preferred label + “And so on….” -->
+      <figure id="annex3-img3">
+        assets/img/annex3-img3.png
+        <figcaption>ENERGY Metadata Attribute example.</figcaption>
+      </figure>
+
+      <pre><code class="language-xml">
+And so on….
+ 
+                &lt;gen:ReportedAttribute id="DCAT_DATASET"&gt;
+                    &lt;gen:AttributeSet&gt;
+                        &lt;gen:ReportedAttribute id="DATASET_DESCRIPTION" value="Extended description for Population aged 15-74 by sex, age group, educational attainment (ISCED 1997) and occupation (ISCO 1988)"/&gt;
+                        &lt;gen:ReportedAttribute id="DATASET_TITLE" value="Population aged 15-74 by sex, age group, educational attainment (ISCED 1997) and occupation (ISCO 1988)"/&gt;
+                        &lt;gen:ReportedAttribute id="CONTACT_POINT" value="Dissemination"&gt;
+                            &lt;gen:AttributeSet&gt;
+                                &lt;gen:ReportedAttribute id="CONTACT_PHONE" value="+352431034320"/&gt;
+                                &lt;gen:ReportedAttribute id="CONTACT_EMAIL" value="dissemination@ec.europa.eu"/&gt;
+                            &lt;/gen:AttributeSet&gt;
+                        &lt;/gen:ReportedAttribute&gt;
+                        &lt;gen:ReportedAttribute id="DISTRIBUTION"&gt;
+                            &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.registry.ProvisionAgreement=ESTAT:AT-NEISCO(1.0)"&gt;urn:sdmx:org.sdmx.infomodel.registry.ProvisionAgreement=ESTAT:AT-NEISCO(1.0)&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
+                        &lt;/gen:ReportedAttribute&gt;
+                        &lt;gen:ReportedAttribute id="KEYWORD" value="Population"/&gt;
+                        &lt;gen:ReportedAttribute id="KEYWORD" value="Austria"/&gt;
+                        &lt;gen:ReportedAttribute id="KEYWORD" value="Census"/&gt;
+                        &lt;gen:ReportedAttribute id="DATASET_PUBLISHER" value="ESTAT"/&gt;
+                        &lt;gen:ReportedAttribute id="DATASET_THEME"&gt;
+                            &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="http://urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).SOCI"&gt;http://urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).SOCI&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
+                        &lt;/gen:ReportedAttribute&gt;
+                        &lt;gen:ReportedAttribute id="NUM_SERIES" value="110259"/&gt;
+                        &lt;gen:ReportedAttribute id="STAT_MEASURE"&gt;
+                            &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="http://example.com/measures/percentage"&gt;http://example.com/measures/percentage&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
+                        &lt;/gen:ReportedAttribute&gt;
+</code></pre>
+
+      <!-- IMAGE 4 — after the STAT_MEASURE StructuredText (percentage URL) -->
+      <figure id="annex3-img4">
+        assets/img/annex3-img4.png
+        <figcaption>Statistical unit measure mapping (example link to a unit measure URI).</figcaption>
+      </figure>
+
+      <pre><code class="language-xml">
+                    &lt;/gen:AttributeSet&gt;
+                &lt;/gen:ReportedAttribute&gt;
+
+
+&lt;gen:ReportedAttribute id="DCAT_DISTRIBUTION"&gt;
+    &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.registry.ProvisionAgreement=ESTAT:AT-NEISCO(1.0)"&gt;urn:sdmx:org.sdmx.infomodel.registry.ProvisionAgreement=ESTAT:AT-NEISCO(1.0)&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
+    &lt;gen:AttributeSet&gt;
+        &lt;gen:ReportedAttribute id="ACCESS_URL"&gt;
+        &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="http://localhost:8080/FusionRegistry/ws/rest"&gt;http://localhost:8080/FusionRegistry/ws/rest&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
+        &lt;/gen:ReportedAttribute&gt;
+        &lt;gen:ReportedAttribute id="DISTRIBUTION_DESCRIPTION" value="Austria for Census by education and occupation"/&gt;
+        &lt;gen:ReportedAttribute id="DISTRIBUTION_FORMAT" value="SDMX Data Structure Specific"/&gt;
+        &lt;gen:ReportedAttribute id="DISTRIBUTION_LICENSE" value="Free to use provided Eurostat is acknowledged as the source"/&gt;
+    &lt;/gen:AttributeSet&gt;
+&lt;/gen:ReportedAttribute&gt;
+</code></pre>
+
+      <!-- IMAGE 5 — after DISTRIBUTION_FORMAT and DISTRIBUTION_LICENSE -->
+      <figure id="annex3-img5">
+        assets/img/annex3-img5.png
+        <figcaption>Distribution metadata mapping (accessURL, format, license).</figcaption>
+      </figure>
+
+      <pre><code class="language-xml">
+ 
+&lt;gen:ReportedAttribute id="DCAT_AGENT"&gt;
+    &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.base.Agency=ESTAT"&gt;urn:sdmx:org.sdmx.infomodel.base.Agency=ESTAT&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
+    &lt;gen:AttributeSet&gt;
+        &lt;gen:ReportedAttribute id="AGENT_NAME" value="Eurostat"/&gt;
+        &lt;gen:ReportedAttribute id="AGENT_TYPE" value="Publisher"/&gt;
+    &lt;/gen:AttributeSet&gt;
+&lt;/gen:ReportedAttribute&gt;
+End of Metadata Set
+        &lt;/gen:AttributeSet&gt;
+    &lt;/gen:Report&gt;
+&lt;/mes:MetadataSet&gt;
+</code></pre>
+    </details>
+  </section>
+</section>
+
