@@ -1,0 +1,342 @@
+<section id="annex-II-transformation-mechanism" class="appendix">
+  <h2>SDMX-BASED TRANSFORMATION MECHANISM</h2>
+
+  <section id="annex-II-scope">
+    <h3>Scope of this section</h3>
+    <p>
+      The scope of this section is to describe a mechanism intended to assist statistical organisations to create StatDCAT-AP messages without the need for the organisation to understand the syntax and rules of DCAT-AP. This mechanism is referred to as here the “Transformation Mechanism”.
+    </p>
+    <p>
+      Whilst any organisation is free to choose whichever mechanism it prefers in order to create and publish DCAT-AP RDF, it is the intention that the Transformation Mechanism described here will be provided in the form of tools that an organisation can use to convert an XML file based on SDMX-formatted structures (SDMX-ML) into DCAT-AP.
+    </p>
+    <p>
+      The intent of this Transformation Mechanism is to assist organisations that do not wish to invest in resources to understand RDF technologies and vocabularies and thus to encourage organisations to use DCAT-AP to publish the content of their open data. Whilst the two formats used in this Transformation Mechanism will be familiar to organisations already using SDMX, the Metadata Set variant of the format is a very simple XML structure and it should therefore be easy for organisations with general XML skills to create the metadata required from their own metadata sources, even if they do not use SDMX.
+    </p>
+    <p>
+      The Transformation Mechanism is first explained. This is followed by an example of the mapping of the input format used by the Transformation Mechanism to the DCAT-AP properties.
+    </p>
+  </section>
+
+  <section id="annex-II-transformation-mechanism">
+    <h3>Transformation mechanism</h3>
+    <p>
+      The essence of this mechanism is shown in the following diagram and explanation.
+    </p>
+
+    <figure id="fig-20-intermediary-mechanism">
+      <!-- Replace with actual image path -->
+      <img
+        src="assets/img/fig20-intermediary-mechanism.png"
+        alt="Diagram of the flow of metadata through the Intermediary Transformation Mechanism."
+        width="760"
+        style="max-width:100%; height:auto; border:0;"
+        loading="lazy"
+        decoding="async"
+      />
+      <figcaption>Diagram of the flow of metadata though the Intermediary Mechanism</figcaption>
+    </figure>
+
+    <p>
+      The structural metadata required to populate the DCAT-AP can be derived from many types of source. The sources may be multiple and may include a maintained structural metadata repository which could be an SDMX-compliant source such as an SDMX Registry.
+    </p>
+    <p>
+      The metadata required for the intermediary format may be made available either as SDMX structural metadata or as an SDMX metadata set. Both of these options are described later in this section.
+    </p>
+    <p>
+      The metadata provided is read by a “Data Reader” which understands the format of the metadata stream (i.e. SDMX structural metadata or SDMX metadata set), and makes these metadata available to a Data Writer via an API that is conformant to the SDMX Common Component Architecture. The Data Writer creates the DCAT-AP output. Therefore, the Transformation Mechanism comprises two Data Readers (one for each of the two formats) and one Data Writer. It should be noted that under the SDMX Common Component Architecture, the Data Reader and the Data Writer are totally independent from each other and so any Data Reader can supply data to any Data Writer. Thus the Data Readers and Writers can be integrated into an organisation’s system or can be built easily into transformation tools. There are a number of SDMX validation and transformation tools that can be extended to use these two Data Readers and the DCAT-AP Data Writer.
+    </p>
+  </section>
+
+  <section id="annex-II-transformation-input-formats">
+    <h3>Transformation input formats</h3>
+
+    <section id="annex-II-choice-of-mechanisms">
+      <h4>Choice of mechanisms</h4>
+      <p>
+        It is the responsibility of the user system to extract the metadata from the metadata source(s) and write the metadata to the relevant transformation input format. So, the question that requires an answer is “why, then, not just create DCAT-AP directly?”
+      </p>
+      <p>
+        Of course if an organisation can create DCAT-AP messages directly from its own systems, then it should do so. However, if an organisation is not comfortable with this direct approach (e.g., because it does not have RDF skills, or it already has SDMX systems in place and is more familiar with SDMX formats) then the Transformation Mechanism is an attractive approach as it uses SDMX formats and has built-in validation procedures ensuring that the metadata are DCAT-AP-compliant.
+      </p>
+    </section>
+
+    <section id="annex-II-sdmx-structural-metadata">
+      <h4>SDMX Structural Metadata</h4>
+      <p>
+        The format is an SDMX Structure Message. The mapping of SDMX to DCAT-AP has been described in Annex I of this specification and examples of the mapping are also given in that Annex.
+      </p>
+      <p>
+        However, there is one difference between the mapping given in Annex I and the format used in the Transformation Mechanism. This concerns the accessURL of the DCAT Distribution. In SDMX the Registration element is not an output in the SDMX Structure Message, it is an output in the SDMX Registry Interface Message. Therefore, for the purpose of this transformation this metadata is represented as an Annotation in the Provision Agreement.
+      </p>
+      <p>
+        So, taking the example from Annex I:
+      </p>
+
+      <figure id="fig-21-accessurl-from-section-9">
+        <!-- Replace with your actual image path -->
+        <img
+          src="assets/img/fig21-accessurl-from-section-9.png"
+          alt="From Section 9 - Linking a Distribution accessURL to the SDMX Provision Agreement."
+          width="760"
+          style="max-width:100%; height:auto; border:0;"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption><strong>Figure 21:</strong> From Section 9 - Linking a Distribution (accessURL) to the SDMX Provision Agreement</figcaption>
+      </figure>
+
+      <p>
+        Using the Transformation Mechanism the output is the following:
+      </p>
+
+      <figure id="fig-22-transformation-format-accessurl">
+        <!-- Replace with your actual image path -->
+        <img
+          src="assets/img/fig22-transformation-format-accessurl.png"
+          alt="Transformation format - Linking a Distribution accessURL to the SDMX Provision Agreement."
+          width="760"
+          style="max-width:100%; height:auto; border:0;"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption>Transformation format - Linking a Distribution (accessURL) to the SDMX Provision Agreement</figcaption>
+      </figure>
+
+      <p>
+        So, the full example of the Provision Agreement will look like this:
+      </p>
+
+      <figure id="fig-23-provision-agreement-example">
+        <!-- Replace with your actual image path -->
+        <img
+          src="assets/img/fig23-provision-agreement-example.png"
+          alt="Example of a Provision Agreement for DCAT-AP Distribution."
+          width="760"
+          style="max-width:100%; height:auto; border:0;"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption>Example of a Provision Agreement for DCAT-AP Distribution</figcaption>
+      </figure>
+
+      <p>
+        The full example of the Structure Message is shown in Annex III.
+      </p>
+      <p>
+        It is a simple software development to create an extract process from an SDMX Registry to create the SDMX format required for the Transformation Mechanism, as the relevant metadata can be retrieved using SDMX web services which are supported already by an SDMX Registry.
+      </p>
+    </section>
+
+    <section id="annex-II-sdmx-metadata-set">
+      <h4>SDMX Metadata Set</h4>
+
+      <h5>Structure</h5>
+      <p>
+        A Metadata Set represents metadata for some or all of the DCAT Classes and Properties as Metadata Attributes. The structure of a Metadata Set is defined by a Metadata Structure Definition (MSD). The MSD contains all of the information required to structure the content of a Metadata Set in terms of:
+      </p>
+      <p>For each Metadata Attribute:</p>
+      <ul>
+        <li>the Concept used (i.e. the DCAT-AP Class or Property);</li>
+        <li>the valid content (e.g. a Code List, text, URL, integer, no content etc.); and</li>
+        <li>child Metadata Attributes if a hierarchy is specified.</li>
+      </ul>
+      <p>
+        The MSD also specifies the type of object (class) to which the metadata pertains, such as an SDMX Dataflow. The identification of the actual instance (e.g., an actual Dataflow) is contained in the Metadata Set together with the content of the Metadata Attributes.
+      </p>
+      <p>
+        A schematic of the MSD is shown below.
+      </p>
+
+      <figure id="fig-24-schematic-msd">
+        <!-- Replace with your actual image path -->
+        <img
+          src="assets/img/fig24-schematic-msd-model.png"
+          alt="Schematic diagram of the SDMX Metadata Structure Definition model."
+          width="760"
+          style="max-width:100%; height:auto; border:0;"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption>Schematic diagram of the SDMX Metadata Structure Definition model</figcaption>
+      </figure>
+
+      <p>
+        A schematic representation of the Metadata Set is shown below.
+      </p>
+
+      <figure id="fig-25-schematic-metadata-set">
+        <!-- Replace with your actual image path -->
+        <img
+          src="assets/img/fig25-schematic-metadata-set.png"
+          alt="Schematic diagram of the SDMX Metadata Set with MSD, Report Structure, Metadata Target and Reported Attributes."
+          width="760"
+          style="max-width:100%; height:auto; border:0;"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption>Schematic diagram of the SDMX Metadata Set</figcaption>
+      </figure>
+
+      <p>
+        The green boxes represent the content of the Metadata Set. The MSD is not a part of the Metadata Set but both the MSD and the Report Structure are identified in the Metadata Set. The Id of the Metadata Attribute is contained in the Reported Attribute thus enabling the structure and content of the Reported Attribute to be validated. The Metadata Target contains the Id of SDMX structural component to which the metadata pertains. In the example the target is the SDMX Category Scheme that represents the DCAT-AP Catalogue.
+      </p>
+
+      <h5>Example MSD</h5>
+      <p>
+        Note that this MSD is not finalised. At the moment is contains the Mandatory and Recommended properties of DCAT-AP, and the extensions added by StatDCAT-AP.
+      </p>
+
+      <figure id="fig-26-metadata-attributes-in-msd">
+        <!-- Replace with actual image path -->
+        <img
+          src="assets/img/fig26-metadata-attributes-in-msd.png"
+          alt="Diagram of the Metadata Attributes in the DCAT-AP MSD, showing top-level DCAT-AP and StatDCAT-AP classes and their child attributes."
+          width="760"
+          style="max-width:100%; height:auto; border:0;"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption>Metadata Attributes in the DCAT-AP MSD</figcaption>
+      </figure>
+
+      <p>
+        Each DCAT-AP class and StatDCAT-AP class are top level Metadata Attributes in the MSD. The properties of the class are the child Metadata Attributes. Additional hierarchies are defined where appropriate (e.g., in DCAT_DATASET the CONTACT_POINT has two child Metadata Attributes).
+      </p>
+      <p>
+        The Metadata Attributes representing the DCAT-AP classes are for grouping purposes which enable the transformation software to determine to which DCAT-AP class the metadata pertains. They have no content themselves but have child Metadata Attributes. The following picture shows some examples of the type of valid content that can be specified.
+      </p>
+
+      <figure id="fig-27-metadata-attribute-specification">
+        <!-- Replace with your actual image path -->
+        <img
+          src="assets/img/fig27-metadata-attribute-specification.png"
+          alt="Examples of Metadata Attribute specification, including content types and occurrence rules."
+          width="760"
+          style="max-width:100%; height:auto; border:0;"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption>Example of Metadata Attribute Specification</figcaption>
+      </figure>
+
+      <p>
+        The examples above show:
+      </p>
+      <ol>
+        <li>DCAT_DISTRIBUTION is used for grouping purposes only and so no actual value is reported in a Metadata Set.</li>
+        <li>accessURL is mandatory if DCAT_DISTRIBUTION information is present; in this case its valid representation is XHTML.</li>
+        <li>Contact Point can occur many times; if this information is available CONTACT_PHONE is optional while CONTACT_EMAIL is mandatory.</li>
+      </ol>
+      <p>
+        Note that a code list may be specified as the valid representation, in which case the value of the reported attribute in the Metadata Set must be a code in the assigned code list. There is no example of this in the Figure 27 above.
+      </p>
+
+      <h5>Example of Metadata Report</h5>
+      <p>
+        The following SDMX Metadata Set Report shows how the DCAT-AP metadata are represented in a Metadata Set structured according to the MSD.
+      </p>
+
+      
+<section id="annex-II-example-metadata-report">
+  <h4>Example of Metadata Report</h4>
+
+  <p>
+    The following SDMX Metadata Set Report shows how the DCAT-AP metadata are represented in a Metadata Set structured according to the MSD.
+  </p>
+
+  <figure id="fig-28-catalogue-metadata">
+    <!-- Replace with actual image -->
+    assets/img/fig28-catalogue-metadata.png
+    <figcaption>SDMX catalogue metadata pertaining to the DCAT-AP Catalogue</figcaption>
+  </figure>
+
+  <figure id="fig-29-category-scheme-metadata">
+    <!-- Replace with actual image -->
+    assets/img/fig29-category-scheme-metadata.png
+    <figcaption>SDMX category scheme metadata pertaining to the DCAT-AP Catalogue</figcaption>
+  </figure>
+
+  <figure id="fig-30-dataset-metadata">
+    <!-- Replace with actual image -->
+    assets/img/fig30-dataset-metadata.png
+    <figcaption>SDMX dataset metadata pertaining to the DCAT-AP Catalogue including StatDCAT-AP extensions to the Dataset.</figcaption>
+  </figure>
+
+  <figure id="fig-31-distribution-metadata">
+    <!-- Replace with actual image -->
+    assets/img/fig31-distribution-metadata.png
+    <figcaption>SDMX distribution metadata pertaining to the DCAT-AP Catalogue including StatDCAT-AP extensions to the Distribution</figcaption>
+  </figure>
+
+  <p>
+    It is possible to create a Metadata Set for any or all of the DCAT-AP classes to be supported by StatDCAT-AP. Therefore, an entire catalogue can be published including all its associated Datasets, Distributions, Category Schemes., and Agents. Alternatively, metadata may be added to an existing Catalogue incrementally.
+  </p>
+</section>
+
+<section id="annex-II-advantages-formats">
+  <h3>Advantages and disadvantages of the two transformation formats</h3>
+
+  <section id="annex-II-sdmx-structure-message">
+    <h4>SDMX Structure Message</h4>
+
+    <strong>Advantages</strong>
+    <ul>
+      <li>Familiar to organisations using SDMX</li>
+      <li>Can be generated easily from an SDMX Registry</li>
+    </ul>
+
+    <strong>Disadvantages</strong>
+    <ul>
+      <li>The XML can be complex and verbose</li>
+      <li>
+        Annotations cannot be
+        <ul>
+          <li>coded (representation is restricted to text and URL)</li>
+          <li>hierarchical (but there is a mechanism to achieve this)</li>
+          <li>validated by SDMX validators (e.g. check that Title is valid)</li>
+          <li>given mandatory and optional status (all Annotations are optional)</li>
+        </ul>
+      </li>
+      <li>Such messages could create unnecessary “noise” when exchanging structural metadata with other organisations if this is the source of the metadata in an SDMX Registry-compliant metadata source</li>
+    </ul>
+
+    <strong>However</strong>
+    <p>
+      It is possible to use the MSD for the Metadata Set option to validate that the content of the structural metadata is complete and that the Annotation metadata is correct (e.g. text representing a coded value can be validated against a code list) and that the correct hierarchy is built in DCAT-AP.
+    </p>
+  </section>
+
+  <section id="annex-II-sdmx-metadata-set-advantages">
+    <h4>SDMX Metadata Set</h4>
+
+    <strong>Advantages</strong>
+    <ul>
+      <li>Simple XML structure</li>
+      <li>
+        Attributes can be:
+        <ul>
+          <li>assigned any type of representation (e.g. coded, text, HTML, Boolean etc.);</li>
+          <li>hierarchical;</li>
+          <li>validated; and</li>
+          <li>assigned mandatory or optional usage status.</li>
+        </ul>
+      </li>
+      <li>The Metadata Set Report can reference any object that can be identified (e.g., Dataflow, Provision Agreement, Category Scheme)</li>
+      <li>Is separate from the structural metadata so does not affect the structural metadata components</li>
+      <li>If present, a Metadata Attribute can be “presentational”, just giving structure to child attributes</li>
+    </ul>
+
+    <strong>Disadvantages</strong>
+    <ul>
+      <li>Not always well understood by SDMX users (may result in some reluctance to use this mechanism)</li>
+      <li>Not widely used</li>
+    </ul>
+  </section>
+</section>
+
+<section id="annex-II-summary-2">
+  <h3>Summary</h3>
+  <p>
+    Whilst an organisation can choose to generate DCAT-AP directly from its own systems, having an intermediary Transformation Mechanism will be of benefit to some organisations. This will be particularly true for organisations already using SDMX.
+  </p>
+  <p>
