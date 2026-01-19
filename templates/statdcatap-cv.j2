@@ -1,10 +1,9 @@
 <section id="controlled-vocs" class="informative">
-  <h2 >Controlled Vocabularies</h2>
+  <h2>Controlled Vocabularies</h2>
 
-<h3 id="requirements-for-controlled-vocabularies">Requirements for controlled vocabularies</h3>
-
-<p>The following is a list of requirements that were identified for the controlled vocabularies to be recommended in this Application Profile. Controlled vocabularies SHOULD:</p>
-
+<h3>Requirements for controlled vocabularies</h3>
+The following is a list of requirements that were identified for the controlled vocabularies to be recommended in this Application Profile.
+Controlled vocabularies SHOULD:
 <ul>
 <li>Be published under an open licence.</li>
 <li>Be operated and/or maintained by an institution of the European Union, by a recognised standards organisation or another trusted organisation.</li>
@@ -14,12 +13,7 @@
 <li>Have terms that are identified by URIs with each URI resolving to documentation about the term.</li>
 <li>Have associated persistence and versioning policies.</li>
 </ul>
-
-<p>These criteria do not intend to define a set of requirements for controlled vocabularies in general; they are only intended to be used for the selection of the controlled vocabularies that are proposed for this Application Profile.</p>
-
-
-
-
+These criteria do not intend to define a set of requirements for controlled vocabularies in general; they are only intended to be used for the selection of the controlled vocabularies that are proposed for this Application Profile.
 
 <h3>Expected usage of controlled vocabularies</h3>
 
@@ -64,50 +58,56 @@ This is to ensure that the provided SHACL representations correspond closely to 
 Stronger enforcements are left for implementations as they have control on actual data exchange.
 </p>
 
+<h3>Controlled vocabularies to be used</h3>
+The tables below show the usage of the codelists with the expected qualification. 
 
+<h4>Properties with controlled vocabularies that MUST be used for the listed properties</h4>
 
-{% include "controlled-vocabularies-to-be-used.j2" ignore missing %}
+<table id="table-cv" class="simple">
+	<thead><tr><th>Property URI</th><th>Used for Class</th><th>Vocabulary name</th><th>Usage note</th></tr></thead>
+	<tbody>
+		<tr><td>dcat:mediaType</td><td><a href="#{{ "Distribution" | urlencode}}">Distribution</a></td><td><a href="http://www.iana.org/assignments/media-types/media-types.xhtml">IANA Media Types</a></td><td></td></tr>
+		<tr><td>dct:accrualPeriodicity</td><td><a href="#{{ "Dataset" | urlencode}}">Dataset</a>,<a href="#{{ "DatasetSeries" | urlencode}}">Dataset Series</a></td><td><a href="http://publications.europa.eu/resource/authority/frequency">EU Vocabularies Frequency Named Authority List</a></td><td></td></tr>
+		<tr><td>dct:format</td><td><a href="#{{ "Distribution" | urlencode}}">Distribution</a>,<a href="#{{ "DataService" | urlencode}}">Data Service </a></td><td><a href="http://publications.europa.eu/resource/authority/file-type">EU Vocabularies File Type Named Authority List</a></td><td></td></tr>
+		<tr><td>dct:language</td><td><a href="#{{ "Catalogue" | urlencode}}">Catalogue</a>,<a href="#{{ "Dataset" | urlencode}}">Dataset</a>, <a href="#{{ "Catalogue Record" | replace(" ","") | urlencode}}">Catalogue Records</a>, <a href="#{{ "Distribution" | urlencode}}">Distribution</a></td><td><a href="http://publications.europa.eu/resource/authority/language">EU Vocabularies Languages Named Authority List</a></td><td></td></tr>
+		<tr><td>adms:status</td><td><a href="#{{ "Distribution" | urlencode}}">Distribution</a></td><td><a href="http://publications.europa.eu/resource/authority/distribution-status">EU Vocabularies Distribution Status</a></td><td></td></tr>
+		<tr><td>dcatap:availability</td><td><a href="#{{ "Distribution" | urlencode}}">Distribution</a></td><td><a href="http://publications.europa.eu/resource/authority/planned-availability">Distribution availability vocabulary</a></td><td>The list of terms for the avalability levels of a dataset distribution in the DCAT-AP  specification.</td></tr>
+		<tr><td>spdx:algorithm</td><td><a href="#{{ "Checksum" | urlencode}}">Checksum</a></td><td><a href="https://spdx.org/rdf/terms/#d4e2129">Checksum algorithm members</a></td><td>The members listed are considered a controlled vocabulary of supported checksum algorithms.</td></tr>
+		<tr><td><a href="#Distribution.compressionformat">compression format</a></td><td><a href="#{{ "Distribution" | urlencode}}">Distribution</a></td><td><a href="http://www.iana.org/assignments/media-types/media-types.xhtml">IANA Media Types</a></td><td>The members listed are considered a controlled vocabulary of supported compression formats.</td></tr>
+		<tr><td><a href="#Distribution.packagingformat">packaging format</a></td><td><a href="#{{ "Distribution" | urlencode}}">Distribution</a></td><td><a href="http://www.iana.org/assignments/media-types/media-types.xhtml">IANA Media Types</a></td><td>The members listed are considered a controlled vocabulary of supported compression formats.</td></tr>
+                
+	</tbody>
+</table>
+<h4>Properties with AT LEAST 1 value from the controlled vocabularies</h4>
 
+<table id="table-cv" class="simple">
+	<thead><tr><th>Property URI</th><th>Used for Class</th><th>Vocabulary name</th><th>Usage note</th></tr></thead>
+	<tbody>
+		<tr><td>dcat:theme</td><td><a href="#{{ "Dataset" | urlencode}}">Dataset</a>, <a href="#{{ "Data Service" | replace(" ","") | urlencode}}">Data Service</a> </td><td><a href="http://publications.europa.eu/resource/authority/data-theme">Dataset Theme Vocabulary</a></td><td>The values to be used for this property are the URIs of the concepts in the vocabulary.</td></tr>
+	</tbody>
+</table>
 
-<h3 id="other-controlled-vocabularies">Other controlled vocabularies</h3>
+<h4>Properties with a RECOMMENDED use of controlled vocabularies</h4>
+<table id="table-cv" class="simple">
+	<thead><tr><th>Property URI</th><th>Used for Class</th><th>Vocabulary name</th><th>Usage note</th></tr></thead>
+	<tbody>
+		<tr><td>dct:type</td><td><a href="#{{ "Agent" | urlencode}}">Agent</a></td><td><a href="http://purl.org/adms/publishertype/1.0">ADMS publisher type</a> vocabulary</td><td> The list of terms in the ADMS publisher type vocabulary is included in the ADMS specification</td></tr>
+		<tr><td>dct:type</td><td><a href="#{{ "Licence Document" | replace(" ","") | urlencode}}">Licence Document</a></td><td><a href="http://purl.org/adms/licencetype/1.0">ADMS licence type vocabulary</a></td><td> The list of terms in the ADMS licence type vocabulary is included in the ADMS specification</td></tr>
+		<tr><td>dct:accessRights</td><td><a href="#{{ "Dataset" | urlencode}}">Dataset</a>, <a href="#{{ "Data Service" | replace(" ","") | urlencode}}">Data Service</a></td><td><a href="http://publications.europa.eu/resource/authority/access-right">Access Rights Named Authority List</td><td>Use one of the following values (:PUBLIC, :RESTRICTED, :NON_PUBLIC).</td></tr>
+	</tbody>
+</table>
 
-<p>In addition to the proposed common vocabularies in <a class="no-sectionRef" href="#controlled-vocabularies-to-be-used"></a>, which are mandatory to ensure minimal interoperability, implementers are encouraged to publish and to use further region or domain-specific vocabularies that are available online. While those may not be recognised by general implementations of the Application Profile, they may serve to increase interoperability across applications in the same region or domain. Examples are the full set of concepts in EuroVoc [[?EUV-EUROVOC]], the CERIF standard vocabularies [[?CERIF-VOCS]], the Dewey Decimal Classification [[?DDC]] and numerous other schemes.</p>
+<h4>Properties with MAY use a controlled vocabularies</h4>
+<table id="table-cv" class="simple">
+	<thead><tr><th>Property URI</th><th>Used for Class</th><th>Vocabulary name</th><th>Usage note</th></tr></thead>
+	<tbody>
+		<tr><td>dct:publisher</td><td><a href="#{{ "Catalogue" | urlencode}}">Catalogue</a>,<a href="#{{ "Dataset" | urlencode}}">Dataset</a>,<a href="#{{ "DatasetSeries" | urlencode}}">Dataset Series</a>,<a href="#{{ "Data Service" | replace(" ","") | urlencode}}">Data Service</a></td><td><a href="http://publications.europa.eu/resource/authority/corporate-body">EU Vocabularies Corporate bodies Named Authority List</a></td><td>The Corporate bodies NAL must be used for European institutions and a small set of international organisations. In case of other types of organisations, national, regional or local vocabularies should be used.</td></tr>
+		<tr><td>dct:spatial</td><td><a href="#{{ "Catalogue" | urlencode}}">Catalogue</a>,<a href="#{{ "Dataset" | urlencode}}">Dataset</a>,<a href="#{{ "DatasetSeries" | urlencode}}">Dataset Series</a></td><td><a href="http://publications.europa.eu/resource/authority/continent/">EU Vocabularies Continents Named Authority List</a>, <a href="http://publications.europa.eu/resource/authority/country">EU Vocabularies Countries Named Authority List</a>, <a href="http://publications.europa.eu/resource/authority/place/">EU Vocabularies Places Named Authority List</a>, <a href="http://sws.geonames.org/">Geonames</a></td><td> The EU Vocabularies Name Authority Lists must be used for continents, countries and places that are in those lists; if a particular location is not in one of the mentioned Named Authority Lists, Geonames URIs must be used.</td></tr>
+<tr><td>dct:type</td><td><a href="#{{ "Dataset" | urlencode}}">Dataset</a></td><td><a href="http://publications.europa.eu/resource/authority/dataset-type">Dataset-type authority table</a></td><td>This list of terms provide types of datasets. Its main scope is to support dataset categorisation of the EU Open Data Portal.</td></tr>
+	</tbody>
+</table>
 
-<p>For GEOspatial metadata, the working group has identified the following additional vocabularies:</p>
-
-<ul>
-<li><p><strong>Geographic identifiers</strong>:</p>
-<ul>
-<li><p><strong>For marine regions: </strong></p>
-<ul>
-<li><p><a href="https://www.marineregions.org/">Marine Regions </a></p></li>
-<li><p><a href="https://www.bodc.ac.uk/resources/vocabularies/seavox/#:~:text=SeaVoX%20Salt%20and%20Fresh%20Water%20Body%20Gazetteer">SeaVoX salt and fresh water body gazetteer</a></p></li>
-</ul></li>
-<li><p><strong>General:</strong></p>
-<ul>
-<li><p><a href="https://www.dbpedia.org/about/">DBpedia for Geographic Placenames</a></p></li>
-<li><p>National gazetteer vocabularies where feasible</p></li>
-<li><p><a href="https://www.bodc.ac.uk/resources/vocabularies/seavox/#:~:text=SeaVoX%20Salt%20and%20Fresh%20Water%20Body%20Gazetteer">SeaVoX salt and fresh water body gazetteer</a> for ‘marine geonames’</p></li>
-</ul></li>
-</ul></li>
-<li><p><strong>Keywords (with controlled vocabularies):</strong></p>
-<ul>
-<li><p><strong>For discipline</strong>: suggested vocabularies are</p>
-<ul>
-<li><p><a href="https://www.eionet.europa.eu/gemet/">General Multilingual Environmental Thesaurus (GEMET)</a></p></li>
-</ul></li>
-<li><p><strong>General: </strong></p>
-<ul>
-<li><p><a href="https://en.wikipedia.org/wiki/Societal_Benefit_Areas"><abbr title="Global Earth Observation System of Systems">GEOSS</abbr> Societal Benefit Areas</a></p></li>
-<li><p><a href="https://www.eionet.europa.eu/gemet/">General Multilingual Environmental Thesaurus (GEMET)</a></p></li>
-<li><p><a href="https://www.bodc.ac.uk/">British Oceanographic Data centre</a></p></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-
-
-
+<h3>Other controlled vocabularies</h3>
+In addition to the proposed common controlled vocabularies, which are mandatory to ensure minimal interoperability, implementers are encouraged to publish and to use further region or domain-specific vocabularies that are available online. While those may not be recognised by general implementations of the Application Profile, they may serve to increase interoperability across applications in the same region or domain. Examples are the full set of concepts in <a href="https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/eurovoc">EuroVoc</a>, <a href="https://dspacecris.eurocris.org/">the CERIF standard vocabularies</a>, <a href="http://www.oclc.org/content/dam/oclc/dewey/versions/print/intro.pdf">the Dewey Decimal Classification</a> and numerous other schemes.
 
 </section>
