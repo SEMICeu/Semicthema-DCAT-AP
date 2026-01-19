@@ -2,45 +2,18 @@
 <h2>High Value Datasets</h2>
 
 <p>
-In light of the growing importance of data, the European Commission has adopted an <href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138">implementing regulation</a> focused on high-value datasets on 21 December 2022 [[HVD]]. 
-The ambition of the High-Value Datasets implementing regulation (HVD IR) is to improve the availability, accessibility, quality and reuse of a selective set of core datasets from the public sector whose re-use is associated with important socio-economic benefits.
-To achieve this the HVD IR sets, among others, requirements on the metadata associated with the disclosed datasets.
+    In light of the growing importance of data, the European Commission has adopted an <href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0138">implementing regulation</a> focused on high-value datasets on 21 December 2022 [[HVD]]. 
+    The ambition of the High-Value Datasets implementing regulation (HVD IR) is to improve the availability, accessibility, quality and reuse of a selective set of core datasets from the public sector whose re-use is associated with important socio-economic benefits.
+    To achieve this the HVD IR sets, among others, requirements on the metadata associated with the disclosed datasets.
 </p>
 <p>
-To foster a common approach on using DCAT-AP metadata to describe Datasets that are in scope of the HVD IR a dedicated DCAT-AP annex DCAT-AP HVD [[DCAT-AP-HVD]] is provided. 
-The requirements expressed in DCAT-AP HVD are additional constraints and usages notes which can be directly applied to StatDCAT-AP 3.0.1.
+    To foster a common approach on using DCAT-AP metadata to describe Datasets that are in scope of the HVD IR a dedicated DCAT-AP annex DCAT-AP HVD [[DCAT-AP-HVD]] is provided. 
+    The requirements expressed in DCAT-AP HVD are additional constraints and usages notes which can be directly applied to StatDCAT-AP 3.0.0.
 </p>
 <p>
-Because StatDCAT-AP is also applicable for datasets that are not within the scope of the HVD IR, the constraints of DCAT-AP HVD are not included in this specification. 
-Implementers of the HVD IR should consult DCAT-AP HVD to check the specific requirements of the HVD IR and the adherence to them.
-However the implementation of the DCAT-AP HVD in the context of a StatDCAT-AP mapping requires to implement additional mapping rules, between the EuroStat theme vocabulary and the MDR data themes vocabulary.
-
-<p>
-A clear mapping between HVD categories and INSPIRE data themes has been early defined by this community during the process of drafting the High-Value Datasets implementing regulation [[HVD]], as illustrated in the figure below:
-</p>
-
-<figure>
-    <a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/mapping-HVD-categories-to-INSPIRE-themes.webp"
-           target="_blank">
-            <img src="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/mapping-HVD-categories-to-INSPIRE-themes.webp"/>
-    </a>
-    <figcaption>Mapping between HVD categories and INSPIRE data themes</figcaption>
-</figure>
-
-<p>
-For this reason, the identification of HVD in the scope of INSPIRE is currently relying on this mapping. No additional generic requirements for tagging these datasets are provisioned, except in the case of Integrated Administration and Control System (IACS) agricultural datasets in the scope of the European Common Agricultural Policy (CAP), mainly represented by the Land Parcel Identification System (LPIS) and the Geospatial Aid application (GSAA) datasets.
-</p>
-
-<p>
-Despite IACS datasets are in the scope of either the Land cover, Land use, Cadastral parcels, Agricultural facilities and/or Area management zones INSPIRE themes, there is a need to further facilitate their discoverability among other datasets belonging to the GEOspatial HVD category (See the Annex of the Implementing Regulation focused on high-value datasets on 21 December 2022 [[HVD]]). Additionally, a need to classify them as Reference parcels or Agricultural parcels as defined in Regulation (EU) No 1306/2013 of the European Parliament and of the Council [[AGRI-POLICY]] and of Regulation (EU) No 1307/2013 of the European Parliament and of the Council [[AGRI-POLICY-FARMERS]], respectively.
-</p>
-
-<p>
-To satisfy these needs, the "INSPIRE Technical guidelines on IACS spatial data sharing. Part 1 - Data discovery" [[IACS]] sets specific requirements and recommendations for describing IACS datasets through the INSPIRE infrastructure.
-</p>
-
-<p>
-The INSPIRE Maintenance and Implementation Group (MIG) has formulated a Good practice on Geospatial High-Value Datasets (HVDs) tagging [[HVD-GOOD-PRACTICE]]. It covers the Datasets tagging in the INSPIRE metadata. This practice has been implemented in the reference XSLT transformation. However, the practice does not cover additional DCAT-AP HVD requirements such as Distribution tagging, Data Service tagging, HVD category, Quality of Service specification or the Data Service contact point. The practice will be further evaluated in the Ad-hoc Subgroup on the Alignment of INSPIRE and High-Value Datasets implementation (MIG Action 2.5) [[A2.5]]. This specification will be duly updated in case additional provisions enter into force in the future.
+    Because StatDCAT-AP is also applicable for datasets that are not within the scope of the HVD IR, the constraints of DCAT-AP HVD are not included in this specification. 
+    Implementers of the HVD IR should consult DCAT-AP HVD to check the specific requirements of the HVD IR and the adherence to them.
+    However the implementation of the DCAT-AP HVD in the context of a StatDCAT-AP mapping requires to implement additional mapping rules, between the EuroStat theme vocabulary and the MDR data themes vocabulary.
 </p>
 
 </section>
