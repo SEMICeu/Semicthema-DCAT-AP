@@ -3,7 +3,7 @@
 {% block respecconfig %}
 
     var respecConfig = {
-      postProcess: [quickreference],
+      postProcess: [quickreference, setupTurtleHighlighting],
       edDraftURI: "{{metadata.navigation.next}}",
       thisVersion: "{{metadata.navigation.self}}",
       prevRecURI: "{{metadata.navigation.prev}}",
