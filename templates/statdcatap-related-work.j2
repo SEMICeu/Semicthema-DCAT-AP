@@ -1,0 +1,212 @@
+<section id="related-work">
+    <h2>Related work</h2>
+
+    <section id="statistical-data-and-metadata-initiatives">
+        <h3>Statistical data and metadata initiatives</h3>
+
+        <section id="eurostat-publications-office-collaboration">
+            <h4>Eurostat and EU Publications Office collaboration</h4>
+            <p>
+                In the context of the European Data (EDP) <a href="https://data.europa.eu">https://data.europa.eu</a>, the Publications Office and Eurostat collaborate on the automated harvesting of metadata from Eurostat into the EDP. To achieve this, a mapping was developed between Eurostat metadata and the EDP metadata representation (a preliminary version of DCAT-AP) <a href="https://ec.europa.eu/eurostat/data/bulkdownload">https://ec.europa.eu/eurostat/data/bulkdownload</a>. <!--The Publications Office is transitioning to align with DCAT-AP. As Eurostat is the largest contributor of datasets to EU ODP, StatDCAT-AP is a joint initiative by Eurostat and the Publications Office to make more high-quality metadata associated with statistical datasets available in the broader context of open data portals.-->
+            </p>
+            <p>
+                The work is supported by Directorate-General for Communications Networks, Content and Technology (DG CONNECT), since the European Data Portal will be one of the key implementers of StatDCAT-AP as the common metadata standard for harmonising descriptions of statistical datasets originating from different countries.
+            </p>
+            <p>
+                The Interoperability Solutions of European Public Administrations (ISA) Programme of the European Commission is, through ISA Action 1.1, the sponsor of the activity.
+            </p>
+            <p class="note">
+                TODO: Update
+            </p>
+        </section>
+
+        <section id="sdmx">
+            <h4>SDMX</h4>
+            <p>
+                SDMX, which stands for Statistical Data and Metadata eXchange is an international initiative that aims at standardising and modernising ("industrialising") the mechanisms and processes for exchanging statistical data and metadata among international organisations and their member countries.
+            </p>
+            <p>
+                SDMX is sponsored by seven international organisations: the Bank for International Settlements (BIS), the European Central Bank (ECB), Eurostat (Statistical Office of the European Union), the International Monetary Fund (IMF), the Organisation for Economic Cooperation and Development (OECD), the United Nations Statistical Division (UNSD), and the World Bank.
+            </p>
+            <p>
+                These organisations are the main players at world and regional levels in the collection of official statistics in a large variety of domains (agriculture statistics, economic and financial statistics, social statistics, environment statistics etc.).
+            </p>
+            <p>
+                The main components of SDMX, which is now recognised as ISO International Standard IS-17369, are presented in <a href="#SDMX-main-components"></a>.
+            </p>
+            <figure id="SDMX-main-components">
+                <a href="html/related-work/SDMX-main-components.png" target="_blank">
+                    <img src="html/related-work/SDMX-main-components.png"/>
+                </a>
+                <figcaption>
+                SDMX Main Components
+                </figcaption>
+            </figure>
+            <p>
+                A schematic view of the information model can be seen in <a href="#SDMX-information-model-schematic-view"></a>.
+            </p>
+            <figure id="SDMX-information-model-schematic-view">
+                <a href="html/related-work/SDMX-information-model-schematic-view.png" target="_blank">
+                    <img src="html/related-work/SDMX-information-model-schematic-view.png"/>
+                </a>
+                <figcaption>
+                SDMX Information Model: Schematic View
+                </figcaption>
+            </figure>
+        </section>
+
+        <section id="esms">
+            <h4>ESMS</h4>
+            <p>
+                The Euro SDMX Metadata Structure (ESMS) [[ESMS]] contains the description and representation of statistical metadata concepts used for documenting statistical datasets and for providing summary information useful for assessing data quality and the production process in general. The broad concepts used are based on SDMX cross-domain concepts as published in the SDMX Glossary <a href="https://sdmx.org/wp-content/uploads/SDMX_Glossary_Version_1_0_February_2016.docx">https://sdmx.org/wp-content/uploads/SDMX_Glossary_Version_1_0_February_2016.docx</a> (last version published in 2016). Its structure (i.e. allowed content) is defined using an SDMX Metadata Structure Definition.
+            </p>
+            <p>
+                The ESMS is addressed to the countries which are part of the European Statistical System and was embedded in a European Recommendation published in 2009 <a href="http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2009:168:0050:0055:EN:PDF">http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2009:168:0050:0055:EN:PDF</a>. The ESMS is addressed to the countries which are part of the European Statistical System and was embedded in a European Recommendation published in 2009 . It is implemented both at Eurostat and at national level: the application of the concepts and sub concepts at European level and at national level is stated in the ESS guidelines.
+            </p>
+            <p>
+                The information to be entered is normally free text, but some coded elements may be introduced in the future: this is indicated in the column "representation" below.
+            </p>
+            <p>
+                The ESMS allows the creation of different output files comprising information related to all the concepts listed or a subset of those concepts. These output files can be used for different purposes (data dissemination, quality reporting, etc.).
+            </p>
+            <p>
+                A fragment of the ESMS specification (release 4, 2014) is shown in <a href="#fragment-of-ESMS"></a>.
+            </p>
+            <figure id="fragment-of-ESMS">
+                <a href="html/related-work/fragment-of-ESMS.png" target="_blank">
+                    <img src="html/related-work/fragment-of-ESMS.png"/>
+                </a>
+                <figcaption>
+                Fragment of ESMS specification
+                </figcaption>
+            </figure>
+            <p>
+                Another standardised metadata structure currently in use is the “ESS Standard Quality Report Structure” (ESQRS). Quality reports are produced and partly disseminated by Eurostat in this format.  Eurostat has also recently introduced a "Single Integrated Metadata Structure" (SIMS), which represents the union of referential metadata attributes coming from ESMS and ESQRS, providing an integrated framework of concepts on quality assessment and more general reference metadata.
+            </p>
+        </section>
+    </section>
+
+    <section id="open-data-standards-and-profiles">
+        <h3>Open Data standards and application profiles</h3>
+
+        <section id="w3c-dcat">
+            <h4>W3C DCAT</h4>
+            <p>
+                The basis for DCAT-AP is the specification of the Data Catalog Vocabulary (DCAT) [[vocab-dcat-3-20240822]]. DCAT was developed in the period from June 2011 through December 2013 by the Government Linked Data Working Group . The specification was published as a W3C Recommendation in January 2014.
+            </p>
+            <p>
+                The abstract describes the specification as follows:
+            </p>
+            <blockquote>
+                <p>
+                    DCAT is an RDF vocabulary designed to facilitate interoperability between data catalogs published on the Web. This document defines the schema and provides examples for its use.
+                </p>
+                <p>
+                    By using DCAT to describe datasets in data catalogs, publishers increase discoverability and enable applications easily to consume metadata from multiple catalogs. It further enables decentralized publishing of catalogs and facilitates federated dataset search across sites. Aggregated DCAT metadata can serve as a manifest file to facilitate digital preservation.
+                </p>
+            </blockquote>
+            <p>
+                The specification defines RDF Classes and Properties in a model that has four main entities:
+            </p>
+            <dl>
+                <dt>
+                    Catalogue (<code>dcat:Catalog</code>):
+                </dt>
+                <dd>
+                    a curated collection of metadata about datasets
+                </dd>
+                <dt>
+                    Catalogue Record (<code>dcat:CatalogRecord</code>):
+                </dt>
+                <dd>
+                    a record in a data catalog, describing a single dataset
+                </dd>
+                <dt>
+                    Dataset (<code>dcat:Dataset</code>):
+                </dt>
+                <dd>
+                    a collection of data, published or curated by a single agent, and available for access or download in one or more formats
+                </dd>
+                <dt>
+                    Distribution (<code>dcat:Distribution</code>):
+                </dt>
+                <dd>
+                    a specific available form of a dataset. Each dataset might be available in different forms, these forms might represent different formats of the dataset or different endpoints. Examples of distributions include a downloadable CSV file, an API or an RSS feed
+                </dd>
+            </dl>
+        </section>
+
+        <section id="dcat-ap">
+            <h4>DCAT-AP for open data portals in Europe</h4>
+            <p>
+                The DCAT Application profile for data portals in Europe (DCAT-AP) is a specification based on W3C's Data Catalogue vocabulary (DCAT) for describing public sector datasets in Europe. Its basic use case is to enable a cross-data portal search for data sets and make public sector data better searchable across borders and sectors. This can be achieved by the exchange of descriptions of data sets among data portals.
+            </p>
+            <p>
+                The specification of the DCAT-AP was a joint initiative of DG CONNECT, the EU Publications Office and the ISA Programme. The specification was elaborated by a multi-disciplinary Working Group with representatives from 16 European Member States, some European Institutions and the United States.
+            </p>
+            <p>
+                The first version (1.0) of the Application Profile was published in September 2013. In 2015, a revised version (1.1) was developed and published in November 2015 with changes based on feedback received from implementers. 
+            </p>
+            <p class="note">
+                TODO: Update
+            </p>
+        </section>
+
+        <section id="geodcat-ap">
+            <h4>GeoDCAT-AP</h4>
+            <p>
+                GeoDCAT-AP is an extension of DCAT-AP for describing geospatial datasets, dataset series, and services. It provides an RDF syntax binding for the union of metadata elements defined in the core profile of ISO 19115:2003 (Geographic information - Metadata) [[ISO-19115]], and those defined in the framework of the INSPIRE Directive. Its basic use case is to make spatial datasets, data series and services searchable on general data portals, thereby making geospatial information better searchable across borders and sectors. This can be achieved by the exchange of descriptions of data sets among data portals.
+            </p>
+            <p>
+                In particular, GeoDCAT-AP intends to:
+            </p>
+            <ul>
+                <li>
+                    •	Provide an RDF syntax binding for the union of the elements in the INSPIRE metadata schema and the core profile of ISO 19115:2003. The guiding design principle is to make the resulting RDF syntax as simple as possible; thereby maximally using existing RDF vocabularies – such as the Dublin Core and DCAT-AP–, and as much as possible avoiding minting new terms. The defined syntax must enable the conversion of metadata records from ISO 19115 / INSPIRE to a harmonised RDF representation. The ability to convert metadata records from RDF to ISO 19115 / INSPIRE is not a requirement.
+                </li>
+                <li>
+                    Formulate recommendations to the Working Group dealing with the revision of the DCAT-AP, to maximally align DCAT-AP and GeoDCAT-AP.
+                </li>
+                <li>
+                    To take into account and refer to alignment of relevant controlled vocabularies (e.g., alignments between <a href="https://www.eionet.europa.eu/gemet/">GEMET</a>, INSPIRE themes [[INSPIRE-THEMES]], EuroVoc [[EUV-EUROVOC]] carried out by the Publications Office of the EU).
+                </li>
+            </ul>
+            <p>
+                The GeoDCAT-AP specification builds upon prior work conducted by the European Commission’s Joint Research Centre in 2014. This work consisted of an alignment exercise between INSPIRE metadata and DCAT-AP (version 1.0) in the framework of ISA Action 1.17 [INSPIRE-DCAT]. The results of this alignment exercise, referred to as INSPIRE+DCAT-AP, are divided in two parts:
+            </p>
+            <ul>
+                <li>
+                    A Core version which defines alignments for the subset of INSPIRE metadata elements supported by DCAT-AP.
+                </li>
+                <li>
+                    An Extended version which defines alignments for all the INSPIRE metadata elements using DCAT-AP and other vocabularies whenever DCAT-AP is not relevant.
+                </li>
+            </ul>
+            <p>
+                GeoDCAT-AP is a joint initiative of the Joint Research Centre (JRC), Unit H.6 (Digital Earth and Reference Data), the Publications Office of the European Union (PO), and the Directorates-General for Informatics (DIGIT, in the context of the ISA Programme) and Communications Networks, Content & Technology (CONNECT) of the European Commission. More than 50 people from 12 EU Member States contributed to the specification in the Working Group or during the public review period.
+            </p>
+            <p>
+                The first version (1.0) of the GeoDCAT-AP was published in December 2015.
+            </p>
+            <p class="note">
+                TODO: Update
+            </p>
+        </section>
+
+        <section id="data-cube-vocabulary">
+            <h4>The Data Cube Vocabulary</h4>
+            <p>
+                The Data Cube Vocabulary is an RDF vocabulary for representing multi-dimensional "data cubes" in RDF.
+            </p>
+            <p>
+                The Data Cube Vocabulary [[vocab-data-cube-20140116]] is organised around the concept of the <code>qb:DataSet</code>, which is defined as a collection of statistical data that corresponds to a defined structure. The concept of a Dataset in DCAT (and DCAT-AP and StatDCAT-AP) is more generally defined as a collection of data. So, the main distinction is that DCAT is concerned with the overall characteristics of a dataset, while the Data Cube Vocabulary is concerned with the structure of the data itself. The specification of the Data Cube Vocabulary mentions the use of Dublin Core and DCAT terms to describe the overall characteristics of Data Cube datasets.
+            </p>
+            <p>
+                The Data Cube vocabulary provides a means to publish multi-dimensional data, such as statistics, on the web in such a way that it can be linked to related data sets and concepts using the W3C RDF (Resource Description Framework) standard. The model underpinning the Data Cube vocabulary builds upon the core of the SDMX Information Model with its concepts of dimensions, attributes and measures described in a data structure definition. The Data Cube vocabulary is a core foundation which supports extension vocabularies to enable publication of other aspects of statistical data flows or other multi-dimensional data sets. The Data Cube Vocabulary also recognises the use of SDMX cross-domain concepts and code lists on which several statistical data and metadata structures are being standardised.
+            </p>
+            <p>
+                The Data Cube vocabulary was published as a Recommendation  by W3C in January 2014.
+            </p>
+        </section>
+    </section>
+</section>
