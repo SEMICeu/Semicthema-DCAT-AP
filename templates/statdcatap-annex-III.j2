@@ -12,8 +12,14 @@
     <details open>
       <summary>SDMX Structure XML (full example)</summary>
       <pre class="xml">&lt;?xml version="1.0" encoding="UTF-8"?&gt;
-&lt;mes:Structure xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns:mes="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:str="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common" xsi:schemaLocation="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
-&lt;mes:Header&gt;
+&lt;mes:Structure xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xmlns:xml="http://www.w3.org/XML/1998/namespace" 
+xmlns:mes="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" 
+xmlns:str="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure" 
+xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common" 
+xsi:schemaLocation="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message 
+https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
+    &lt;mes:Header&gt;
         &lt;mes:ID&gt;IDREF169&lt;/mes:ID&gt;
         &lt;mes:Test&gt;false&lt;/mes:Test&gt;
         &lt;mes:Prepared&gt;2016-05-05T15:11:56&lt;/mes:Prepared&gt;
@@ -21,22 +27,22 @@
         &lt;mes:Receiver id="not_supplied"/&gt;
     &lt;/mes:Header&gt;
     &lt;mes:Structures&gt;
-&lt;str:OrganisationSchemes&gt;</pre>
+        &lt;str:OrganisationSchemes&gt;</pre>
     </details>
 
     <details open>
       <summary>DCAT Agent</summary>
       <pre class="xml">&lt;str:AgencyScheme id="AGENCIES" urn="urn:sdmx:org.sdmx.infomodel.base.AgencyScheme=SDMX:AGENCIES(1.0)" isExternalReference="false" agencyID="SDMX" isFinal="false" version="1.0"&gt;
-&lt;com:Name xml:lang="en"&gt;SDMX Agency Scheme&lt;/com:Name&gt;
-&lt;str:Agency id="ESTAT" urn="urn:sdmx:org.sdmx.infomodel.base.Agency=ESTAT"&gt;
-&lt;com:Name xml:lang="en"&gt;Eurostat&lt;/com:Name&gt;
-&lt;str:Contact&gt;
-&lt;com:Name xml:lang="en"&gt;Dissemination&lt;/com:Name&gt;
-&lt;str:Telephone&gt;+352431034320&lt;/str:Telephone&gt;
-&lt;str:Email&gt;dissemination@ec.europa.eu&lt;/str:Email&gt;
-&lt;/str:Contact&gt;
-&lt;/str:Agency&gt;
-&lt;/str:AgencyScheme&gt;
+    &lt;com:Name xml:lang="en"&gt;SDMX Agency Scheme&lt;/com:Name&gt;
+    &lt;str:Agency id="ESTAT" urn="urn:sdmx:org.sdmx.infomodel.base.Agency=ESTAT"&gt;
+    &lt;com:Name xml:lang="en"&gt;Eurostat&lt;/com:Name&gt;
+    &lt;str:Contact&gt;
+    &lt;com:Name xml:lang="en"&gt;Dissemination&lt;/com:Name&gt;
+    &lt;str:Telephone&gt;+352431034320&lt;/str:Telephone&gt;
+    &lt;str:Email&gt;dissemination@ec.europa.eu&lt;/str:Email&gt;
+    &lt;/str:Contact&gt;
+    &lt;/str:Agency&gt;
+    &lt;/str:AgencyScheme&gt;
 &lt;/str:OrganisationSchemes&gt;
 &lt;str:Dataflows&gt;</pre>
     </details>
@@ -46,56 +52,56 @@
       <pre class="xml">&lt;str:Dataflow id="cens_01neisco" agencyID="ESTAT" version="1.0"&gt;
     &lt;com:Annotations&gt;
         &lt;com:Annotation&gt;
-       &lt;com:AnnotationTitle&gt;http://www.w3.org/ns/dcat#distribution&lt;/com:AnnotationTitle&gt;
-       &lt;com:AnnotationType&gt; http://data.europa.eu/s1n&lt;/com:AnnotationType&gt;
-       &lt;com:AnnotationURL&gt;urn:sdmx:org.sdmx.infomodel.registry.ProvisionAgreement=ESTAT:AT-  NEISCO(1.0)&lt;/com:AnnotationURL&gt;
-      &lt;/com:Annotation&gt;
-  &lt;com:Annotation&gt;
-      &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#keyword&lt;/com:AnnotationTitle&gt;
-      &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;
-      &lt;com:AnnotationText&gt;Population&lt;/com:AnnotationText&gt;
-&lt;/com:Annotation&gt;
-&lt;com:Annotation&gt;
-      &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#keyword&lt;/com:AnnotationTitle&gt;
-     &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;
-     &lt;com:AnnotationText&gt;Austria&lt;/com:AnnotationText&gt;
-&lt;/com:Annotation&gt;
-&lt;com:Annotation&gt;
-     &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#keyword&lt;/com:AnnotationTitle&gt;
-    &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;
-    &lt;com:AnnotationText&gt;Census&lt;/com:AnnotationText&gt;
-&lt;/com:Annotation&gt;
-&lt;com:Annotation&gt;
-     &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#theme&lt;/com:AnnotationTitle&gt;
-     &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;     &lt;com:AnnotationURL&gt;urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).SOC&lt;/com:AnnotationURL&gt;
-&lt;/com:Annotation&gt;
-&lt;com:Annotation&gt;
-      &lt;com:AnnotationTitle&gt;stat:numSeries&lt;/com:AnnotationTitle&gt;
-      &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;
-      &lt;com:AnnotationText&gt;106850&lt;/com:AnnotationText&gt;
-&lt;/com:Annotation&gt;
-&lt;com:Annotation&gt;
-      &lt;com:AnnotationTitle&gt;stat:statUnitMeasure&lt;/com:AnnotationTitle&gt;
-      &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;
-      &lt;com:AnnotationURL&gt;http://example.com/measures/percentage&lt;/com:AnnotationURL&gt;
-&lt;/com:Annotation&gt;
-&lt;com:Annotation&gt;
-      &lt;com:AnnotationTitle&gt;dqv:hasQualityAnnotation&lt;/com:AnnotationTitle&gt;
-      &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;
-      &lt;com:AnnotationURL&gt;http://qualifications.org/QualityCertificate1&lt;/com:AnnotationURL&gt;
-&lt;/com:Annotation&gt;
-&lt;com:Annotation&gt;
-      &lt;com:AnnotationTitle&gt;oa:hasBody&lt;/com:AnnotationTitle&gt;
-      &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;
-      &lt;com:AnnotationURL&gt;http://qualifications.org/QualityCertificate1/body&lt;/com:AnnotationURL&gt;
-&lt;/com:Annotation&gt;
+            &lt;com:AnnotationTitle&gt;http://www.w3.org/ns/dcat#distribution&lt;/com:AnnotationTitle&gt;
+            &lt;com:AnnotationType&gt; http://data.europa.eu/s1n&lt;/com:AnnotationType&gt;
+            &lt;com:AnnotationURL&gt;urn:sdmx:org.sdmx.infomodel.registry.ProvisionAgreement=ESTAT:AT-  NEISCO(1.0)&lt;/com:AnnotationURL&gt;
+        &lt;/com:Annotation&gt;
+    &lt;com:Annotation&gt;
+        &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#keyword&lt;/com:AnnotationTitle&gt;
+        &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;
+        &lt;com:AnnotationText&gt;Population&lt;/com:AnnotationText&gt;
+    &lt;/com:Annotation&gt;
+    &lt;com:Annotation&gt;
+        &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#keyword&lt;/com:AnnotationTitle&gt;
+        &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;
+        &lt;com:AnnotationText&gt;Austria&lt;/com:AnnotationText&gt;
+    &lt;/com:Annotation&gt;
+    &lt;com:Annotation&gt;
+        &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#keyword&lt;/com:AnnotationTitle&gt;
+        &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;
+        &lt;com:AnnotationText&gt;Census&lt;/com:AnnotationText&gt;
+    &lt;/com:Annotation&gt;
+    &lt;com:Annotation&gt;
+        &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#theme&lt;/com:AnnotationTitle&gt;
+        &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;     &lt;com:AnnotationURL&gt;urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).SOC&lt;/com:AnnotationURL&gt;
+    &lt;/com:Annotation&gt;
+    &lt;com:Annotation&gt;
+        &lt;com:AnnotationTitle&gt;stat:numSeries&lt;/com:AnnotationTitle&gt;
+        &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;
+        &lt;com:AnnotationText&gt;106850&lt;/com:AnnotationText&gt;
+    &lt;/com:Annotation&gt;
+    &lt;com:Annotation&gt;
+        &lt;com:AnnotationTitle&gt;stat:statUnitMeasure&lt;/com:AnnotationTitle&gt;
+        &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;
+        &lt;com:AnnotationURL&gt;http://example.com/measures/percentage&lt;/com:AnnotationURL&gt;
+    &lt;/com:Annotation&gt;
+    &lt;com:Annotation&gt;
+        &lt;com:AnnotationTitle&gt;dqv:hasQualityAnnotation&lt;/com:AnnotationTitle&gt;
+        &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;
+        &lt;com:AnnotationURL&gt;http://qualifications.org/QualityCertificate1&lt;/com:AnnotationURL&gt;
+    &lt;/com:Annotation&gt;
+    &lt;com:Annotation&gt;
+        &lt;com:AnnotationTitle&gt;oa:hasBody&lt;/com:AnnotationTitle&gt;
+        &lt;com:AnnotationType&gt; http://data.europa.eu/s1n &lt;/com:AnnotationType&gt;
+        &lt;com:AnnotationURL&gt;http://qualifications.org/QualityCertificate1/body&lt;/com:AnnotationURL&gt;
+    &lt;/com:Annotation&gt;
 &lt;/com:Annotations&gt;
- &lt;com:Name xml:lang="de"&gt;Bevölkerung im Alter zwischen 15 und 74 Jahren nach Geschlecht, Altersklasse, erreichtes Bildungsniveau (ISCED 1997) und Beruf (ISCO-88)&lt;/com:Name&gt;
-  &lt;com:Name xml:lang="fr"&gt;Population âgée de 15 à 74 ans, par sexe, groupe d'âge, niveau d'instruction (ISCED 1997) et profession (CITP-88)&lt;/com:Name&gt;
-  &lt;com:Name xml:lang="en"&gt;Population by education and occupation&lt;/com:Name&gt;
+&lt;com:Name xml:lang="de"&gt;Bevölkerung im Alter zwischen 15 und 74 Jahren nach Geschlecht, Altersklasse, erreichtes Bildungsniveau (ISCED 1997) und Beruf (ISCO-88)&lt;/com:Name&gt;
+&lt;com:Name xml:lang="fr"&gt;Population âgée de 15 à 74 ans, par sexe, groupe d'âge, niveau d'instruction (ISCED 1997) et profession (CITP-88)&lt;/com:Name&gt;
+&lt;com:Name xml:lang="en"&gt;Population by education and occupation&lt;/com:Name&gt;
 &lt;com:Description xml:lang="en"&gt;Population aged 15-74 by sex, age group, educational attainment (ISCED 1997) and occupation (ISCO 1988)&lt;/com:Description&gt;
 &lt;str:Structure&gt;
-&lt;Ref id="CENS_01_NEISCO" package="datastructure" class="DataStructure" agencyID="ESTAT" version="1.0"/&gt;
+    &lt;Ref id="CENS_01_NEISCO" package="datastructure" class="DataStructure" agencyID="ESTAT" version="1.0"/&gt;
 &lt;/str:Structure&gt;
 &lt;/str:Dataflow&gt;</pre>
     </details>
