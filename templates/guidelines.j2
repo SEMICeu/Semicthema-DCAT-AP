@@ -5,7 +5,7 @@
 The introduction of Data Services as first class citizens in DCAT 2.0 raised questions about the usage of Data Services and Distributions. This section provides a guideline for publishers what to consider as a Distribution and what as a Data Service.
 </p><p>
 
-A first distinction between distributions and data services is their dependency on a dataset for their existence. A distribution cannot exist without its dataset. It is a specific representation of a dataset (cfr definition W3C <a href="https://w3c.github.io/dxwg/dcat/#Class:Distribution">Distribution</a>). Whereas a data service is an entity in its own right. It provides access to datasets or it provides data processing functions. The independence also holds between the distributions of a dataset, and the data service which provides access to that dataset. The distributions are not required to be the result of the data service operations. However, they may.
+A first distinction between distributions and data services is their dependency on a dataset for their existence. A distribution cannot exist without its dataset. It is a specific representation of a dataset (cfr definition W3C <a href="https://www.w3.org/TR/vocab-dcat-3/#Class:Distribution">Distribution</a>). Whereas a data service is an entity in its own right. It provides access to datasets or it provides data processing functions. The independence also holds between the distributions of a dataset, and the data service which provides access to that dataset. The distributions are not required to be the result of the data service operations. However, they may.
 
 </p><p>
 Many of the properties of distributions are file oriented (downloadURL, format, byte size, checksum, modification date, ...). The relevance of this information is reduced for data services, related information is present in a very different form and thus under different terminology. For instance, data services do and can provide format transformations, language transformations and schema transformations on request. Also the handling of trust is different. While tampering of downloadable content is detected by e.g. checksums, data services create often a trusted channel using security measures such as authentication and encryption. This reduces the need for additional trust checks on the data.
@@ -74,8 +74,8 @@ Therefore the DCAT-AP working group has decided to retract the notion of a Datas
 Profile builders may reintroduce this notion when they want to express specific constraints for that usage scope.
 <p/>
 In case the connection is very strong or the result of an automated process, versioning terminology is a natural way to express the connection between the Datasets in the Dataset Series collection.
-For guidelines on expressing versioning information in DCAT-AP, consult the <a href="https://w3c.github.io/dxwg/dcat/#version-history">DCAT guidelines on versioning</a>.
-As versioning is not always the most appropriate terminology, DCAT introduces properties <a href="https://w3c.github.io/dxwg/dcat/#ex-dataset-series-containment">(e.g. next, previous, inSeries, last, etc.)</a> to interconnect the Dataset Series with its members and among the members themselves. 
+For guidelines on expressing versioning information in DCAT-AP, consult the <a href="https://www.w3.org/TR/vocab-dcat-3/#version-history">DCAT guidelines on versioning</a>.
+As versioning is not always the most appropriate terminology, DCAT introduces properties <a href="https://www.w3.org/TR/vocab-dcat-3/#ex-dataset-series-containment">(e.g. next, previous, inSeries, last, etc.)</a> to interconnect the Dataset Series with its members and among the members themselves. 
 It is recommended to use always these properties in combination with Dataset Series, and versioning when appropriate.
 <p/>
 The membership in a Dataset Series may influence the (descriptive) metadata to highlight differences from other Datasets in the collection. 
