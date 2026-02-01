@@ -107,7 +107,7 @@ In short these are:
 In practice, multiple identifiers may have been assigned to a Dataset. 
 It is recommended to select a master identifier and use this one to implement the HVD IR. 
 In general, harvesters and portals are advised to use and promote this master identifier as the identifier for the HVD Dataset. 
-In addition it is recommended to augment the list of  <a href="https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.otheridentifier">other identifiers</a> with the encountered identifiers. 
+In addition it is recommended to augment the list of  <a href="https://semiceu.github.io/DCAT-AP/releases/3.0.1/#Dataset.otheridentifier">other identifiers</a> with the encountered identifiers. 
 These identifier processing recommendations are made to ensure that the information in usages like the HVD reporting (i.e. a reference to a dataset) is with the published metadata on data portals. 
 
 
@@ -144,7 +144,7 @@ That means that a Data Service has a PURI and that its endpoint URL is persisten
 
 DCAT-AP does not impose persistent identification of an endpoint URL. 
 It, however, expects a life-cycle management of the API through metadata. 
-For that, DCAT-AP recommends to follow the DCAT guidelines on <a href="https://w3c.github.io/dxwg/dcat/#life-cycle">Resource life-cycle</a>.
+For that, DCAT-AP recommends to follow the DCAT guidelines on <a href="https://www.w3.org/TR/vocab-dcat-3/#life-cycle">Resource life-cycle</a>.
 </p><p>
 For example, consider an API which is at the end of its lifecycle. 
 According to DCAT(-AP), the PURI of the Data Service could get the status ‘deprecated’ and the endpoint URL could be made void when it is taken offline. 
@@ -172,7 +172,7 @@ The information should be provided in machine and human readable format, using a
 Furthermore, it should be possible to investigate whether the legal conditions are equal or more permissive than the reference CC-BY 4.0. 
 
 </p><p>
-Despite these strong requirements, the HVD IR does not alter the recommendations and practice of expressing <a href="https://semiceu.github.io/DCAT-AP/releases/3.0.0/#legal-information">legal information in DCAT-AP</a>. 
+Despite these strong requirements, the HVD IR does not alter the recommendations and practice of expressing <a href="https://semiceu.github.io/DCAT-AP/releases/3.0.1/#legal-information">legal information in DCAT-AP</a>. 
 The HVD requirements do extend or precise how the legal information technically should be provided. 
 
 In the DCAT-AP legal information corresponds to licences and as well to rights expressions. 
@@ -214,8 +214,8 @@ In order of preference
 <li>use properties that express a strong equality: <code>skos:exactMatch</code> or <code>owl:sameAs</code> </li>
 <li>use properties that express a permissiveness relation: <code>skos:broadMatch</code> or <code>skos:narrowMatch</code> </li>
 </ul>
-The use of properties that express a weak(er) equality, e.g.<code>skos:closeMatch</code> or <code>rdfs:seeAlso</code> is not recommended; they should only be used as last resort. 
-If non of the first two approaches could be used, then sharing  matching information using these weaker properties may still assist the assessment. 
+The use of properties that express a weak(er) equality, e.g. <code>skos:closeMatch</code> or <code>rdfs:seeAlso</code> is not recommended; they should only be used as last resort. 
+If none of the first two approaches could be used, then sharing  matching information using these weaker properties may still assist the assessment. 
 But the decision on compliance with the HVD IR is then left to the interpretation by the European Commission. 
 
 </p><p>
@@ -233,8 +233,8 @@ From the definition of the <a href="https://www.w3.org/TR/skos-reference/#semant
 &lt;http://publications.europa.eu/resource/authority/licence/CC_BY_4_0&gt; skos:broadMatch &lt;https://data.exampleMS.gov/resource/FreeAndOpen&gt;.
   </pre>
 </aside>
-Because skos:closeMatch is an indication that one concept is  marginally more general or more precise than the other, it cannot be used to indicate the level op permissiveness.
-As described above skos:exactMatch should be used preferably.
+Because <code>skos:closeMatch</code> is an indication that one concept is  marginally more general or more precise than the other, it cannot be used to indicate the level op permissiveness.
+As described above <code>skos:exactMatch</code> should be used preferably.
 
 <h3 id="c6">Contact Point</h3>
 <p>
