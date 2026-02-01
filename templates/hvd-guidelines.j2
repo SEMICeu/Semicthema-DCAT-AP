@@ -187,16 +187,16 @@ For instance, if a publisher provides licence information referring to a licence
 The decision trees in the figures allow to assess whether or not additional effort has to be performed.
 
 <figure id="flow-licences">
-   <a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/flow-licenses.png"
+   <a href="html/flow-licenses.png"
            target="_blank">
-            <img src="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/flow-licenses.png"/>
+            <img src="html/flow-licenses.png"/>
    </a>
   <figcaption>The decision tree for licence information.</figcaption>
 </figure>
 <figure id="flow-rights">
-   <a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/flow-rights.png"
+   <a href="html/flow-rights.png"
            target="_blank">
-            <img src="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/flow-rights.png"/>
+            <img src="html/flow-rights.png"/>
    </a>
   <figcaption>The continuation of the decision tree focussing on rights information.</figcaption>
 </figure>
@@ -225,14 +225,8 @@ In accordance to the hierarchy relationship of SKOS in which the most generic co
 From the definition of the <a href="https://www.w3.org/TR/skos-reference/#semantic-relations">SKOS relations</a> and the definition of the corresponding 
 <a href="https://www.w3.org/TR/skos-reference/#mapping">SKOS mapping relations</a>, a MS specific licence will be expressed as follows as more permissive than CC-BY-4.0.
 
-<aside class="example" title="Encoding a more permissive licence than CC-BY-4.0">
-  <pre class="turtle">
-&lt;https://data.exampleMS.gov/resource/FreeAndOpen&gt; a dct:LicenseDocument .
+<div class="h3 examples" id="example-hvd-licences">Encoding a more permissive licence than CC-BY-4.0</div>
 
-&lt;https://data.exampleMS.gov/resource/FreeAndOpen&gt;                    skos:narrowMatch &lt;http://publications.europa.eu/resource/authority/licence/CC_BY_4_0&gt;.
-&lt;http://publications.europa.eu/resource/authority/licence/CC_BY_4_0&gt; skos:broadMatch &lt;https://data.exampleMS.gov/resource/FreeAndOpen&gt;.
-  </pre>
-</aside>
 Because <code>skos:closeMatch</code> is an indication that one concept is  marginally more general or more precise than the other, it cannot be used to indicate the level op permissiveness.
 As described above <code>skos:exactMatch</code> should be used preferably.
 
