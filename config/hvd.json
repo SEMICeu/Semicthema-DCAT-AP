@@ -23,7 +23,8 @@
   ],
   "toolchainversion" : "3",
   "documentconfig": {
-    "editorDocumentroot-old" : "https://semiceu.github.io/uri.semic.eu-generated/DCAT-AP/drafts/3.0.1-hvd/"
+    "editorDocumentroot-old" : "https://semiceu.github.io/uri.semic.eu-generated/DCAT-AP/drafts/3.0.1-hvd/",
+    "statuslabel" : "SEMIC Draft"
   }
 }
 ]
