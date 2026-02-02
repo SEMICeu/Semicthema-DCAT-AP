@@ -5,6 +5,8 @@ This Changelog provides an overview of the changes incorporated in DCAT-AP HVD 3
 # **Editorial Changes**  
   
 - Resolve spelling mistakes.
+- Dark mode support.
+- Change overview to SVG.
   
 # **Adaptations to the Different Sections**  
    
@@ -12,7 +14,7 @@ This Changelog provides an overview of the changes incorporated in DCAT-AP HVD 3
   
 - Add Dataset `title` and `description` attributes, as they are required for the HVD reporting.
 - Add Distribution `downloadURL`, which is mandatory for HVD bulk downloads for the HVD reporting.
-- Add LicenceDocument `as permissive as` and `more permissive than` properties for mapping to the EU Vocabularies Licences NAL
+- Add LicenceDocument `as permissive as` and `more permissive than` properties for mapping to the EU Vocabularies Licences NAL, add the NAL to Controlled Vocabularies
   
 ## **Detailed Issue Feedback**  
   
