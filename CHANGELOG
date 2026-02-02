@@ -1,9 +1,0 @@
-01-01-2026
-  - start DCAT-AP HVD 3.0.1
-10-03-2023
-  - initialize the DCAT-AP Annex for High Value Datasets
-
-29-04-2024
-  - align with DCAT-AP 3: add Dataset Series
-  - bug fix: foaf:Page > foaf:page
-  - bug fix: missing definition skos:Concept
