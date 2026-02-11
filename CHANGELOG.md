@@ -18,10 +18,11 @@ This changelog provides an overview of the changes incorporated in GeoDCAT-AP 3.
 
 ## **Data model adaptations**
 
-- Added `geodcatap:purpose` property [#154](https://github.com/SEMICeu/GeoDCAT-AP/issues/154)
+- Added `geodcatap:purpose` property [#154](https://github.com/SEMICeu/GeoDCAT-AP/issues/154) to Dataset, Dataset Series and Data Service
 - Added Attribution usage note [#143](https://github.com/SEMICeu/GeoDCAT-AP/issues/143)
 - Added proper support for Conformity and data quality pattern [#146](https://github.com/SEMICeu/GeoDCAT-AP/issues/146)
 - Removed `dct:created` from CatalogueRecord [#151](https://github.com/SEMICeu/GeoDCAT-AP/issues/151)
+- Removed INSPIRE Maintenance Frequency code list [#153](https://github.com/SEMICeu/GeoDCAT-AP/issues/153)
 
 # **Alignment with DCAT-AP 3.0.1**
 - Updated Maintenance information section [#56](https://github.com/SEMICeu/GeoDCAT-AP/issues/56), [#153](https://github.com/SEMICeu/GeoDCAT-AP/issues/153) and removed the INSPIRE Maintenance Frequency controlled vocabulary as the EU Vocabularies Frequency NAL is mandatory and fully covers the INSPIRE one
