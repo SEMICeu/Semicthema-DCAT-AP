@@ -15,6 +15,7 @@ This changelog provides an overview of the changes incorporated in GeoDCAT-AP 3.
 - Support for HVD [#136](https://github.com/SEMICeu/GeoDCAT-AP/issues/136)
 - Inconsistent `cnt:` prefix [#149](https://github.com/SEMICeu/GeoDCAT-AP/issues/149)
 - `accessRights` usage note clarification [#150](https://github.com/SEMICeu/GeoDCAT-AP/issues/150)
+- Change ADMS-AP spec link [#157](https://github.com/SEMICeu/GeoDCAT-AP/issues/157)
 
 ## **Data model adaptations**
 
@@ -27,7 +28,7 @@ This changelog provides an overview of the changes incorporated in GeoDCAT-AP 3.
 # **Alignment with DCAT-AP 3.0.1**
 - Updated Maintenance information section [#56](https://github.com/SEMICeu/GeoDCAT-AP/issues/56), [#153](https://github.com/SEMICeu/GeoDCAT-AP/issues/153) and removed the INSPIRE Maintenance Frequency controlled vocabulary as the EU Vocabularies Frequency NAL is mandatory and fully covers the INSPIRE one
 - Aligned `accessRights` CV usage [#84](https://github.com/SEMICeu/GeoDCAT-AP/issues/84)
-- 
+- Media Type and Media Type or Extent are now supportive entities instead of Datatypes [#155](https://github.com/SEMICeu/GeoDCAT-AP/issues/155)
 
 # **Alignment with INSPIRE**
 - Mentioned the INSPIRE HVD tagging good practice, its implementation in the XSLT, and its limitations in the HVD section
