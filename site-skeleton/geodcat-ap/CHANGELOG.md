@@ -44,5 +44,4 @@ This changelog provides an overview of the changes incorporated in GeoDCAT-AP 3.
 These are issues that point out editorial improvements.
 
 - Changed link from DCAT-AP HVD 2.2.0 to 3.0.0 in the Legal section
-- Added `prov:Plan` and properties supporting Conformity specification [#146](https://github.com/SEMICeu/GeoDCAT-AP/issues/146)
-- Made Media Type and Media Type or Extent usage consistent with DCAT-AP [#155](https://github.com/SEMICeu/GeoDCAT-AP/issues/155)
+- Fixed DataService example to use `geodcatap:referenceSystem` [#166](https://github.com/SEMICeu/GeoDCAT-AP/issues/166)
