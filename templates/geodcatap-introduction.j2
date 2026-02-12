@@ -14,9 +14,9 @@
 
 <p>Studies previously conducted on behalf of the European Commission (e.g., [[Vickery]]) shed light on the importance of having data findable and available in machine readable format in order to stimulate its reuse. This vision led to several legislative actions to reduce barriers and promote data sharing, such as the Open Data Directive [[OPENDATA-DIR]], which turned out to be a driving force towards a more transparent and fair access to government data.</p>
 
-<p>With this regard, the wide range of (open) data portals developed by European public administrations is the result of this mission. These Web-based interfaces allow access to data by providing users means to explore a catalogue of datasets. To facilitate the sharing, discovery and re-use of the data beyond the (open) data portal, common agreements for the exchange of catalogues of datasets are needed. These interoperability agreements enable to connect (open) data catalogues into a pan-european catalogue of datasets.</p>
+<p>With this regard, the wide range of (open) data portals developed by European public administrations is the result of this mission. These Web-based interfaces allow access to data by providing users means to explore a catalogue of datasets. To facilitate the sharing, discovery and re-use of the data beyond the (open) data portal, common agreements for the exchange of catalogues of datasets are needed. These interoperability agreements enable to connect (open) data catalogues into a pan-European catalogue of datasets.</p>
 
-<p>The DCAT Application Profile specifies the generic agreements for (open) data portals operated by public administrations in Europe. This specification extends DCAT-AP with additional requirements for describing geospatial data.</p>
+<p>DCAT-AP specifies the generic agreements for (open) data portals operated by public administrations in Europe. This specification extends DCAT-AP with additional requirements for describing geospatial data.</p>
 
 <p>The current document is the result of the major semantic change release process described in the Change and Release Management Policy for DCAT-AP [[DCAT-AP-CRMP]] and was built starting from GeoDCAT-AP version 2.0.0 [[GeoDCAT-AP-20201223]], with the purpose of aligning it with DCAT-AP version 3.x.x [[DCAT-AP-3]] and with version 2.2.0 of the INSPIRE Metadata Technical Guidelines for the implementation of INSPIRE dataset and service metadata based on ISO/TS 19139:2007 [[INSPIRE-MD]].</p>
 
@@ -26,26 +26,26 @@
 
 <section id="scope-of-the-revision">
 
-<h3>Scope of the Application Profile</h3>
+<h3>Scope of the application profile</h3>
 
 <p>The objective of this work is to produce an updated release of GeoDCAT-AP based on requests for change coming from real-world implementations of the specification and an alignment with [[DCAT-AP-3]] and [[INSPIRE-MD]].</p> 
 
-<p>As [[[DCAT-AP-3]]], the Application Profile specified in this document is based on the specification of the <strong>Data Catalog Vocabulary</strong> (DCAT). DCAT is originally developed under the responsibility of the Government Linked Data Working Group [[GLD]] at W3C, and was significantly revised in 2020 by the W3C Dataset Exchange Working Group [[DXWG]]. DCAT is an RDF [[RDF11-CONCEPTS]] vocabulary designed to facilitate interoperability between data catalogues published on the Web.
+<p>As [[[DCAT-AP-3]]], the application profile specified in this document is based on the specification of the <strong>Data Catalog Vocabulary</strong> (DCAT). DCAT is originally developed under the responsibility of the Government Linked Data Working Group [[GLD]] at W3C, and was significantly revised in 2020 by the W3C Dataset Exchange Working Group [[DXWG]]. DCAT is an RDF [[RDF11-CONCEPTS]] vocabulary designed to facilitate interoperability between data catalogues published on the Web.
 </p> 
 
 <p>The objective of this work is to produce an extension of [[DCAT-AP-3]] based on numerous requests for change coming from real-world implementations of the specification listed on the <a href="https://github.com/SEMICeu/geoDCAT-AP/issues/">GitHub issues section</a> since the previous release [[GeoDCAT-AP-20201223]]. For that purpose the [[DCAT-AP-3]] specification is extended with improved definitions, usage notes and usage constraints such as cardinalities for properties and the usage of controlled vocabularies. Additional classes and properties are re-used or introduced where necessary.
 </p>
 
-<p>The work does not cover implementation issues like mechanisms for exchange of data and expected behaviour of systems implementing the Application Profile other than what is defined in the Conformance Statement in section [[[#conformance]]].
+<p>The work does not cover implementation issues like mechanisms for exchange of data and expected behaviour of systems implementing the application profile other than what is defined in the Conformance Statement in section [[[#conformance]]].
 {#The section [[[#validation-of-dcat-ap]]] provides SHACL templates and references to the Interoperability Testbed tool for validating a catalogue for compliance with DCAT-AP.#}
 </p>
 
-<p>The Application Profile is intended to facilitate data exchange and therefore the classes and properties defined in this document are only relevant for the data to be exchanged; there are no requirements for communicating systems to implement specific technical environments. The only requirement is that the systems can export and import data in RDF in conformance with this Application Profile.
+<p>The application profile is intended to facilitate data exchange and therefore the classes and properties defined in this document are only relevant for the data to be exchanged; there are no requirements for communicating systems to implement specific technical environments. The only requirement is that the systems can export and import data in RDF in conformance with this application profile.
 </p> 
 
-<p>As mentioned in the context, the prime objective of the Application Profile is to enhance data findability and promote reusability. 
+<p>As mentioned in the context, the prime objective of the application profile is to enhance data findability and promote reusability. 
 To achieve this goal, datasets should be coherently documented. 
-To enable this, the Application Profile considers several essential aspects, including among others:
+To enable this, the application profile considers several essential aspects, including among others:
 <ul>
 	<li>Understanding the data or service structure, and how to get access to the data</li>
 	<li>Information on scope or purpose of the data</li>
@@ -67,7 +67,7 @@ Therefore, to overcome these hurdles, the European Commission invested in polici
 
 <p>Interoperable Europe, within its mission to stimulate the data interoperability in Europe, manages this specification on the metadata agreements for sharing dataset descriptions between data portals. 
 The governance is taken care by the SEMIC action within Interoperable Europe. 
-Initially, the scope of the specification was the exchange between Open Data Portals in Europe.
+Initially, the scope of the specification was the exchange between open data portals in Europe.
 Although this is still at the core of the specification, DCAT-AP is not limited to publicly accessible Open Data, but can be applied to any kind of datasets.
 In the past decade, DCAT-AP has grown from a single specification to a whole ecosystem of related and interconnected specifications.
 </p>
