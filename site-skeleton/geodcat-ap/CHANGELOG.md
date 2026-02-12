@@ -24,7 +24,7 @@ This changelog provides an overview of the changes incorporated in GeoDCAT-AP 3.
 
 - Added `geodcatap:purpose` property [#154](https://github.com/SEMICeu/GeoDCAT-AP/issues/154) to Dataset, Dataset Series and Data Service
 - Added Attribution usage note [#143](https://github.com/SEMICeu/GeoDCAT-AP/issues/143)
-- Added proper support for Conformity and data quality pattern [#146](https://github.com/SEMICeu/GeoDCAT-AP/issues/146)
+- Added proper support for Conformity and data quality pattern [#146](https://github.com/SEMICeu/GeoDCAT-AP/issues/146). This includes adding: `Entity`: `degree of conformity`, `description`, `qualified association`, `TestPlan`: `was derived from`, `Association`: `had plan`.
 - Removed `dct:created` from CatalogueRecord [#151](https://github.com/SEMICeu/GeoDCAT-AP/issues/151)
 - Removed INSPIRE Maintenance Frequency code list [#153](https://github.com/SEMICeu/GeoDCAT-AP/issues/153)
 - Changed `geodcatap:referenceSystem` range to `skos:Concept` [#170](https://github.com/SEMICeu/GeoDCAT-AP/issues/170)
