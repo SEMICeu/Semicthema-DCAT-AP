@@ -17,6 +17,7 @@ This changelog provides an overview of the changes incorporated in GeoDCAT-AP 3.
 - `accessRights` usage note clarification [#150](https://github.com/SEMICeu/GeoDCAT-AP/issues/150)
 - Change ADMS-AP spec link [#157](https://github.com/SEMICeu/GeoDCAT-AP/issues/157)
 - Removed duplicate paragraph in Scope of this AP [#159](https://github.com/SEMICeu/GeoDCAT-AP/issues/159)
+- Fixed chapter number in reference to controlled vocabularies [#161](https://github.com/SEMICeu/GeoDCAT-AP/issues/161)
 
 ## **Data model adaptations**
 
