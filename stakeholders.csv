@@ -1,10 +1,8 @@
 Voornaam;Naam;Affiliatie;E-mail;Website;DCAT-AP;
 Jitse;De Cock;PwC EU Services;;;E;
 Bert;Van Nuffelen;Digitaal Vlaanderen;bert.vannuffelen@vlaanderen.be;;E;
-Jakub;Klímek;CUIT;jakub@cuit.cz;;E;
-Jordi;Escriu;JRC;;;E;
-SEMIC team;;;;https://joinup.ec.europa.eu/collection/semic-support-centre;A;
-Age;Sild ;;;;C;
+Jakub;Klímek;CUIT;jakub@cuit.cz;;A;
+Jordi;Escriu;JRC;;;E;Age;Sild ;;;;C;
 Andreas;Kuckartz;;;;C;
 Aniko;Gerencser ;;;;C;
 Anja;Litka ;;;;C;
