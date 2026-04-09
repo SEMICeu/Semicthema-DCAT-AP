@@ -25,5 +25,32 @@
   "documentconfig": {
         "statuslabel" : "SEMIC Recommendation"
   }
+},
+{
+  "name": "adms-draft",
+  "type": "voc",
+  "eap": "ADMS-voc.eap",
+  "diagram": "ADMS-voc",
+  "publication-state": "https://www.w3.org/2023/Process-20231103/#RecsW3C",
+  "publication-date": "2026-04-09",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "contributors-file": "stakeholders.csv",
+  "contributors-column": "ADMS",
+  "site": "site-skeleton/adms",
+  "feedbackurl": "https://github.com/SEMICeu/ADMS/issues",
+  "standaardregisterurl": "https://github.com/SEMICeu/ADMS/blob/main/releases/2.00/CHANGELOG.md",
+  "translation": [
+    {
+      "language":"en",
+      "template":"adms.j2",
+      "title": "ADMS Vocabulary-draft",
+      "translationjson":"adms_en.json",
+      "mergefile":"adms_en_merged.jsonld"
+    }
+  ],
+  "toolchainversion" : "3",
+  "documentconfig": {
+        "statuslabel" : "SEMIC Recommendation"
+  }
 }
 ]
