@@ -1,0 +1,224 @@
+{% extends "semic-voc_en.j2" %}
+
+{% block respecconfig %}
+
+    var respecConfig = {
+      edDraftURI: "{{metadata.navigation.self}}",
+      latestVersion: "{{metadata.navigation.self}}",
+      specStatus: "base",
+      publishDate: "{{ metadata.issued }}",
+      editors: myeditors,
+      authors: myauthors,
+      otherLinks: [
+        {
+          key: "Owners:",
+          data: myowners
+        }
+      ],
+      github: "SEMICeu/ADMS",
+      shortName: "{{metadata.title}}",
+      xref: "web-platform",
+      doJsonLd: true,
+      logos: [{
+        src: "https://semiceu.github.io/CPOV/releases/2.1.0/html/semic-icon.png",
+        url: "https://semic.eu",
+        alt: "SEMIC",
+        width: 154,
+        height: 140,
+        id: "semic-logo",
+      },],
+      generatedSubtitle: "",
+      additionalCopyrightHolders: "",
+      localBiblio: {
+        "ISA":{
+           "href":"https://ec.europa.eu/isa/",
+           "title":"Interoperability Solutions for European Public Administrations (ISA)",
+           "publisher":"European Commission"
+          },
+        "ISA2":{
+          "href":"https://ec.europa.eu/isa2/",
+          "title":"Interoperability solutions for public administrations, businesses and citizens (ISA²)",
+          "publisher":"European Commission"
+        },
+        "SEMIC":{
+          "href":"https://ec.europa.eu/isa2/actions/improving-semantic-interoperability-european-egovernment-systems_en",
+          "title":"Interoperability solutions for public administrations, businesses and citizens (ISA²). Improving semantic interoperability in European eGovernment systems",
+          "publisher":"European Commission"
+         },
+        "DEU" : {
+          "href":"https://data.europa.eu",
+          "title":"The official portal for European data",
+          "publisher":"European Commission"
+        },
+       "ADMS1" : {
+	  "href" : "https://joinup.ec.europa.eu/collection/support-centre/solution/asset-description-metadata-schema-adms/release/100",
+          "title" : "ADMS 1.00, 1ste version of ADMS as defined by the European Commission ISA Programme",
+	  "publisher" : "European Commission"
+	},
+       "WG-GLD" : {
+	  "href" : "http://www.w3.org/2011/gld/",
+          "title" : "Government Linked Data Working Group (Closed community group)",
+          "publisher" : "W3C"
+        },
+       "NAL-FileType" : {
+	  "href" : "http://publications.europa.eu/resource/authority/file-type",
+          "title" : "Named Authority List File Type",
+	  "publisher" : "Publication Office of the EU, EU Vocabularies"
+	},
+       "codelist-adms" : {
+	  "href" : "http://purl.org/adms",
+          "title" : "Controlled Vocabularies supporting the ADMS vocabulary.",
+	  "publisher" : "European Commission, Interoperable Europe"
+	}
+
+      }
+    };
+
+{% endblock %}
+
+{% block introduction %}
+        <p>
+            This document describes a <strong>vocabulary</strong>, in this case <strong>{{ metadata.title }}</strong>. 
+	    A vocabulary is a semantic data specification designed so that the included terms are highly reusable.
+	    The included classes and properties come with a limited set of constraints.
+        </p>
+        <p>
+        ADMS, the Asset Description Metadata Schema, is a vocabulary for describing semantic assets (or just 'Assets'), defined as highly reusable metadata (e.g. XML schemata, generic data models) and reference data (e.g. code lists, taxonomies, dictionaries, vocabularies).
+        </p>
+{% endblock %}
+
+{% block summary %}
+<section id="abstract">
+    <h2>Motivation for this vocabulary</h2>
+<p>
+Someone searching for a Semantic Asset is likely to have different needs, priorities and expectations than someone searching for a dataset in a data catalogue and these differences are reflected in ADMS. 
+In particular, users seeking an Asset are likely to be searching for a document — something they can open and read using familiar desktop software, as opposed to something that needs to be processed. 
+Of course this is a very broad generalisation. 
+If a code list is published as a SKOS Concept scheme [[skos-reference]] then it is both an Asset and a dataset offered to be exploited in a data exchange.
+As a vocabulary ADMS focusses on the nature of the Assets, rather than on the organisation of the Assets in a catalogue.
+</p><p>
+
+Although ADMS has been designed with the use case above in mind, some terms are used beyond that use case and operate in a broader context.
+For instance <code>adms:identifier</code> has received wide adoption in various vocabularies such as DCAT-AP [[dcat-ap]] and the SEMIC Core Vocabularies. 
+In this new release of ADMS this usage has been made more visible, by decoupling ADMS in a formal sense from DCAT and restricting the specification to the classes and properties defined in the ADMS namespace.
+The historic connection with DCAT has been reformulated an as usage example of ADMS.
+</p><p>
+The namespace for ADMS is <code>http://www.w3.org/ns/adms#</code> .
+</p><p>
+The vocabulary is also provided in different RDF serialisations [ <a href="http://www.w3.org/ns/adms.ttl">turtle</a> | <a href="https://www.w3.org/ns/adms.nt">ntriples</a> | <a href="https://www.w3.org/ns/adms.rdf">rdf/xml</a> ].
+</p>
+
+<p>
+    <h2>Meeting minutes</h2>
+    <ul>
+    <li>Webinar 25 April 2023 (<a href="https://joinup.ec.europa.eu/sites/default/files/inline-files/20230425%20Webinar%20ADMS_ADMS-AP.pdf">Meeting Minutes</a>, <a href="https://www.youtube.com/watch?v=tYFxDH1fnhU">recording</a>, <a href="https://joinup.ec.europa.eu/sites/default/files/inline-files/webinar_adms_v1.0.pdf">slides</a>) </li>
+    </ul>
+</p>
+</section>
+{% endblock %}
+
+{% block status %}
+<section id="specstatus" class="informative">
+    <h2>Status</h2>
+        <p>
+            This vocabulary has the status {{ metadata.documentconfig.statuslabel if metadata.documentconfig.statuslabel else metadata.statuslabel }} published at {{ metadata.issued }}.
+        </p>
+        <p>
+            Information about the process and the decisions involved in the creation of this specification are consultable at the <a href="{{ metadata.standaardregisterurl }}">Changelog</a>.
+        </p>
+
+<h3>History</h3>
+<p>
+ADMS was first developed by and published by the European Commission ISA Programme. Contributors included representatives of Member States of the European Union, operators of national repositories, standardisation bodies and independent experts whose work was published in April 2012 [[ADMS1]]. That document includes the original history and motivation behind the development of ADMS, as well as the business needs and usage scenario for it.
+
+</p><p>
+Further development and review was undertaken by the Government Linked Data Working Group [[WG-GLD]]. This version of ADMS builds on the original work in a broader, global context. It also includes some changes to the original version made as a result of implementation experience, particularly on the European Commission's JoinUp Platform.
+Under supervision of the Government Linked Data Working Group a minor update has been published, which did not include any substantial changes compared to the first published version by the Working Group.
+The latest document was published as a W3C Working Group Note [[vocab-adms]] on 1 August 2013 and has not been revised since then.
+</p>
+
+<h3>Motivation for this version</h3>
+<p>
+In the light of providing the semantic data community, and thus especially the SEMIC community,  a coherent and trusted collection of maintained vocabularies, the European Commission ( Interoperable Europe ) engaged itself to take up the active maintenance of the ADMS vocabulary. 
+In the past decade the SEMIC community of the European Commission was supporting ADMS by taking up the management of the associated controlled vocabularies and the management of an application profile, independently from the W3C note. 
+Given that initiative for this vocabulary has been taken by the European Commission and this vocabulary was not adopted as W3C recommendation, W3C and the European Commission collaborate together to provide an active maintenance of this vocabulary.
+
+--This new release of ADMS decouples ADMS from DCAT for the terms in the vocabulary.
+</p><p>
+With the active development of DCAT and its profiles, the status of ADMS as a profile of DCAT becomes unclear.
+The impact of DCAT on the ADMS vocabulary as a profile of DCAT is not only on its relationship, but also on how the profile is constructed and on the adoption of some terminology.
+For instance, ADMS has some versioning navigation properties, but those are not adopted by DCAT but replaced by similar properties in the DCAT namespace.
+All these changes to the base vocabulary DCAT, of which ADMS declared itself originally a profile, force an modification of ADMS.
+Such alignment is necessary each time DCAT is updated.
+</p><p>
+With this new release, ADMS is decoupled to the furthest extent possible from DCAT (no formal ties), while maintaining its original definitions.
+In essence one can consider this as a broadening of the ADMS terms.
+Doing so, the lifecycle of ADMS is no longer bound to the lifecycle of DCAT. 
+</p><p>
+
+While this independence offers new potential for reuse, the goal is not to create a parallel universe to DCAT.
+When cataloguing Semantic Assets is the target use case, it is highly recommended to first create a DCAT profile with the ADMS terms included.
+The historic dependency should easily facilitate the creation of such profile. 
+
+
+</p>
+</section>
+{% endblock %}
+
+{% block conformance %}
+<section id="conformance">
+<p>
+ADMS is a vocabulary that defines a collection of terms while having minimal usage restrictions. 
+Usage of the terms is considered conformant with ADMS if the terms from ADMS (classes and properties) are utilised in a manner that aligns with their semantics as specified in the ADMS vocabulary specification.
+That means the usage is conformant to 
+<ul>
+<li> the definitions and usage notes for the classes and properties, and
+<li> the domain and ranges of the properties
+</ul>
+In this vocabulary the rdfs:Resource class is used to denote any possible resource. Thus meaning no restriction in usage.
+</section>
+{% endblock %}
+
+{% block mini-ap %}
+<section id="miniap">
+<p>
+AXXXXXXX
+<ul>
+<li> XX
+<li> XXXXX
+</ul>
+XXXXX.
+</section>
+{% endblock %}
+
+{% block terminology %}
+<section id="specterminology">
+<h1>Terminology</h1>
+
+<h2>Used Prefixes</h2>
+
+
+        <table id="table-namespaces" class="simple">
+            <thead><tr><th>Prefix</th><th>Namespace IRI</th></tr></thead>
+            <tbody>
+            <tr><td><code>adms</code></td><td><code>http://www.w3.org/ns/adms#</code></td></tr>
+            <tr><td><code>dcat</code></td><td><code>http://www.w3.org/ns/dcat#</code></td></tr>
+            <tr><td><code>dcterms</code></td><td><code>http://purl.org/dc/terms/</code></td></tr>
+            <tr><td><code>foaf</code></td><td><code>http://xmlns.com/foaf/0.1/</code></td></tr>
+            <tr><td><code>owl</code></td><td><code>http://www.w3.org/2002/07/owl#</code></td></tr>
+            <tr><td><code>rdf</code></td><td><code>http://www.w3.org/1999/02/22-rdf-syntax-ns#</code></td></tr>
+            <tr><td><code>rdfs</code></td><td><code>http://www.w3.org/2000/01/rdf-schema#</code></td></tr>
+            <tr><td><code>skos</code></td><td><code>http://www.w3.org/2004/02/skos/core#</code></td></tr>
+            <tr><td><code>vcard</code></td><td><code>http://www.w3.org/2006/vcard/ns#</code></td></tr>
+            <tr><td><code>xsd</code></td><td><code>http://www.w3.org/2001/XMLSchema#</code></td></tr>
+            <tr><td><code>xvh</code></td><td><code>http://www.w3.org/1999/xhtml/vocab#</code></td></tr>
+            </tbody>
+        </table>
+
+</section>
+{% endblock %}
+
+
+{% block usages %} 
+  {% include "adms-as-dcat.j2" ignore missing %}
+{% endblock %}
