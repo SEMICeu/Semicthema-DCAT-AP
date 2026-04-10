@@ -29,10 +29,10 @@
 {
   "name": "adms-draft",
   "type": "voc",
-  "eap": "ADMS-voc.eap",
-  "diagram": "ADMS-voc",
+  "eap": "ADMS-voc copy.eap",
+  "diagram": "adms-voc-corevocs",
   "publication-state": "https://www.w3.org/2023/Process-20231103/#RecsW3C",
-  "publication-date": "2026-04-09",
+  "publication-date": "2026-04-10",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "contributors-file": "stakeholders.csv",
   "contributors-column": "ADMS",
@@ -42,10 +42,10 @@
   "translation": [
     {
       "language":"en",
-      "template":"adms.j2",
-      "title": "ADMS Vocabulary-draft",
-      "translationjson":"adms_en.json",
-      "mergefile":"adms_en_merged.jsonld"
+      "template":"adms-draft.j2",
+      "title": "ADMS Vocabulary - Core Vocabularies",
+      "translationjson":"adms-draft_en.json",
+      "mergefile":"adms-draft_en_merged.jsonld"
     }
   ],
   "toolchainversion" : "3",
