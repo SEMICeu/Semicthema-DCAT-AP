@@ -27,25 +27,25 @@
   }
 },
 {
-  "name": "adms-draft",
-  "type": "voc",
-  "eap": "ADMS-voc copy.eap",
+  "name": "adms-corevocs",
+  "type": "ap",
+  "eap": "ADMS-voc-corevocs.eap",
   "diagram": "adms-voc-corevocs",
   "publication-state": "https://www.w3.org/2023/Process-20231103/#RecsW3C",
   "publication-date": "2026-04-10",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "contributors-file": "stakeholders.csv",
   "contributors-column": "ADMS",
-  "site": "site-skeleton/adms-draft",
+  "site": "site-skeleton/adms-corevocs",
   "feedbackurl": "https://github.com/SEMICeu/ADMS/issues",
   "standaardregisterurl": "https://github.com/SEMICeu/ADMS/blob/main/releases/2.00/CHANGELOG.md",
   "translation": [
     {
       "language":"en",
-      "template":"adms-draft.j2",
+      "template":"adms-corevocs.j2",
       "title": "ADMS Vocabulary - Core Vocabularies",
-      "translationjson":"adms-draft_en.json",
-      "mergefile":"adms-draft_en_merged.jsonld"
+      "translationjson":"adms-corevocs_en.json",
+      "mergefile":"adms-corevocs_en_merged.jsonld"
     }
   ],
   "toolchainversion" : "3",
