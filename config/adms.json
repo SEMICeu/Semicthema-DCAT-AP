@@ -36,7 +36,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "contributors-file": "stakeholders.csv",
   "contributors-column": "ADMS",
-  "site": "site-skeleton/adms",
+  "site": "site-skeleton/adms-draft",
   "feedbackurl": "https://github.com/SEMICeu/ADMS/issues",
   "standaardregisterurl": "https://github.com/SEMICeu/ADMS/blob/main/releases/2.00/CHANGELOG.md",
   "translation": [
