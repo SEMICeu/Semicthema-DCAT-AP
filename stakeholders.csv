@@ -1,10 +1,12 @@
 Voornaam;Naam;Affiliatie;E-mail;Website;ADMS;CPSV;RRMV
 Bert;Van Nuffelen;Digitaal Vlaanderen;bert.van.nuffelen@tenforce.com;;A;;
-Pavlina;Fragkou;OP;;;E;;
-Makx;Dekkers;;;;E;;
+Pavlina;Fragkou;;;;C;;
+Makx;Dekkers;;;;C;;
 Natasa;Sofou;EC;;;E;;
 William;Verbeeck;;;;C;;
 Jitse;De Cock;PwC EU Services;;;E;;
+Emidio;Stani;PwC EU Services;;;E;;
+Faruk;Karabulut;PwC EU Services;;;E;;
 Csongor;Nyulas;;;;C;;
 Eugeniu;Costetchi;;;;C;;
 Hector;Rico Lorenzo;;;;C;;
