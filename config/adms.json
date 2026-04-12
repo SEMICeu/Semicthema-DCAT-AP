@@ -28,7 +28,7 @@
 },
 {
   "name": "adms-corevocs",
-  "type": "ap",
+  "type": "voc",
   "eap": "ADMS-voc-corevocs.eap",
   "diagram": "adms-voc-corevocs",
   "publication-state": "https://www.w3.org/2023/Process-20231103/#RecsW3C",
