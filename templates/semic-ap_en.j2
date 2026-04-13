@@ -364,7 +364,9 @@
 
 
 <section>
-{% macro renderentity(entity) %}
+
+
+    {% macro renderentity(entity) %}
         <section>
             <h3 id="{{ entity.label[language]| replace(" ","") |urlencode }}">
                 <a href="{{ entity.uri }}"
@@ -403,21 +405,21 @@
                 {% if ((entity.parents | length) > 0 ) %}
                     <dt>
                         Subclass of
+                        <dt>
+                            <dd>
+                                {%- for parent in entity['parents'] %} <a href="{{ parent.scoped_uri | replace(" ","") }}">{{ parent.label }}</a>
+                                {% if not loop.last %},{% endif %}
+                            {%- endfor %}
+                        </dd>
+                    {% endif %}
+                    <dt>
+                        Properties
                     </dt>
-                    <dd>
-                        {%- for parent in entity['parents'] %} <a href="{{ parent.scoped_uri | replace(" ","") }}">{{ parent.label }}</a>
-                        {% if not loop.last %},{% endif %}
-                        {%- endfor %}
-                    </dd>
-                {% endif %}
-                <dt>
-                    Properties
-                </dt>
-                {% if ((entity.properties | length) > 0 ) %}
-                    <dd>
-                        For this entity the following properties are defined: {%- for prop in entity['properties'] | sort(attribute=sortattr) %} <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }}</a>
-                        {% if not loop.last %},{% endif %}
-                    {%- endfor %}.
+                    {% if ((entity.properties | length) > 0 ) %}
+                        <dd>
+                            For this entity the following properties are defined: {%- for prop in entity['properties'] | sort(attribute=sortattr) %} <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }}</a>
+                            {% if not loop.last %},{% endif %}
+                        {%- endfor %}.
                     </dd>
                 {% else %}
                     <dd>
@@ -425,6 +427,7 @@
                     </dd>
                 {% endif %}
             </dl>
+        </div>
         {% if ((entity.properties | length) > 0 ) %}
             <div class="u-table-overflow">
                 <table class="data-table simple" id="table-mandatory-classes">
@@ -511,7 +514,9 @@
                 </table>
             </div>
         {% endif %}
+    </div>
 </section>
+
 {% endmacro %}
 
 <h2>
