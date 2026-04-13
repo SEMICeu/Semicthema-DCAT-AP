@@ -95,9 +95,13 @@
 	{% endfor %}
 		]
 
+	function quickreference() {
+		$('#table-quickoverview').DataTable();
+	};
 
    {% block respecconfig %}
     var respecConfig = {
+      postProcess: [quickreference],
       edDraftURI: "{{metadata.navigation.self}}",
       latestVersion: "{{metadata.navigation.prev}}",
       specStatus: "unofficial",
@@ -335,14 +339,14 @@
                             This document describes the usage of the following main entities for a correct usage of the Application Profile:
                             <br />
                             | {%- for class in classes |sort(attribute=sortattr) %} 
-			      {%- if entity.rawTags['class-usage-scope'] == "main" %}
+			      {%- if class.rawTags['class-usage-scope'] == "main" %}
 			      <a href="#{{ class.label[language] | replace(" ","") | urlencode }}">{{ class.label[language] }}</a> | {%- endif %}{%- endfor %}
                         </p>
                         <p>
                             The main entities are supported by:
                             <br />
                             | {%- for class in classes |sort(attribute=sortattr) %} 
-			      {%- if entity.rawTags['class-usage-scope'] != "main" %}
+			      {%- if class.rawTags['class-usage-scope'] != "main" %}
 			      <a href="#{{ class.label[language] | replace(" ","") | urlencode }}">{{ class.label[language] }}</a> | {%- endif %}{%- endfor %}
                         </p>
                 {% endif %}
@@ -405,21 +409,21 @@
                 {% if ((entity.parents | length) > 0 ) %}
                     <dt>
                         Subclass of
-                        <dt>
-                            <dd>
-                                {%- for parent in entity['parents'] %} <a href="{{ parent.scoped_uri | replace(" ","") }}">{{ parent.label }}</a>
-                                {% if not loop.last %},{% endif %}
-                            {%- endfor %}
-                        </dd>
-                    {% endif %}
-                    <dt>
-                        Properties
                     </dt>
-                    {% if ((entity.properties | length) > 0 ) %}
-                        <dd>
-                            For this entity the following properties are defined: {%- for prop in entity['properties'] | sort(attribute=sortattr) %} <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }}</a>
-                            {% if not loop.last %},{% endif %}
-                        {%- endfor %}.
+                    <dd>
+                        {%- for parent in entity['parents'] %} <a href="{{ parent.scoped_uri | replace(" ","") }}">{{ parent.label }}</a>
+                        {% if not loop.last %},{% endif %}
+                        {%- endfor %}
+                    </dd>
+                {% endif %}
+                <dt>
+                    Properties
+                </dt>
+                {% if ((entity.properties | length) > 0 ) %}
+                    <dd>
+                        For this entity the following properties are defined: {%- for prop in entity['properties'] | sort(attribute=sortattr) %} <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }}</a>
+                        {% if not loop.last %},{% endif %}
+                    {%- endfor %}.
                     </dd>
                 {% else %}
                     <dd>
@@ -427,7 +431,6 @@
                     </dd>
                 {% endif %}
             </dl>
-        </div>
         {% if ((entity.properties | length) > 0 ) %}
             <div class="u-table-overflow">
                 <table class="data-table simple" id="table-mandatory-classes">
@@ -514,7 +517,6 @@
                 </table>
             </div>
         {% endif %}
-    </div>
 </section>
 
 {% endmacro %}
@@ -659,70 +661,67 @@ They are included in the Application Profile because they form the range of prop
 
 <h2>Quick Reference of Classes and Properties</h2>
 
+This section provides a condensed tabular overview of the mentioned classes and properties in this specification.
+The properties are indicated as <it>mandatory, recommended, optional</it> and <it>deprecated</it>. These terms have the following meaning.
+<ul>
+<li>Mandatory property: a receiver MUST be able to process the information for that property; a sender MUST provide the information for that property.</li>
+<li>Recommended property: a receiver MUST be able to process the information for that property; a sender SHOULD provide the information for that property if it is available.</li>
+<li>Optional property: a receiver MUST be able to process the information for that property; a sender MAY provide the information for that property but is not obliged to do so.</li>
+<li>Deprecated property: a receiver SHOULD be able to process information about instances of that property; a sender SHOULD NOT provide the information about instances of that property.</li>
+</ul>
 
-<table id="table-quickoverview" class="simple">
-<thead><tr><th>Class</th><th>Class IRI</th><th>Properties</th></tr></thead>
-<tbody>
-{% for entity in classes | sort(attribute=sortattr) %}
-<tr>
-    <td style="vertical-align:top;">
-		<a href="#{{ entity.label[language] | replace(" ","") | urlencode }}">{{ entity.label[language] }}</a>
-	</td>
-    <td style="vertical-align:top;">
-		<div class="shorten">
-		{{ entity.uri }}
-		</div>
-	</td>
-    <td>
-        {% if ((entity.properties | length) > 0 ) %}
-	<table class="simple">
-	<thead><tr><th>Property</th><th>Property IRI</th></tr></thead>
+<table id="table-quickoverview" class="simple" style="width:100%; table-layout: fixed; word-wrap:break-word;">
+	<thead>
+		<tr><th>Class</th><th>Class IRI</th><th>Property Type</th><th>Property</th><th>Property IRI</th></tr>
+	</thead>
 	<tbody>
-        <tr> <td colspan="2">Mandatory </td> </tr>
-        {% for prop in entity['properties'] | sort(attribute=sortattr) %}
-	   {% if prop.rawTags['property-usage-scope'] == "mandatory" %}
-	   <tr><td>
-	        <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }} </a>
-	     </td><td>
-		<div class="shorten">
-	       {{ prop.uri }}
-		</div>
-	   </td></tr>
-           {% endif %}
-        {% endfor %}
-        <tr> <td colspan="2">Recommended</td> </tr>
-        {% for prop in entity['properties'] | sort(attribute=sortattr) %}
-	   {% if prop.rawTags['property-usage-scope'] == "recommended" %}
-	   <tr><td>
-	        <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }} </a>
-	     </td><td>
-		<div class="shorten">
-	       {{ prop.uri }}
-		</div>
-	   </td></tr>
-           {% endif %}
-        {% endfor %}
-        <tr> <td colspan="2">Optional</td> </tr>
-        {% for prop in entity['properties'] | sort(attribute=sortattr) %}
-	   {% if prop.rawTags['property-usage-scope'] != "recommended"  and prop.rawTags['property-usage-scope'] != "mandatory" %}
-	   <tr><td>
-	        <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }} </a>
-	     </td><td>
-		<div class="shorten">
-	       {{ prop.uri }} 
-		</div>
-	   </td></tr>
-           {% endif %}
-        {% endfor %}
-        </tbody>
-	</table>
-        {% endif %}
-    </td>
-</tr>
-{% endfor %}
-</tbody>
+		{% for entity in classes | sort(attribute=sortattr) %}
+				{% if ((entity.properties | length) > 0 ) %}
+					{% for prop in entity['properties'] | sort(attribute=sortattr) %}
+						{% if prop.rawTags['property-usage-scope'] == "mandatory" %}
+							<tr>
+								<td><a href="#{{ entity.label[language] | replace(" ","") | urlencode }}">{{ entity.label[language] }}</a></td>
+								<td><div class="shorten">{{ entity.uri }}</div></td>
+								<td>Mandatory</td>
+								<td><a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }} </a></td>
+								<td><div class="shorten">{{ prop.uri }}</div></td>
+							</tr>
+						{% endif %}
+					{% endfor %}
+					{% for prop in entity['properties'] | sort(attribute=sortattr) %}
+						{% if prop.rawTags['property-usage-scope'] == "recommended" %}
+							<tr>
+								<td><a href="#{{ entity.label[language] | replace(" ","") | urlencode }}">{{ entity.label[language] }}</a></td>
+								<td><div class="shorten">{{ entity.uri }}</div></td>
+								<td>Recommended</td>
+								<td><a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }} </a></td>
+								<td><div class="shorten">{{ prop.uri }}</div></td>
+							</tr>
+						{% endif %}
+					{% endfor %}
+					{% for prop in entity['properties'] | sort(attribute=sortattr) %}
+						{% if prop.rawTags['property-usage-scope'] != "recommended"  and prop.rawTags['property-usage-scope'] != "mandatory" %}
+							<tr>
+								<td><a href="#{{ entity.label[language] | replace(" ","") | urlencode }}">{{ entity.label[language] }}</a></td>
+								<td><div class="shorten">{{ entity.uri }}</div></td>
+								<td>{{ prop.rawTags['property-usage-scope'] | capitalize }}</td>
+								<td><a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }} </a></td>
+								<td><div class="shorten">{{ prop.uri }}</div></td>
+							</tr>
+						{% endif %}
+					{% endfor %}
+				{% else %}
+					<tr>
+						<td><a href="#{{ entity.label[language] | replace(" ","") | urlencode }}">{{ entity.label[language] }}</a></td>
+						<td><div class="shorten">{{ entity.uri }}</div></td>
+						<td></td>
+						<td></td>
+						<td></td>
+					</tr>
+				{% endif %}
+		{% endfor %}
+	</tbody>
 </table>
-
 </section>
 
 <section class="appendix">
@@ -792,4 +791,8 @@ Past and current contributors are :
 	                selem.innerHTML = shorturl(selem.innerHTML.trim());
 			}
     </script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css">
+    <script type="text/javascript" language="javascript" src="https://cdn.datatables.net/1.13.4/js/jquery.dataTables.min.js"></script>
 </html>
