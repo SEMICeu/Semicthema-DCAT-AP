@@ -664,16 +664,19 @@ They are included in the Application Profile because they form the range of prop
 <thead><tr><th>Class</th><th>Class IRI</th><th>Properties</th></tr></thead>
 <tbody>
 {% for entity in classes | sort(attribute=sortattr) %}
-<tr><td>
+<tr>
+    <td style="vertical-align:top;">
 		<a href="#{{ entity.label[language] | replace(" ","") | urlencode }}">{{ entity.label[language] }}</a>
-	</td><td>
+	</td>
+    <td style="vertical-align:top;">
 		<div class="shorten">
 		{{ entity.uri }}
 		</div>
-	</td><td>
+	</td>
+    <td>
         {% if ((entity.properties | length) > 0 ) %}
 	<table class="simple">
-	<thead><th>Property</th><th>Property IRI</th></tr></thead>
+	<thead><tr><th>Property</th><th>Property IRI</th></tr></thead>
 	<tbody>
         <tr> <td colspan="2">Mandatory </td> </tr>
         {% for prop in entity['properties'] | sort(attribute=sortattr) %}
@@ -714,8 +717,10 @@ They are included in the Application Profile because they form the range of prop
         </tbody>
 	</table>
         {% endif %}
+    </td>
+</tr>
 {% endfor %}
-<tbody>	     
+</tbody>
 </table>
 
 </section>
