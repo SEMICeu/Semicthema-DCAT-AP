@@ -1,14 +1,51 @@
-<!--<section class="informative">
+<section class="informative">
 <h2>Example</h2>
-In this section we illustrate the recommendations for DCAT-AP for the HVD implementing regulation.
-The examples in this section are fictitious; their sole purpose is to illustrate the metadata. 
+    <p>
+        In this section we illustrate selected StatDCAT-AP situations.
+    </p>
 
+    <section>
+        <h3>Multidimensional datasets and derived tables</h3>
 
-<h3>Datasets in scope of HVD</h3>
+        <p>
+            In the statistical dissemination context, two types of data structures exist:
+        </p>
+        <ul>
+            <li>
+                <strong>A dataset</strong>, sometimes called a detailed dataset, corresponds to the full <strong>multidimensional</strong> table as produced and maintained by statistical units, used to store detailed data and full time series.
+            </li>
+            <li>
+                <strong>A table</strong> is a derived dataset, typically created from a detailed dataset by selecting <strong>only a subset of dimensions</strong> (usually 2-3).
+                These tables are simplified representations intended for dissemination or visualisation.
+                They usually have their own identifier, different from the source dataset, and reference the original detailed dataset from which they are derived.
+            </li>
+        </ul>
+        <p>
+            In StatDCAT-AP, <code>dct:source</code> is used to link a table to its source multidimensional dataset.
+        </p>
+<pre class="turtle">
+# Source dataset
+&lt;http://data.europa.eu/88u/dataset/dzzomwhlfy7s3kylnvaslg&gt;
+	rdf:type                dcat:Dataset;
+	dct:title               "Production in industry - monthly data"@en ;
+	dct:publisher           &lt;http://publications.europa.eu/resource/authority/corporate-body/ESTAT&gt;;
+	dct:accrualPeriodicity  &lt;http://publications.europa.eu/resource/authority/frequency/MONTHLY&gt;.
 
-<p>Consider that a dataset "The population of bees" is within scope of the HVD while another dataset "The population of wasps" is not.
-Both datasets however, are in scope of the INSPIRE directive.</p>
+# Derived dataset 1
+&lt;http://data.europa.eu/88u/dataset/lqutym4nv76rqtpmvaedq&gt;
+	rdf:type                dcat:Dataset;
+	dct:title               "Production in industry - total (excluding construction)"@en , 
+	dct:publisher           &lt;http://publications.europa.eu/resource/authority/corporate-body/ESTAT&gt;;
+	dct:accrualPeriodicity  &lt;http://publications.europa.eu/resource/authority/frequency/MONTHLY&gt;;
+	dct:source              &lt;http://data.europa.eu/88u/dataset/dzzomwhlfy7s3kylnvaslg&gt;.
 
-<div class="h3 examples" id="example-bees_wasps_dataset">Example 1 - Bees and wasps population datasets</div>
-
-</section>-->
+# Derived dataset 2
+&lt;http://data.europa.eu/88u/dataset/vxgamoslvqoeqgwghocjw&gt;
+	rdf:type                dcat:Dataset;
+	dct:title               "Production in industry - energy"@en ;
+	dct:publisher           &lt;http://publications.europa.eu/resource/authority/corporate-body/ESTAT&gt;;
+	dct:accrualPeriodicity  &lt;http://publications.europa.eu/resource/authority/frequency/MONTHLY&gt;;
+	dct:source              &lt;http://data.europa.eu/88u/dataset/dzzomwhlfy7s3kylnvaslg&gt;.
+</pre>
+    </section>
+</section>
