@@ -1,5 +1,6 @@
 <section id="UsageGuidelines" class="informative">
 <h2>General usage guidelines</h2>
+<section>
 <h3>Usage guide on Datasets, Distributions and Data Services</h3>
 <p>
 The introduction of Data Services as first class citizens in DCAT 2.0 raised questions about the usage of Data Services and Distributions. This section provides a guideline for publishers: what to consider as a Distribution and what as a Data Service.
@@ -24,8 +25,9 @@ Orthogonal to the nature clarification of distributions and data services, there
 </p><p>
 These guidelines will be able to capture many access patterns, corresponding to most users' expectations. However there might be cases that are more vague. In that case the DCAT(-AP) community can be questioned for a recommended approach.
 </p>
+</section>
 
-
+<section>
 <h3>Usage guide on Dataset Series</h3>
 Dataset Series can be considered as message from the publisher that the data of a dataset evolves according to one or more dimensions and that this evolution is available via a collection of independent, yet closely related, datasets.
 <p/>
@@ -80,5 +82,87 @@ It is recommended to use always these properties in combination with Dataset Ser
 <p/>
 The membership in a Dataset Series may influence the (descriptive) metadata to highlight differences from other Datasets in the collection. 
 For instance, a usual adaption is the addition of the release data in the title.
+
+<h3>Usage guide on Datasets, Distributions and Data Services</h3>
+<p>
+</section>
+
+<section>
+    <h3>Usage guide on Number of data series</h3>
+    <p>
+    The dataset <em><a href="https://data.europa.eu/data/datasets/jqhch6zcxktvr2i6sbacg?locale=en">migr_asyrescra</a></em> has the following 7 dimensions as declared in the dataset:
+    </p>
+
+    <ul>
+    <li>FREQ (Time frequency)</li>
+    <li>GEO (Geopolitical entity / reporting country)</li>
+    <li>AGE (Age class)</li>
+    <li>SEX (Sex)</li>
+    <li>CITIZEN (Country of citizenship)</li>
+    <li>C_RESID (Country of previous residence)</li>
+    <li>UNIT (Unit of measure)</li>
+    </ul>
+
+    <p>
+    A distinct time series is a unique combination of values across all these dimensions. Only combinations that have at least one observation value or a flag are counted:
+    </p>
+
+    <table>
+    <thead>
+        <tr>
+        <th>FREQ</th>
+        <th>GEO</th>
+        <th>AGE</th>
+        <th>SEX</th>
+        <th>CITIZEN</th>
+        <th>C_RESID</th>
+        <th>UNIT</th>
+        <th>Counted</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+        <td>A</td>
+        <td>LU</td>
+        <td>TOTAL</td>
+        <td>T</td>
+        <td>SYR</td>
+        <td>TUR</td>
+        <td>PER</td>
+        <td>Counted</td>
+        </tr>
+        <tr>
+        <td>A</td>
+        <td>LU</td>
+        <td>TOTAL</td>
+        <td>M</td>
+        <td>SYR</td>
+        <td>TUR</td>
+        <td>PER</td>
+        <td>Counted</td>
+        </tr>
+        <tr>
+        <td>A</td>
+        <td>LU</td>
+        <td>Y15-17</td>
+        <td>F</td>
+        <td>AFG</td>
+        <td>IRN</td>
+        <td>PER</td>
+        <td>flag only → Counted</td>
+        </tr>
+        <tr>
+        <td>A</td>
+        <td>DE</td>
+        <td>Y_LT15</td>
+        <td>T</td>
+        <td>IRQ</td>
+        <td>LBY</td>
+        <td>PER</td>
+        <td>not counted</td>
+        </tr>
+    </tbody>
+    </table>
+    </section>
 
 </section>
