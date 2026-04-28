@@ -71,53 +71,58 @@
             This section provides guidance specifically tailored to statistical organisations on how to apply the Dataset Series concept correctly within StatDCAT-AP.
         </p>
 
+        <section>
         <h4>1. How to identify whether your datasets constitute a Dataset Series</h4>
 
-        <h5>General Principle</h5>
+            <section>
+            <h5>General Principle</h5>
 
-        <p>
-            Before describing a Dataset Series, a statistical organisation should assess whether a collection of datasets qualifies as such.
-            The key question is whether the datasets form a coherent, managed statistical product released over time, and that users would recognise and access as a single entity.
-        </p>
+                <p>
+                    Before describing a Dataset Series, a statistical organisation should assess whether a collection of datasets qualifies as such.
+                    The key question is whether the datasets form a coherent, managed statistical product released over time, and that users would recognise and access as a single entity.
+                </p>
 
-        <p>
-            A Dataset Series is not merely a grouping of related datasets.
-            It represents a stable, governed collection with a clear identity, consistent scope, and shared production context.
-            In practice, this corresponds to what is commonly referred to as a statistical product or output (e.g. Labour Force Survey, Harmonised Index of Consumer Prices, Population and Housing Census).
-        </p>
+                <p>
+                    A Dataset Series is not merely a grouping of related datasets.
+                    It represents a stable, governed collection with a clear identity, consistent scope, and shared production context.
+                    In practice, this corresponds to what is commonly referred to as a statistical product or output (e.g. Labour Force Survey, Harmonised Index of Consumer Prices, Population and Housing Census).
+                </p>
 
-        <p>
-            From an information modelling perspective, a Dataset Series aligns with two complementary GSIM 2.0 concepts: a <a href="https://unece.github.io/GSIM-2.0/#data-resource">Data Resource</a> (an organised collection of Data Sets) and a <a href="https://unece.github.io/GSIM-2.0/#referential-metadata-resource">Referential Metadata Resource</a> (a collection of metadata describing those Data Sets).
-            The presence of both - for example, datasets accompanied by consistent SIMS or ESSMH reports across releases - is a strong indication that the collection constitutes a Dataset Series.
-        </p>
+                <p>
+                    From an information modelling perspective, a Dataset Series aligns with two complementary GSIM 2.0 concepts: a <a href="https://unece.github.io/GSIM-2.0/#data-resource">Data Resource</a> (an organised collection of Data Sets) and a <a href="https://unece.github.io/GSIM-2.0/#referential-metadata-resource">Referential Metadata Resource</a> (a collection of metadata describing those Data Sets).
+                    The presence of both - for example, datasets accompanied by consistent SIMS or ESSMH reports across releases - is a strong indication that the collection constitutes a Dataset Series.
+                </p>
+            </section>
+        
+            <section>
+            <h5>Indicators that a collection forms a Dataset Series</h5>
 
-        <h5>Indicators that a collection forms a Dataset Series</h5>
+                <p>
+                    A collection of datasets is likely to constitute a Dataset Series when most of the following conditions apply:
+                </p>
 
-        <p>
-            A collection of datasets is likely to constitute a Dataset Series when most of the following conditions apply:
-        </p>
+                <ul>
+                    <li>The datasets are produced within the same statistical programme or activity (e.g. outputs of a Labour Force Survey or editions of a harmonised price index).</li>
+                    <li>They share a common legal or regulatory basis.</li>
+                    <li>They are released recurrently by the same organisation according to a regular schedule (e.g. annual, quarterly, monthly).</li>
+                    <li>They cover the same subject matter and statistical population, with a consistent reference area.</li>
+                    <li>They are documented using a common reference metadata structure (e.g. consistent SIMS or ESSMH reports across releases).</li>
+                    <li>They are commonly understood and referred to as a single statistical product with multiple editions.</li>
+                </ul>
 
-        <ul>
-            <li>The datasets are produced within the same statistical programme or activity (e.g. outputs of a Labour Force Survey or editions of a harmonised price index).</li>
-            <li>They share a common legal or regulatory basis.</li>
-            <li>They are released recurrently by the same organisation according to a regular schedule (e.g. annual, quarterly, monthly).</li>
-            <li>They cover the same subject matter and statistical population, with a consistent reference area.</li>
-            <li>They are documented using a common reference metadata structure (e.g. consistent SIMS or ESSMH reports across releases).</li>
-            <li>They are commonly understood and referred to as a single statistical product with multiple editions.</li>
-        </ul>
+                <section>
+                <h6>Use Case: Two parallel series on the same topic: Eurostat vs. national series</h6>
 
-        <h6>Use Case: Two parallel series on the same topic: Eurostat vs. national series</h6>
+                    <p>
+                        Eurostat's <a href="https://ec.europa.eu/eurostat/data/database?node_code=lfsi_emp_a">Employment and activity - LFS adjusted series - annual data</a> (<code>lfsi_emp_a</code>) is described as a <code>dcat:DatasetSeries</code>, grouping its individual annual dataset releases as members via <code>dcat:seriesMember</code>.
+                        All members share the same institutional mandate, legal basis, and harmonised methodology, which justifies their grouping into a single series.
+                    </p>
 
-        <p>
-            Eurostat's <a href="https://ec.europa.eu/eurostat/data/database?node_code=lfsi_emp_a">Employment and activity - LFS adjusted series - annual data</a> (<code>lfsi_emp_a</code>) is described as a <code>dcat:DatasetSeries</code>, grouping its individual annual dataset releases as members via <code>dcat:seriesMember</code>.
-            All members share the same institutional mandate, legal basis, and harmonised methodology, which justifies their grouping into a single series.
-        </p>
-
-        <p>
-            The <a href="https://www.data.gouv.fr/datasets/activite-emploi-et-chomage-enquete-emploi-en-continu">INSEE Enquête emploi en continu</a> covers the same subject matter, but originates from a different institution, geographic scope, legal basis, and methodology.
-            It therefore constitutes a separate <code>dcat:DatasetSeries</code> and cannot be listed as a <code>dcat:seriesMember</code> of the Eurostat series.
-            Instead, a <code>dct:relation</code> triple is added to the Eurostat series description to signal the thematic proximity and partial overlap between the two series, without implying any methodological equivalence or shared provenance.
-        </p>
+                    <p>
+                        The <a href="https://www.data.gouv.fr/datasets/activite-emploi-et-chomage-enquete-emploi-en-continu">INSEE Enquête emploi en continu</a> covers the same subject matter, but originates from a different institution, geographic scope, legal basis, and methodology.
+                        It therefore constitutes a separate <code>dcat:DatasetSeries</code> and cannot be listed as a <code>dcat:seriesMember</code> of the Eurostat series.
+                        Instead, a <code>dct:relation</code> triple is added to the Eurostat series description to signal the thematic proximity and partial overlap between the two series, without implying any methodological equivalence or shared provenance.
+                    </p>
 
 <pre class="turtle">
 @prefix dcat:     &lt;http://www.w3.org/ns/dcat#&gt; .
@@ -133,30 +138,36 @@
                     &lt;http://data.europa.eu/88u/dataset/jaziwgz3wgoopsvtcod7qg&gt; ;
     dct:relation &lt;https://www.data.gouv.fr/datasets/activite-emploi-et-chomage-enquete-emploi-en-continu&gt; .
 </pre>
+                </section>        
+            </section>
+        </section>
 
+        <section>
         <h4>2. When should a Dataset Series be extended, and when should a new one be started?</h4>
 
-        <h5>General principle</h5>
+            <section>
+            <h5>General principle</h5>
 
-        <p>
-            A Dataset Series is a stable, evolving collection of datasets sharing a common subject matter, statistical methodology, and institutional mandate.
-            New datasets should be added to an existing series as long as these characteristics remain substantially unchanged.
-        </p>
+                <p>
+                    A Dataset Series is a stable, evolving collection of datasets sharing a common subject matter, statistical methodology, and institutional mandate.
+                    New datasets should be added to an existing series as long as these characteristics remain substantially unchanged.
+                </p>
 
-        <p>
-            A new Dataset Series should be created when any of the following conditions apply:
-        </p>
-        
-        <ul>
-            <li>the statistical concept, methodology, or legal basis changes in a way that is not reconcilable with prior datasets;</li>
-            <li>a retroactive revision to the underlying data makes the new series incompatible with the old.</li>
-        </ul>
+                <p>
+                    A new Dataset Series should be created when any of the following conditions apply:
+                </p>
+                
+                <ul>
+                    <li>the statistical concept, methodology, or legal basis changes in a way that is not reconcilable with prior datasets;</li>
+                    <li>a retroactive revision to the underlying data makes the new series incompatible with the old.</li>
+                </ul>
 
-        <p>
-            When a new series succeeds a previous one, the relationship shall be documented using <code>dct:isReplacedBy</code> on the old series and <code>dct:replaces</code> on the new one.
-        </p>
-
-        <h6>Old series — EU-LFS historical employment data covering 1989-2020</h6>
+                <p>
+                    When a new series succeeds a previous one, the relationship shall be documented using <code>dct:isReplacedBy</code> on the old series and <code>dct:replaces</code> on the new one.
+                </p>
+            
+                <section>
+                <h6>Old series — EU-LFS historical employment data covering 1989-2020</h6>
 
 <pre class="turtle">
 @prefix dcat:     &lt;http://www.w3.org/ns/dcat#&gt; .
@@ -180,23 +191,29 @@
     dct:replaces &lt;http://data.europa.eu/88u/datasetseries/fsi_emp_h&gt; ;
     dct:relation &lt;https://www.data.gouv.fr/datasets/activite-emploi-et-chomage-enquete-emploi-en-continu&gt; .
 </pre>
+                </section>
+            </section>
+        </section>
 
+        <section>
         <h4>3. How should nested Dataset Series be handled?</h4>
 
-        <p>
-            Nesting of Dataset Series is permitted but should remain the exception.
-            A Dataset Series should be created at the lowest level where datasets share a coherent structure and release schedule.
-            When datasets are organised into thematic levels, two options are available: either reflect the hierarchy through nested series (Option 1) or keep the series flat and express the thematic grouping through descriptive metadata properties such as <code>dct:subject</code> or <code>dcat:theme</code> (Option 2).
-        </p>
+            <p>
+                Nesting of Dataset Series is permitted but should remain the exception.
+                A Dataset Series should be created at the lowest level where datasets share a coherent structure and release schedule.
+                When datasets are organised into thematic levels, two options are available: either reflect the hierarchy through nested series (Option 1) or keep the series flat and express the thematic grouping through descriptive metadata properties such as <code>dct:subject</code> or <code>dcat:theme</code> (Option 2).
+            </p>
 
-        <h5>Option 1: Nested series</h5>
+            <section>
+            <h5>Option 1: Nested series</h5>
 
-        <p>
-            A parent series groups several child series, each managing its own dataset releases.
-            This pattern is appropriate when each child series has its own coherent structure and release schedule.
-        </p>
+                <p>
+                    A parent series groups several child series, each managing its own dataset releases.
+                    This pattern is appropriate when each child series has its own coherent structure and release schedule.
+                </p>
 
-        <h6>Nested Serie - Level 1 (object of dcat:seriesMember = dcat:DatasetSeries)</h6>
+                <section>
+                <h6>Nested Serie - Level 1 (object of dcat:seriesMember = dcat:DatasetSeries)</h6>
 
 <pre class="turtle">
 @prefix dcat:     &lt;http://www.w3.org/ns/dcat#&gt; .
@@ -211,8 +228,9 @@
         &lt;http://data.europa.eu/88u/datasetseries/eq_pop1&gt;,
         &lt;http://data.europa.eu/88u/datasetseries/eq_pop2&gt;.
 </pre>
-
-        <h6>Nested Serie - Level 2 (object of dcat:seriesMember = dcat:Dataset)</h6>
+                </section>
+                <section>
+                <h6>Nested Serie - Level 2 (object of dcat:seriesMember = dcat:Dataset)</h6>
 
 <pre class="turtle" >
 &lt;http://data.europa.eu/88u/datasetseries/eq_pop1&gt;
@@ -263,16 +281,19 @@
     dct:title "Median age of residents by sex and citizenship (demo_popmdctz)"@en .
     dcat:inSeries &lt;http://data.europa.eu/88u/datasetseries/eq_pop2&gt; .
 </pre>
+                </section>
+            </section>
+            
+            <section>
+            <h5>Option 2: Flat series with thematic metadata</h5>
 
-        <h3>Option 2: Flat series with thematic metadata</h3>
+                <p>
+                    When the higher-level grouping does not correspond to a genuine organisational distinction, the preferred alternative is to keep the series flat and express the thematic grouping through <code>dct:subject</code> or <code>dcat:theme</code>.
+                </p>
 
-        <p>
-            When the higher-level grouping does not correspond to a genuine organisational distinction, the preferred alternative is to keep the series flat and express the thematic grouping through <code>dct:subject</code> or <code>dcat:theme</code>.
-        </p>
-
-        <p>
-            In this pattern, the thematic grouping "Demography" is conveyed through controlled vocabulary terms "population" from the Classification of Statistical Activities, rather than an intermediate series, avoiding unnecessary nesting while preserving discoverability.
-        </p>
+                <p>
+                    In this pattern, the thematic grouping "Demography" is conveyed through controlled vocabulary terms "population" from the Classification of Statistical Activities, rather than an intermediate series, avoiding unnecessary nesting while preserving discoverability.
+                </p>
 
 <pre class="turtle">
 @prefix dcat:     &lt;http://www.w3.org/ns/dcat#&gt; .
@@ -288,10 +309,12 @@
                     &lt;http://data.europa.eu/88u/dataset/eq_pop02&gt; ,
                     &lt;http://data.europa.eu/88u/dataset/eq_pop03&gt; .
 </pre>
+            </section>
+        </section>
     </section>
 
     <section>
-        <h3>Usage guide on Number of data series</h3>
+    <h3>Usage guide on Number of data series</h3>
         <p>
         The dataset <em><a href="https://data.europa.eu/data/datasets/jqhch6zcxktvr2i6sbacg?locale=en">migr_asyrescra</a></em> has the following 7 dimensions as declared in the dataset:
         </p>

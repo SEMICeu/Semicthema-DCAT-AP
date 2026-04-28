@@ -14,7 +14,7 @@
 @prefix geonames: &lt;http://sws.geonames.org/&gt; . 
 @prefix sdmx-dimension:  &lt;http://purl.org/linked-data/sdmx/2009/dimension#&gt; .
 @prefix sdmx-attribute:  &lt;http://purl.org/linked-data/sdmx/2009/attribute#&gt; .
-@prefix stat:     &lt;http://data.europa.eu/s1n/&gt; .
+@prefix statdcatap:     &lt;http://data.europa.eu/s1n/&gt; .
 @prefix theme:    &lt;http://publications.europa.eu/resource/authority/data-theme/&gt; .
 @prefix xsd:      &lt;http://www.w3.org/2001/XMLSchema#&gt; .
 
@@ -45,15 +45,15 @@ eg:dataset-le3 a dcat:Dataset ;
 # The subject in the source mapped to dct:spatial and value from Geonames. Note again that 
 # this may require specific mapping tables or owl:sameAs assertions.
 
-    stat:dimension  eg:refArea ;
-    stat:dimension  eg:refPeriod ;
-    stat:dimension  sdmx-dimension:sex ;
-    stat:attribute  sdmx-attribute:unitMeasure ;
+    statdcatap:dimension  eg:refArea ;
+    statdcatap:dimension  eg:refPeriod ;
+    statdcatap:dimension  sdmx-dimension:sex ;
+    statdcatap:attribute  sdmx-attribute:unitMeasure ;
 
 # The values of these properties copied from the qb:attribute and qb:dimension properties
 # in the source metadata.
 
-    stat:statUnitMeasure &lt;http://dbpedia.org/resource/Year&gt; .
+    statdcatap:statUnitMeasure &lt;http://dbpedia.org/resource/Year&gt; .
 
 # The value of this property copied from the sdmx-attribute:unitMeasure property
 # in the source metadata.
@@ -102,7 +102,7 @@ eg:distribution-le3 a dcat:Distribution ;
 @prefix ns39:     &lt;http://publications.europa.eu/resource/authority/distribution-type/&gt; .
 @prefix ns40:     &lt;http://digital-agenda-data.eu/datasets/digital_agenda_scoreboard_key_indicators#&gt; .
 @prefix ns41:     &lt;http://digital-agenda-data.eu/datasets/&gt; .
-@prefix stat:     &lt;http://data.europa.eu/s1n/&gt; .
+@prefix statdcatap:     &lt;http://data.europa.eu/s1n/&gt; .
 @prefix vcard:    &lt;http://www.w3.org/2006/vcard/ns#&gt; .
 @prefix xsd:      &lt;http://www.w3.org/2001/XMLSchema#&gt; .
 
@@ -136,13 +136,13 @@ ns22:digital-agenda-scoreboard-key-indicators a dcat:Dataset ;
 
     dct:accrualPeriodicity ns35:ANNUAL_2 ;
 
-    stat:attribute          dad-prop:flag ;
-    stat:attribute          dad-prop:note ;
-    stat:dimension          dad-prop:breakdown ;
-    stat:dimension          dad-prop:indicator ;
-    stat:dimension          dad-prop:ref-area ;
-    stat:dimension          dad-prop:time-period ;
-    stat:dimension          dad-prop:unit-measure .
+    statdcatap:attribute          dad-prop:flag ;
+    statdcatap:attribute          dad-prop:note ;
+    statdcatap:dimension          dad-prop:breakdown ;
+    statdcatap:dimension          dad-prop:indicator ;
+    statdcatap:dimension          dad-prop:ref-area ;
+    statdcatap:dimension          dad-prop:time-period ;
+    statdcatap:dimension          dad-prop:unit-measure .
 
 # ---- Distributions ----------------------------------------------
 
