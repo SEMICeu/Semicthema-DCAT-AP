@@ -383,7 +383,13 @@
 				   subclass of 
 				</td>
 				<td>
+					<!--
                                 {%- for parent in entity['parents'] %} <a href="{{ parent.scoped_uri | replace(" ","") }}">{{ parent.label }}</a>
+                                {% if not loop.last %},{% endif %}
+                                {%- endfor %}
+				-->
+				{%- for parent in entity['parents'] %} 
+				<a href="{{ parent }}"><div class="shorten">{{ parent }}</div></a>
                                 {% if not loop.last %},{% endif %}
                                 {%- endfor %}
 				</td>
