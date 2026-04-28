@@ -5,6 +5,7 @@ This changelog provides an overview of the changes incorporated in StatDCAT-AP 3
 # **Editorial changes**
 
 ## **Data model adaptations**
+- Updated definition and usage note of `number of data series` [#11](https://github.com/SEMICeu/StatDCAT-AP/issues/11)
 
 # **Alignment with DCAT-AP 3.0.1**
 
