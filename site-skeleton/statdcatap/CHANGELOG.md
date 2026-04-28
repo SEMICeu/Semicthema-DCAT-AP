@@ -6,7 +6,7 @@ This changelog provides an overview of the changes incorporated in StatDCAT-AP 3
 
 ## **Data model adaptations**
 - Updated usage note of `statistical unit of measurement` [#9](https://github.com/SEMICeu/StatDCAT-AP/issues/9)
-- Updated definition and usage note of `number of data series` [#11](https://github.com/SEMICeu/StatDCAT-AP/issues/11)
+- Updated definition and usage note of `number of data series` [#11](https://github.com/SEMICeu/StatDCAT-AP/issues/11), added example
 
 # **Alignment with DCAT-AP 3.0.1**
 
