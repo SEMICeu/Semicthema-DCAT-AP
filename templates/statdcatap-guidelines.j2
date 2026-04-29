@@ -338,22 +338,16 @@
 
         <h4>Table</h4>
 
-        <h5>Definition</h5>
+        <dl>
+            <dt>Definition</dt>
+            <dd>A table within a CSVW Table Group that represents a single CSV file containing statistical data.</dd>
+            <dt>Usage note</dt>
+            <dd>In a StatDCAT-AP context, this is the flat-file representation of a statistical dataset (e.g. an SDMX-CSV export), and its column definitions describe the statistical structure of the data.</dd>
+            <dt>Reference in CSVW</dt>
+            <dd><a href="https://www.w3.org/TR/tabular-metadata/#tables">csvw:Table</a></dd>
+        </dl>
 
-        <p>
-            A table within a CSVW Table Group that represents a single CSV file containing statistical data.
-            In a StatDCAT-AP context, this is the flat-file representation of a statistical dataset (e.g. an SDMX-CSV export), and its column definitions describe the statistical structure of the data.
-        </p>
-
-        <h5>Reference in CSVW</h5>
-
-        <p>
-            <a href="https://www.w3.org/TR/tabular-metadata/#tables">csvw:Table</a>
-        </p>
-
-        <h5>Properties</h5>
-
-        <table>
+        <table class="data-table simple">
         <thead>
             <tr>
                 <th>Property</th>
@@ -397,21 +391,14 @@
         
         <h4>Table Schema</h4>
 
-        <h5>Definition</h5>
+        <dl>
+            <dt>Definition</dt>
+            <dd>A schema is a definition of a tabular format that may be common to multiple tables.</dd>
+            <dt>Reference in CSVW</dt>
+            <dd><a href="https://www.w3.org/TR/2015/REC-tabular-metadata-20151217/#schemas">csvw:TableSchema</a></dd>
+        </dl>
 
-        <p>
-            A schema is a definition of a tabular format that may be common to multiple tables.
-        </p>
-
-        <h5>Reference in CSVW</h5>
-
-        <p>
-            <a href="https://www.w3.org/TR/2015/REC-tabular-metadata-20151217/#schemas">csvw:TableSchema</a>
-        </p>
-
-        <h5>Properties</h5>
-
-        <table>
+        <table class="data-table simple">
         <thead>
             <tr>
                 <th>Property</th>
@@ -432,7 +419,7 @@
         </tbody>
         </table>
 
-        <h5>Example - Table and Table Schema for ISOC_EB_AIN2</h5>
+        <p>Example - Table and Table Schema for ISOC_EB_AIN2:</p>
 
         <pre class="json">{
     "@context": ["http://www.w3.org/ns/csvw", {"@language": "en"}],
@@ -465,22 +452,16 @@
 
         <h4>Column</h4>
 
-        <h5>Definition</h5>
+        <dl>
+            <dt>Definition</dt>
+            <dd>A column within a CSV table that represents a statistical variable.</dd>
+            <dt>Usage note</dt>
+            <dd>In StatDCAT-AP, the statistical role of each column — dimension, attribute, unit of measure, or observation value — is declared explicitly on the <code>csvw:Table</code> node using StatDCAT-AP properties, as described in the following section.</dd>
+            <dt>Reference in CSVW</dt>
+            <dd><a href="https://www.w3.org/TR/tabular-metadata/#columns">csvw:Column</a></dd>
+        </dl>
 
-        <p>
-            A column within a CSV table that represents a statistical variable.
-            In StatDCAT-AP, the statistical role of each column — dimension, attribute, unit of measure, or observation value — is declared explicitly on the <code>csvw:Table</code> node using StatDCAT-AP properties, as described in the following section.
-        </p>
-
-        <h5>Reference in CSVW</h5>
-
-        <p>
-            <a href="https://www.w3.org/TR/tabular-metadata/#columns">csvw:Column</a>
-        </p>
-
-        <h5>Properties</h5>
-
-        <table>
+        <table class="data-table simple">
         <thead>
             <tr>
                 <th>Property</th>
@@ -540,7 +521,7 @@
             StatDCAT-AP addresses this gap by allowing the statistical roles of columns to be declared explicitly, using the properties <code>statdcatap:dimension</code>, <code>statdcatap:statUnitMeasure</code>, and <code>statdcatap:attribute</code>.
         </p>
 
-        <h6>Example - Complete RDF Example</h6>
+        <p>Complete example:</p>
 
         <pre class="json">{
   "@context": ["http://www.w3.org/ns/csvw", {"@language": "en"}],
