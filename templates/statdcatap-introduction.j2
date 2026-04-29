@@ -26,7 +26,7 @@
     </p>
 
     <p>
-        The DCAT Application Profile specifies the generic agreements for (open) data portals operated by public administrations in Europe. This specification extends DCAT-AP with additional requirements for describing statistical data.
+        The DCAT application profile specifies the generic agreements for (open) data portals operated by public administrations in Europe. This specification extends DCAT-AP with additional requirements for describing statistical data.
     </p>
 
     <p>
@@ -51,7 +51,7 @@
         At the same time, Open Data Portals (ODPs) are being established throughout Europe by EU Member States. On the European level, the European Data Portal (EDP) [[EDP]] became operational in November 2015. Statistical data is of great interest for all the data categories in such open data portals and therefore it is beneficial for references to statistical datasets to be prominently visible in such data portals.
     </p>
     <p>
-        Open data portals bring together metadata and descriptions of datasets that are hosted by data providers. The portals harvest the metadata that is publicly exposed by providers from their content management systems in a standard exchange format. This standard metadata exchange format is known as the DCAT (Data Catalog Vocabulary) Application Profile for data portals in Europe (DCAT-AP) [[DCAT-AP]], developed under the aegis of the European Commission’s ISA (Interoperability Solutions for European Public Administrations) Programme [[ISA]].
+        Open data portals bring together metadata and descriptions of datasets that are hosted by data providers. The portals harvest the metadata that is publicly exposed by providers from their content management systems in a standard exchange format. This standard metadata exchange format is known as the DCAT (Data Catalog Vocabulary) application profile for data portals in Europe (DCAT-AP) [[DCAT-AP]], developed under the aegis of the European Commission’s ISA (Interoperability Solutions for European Public Administrations) Programme [[ISA]].
     </p>
     <p>
         Through 2015, activities focused on the scoping of the work on StatDCAT-AP. Preliminary work was done by a Core Working Group with representation from Eurostat, Publications Office, DG CONNECT and representatives of ISA supported by the contractor’s experts. That earlier work included definition of some terminology (data vs. metadata), an analysis of the statistical data publishing field and an analysis of standards for publishing statistical data and metadata. A conceptual mapping of SDMX (Statistical Data and Metadata Exchange) to DCAT-AP was also undertaken both on the metadata level (assessing “reference" metadata created by Eurostat using the Euro-SDMX Metadata Structure (ESMS) [[ESMS]] as the standardised structure definition for creating data set descriptions) and on the data level (assessing how "structural" metadata can be derived from the data structure definition). In addition, the metadata properties used in statistical data portals were evaluated. All the terms used in this document including “reference metadata” and “structural metadata” are presented in Section 3.
@@ -62,7 +62,7 @@
 <section id="objectives">
     <h3>Objectives</h3>
     <p>
-        The DCAT-AP is intended as a common layer for the exchange of metadata for a wide range of dataset types. The availability of such a common layer creates the opportunity for a wide range of professional communities to hook onto the emerging landscape of interoperable portals by aligning with the common exchange format. In addition to the basic DCAT-AP, specific communities can extend the basic Application Profile to support description elements specific for their particular data.
+        The DCAT-AP is intended as a common layer for the exchange of metadata for a wide range of dataset types. The availability of such a common layer creates the opportunity for a wide range of professional communities to hook onto the emerging landscape of interoperable portals by aligning with the common exchange format. In addition to the basic DCAT-AP, specific communities can extend the basic application profile to support description elements specific for their particular data.
     </p>
     <p>
         The development of a DCAT-AP extension for the exchange of metadata for statistical datasets, called StatDCAT-AP, is in line with that approach, first by <strong>determining which description elements in statistical data standards can be exposed in the DCAT- AP format, and second by extending the DCAT-AP with descriptive elements that can further help in the discovery and use of statistical data sets.</strong>
@@ -81,10 +81,10 @@
             The StatDCAT-AP activity is a first step in a roadmap that aims to enhance interoperability between descriptions of statistical data sets and general data portals, facilitating referencing of statistical data with other open data.
         </p>
         <p>
-            The concrete objective of the work was to develop and reach consensus on an Application Profile of the Data Catalog Vocabulary (DCAT) to be used for the description of statistical data sets with an initial focus on discovery of those data sets in a wider context.
+            The concrete objective of the work was to develop and reach consensus on an application profile of the Data Catalog Vocabulary (DCAT) to be used for the description of statistical data sets with an initial focus on discovery of those data sets in a wider context.
         </p>
         <p>
-            The StatDCAT-AP is based on the DCAT Application Profile for Data Portals in Europe (DCAT-AP). In addition, initial guidelines on the extraction of relevant metadata from the existing implementation at Eurostat and possibly others will be elaborated in order to enable the export of metadata conforming to the application profile from existing data. 
+            The StatDCAT-AP is based on the DCAT application profile for Data Portals in Europe (DCAT-AP). In addition, initial guidelines on the extraction of relevant metadata from the existing implementation at Eurostat and possibly others will be elaborated in order to enable the export of metadata conforming to the application profile from existing data. 
         </p>
         <p>
             Based on the contributions of the main stakeholders, extensions to DCAT-AP can be proposed with descriptive elements particularly useful for discovery of statistical data sets beyond the possibilities offered by the generic DCAT-AP. 
@@ -129,29 +129,29 @@
 
 <section id="scope-of-the-revision">
 
-<h3>Scope of the Application Profile</h3>
+<h3>Scope of the application profile</h3>
 
 <p>The objective of this work is to produce an updated release of StatDCAT-AP based on requests for change coming from real-world implementations of the specification and an alignment with [[DCAT-AP-3]] and [[SDMX]].</p> 
 
-<p>As [[[DCAT-AP-3]]], the Application Profile specified in this document is based on the specification of the <strong>Data Catalog Vocabulary</strong> (DCAT). DCAT is originally developed under the responsibility of the Government Linked Data Working Group [[GLD]] at W3C, and was significantly revised in 2020 by the W3C Dataset Exchange Working Group [[DXWG]]. DCAT is an RDF [[RDF11-CONCEPTS]] vocabulary designed to facilitate interoperability between data catalogues published on the Web.
+<p>As [[[DCAT-AP-3]]], the application profile specified in this document is based on the specification of the <strong>Data Catalog Vocabulary</strong> (DCAT). DCAT is originally developed under the responsibility of the Government Linked Data Working Group [[GLD]] at W3C, and was significantly revised in 2020 by the W3C Dataset Exchange Working Group [[DXWG]]. DCAT is an RDF [[RDF11-CONCEPTS]] vocabulary designed to facilitate interoperability between data catalogues published on the Web.
 </p> 
 
 <p>The objective of this work is to produce an extension of [[DCAT-AP-3]] based on numerous requests for change coming from real-world implementations ....
 </p>
 
-<p>The work does not cover implementation issues like mechanisms for exchange of data and expected behaviour of systems implementing the Application Profile other than what is defined in the Conformance Statement in section [[[#conformance]]].
+<p>The work does not cover implementation issues like mechanisms for exchange of data and expected behaviour of systems implementing the application profile other than what is defined in the Conformance Statement in section [[[#conformance]]].
 {#The section [[[#validation-of-dcat-ap]]] provides SHACL templates and references to the Interoperability Testbed tool for validating a catalogue for compliance with DCAT-AP.#}
 </p>
 
-<p>The Application Profile is intended to facilitate data exchange and therefore the classes and properties defined in this document are only relevant for the data to be exchanged; there are no requirements for communicating systems to implement specific technical environments. The only requirement is that the systems can export and import data in RDF in conformance with this Application Profile.
+<p>The application profile is intended to facilitate data exchange and therefore the classes and properties defined in this document are only relevant for the data to be exchanged; there are no requirements for communicating systems to implement specific technical environments. The only requirement is that the systems can export and import data in RDF in conformance with this application profile.
 </p>
 
-<p>The Application Profile is intended to facilitate data exchange and therefore the classes and properties defined in this document are only relevant for the data to be exchanged; there are no requirements for communicating systems to implement specific technical environments. The only requirement is that the systems can export and import data in RDF in conformance with this Application Profile.
+<p>The application profile is intended to facilitate data exchange and therefore the classes and properties defined in this document are only relevant for the data to be exchanged; there are no requirements for communicating systems to implement specific technical environments. The only requirement is that the systems can export and import data in RDF in conformance with this application profile.
 </p> 
 
-<p>As mentioned in the context, the prime objective of the Application Profile is to enhance data findability and promote reusability. 
+<p>As mentioned in the context, the prime objective of the application profile is to enhance data findability and promote reusability. 
 To achieve this goal, datasets should be coherently documented. 
-To enable this, the Application Profile considers several essential aspects, including among others:
+To enable this, the application profile considers several essential aspects, including among others:
 <ul>
     <li>Understanding the data or service structure, and how to get access to the data</li>
     <li>Information on scope or purpose of the data</li>
@@ -179,24 +179,24 @@ In the past decade, DCAT-AP has grown from a single specification to a whole eco
 </p>
 
 
-{# <h3>Scope of the Application Profile</h3>
+{# <h3>Scope of the application profile</h3>
 
 <p>
-The Application Profile specified in this document, GeoDCAT-AP, is based on the specification of the [[DCAT-AP-3]] developed under the responsibility of SEMIC under the [[[INTEROPERABLE-EUROPE]]] programme of the European Commission. 
+The application profile specified in this document, GeoDCAT-AP, is based on the specification of the [[DCAT-AP-3]] developed under the responsibility of SEMIC under the [[[INTEROPERABLE-EUROPE]]] programme of the European Commission. 
 </p>
 <p>
 The objective of this work is to produce an extension of [[DCAT-AP-3]] based on numerous requests for change coming from real-world implementations of the specification listed on the <a href="https://github.com/SEMICeu/StatDCAT-AP/issues/">GitHub issues section</a> since the previous release. For that purpose the [[DCAT-AP-3]] specification is extended with improved definitions, usage notes and usages constraints such as cardinalities for properties and the usage of controlled vocabularies. Additional classes and properties are re-used or introduced where necessary.
 </p><p>
-The work does not cover implementation issues like mechanisms for exchange of data and expected behaviour of systems implementing the Application Profile other than what is defined in the Conformance Statement in section [[[#conformance]]].
+The work does not cover implementation issues like mechanisms for exchange of data and expected behaviour of systems implementing the application profile other than what is defined in the Conformance Statement in section [[[#conformance]]].
 The section [[[#validation-of-dcat-ap]]] provides SHACL templates and references to the Interoperability Testbed tool for validating a catalogue for compliance with DCAT-AP.
 </p><p>
-The Application Profile is intended to facilitate data exchange and therefore the classes and properties defined in this document are only relevant for the data to be exchanged; there are no requirements for communicating systems to implement specific technical environments. The only requirement is that the systems can export and import data in RDF in conformance with this Application Profile.
+The application profile is intended to facilitate data exchange and therefore the classes and properties defined in this document are only relevant for the data to be exchanged; there are no requirements for communicating systems to implement specific technical environments. The only requirement is that the systems can export and import data in RDF in conformance with this application profile.
 </p>
 
 <p>
-As mentioned in the context, the prime objective of the Application Profile is to enhance data findability and promote reusability. 
+As mentioned in the context, the prime objective of the application profile is to enhance data findability and promote reusability. 
 To achieve this goal, datasets should be coherently documented. 
-To enable this, the Application Profile considers several essential aspects, including among others:
+To enable this, the application profile considers several essential aspects, including among others:
 <ul>
     <li>Understanding the data or service structure, and how to get access to the data</li>
     <li>Information on scope or purpose of the data</li>

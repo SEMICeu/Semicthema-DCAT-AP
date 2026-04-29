@@ -329,7 +329,7 @@
     <div id="overview">
                 {% if ( ( classes | length > 0)   ) %}
                         <p>
-                            This document describes the usage of the following main entities for a correct usage of the Application Profile:
+                            This document describes the usage of the following main entities for a correct usage of the application profile:
                             <br />
                             | {%- for class in classes |sort(attribute=sortattr) %} 
 			      {%- if class.rawTags['class-usage-scope'] == "main" %}
@@ -357,7 +357,7 @@
             target="_blank">
              <img src="html/overview.svg"/>
          </a>
-        <figcaption>UML diagram overview of the StatDCAT-AP 3.0.0 Application Profile</figcaption>             
+        <figcaption>UML diagram overview of the StatDCAT-AP 3.0.0 application profile</figcaption>             
         </figure>
     </div>
 </section>
@@ -562,7 +562,7 @@
    Main Entities
 </h2>
 <p>
-The main entities are those that form the core of the Application Profile. 
+The main entities are those that form the core of the application profile. 
 The properties and their associated constraints that apply in the context of this profile are listed in a tabular form.
 Each row corresponds to one property. 
 In addition to the constraints also cross-references are provided to DCAT. To save space, the following abbreviations are used to indicate in short the difference with DCAT:
@@ -586,8 +586,8 @@ Therefore it may vary over time when new versions of DCAT-AP are created.
 <h2>
    Supportive Entities
 </h2>
-The supportive entities are supporting the main entities in the Application Profile. 
-They are included in the Application Profile because they form the range of properties.
+The supportive entities are supporting the main entities in the application profile. 
+They are included in the application profile because they form the range of properties.
 
 
 {% for entity in classes | sort(attribute=sortattr) %}

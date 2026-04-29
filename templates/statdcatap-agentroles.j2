@@ -2,14 +2,14 @@
   <h2>Agent Roles</h2>
 
   <p>
-    The first version of DCAT Application Profile [[vocab-dcat-1]] had a single property to relate an Agent (typically, an organisation) to a Dataset.
+    The first version of DCAT application profile [[vocab-dcat-1]] had a single property to relate an Agent (typically, an organisation) to a Dataset.
     The only such ‘agent role’ that could be expressed in that version of the profile is through the property <a href="#{{ "Dataset.publisher" | urlencode}}">publisher</a>, defined as “An entity responsible for making the dataset available”.
     A second property is available in that DCAT recommendation [[vocab-dcat-1]], <a href="#{{ "Dataset.contact point" | replace(" ", "") | urlencode}}">contact point</a>, defined as “Link a dataset to relevant contact information which is provided using <a href="https://www.rfc-editor.org/rfc/rfc6350.html">vCard</a>”, but this is not an agent role as the value of this property is contact data, rather than a representation of the organisation as such.
     In specific cases, for example in exchanging data among domain-specific portals, it may be useful to express other, more specific agent roles.
     In such cases, extensions to DCAT-AP may be defined using additional properties with more specific meanings.
   </p>
   <p>
-    Two possible approaches have been discussed, particular in the context of the development of the domain-specific GeoDCAT Application Profile [[geodcat-ap]].
+    Two possible approaches have been discussed, particular in the context of the development of the domain-specific GeoDCAT application profile [[geodcat-ap]].
     The first possible approach is based on the use of a predicate vocabulary that provides a set of properties that represent additional types of relationships between Datasets and Agents.
     For example, properties could be defined, such as <code>foo:owner</code>, <code>foo:curator</code> or <code>foo:responsibleParty</code>, in addition to the use of existing well-known properties, such as <code>dct:creator</code> and <code>dct:rightsHolder</code>.
     A possible source for such additional properties is the Roles Named Authority List maintained by the Publications Office of the EU.
@@ -21,7 +21,7 @@
     A second approach is based on the use of W3C’s PROV ontology [[prov-o]]  which provides a powerful mechanism to express a set of classes, properties, and restrictions that can be used to represent and interchange provenance information generated in different systems and under different contexts. In the context of work on GeoDCAT-AP, a PROV-conformant solution for expressing agent roles was agreed. This solution uses prov:qualifiedAttribution in combination with a <code>dct:type</code> assertion pointing to the code list for Responsible Party Role in the <a href="https://knowledge-base.inspire.ec.europa.eu/index_en">INSPIRE</a> registry. To enable the use of such types, they must be defined with URIs in a well-managed namespace. 
   </p>
   <p>
-    Based on the experience gained with the use of domain-specific extensions for additional ‘agent roles’ in the exchange of information about Datasets and on the requests of implementors and stakeholders, the DCAT Application Profile release 2.0.0  is extended with additional roles as proposed by DCAT Version 2 [[vocab-dcat-2]] that have proven to be useful across domains. Precisely, properties <a href="#Dataset.creator">creator</a>, <a href="#Dataset.qualifiedattribution">qualified attribution</a> and <a href="#Dataset.qualifiedrelation">qualified relation</a> have been added to <a href="#Dataset">Dataset</a> class to further facilitate relationships between datasets and agents.  
+    Based on the experience gained with the use of domain-specific extensions for additional ‘agent roles’ in the exchange of information about Datasets and on the requests of implementors and stakeholders, the DCAT application profile release 2.0.0  is extended with additional roles as proposed by DCAT Version 2 [[vocab-dcat-2]] that have proven to be useful across domains. Precisely, properties <a href="#Dataset.creator">creator</a>, <a href="#Dataset.qualifiedattribution">qualified attribution</a> and <a href="#Dataset.qualifiedrelation">qualified relation</a> have been added to <a href="#Dataset">Dataset</a> class to further facilitate relationships between datasets and agents.  
   </p>
   <p>
     In the most recent DCAT Version 3 [[vocab-dcat-3]] a dedicated <a href="https://www.w3.org/TR/vocab-dcat-3/#qualified-forms">section on the relationship with Agents</a> is provided.
