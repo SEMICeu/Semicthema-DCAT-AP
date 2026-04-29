@@ -352,35 +352,35 @@
             <tr>
                 <th>Property</th>
                 <th>Range</th>
-                <th>Card.</th>
+                <th>Card</th>
                 <th>Definition</th>
                 <th>Usage Note</th>
             </tr>
         </thead>
         <tbody>
             <tr>
-                <td>url (csvw:url)</td>
+                <td><a href="http://www.w3.org/ns/csvw#url">url</a></td>
                 <td>IRI</td>
                 <td>0..1</td>
                 <td>The URL of the CSV file to which this table refers.</td>
                 <td>Should point to the downloadable CSV file that this CSVW description documents. For Eurostat datasets, this is typically the downloadURL of the dcat:Distribution.</td>
             </tr>
             <tr>
-                <td>title (dct:title)</td>
+                <td><a href="http://purl.org/dc/terms/title">title</a></td>
                 <td>Literal</td>
                 <td>1..n</td>
                 <td>A human-readable title for the table.</td>
                 <td>Provides a descriptive title for the statistical table. May be repeated for multiple languages (e.g. English, French).</td>
             </tr>
             <tr>
-                <td>keyword (dcat:keyword)</td>
+                <td><a href="http://www.w3.org/ns/dcat#keyword">keyword</a></td>
                 <td>Literal</td>
                 <td>0..n</td>
                 <td>A keyword or tag describing the statistical table.</td>
                 <td>Provides terms to support search and discovery. Recommended values include statistical domain codes, thematic keywords, or SDMX dataflow identifiers.</td>
             </tr>
             <tr>
-                <td>tableSchema (csvw:tableSchema)</td>
+                <td><a href="http://www.w3.org/ns/csvw#tableSchema">tableSchema</a></td>
                 <td>Table Schema</td>
                 <td>0..1</td>
                 <td>An object property that provides a single schema description.</td>
@@ -403,14 +403,14 @@
             <tr>
                 <th>Property</th>
                 <th>Range</th>
-                <th>Card.</th>
+                <th>Card</th>
                 <th>Definition</th>
                 <th>Usage Note</th>
             </tr>
         </thead>
         <tbody>
             <tr>
-                <td>columns (csvw:columns)</td>
+                <td>columns (http://www.w3.org/ns/csvw#columns)</td>
                 <td>Columns</td>
                 <td>1..n</td>
                 <td>A column node defines metadata for one statistical variable (column) in the CSV file.</td>
@@ -465,44 +465,38 @@
         <thead>
             <tr>
                 <th>Property</th>
-                <th>Range</th>
-                <th>Card.</th>
+                <th>Card</th>
                 <th>Definition</th>
                 <th>Usage Note</th>
             </tr>
         </thead>
         <tbody>
             <tr>
-                <td>name (csvw:name)</td>
-                <td>Literal</td>
+                <td><a href="http://www.w3.org/ns/csvw#name">name</a></td>
                 <td>0..1</td>
                 <td>The technical name (part of an URI) of the statistical variable.</td>
             </tr>
             <tr>
-                <td>title (csvw:titles)</td>
-                <td>Literal</td>
+                <td><a href="http://www.w3.org/ns/csvw#titles">title</a></td>
                 <td>1..n</td>
                 <td>A human-readable label for the statistical variable.</td>
                 <td>Provides a descriptive, language-tagged label for the column.
                     Must exactly match the column header in the CSV file.</td>
             </tr>
             <tr>
-                <td>description (dct:description)</td>
-                <td>Literal</td>
+                <td><a href="http://purl.org/dc/terms/description">description</a></td>
                 <td>1..n</td>
                 <td>A textual description of the statistical variable.</td>
                 <td>Explains the meaning of the variable in the statistical context.</td>
             </tr>
             <tr>
-                <td>datatype (csvw:datatype)</td>
-                <td>Literal</td>
+                <td><a href="http://www.w3.org/ns/csvw#datatype">datatype</a></td>
                 <td>1..1</td>
                 <td>Specifies the expected datatype of the values in the column.</td>
                 <td>Must correspond to a CSVW built-in type.</td>
             </tr>
             <tr>
-                <td>propertyUrl (csvw:propertyUrl)</td>
-                <td>IRI</td>
+                <td><a href="http://www.w3.org/ns/csvw#propertyUrl">propertyUrl</a></td>
                 <td>0..1</td>
                 <td>A URI linking the column to a standard concept.</td>
                 <td>Optional.</td>
