@@ -316,7 +316,7 @@
     <section>
     <h3>Usage guide on statistical datasets and CSV on the Web</h3>
         <p>
-            The CSVW (CSV on the Web) specification, defined by the W3C Recommendation "<a href="https://www.w3.org/TR/tabular-metadata">Metadata Vocabulary for Tabular Data</a>" [[tabular-metadata]], provides a standardised framework for describing tabular data and its metadata as a JSON-LD document using a specific <a href="https://www.w3.org/TR/2015/REC-tabular-metadata-20151217/#json-ld-dialect">CSVW JSON-LD dialect</a>.
+            The CSVW (CSV on the Web) specification, defined by the W3C Recommendation <a href="https://www.w3.org/TR/tabular-metadata">Metadata Vocabulary for Tabular Data</a> [[tabular-metadata]], provides a standardised framework for describing tabular data and its metadata as a JSON-LD document using a specific <a href="https://www.w3.org/TR/2015/REC-tabular-metadata-20151217/#json-ld-dialect">CSVW JSON-LD dialect</a>.
             In the context of StatDCAT-AP, CSVW is used to formally document the statistical variables that constitute the structure of a CSV distribution — covering dimensions, attributes, unit measures, and observation values.
         </p>
 
@@ -326,7 +326,7 @@
         </p>
 
         <p>
-            This section is illustrated using the Eurostat dataset ISOC_EB_AIN2 — "Enterprises that have used Artificial Intelligence technologies" — which is a typical Eurostat CSV dissemination file following SDMX data structure conventions.
+            This section is illustrated using the Eurostat dataset <code>ISOC_EB_AIN2</code> — "Enterprises that have used Artificial Intelligence technologies" — which is a typical Eurostat CSV dissemination file following SDMX data structure conventions.
             The following three entities work together to provide comprehensive statistical variable documentation:
         </p>
 
@@ -444,9 +444,9 @@
     }
 }</pre>
 
-        <p>
-            Note: Column references use fragment identifiers (e.g. #col-freq), which are relative IRIs that resolve against the base URL of the JSON-LD document.
-            For example, #col-freq resolves to https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table#col-freq.
+        <p class="note">
+            Column references use fragment identifiers (e.g. <code>#col-freq</code>), which are relative IRIs that resolve against the base URL of the JSON-LD document.
+            For example, <code>#col-freq</code> resolves to <code>https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table#col-freq</code>.
             This is required so that the statistical role annotations declared on the <code>csvw:Table</code> node can unambiguously reference each column.
         </p>
 
