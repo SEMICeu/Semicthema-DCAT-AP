@@ -127,4 +127,55 @@
             In this case, the number of time series is <code>43032576</code>.
         </p>
     </section>
+
+    <section>
+    <h3>Linked schema specification</h3>
+        <p>
+            A Distribution can indicate a linked schema to which it conforms.
+            However, a need was identified to further specify the language of the linked schema, e.g. Croissant, JSON Schema, CSV on the Web, etc.
+            For this, the property <code>dct:conformsTo</code> can be used on the linked schema URL, pointing to the schema language specification.
+            The pattern is:
+        </p>
+<pre class="turtle">
+&lt;distribution&gt; a dcat:Distribution ;
+    dct:conformsTo &lt;schema-file&gt; .
+
+&lt;schema-file&gt; dct:conformsTo &lt;schema-language-specification&gt; .
+</pre>
+        <p>
+            In the following example, we show a distribution that links to a corresponding Croissant schema.
+            Next, we indicate, that the schema is, in fact, a Croissant schema.
+        </p>
+<pre class="turtle">
+&lt;distribution&gt; a dcat:Distribution; 
+    dct:conformsTo &lt;https://raw.githubusercontent.com/mlcommons/croissant/refs/heads/main/croissant-rdf/test_data/huggingface.ttl&gt; .
+
+&lt;https://raw.githubusercontent.com/mlcommons/croissant/refs/heads/main/croissant-rdf/test_data/huggingface.ttl&gt; dct:conformsTo &lt;http://mlcommons.org/croissant/1.1&gt; .
+</pre>
+
+        <p>
+            In the following example, we show CSV and JSON distributions that link to corresponding schema language specifications.
+            We indicate, that the schemas are, in fact, a CSV on the Web descriptor, and a JSON Schema.
+        </p>
+<pre class="turtle">
+&lt;csv-distribution&gt; a dcat:Distribution;
+    dct:format &lt;http://publications.europa.eu/resource/authority/file-type/CSV&gt; ;
+    dcat:mediaType &lt;http://www.iana.org/assignments/media-types/text/csv&gt; ;
+    dcat:accessURL &lt;https://rpp-opendata.egon.gov.cz/odrpp/datovasada/ciselnikyVdf/ciselnik_188_20250731.csv&gt;;
+    dcat:downloadURL &lt;https://rpp-opendata.egon.gov.cz/odrpp/datovasada/ciselnikyVdf/ciselnik_188_20250731.csv&gt;;
+    dct:conformsTo &lt;https://rpp-opendata.egon.gov.cz/odrpp/datovasada/ciselnikyVdf/ciselnik_188_20250731.csv-metadata.json&gt; .
+
+&lt;https://rpp-opendata.egon.gov.cz/odrpp/datovasada/ciselnikyVdf/ciselnik_188_20250731.csv-metadata.json&gt; dct:conformsTo &lt;http://www.w3.org/ns/csvw&gt; .
+
+&lt;json-distribution&gt; a dcat:Distribution;
+    dct:format &lt;http://publications.europa.eu/resource/authority/file-type/JSON_LD&gt; ;
+    dcat:mediaType &lt;http://www.iana.org/assignments/media-types/application/ld+json&gt; ;
+    dcat:accessURL &lt;https://rpp-opendata.egon.gov.cz/odrpp/datovasada/ciselnikyVdf/ciselnik_188_20250731.jsonld&gt;;
+    dcat:downloadURL &lt;https://rpp-opendata.egon.gov.cz/odrpp/datovasada/ciselnikyVdf/ciselnik_188_20250731.jsonld&gt;;
+    dct:conformsTo &lt;https://ofn.gov.cz/číselníky/2022-02-08/schémata/json-ld/číselník.json&gt; .
+
+&lt;https://ofn.gov.cz/číselníky/2022-02-08/schémata/json-ld/číselník.json&gt; dct:conformsTo &lt;https://json-schema.org/draft/2020-12/schema&gt; .
+</pre>
+    </section>
+
 </section>
