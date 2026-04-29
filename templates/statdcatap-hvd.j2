@@ -15,5 +15,27 @@
     Implementers of the HVD IR should consult DCAT-AP HVD to check the specific requirements of the HVD IR and the adherence to them.
     However the implementation of the DCAT-AP HVD in the context of a StatDCAT-AP mapping requires to implement additional mapping rules, between the EuroStat theme vocabulary and the MDR data themes vocabulary.
 </p>
+    <section>
+    <h3>Recommendation: Single Dataset Description for Statistical High Value Datasets</h3>
+        <p>
+            When a statistical dataset also qualifies as a High Value Dataset (HVD), it is recommended to provide a single dataset description that combines both StatDCAT-AP and DCAT-AP HVD requirements.
+        </p>
 
+        <p>
+            As StatDCAT-AP is an extension of DCAT-AP, both statistical and HVD-related metadata can be expressed within the same resource. 
+        </p>
+
+        <p>
+            The dataset description SHOULD therefore be enriched with:
+        </p>
+
+        <ul>
+            <li>StatDCAT-AP properties for statistical metadata</li>
+            <li>DCAT-AP properties relevant to High Value Datasets</li>
+        </ul>
+
+        <p>
+            Providing separate dataset instances is NOT RECOMMENDED, unless justified by specific governance or publication constraints (e.g. distinct catalogues).
+        </p>
+    </section>
 </section>
