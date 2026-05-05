@@ -35,6 +35,7 @@ exampleMS:1T2p3o4B a dcat:Dataset;
 
 exampleMS:1T2p3o4B-dist-SHP a dcat:Distribution;
    dcat:accessURL <https://orgea.exampleMS.gov/files/1T2p3o4B.shp> ;
+   dcat:downloadURL <https://orgea.exampleMS.gov/files/1T2p3o4B.shp> ;
    dct:conformsTo <https://orgea.exampleMS.gov/dataset/1T2p3o4B/schema/shp>;
    dcat:spatialResolutionInMeters "25000"^^xsd:decimal;
    dct:format <http://publications.europa.eu/resource/authority/file-type/SHP> ;
