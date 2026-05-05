@@ -4,10 +4,10 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix r5r: <http://data.europa.eu/r5r/> .
 
-@prefix : <https://semiceu.github.io/DCAT-AP/releases/3.0.1-hvd#>.
+@prefix : <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#>.
 
 
-<https://semiceu.github.io/DCAT-AP/releases/3.0.1-hvd> rdfs:member 
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd> rdfs:member 
           :DatasetShapeCV ,
           :CatalogShapeCV,
           :DistributionShapeCV,
