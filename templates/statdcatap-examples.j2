@@ -178,7 +178,7 @@
 </pre>
     </section>
 
-        <section>
+    <section>
     <h3>Dataflow</h3>
         <p>
             A Dataflow is treated as a special type of Catalogue. For example:
@@ -207,6 +207,31 @@
     dct:conformsTo &lt;https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/dataflow/ESTAT/isoc_eb_ain2&gt; ;
     dcat:dataset &lt;#dataset1&gt;, &lt;#dataset2&gt; .
 </pre>
+    </section>
+
+        <section>
+    <h3>Metadata report</h3>
+        <p>
+            A Metadata report can be linked from a Dataset or a Dataflow using the <code>documentation</code> property.
+            The report can then be marked as conforming to a specific standard, such as SIMS.
+        </p>
+<pre class="turtle">
+@prefix dct: &lt;http://purl.org/dc/terms/&gt;
+@prefix dcat: &lt;http://www.w3.org/ns/dcat#&gt;
+@prefix foaf: &lt;http://xmlns.com/foaf/0.1/&gt;
+@prefix statdcatap: &lt;http://data.europa.eu/s1n/&gt;
+
+&lt;dataflow&gt; a statdcatap:Dataflow ;
+    foaf:page &lt;dataflow-metadata-report&gt; .
+
+&lt;dataflow-metadata-report&gt; a foaf:Document ;
+    dct:conformsTo &lt;https://cros.ec.europa.eu/book-page/sims&gt; .
+
+&lt;dataset&gt; a dcat:Dataset ;
+    foaf:page &lt;dataset-metadata-report&gt; .
+
+&lt;dataset-metadata-report&gt; a foaf:Document ;
+    dct:conformsTo &lt;https://cros.ec.europa.eu/book-page/sims&gt; .</pre>
     </section>
 
 </section>
