@@ -209,7 +209,7 @@
 </pre>
     </section>
 
-        <section>
+    <section>
     <h3>Metadata report</h3>
         <p>
             A Metadata report can be linked from a Dataset or a Dataflow using the <code>documentation</code> property.
@@ -232,6 +232,42 @@
 
 &lt;dataset-metadata-report&gt; a foaf:Document ;
     dct:conformsTo &lt;https://cros.ec.europa.eu/book-page/sims&gt; .</pre>
+    </section>
+
+    <section>
+    <h3>Marking a Dataset or a Dataset Series as Deprecated (Discontinued)</h3>
+        <p>
+            Statistical datasets and dataset series are sometimes discontinued - for example when a data collection is replaced by a new dataset or dataset series, or when a data collection is simply stopped.
+        </p>
+        <p>
+            StatDCAT-AP provides a way to signal this lifecycle state and to link the deprecated resource to its successor.
+        </p>
+        <p>
+            The property <code>adms:status</code> is used with the <a href="http://publications.europa.eu/resource/authority/dataset-status">EU Vocabularies Dataset Status codelist</a> and can be applied to a Dataset and a Dataset Series.
+            The recommended approach is to set the status to <code>DISCONTINUED</code>.
+        </p>
+<pre class="turtle">
+@prefix dct: &lt;http://purl.org/dc/terms/&gt;
+@prefix dcat: &lt;http://www.w3.org/ns/dcat#&gt;
+@prefix adms: &lt;http://www.w3.org/ns/adms#&gt;
+
+# A discontinued dataset
+&lt;http://data.europa.eu/88u/dataset/BLDnj0ne0SQOtKpT7KCLw&gt;
+    a dcat:Dataset ;
+    dct:title "Enterprises - remote working (NACE Rev. 1.1 activity)"@en ;
+    adms:status &lt;http://publications.europa.eu/resource/authority/dataset-status/DISCONT&gt; ;
+    dct:isReplacedBy &lt;http://data.europa.eu/88u/dataset/zhwwkeo1ub6mitt0hopq&gt;  .
+
+# A new dataset series
+&lt;http://data.europa.eu/88u/dataset/zhwwkeo1ub6mitt0hopq&gt;
+    a dcat:DatasetSeries ;
+    dct:title "Employees - remote working (NACE Rev. 1.1 activity)"@en .
+    dct:replaces &lt;http://data.europa.eu/88u/dataset/BLDnj0ne0SQOtKpT7KCLw&gt; .</pre>
+
+    <p>
+        To support data provenance and help users navigate to the replacing resource, it is recommended that the new resource references the replaced one with the <code>dct:replaces</code> property, and the deprecated resource reciprocates using the <code>dct:isReplacedBy</code> property.
+        These properties are optional and only applicable when a replacing resource exists.
+    </p>
     </section>
 
 </section>
