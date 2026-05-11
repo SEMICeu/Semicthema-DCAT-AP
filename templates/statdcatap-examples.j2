@@ -24,6 +24,9 @@
             In StatDCAT-AP, <code>dct:source</code> is used to link a table to its source multidimensional dataset.
         </p>
 <pre class="turtle">
+@prefix dct: &lt;http://purl.org/dc/terms/&gt; .
+@prefix dcat: &lt;http://www.w3.org/ns/dcat#&gt; .
+
 # Source dataset
 &lt;http://data.europa.eu/88u/dataset/dzzomwhlfy7s3kylnvaslg&gt; a dcat:Dataset;
     dct:title "Production in industry - monthly data"@en ;
@@ -137,6 +140,9 @@
             The pattern is:
         </p>
 <pre class="turtle">
+@prefix dct: &lt;http://purl.org/dc/terms/&gt; .
+@prefix dcat: &lt;http://www.w3.org/ns/dcat#&gt; .
+
 &lt;distribution&gt; a dcat:Distribution ;
     dct:conformsTo &lt;schema-file&gt; .
 
@@ -147,6 +153,9 @@
             Next, we indicate, that the schema is, in fact, a Croissant schema.
         </p>
 <pre class="turtle">
+@prefix dct: &lt;http://purl.org/dc/terms/&gt; .
+@prefix dcat: &lt;http://www.w3.org/ns/dcat#&gt; .
+
 &lt;distribution&gt; a dcat:Distribution; 
     dct:conformsTo &lt;https://raw.githubusercontent.com/mlcommons/croissant/refs/heads/main/croissant-rdf/test_data/huggingface.ttl&gt; .
 
@@ -158,6 +167,9 @@
             We indicate, that the schemas are, in fact, a CSV on the Web descriptor, and a JSON Schema.
         </p>
 <pre class="turtle">
+@prefix dct: &lt;http://purl.org/dc/terms/&gt; .
+@prefix dcat: &lt;http://www.w3.org/ns/dcat#&gt; .
+
 &lt;csv-distribution&gt; a dcat:Distribution;
     dct:format &lt;http://publications.europa.eu/resource/authority/file-type/CSV&gt; ;
     dcat:mediaType &lt;http://www.iana.org/assignments/media-types/text/csv&gt; ;
@@ -252,15 +264,13 @@
 @prefix adms: &lt;http://www.w3.org/ns/adms#&gt; .
 
 # A discontinued dataset
-&lt;http://data.europa.eu/88u/dataset/BLDnj0ne0SQOtKpT7KCLw&gt;
-    a dcat:Dataset ;
+&lt;http://data.europa.eu/88u/dataset/BLDnj0ne0SQOtKpT7KCLw&gt; a dcat:Dataset ;
     dct:title "Enterprises - remote working (NACE Rev. 1.1 activity)"@en ;
     adms:status &lt;http://publications.europa.eu/resource/authority/dataset-status/DISCONT&gt; ;
     dct:isReplacedBy &lt;http://data.europa.eu/88u/dataset/zhwwkeo1ub6mitt0hopq&gt;  .
 
 # A new dataset series
-&lt;http://data.europa.eu/88u/dataset/zhwwkeo1ub6mitt0hopq&gt;
-    a dcat:DatasetSeries ;
+&lt;http://data.europa.eu/88u/dataset/zhwwkeo1ub6mitt0hopq&gt; a dcat:DatasetSeries ;
     dct:title "Employees - remote working (NACE Rev. 1.1 activity)"@en .
     dct:replaces &lt;http://data.europa.eu/88u/dataset/BLDnj0ne0SQOtKpT7KCLw&gt; .</pre>
 
