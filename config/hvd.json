@@ -5,13 +5,13 @@
   "eap": "DCAT-AP.eap",
   "diagram": "DCAT-AP-hvd",
   "publication-state": "https://www.w3.org/2021/Process-20211102/#RecsW3C",
-  "publication-date": "2026-05-05",
+  "publication-date": "2026-05-15",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "contributors-file": "stakeholders.csv",
   "contributors-column": "DCAT-AP",
   "site": "site-skeleton/dcat-ap",
   "feedbackurl": "https://github.com/SEMICeu/DCAT-AP/issues",
-  "standaardregisterurl": "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/CHANGELOG.html",
+  "standaardregisterurl": "CHANGELOG",
   "translation": [
     {
       "language":"en",
