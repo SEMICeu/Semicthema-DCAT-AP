@@ -99,12 +99,47 @@
 		$('#table-quickoverview').DataTable();
 	};
 
+	var shaclfilepath = "shacl/dcat-ap-SHACL.ttl" ;
+	var folder = "./html/examples/";
+	var model = "dcat-ap" ;
+	var version_list = [
+      {
+		"type": "v3.0.1.Base0",
+		"description": "DCAT-AP 3.0.1 Base Zero"
+	  },
+	  {
+		"type": "v3.0.1.Range0",
+		"description": "DCAT-AP 3.0.1 Ranges Zero"
+	  },
+	  {
+		"type": "v3.0.1.Base",
+		"description": "DCAT-AP 3.0.1 Base"
+	  },
+	  {
+		"type": "v3.0.1.Range",
+		"description": "DCAT-AP 3.0.1 Ranges"
+	  },
+	  {
+		"type": "v3.0.1.Rec",
+		"description": "DCAT-AP 3.0.1 Recommendations"
+	  },
+	  {
+		"type": "v3.0.1.Full",
+		"description": "DCAT-AP 3.0.1 Full"
+	  },
+	  {
+		"type": "v3.0.1.Full1",
+		"description": "DCAT-AP 3.0.1 Full (with constraints)"
+	  }
+	] ;
+	var linkinfo = "https://github.com/ISAITB/validator-resources-dcat-ap?tab=readme-ov-file#configured-options" ;
+	
    {% block respecconfig %}
     var respecConfig = {
       postProcess: [quickreference],
       edDraftURI: "{{metadata.navigation.self}}",
       latestVersion: "{{metadata.navigation.prev}}",
-      specStatus: "unofficial",
+      specStatus: "LS",
       publishDate: "{{ metadata.issued }}",
       editors: myeditors,
       authors: myauthors,
@@ -137,6 +172,11 @@
           "href":"https://ec.europa.eu/isa2/actions/improving-semantic-interoperability-european-egovernment-systems_en",
           "title":"Interoperability solutions for public administrations, businesses and citizens (ISA²). Improving semantic interoperability in European eGovernment systems",
           "publisher":"European Commission"
+         },
+        "IdentifierGuidelines":{
+          "href":"https://github.com/SEMICeu/DCAT-AP/blob/2.x.y-draft/releases/2.x.y/usageguide-identifiers.md",
+          "title":"Guidelines on the management of identifiers",
+          "publisher":"European Commission"
          }
 
       }
@@ -156,7 +196,7 @@
        Copyright must be specified otherwise Respec generates a value
      #} 
     <p class="copyright">
-        Copyright © 2022
+        Copyright © 2026
     </p>
     {# <p id="w3c-state"><a href="https://www.w3.org/standards/types#ED">SEMIC Editor's Draft</a><time class="dt-published" datetime="2022-11-07">07 November 2022</time></p> #}
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
@@ -255,6 +295,13 @@
 </section>
 #}
 
+{% block summary %}
+<section id="abstract">
+    <h2>Summary</h2>
+        {% if metadata.description %}{{ metadata.description[language] }}{% endif %}
+</section>
+{% endblock %}
+
 <section id="specintro">
     <h2>
         Introduction
@@ -266,22 +313,19 @@
     {% endblock %}
 </section>
 
-{% block summary %}
-<section id="abstract">
-    <h2>Summary</h2>
-        {% if metadata.description %}{{ metadata.description[language] }}{% endif %}
-</section>
-{% endblock %}
 
 {% block status %}
 <!--  should support https://www.w3.org/2021/Process-20211102/, mostly like https://www.w3.org/2021/Process-20211102/#maturity-levels -->
 <section id="specstatus">
     <h2>Status</h2>
         <p>
-            This application profile has the status <a href="{{ metadata.status }}">{{ metadata.statuslabel }}</a> published at {{ metadata.issued }}.
+<!-- readd when SEMIC has a codelist about it process 
+	This application profile has the status <a href="{{ metadata.status }}">{{ metadata.documentconfig.statuslabel if metadata.documentconfig.statuslabel else metadata.statuslabel }}</a> published at {{ metadata.issued }}.
+-->
+	This application profile has the status {{ metadata.documentconfig.statuslabel if metadata.documentconfig.statuslabel else metadata.statuslabel }} published at {{ metadata.issued }}.
         </p>
         <p>
-            Information about the process and the decisions involved in the creation of this specification are consultable at the <a href="{{ metadata.standaardregisterurl }}">registry of standards</a>.
+            Information about the process and the decisions involved in the creation of this specification are consultable at the <a href="{{ metadata.standaardregisterurl }}">Changelog</a>.
         </p>
 </section>
 {% endblock %}
@@ -302,7 +346,7 @@
 		  This specification </span> of <a rel="cc:attributionURL" property="cc:attributionName" href="ORGANISATION" xmlns:cc="http://creativecommons.org/ns#">ORGANISATION </a> 
 	          is published under <a href="{{ metadata.license }}" rel="license">"CC0"</a>.
 	-->
-             Copyright © 2023 European Union. All material in this repository is published under the license CC-BY 4.0, unless explicitly otherwise mentioned.
+             Copyright © 2025 European Union. All material in this repository is published under the license CC-BY 4.0, unless explicitly otherwise mentioned.
         </p>
     {% endblock %}
 </section>
@@ -359,9 +403,9 @@
                 {% endif %}
     </div>
     <div>
-        <a href="{{ documentroot }}/html/overview.jpg"
+        <a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.jpg"
            target="_blank">
-            <img src="{{ documentroot }}/html/overview.jpg"/>
+            <img src="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.jpg"/>
         </a>
     </div>
 </section>
@@ -380,15 +424,17 @@
 
             </h3>
 	        <!-- XXX an image in the h3 will break the rendering of the Table Of Contents of Respec -->
+		<!-- outcomment github feedback possibility
                 <a href="{{ metadata.feedbackurl }}/new?title=Issue%20for%20{{ entity.name }}&body=Explain%20your%20issue"}}>
                    <img src="html/callout.png" loading="lazy" alt="(create issue)" width="20" height="20"/>
 		</a>
+		-->
             <dl>
                 <dt>
                     Definition
                 </dt>
                 <dd>
-                    {{ entity.description[language] }}
+                    {{ entity.description[language] | safe }}
                 </dd>
                 {% if entity.rawTags['DCAT'] %}
 		<dt>
@@ -409,35 +455,38 @@
                 {% if ((entity.parents | length) > 0 ) %}
                     <dt>
                         Subclass of
+                        <dt>
+                            <dd>
+                                {%- for parent in entity['parents'] %} <a href="{{ parent.scoped_uri | replace(" ","") }}">{{ parent.label }}</a>
+                                {% if not loop.last %},{% endif %}
+                            {%- endfor %}
+                        </dd>
+                    {% endif %}
+                    <dt>
+                        Properties
                     </dt>
-                    <dd>
-                        {%- for parent in entity['parents'] %} <a href="{{ parent.scoped_uri | replace(" ","") }}">{{ parent.label }}</a>
-                        {% if not loop.last %},{% endif %}
-                        {%- endfor %}
-                    </dd>
-                {% endif %}
-                <dt>
-                    Properties
-                </dt>
-                {% if ((entity.properties | length) > 0 ) %}
-                    <dd>
-                        For this entity the following properties are defined: {%- for prop in entity['properties'] | sort(attribute=sortattr) %} <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }}</a>
-                        {% if not loop.last %},{% endif %}
-                    {%- endfor %}.
+                    {% if ((entity.properties | length) > 0 ) %}
+                        <dd>
+                            For this entity the following properties are defined: {%- for prop in entity['properties'] | sort(attribute=sortattr) %} <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }}</a>
+                            {% if not loop.last %},{% endif %}
+                        {%- endfor %}.
                     </dd>
                 {% else %}
                     <dd>
-                        No properties have been defined for this entity.
+                        This specification does not impose any additional requirements to properties for this entity.
                     </dd>
                 {% endif %}
             </dl>
+        </div>
         {% if ((entity.properties | length) > 0 ) %}
             <div class="u-table-overflow">
                 <table class="data-table simple" id="table-mandatory-classes">
                     <thead>
                         <tr class="data-table__header">
+<!--
                             <th class="data-table__header-title--sortable" style="width:5%">
                             </th>
+--->
                             <th class="data-table__header-title--sortable data-table__header-title--sortable-active" style="width:12%">
                                 Property
                             </th>
@@ -458,23 +507,29 @@
                                 Codelist
                             </th>
 			    -->
+			    <!--
                             <th class="data-table__header-title--sortable" style="width:5%">
                                 DCAT
+                            </th>
+			    -->
+                            <th class="data-table__header-title--sortable" style="width:3%">
+				    <a href="#reuse-column">Reuse</a>
                             </th>
                         </tr>
                     </thead>
                     <tbody class="supertype">
                         {% for prop in entity['properties'] | sort(attribute=sortattr) %}
                             <tr id="{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}"
-                                typeof="rdfs:Property"
+                                typeof="rdf:Property"
                                 resource="{{ prop.uri }}"
                                 class="class mandatory">
+<!--
                                 <td>
 				    <a href="{{ metadata.feedbackurl }}/new?title=Issue%20for%20{{ prop.label[language] }}%20in%20{{ entity.label[language]}}&body=Explain%20your%20issue%20for%20{{ metadata.navigation.self }}%23{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}" target="_blank" rel="noopener noreferrer" >
-					    <!--                                        <i class="icon">[o]</i> -->
                                         <img src="html/callout.png" loading="lazy" alt="[o]" width="100" height="100"/>
                                     </a>
                                 </td>
+--->
                                 <td>
                                         <a href="{{ prop.uri }}"
                                            data-toggle="tooltip"
@@ -498,7 +553,7 @@
                                     {{ prop.cardinality }}
                                 </td>
                                 <td property="rdfs:comment">
-                                    {{ prop.description[language] }}
+                                    {{ prop.description[language] | safe }}
                                 </td>
                                 <td property="skos:scopeNote">
                                     {{ prop.usage[language] | safe }}
@@ -508,8 +563,21 @@
                                     {% if prop['codelist_uri'] %}<a href="{{ prop['codelist_uri'] }}">Link</a>{% endif %}
                                 </td>
 				-->
+				<!--
                                 <td>
                                     {% if prop.rawTags['DCAT'] %}<a href="{{ prop.rawTags['DCAT'] }}">Link</a>{% endif %}
+                                </td>
+				-->
+                                <td>
+                                    {% if prop.rawTags['DCAT'] %}
+				       {% if prop.rawTags['reuse'] == "asis"   %}
+				        <a href="{{ prop.rawTags['DCAT'] }}">A</a>
+                                       {% else %}
+				        <a href="{{ prop.rawTags['DCAT'] }}">E</a>
+				       {% endif %}
+                                    {% else %}
+				       P
+				    {% endif %}
                                 </td>
                             </tr>
                         {% endfor %}
@@ -517,6 +585,7 @@
                 </table>
             </div>
         {% endif %}
+    </div>
 </section>
 
 {% endmacro %}
@@ -524,7 +593,19 @@
 <h2>
    Main Entities
 </h2>
-The main entities are those that form the core of the Application Profile.
+<p>
+The main entities are those that form the core of the Application Profile. 
+The properties and their associated constraints that apply in the context of this profile are listed in a tabular form.
+Each row corresponds to one property. 
+In addition to the constraints also cross-references are provided to DCAT. To save space, the following abbreviations are used to indicate in short the difference with DCAT:
+<ul id="reuse-column">
+	<li>A: reused as-is defined and expressed in DCAT [[vocab-dcat-3]]</li>
+	<li>E: reused with additional usage notes or additional restrictions compared to DCAT [[vocab-dcat-3]]</li>
+	<li>P: DCAT-AP profile specific extension where DCAT had no requirements earlier on specified</li>
+</ul>
+This reuse qualification assessement is with respect to a specific version of DCAT. 
+Therefore it may vary over time when new versions of DCAT-AP are created.
+
 
 {% for entity in classes | sort(attribute=sortattr) %}
 {% if entity.rawTags['class-usage-scope'] == "main"   %}
@@ -559,8 +640,10 @@ They are included in the Application Profile because they form the range of prop
 	<table class="data-table simple" id="table-mandatory-classes">
 	    <thead>
 		<tr class="data-table__header">
+			<!--
 		    <th class="data-table__header-title--sortable">
 		    </th>
+			-->
 		    <th class="data-table__header-title--sortable data-table__header-title--sortable-active">
 			Class
 		    </th>
@@ -571,11 +654,15 @@ They are included in the Application Profile because they form the range of prop
 	    </thead>
 	    <tbody class="supertype">
             {% for entity in datatypes | sort(attribute=sortattr)%}
-		<tr><td>
+		<tr>
+			<!--
+		<td>
                    <a href="{{ metadata.feedbackurl }}/new?title=Issue%20for%20{{ entity.name }}&body=Explain%20your%20issue"}}>
                      <img src="html/callout.png" loading="lazy" alt="(create issue)" width="50" height="50"/>
 		   </a>
-		</td><td>
+		</td>
+			-->
+		<td>
                 {% if entity.scopeduri %}
                     <div id="{{ entity.label[language] | replace(" ","") | urlencode }}">
                         <a href="{{ entity.scopeduri }}"
@@ -592,7 +679,7 @@ They are included in the Application Profile because they form the range of prop
                     </div>
                 {% endif %}
 		</td><td>
-                    {{ entity.description[language] }}
+                    {{ entity.description[language] | safe }}
 		</td></tr>
             {%- endfor %}
             </tbody>
@@ -657,14 +744,28 @@ They are included in the Application Profile because they form the range of prop
 </section>
 {% endblock %} 
 
+{% block governance %}
+<section class="informative">
+	<h2>Governance</h2>
+</section>
+{% endblock %} 
+
 <section id="quick-reference" class="appendix">
 
 <h2>Quick Reference of Classes and Properties</h2>
 
 This section provides a condensed tabular overview of the mentioned classes and properties in this specification.
+The properties are grouped under headings <it>mandatory, recommended, optional</it> and <it>deprecated</it>. These terms have the following meaning.
+<ul>
+<li>Mandatory property: a receiver MUST be able to process the information for that property; a sender MUST provide the information for that property.</li>
+<li>Recommended property: a receiver MUST be able to process the information for that property; a sender SHOULD provide the information for that property if it is available.</li>
+<li>Optional property: a receiver MUST be able to process the information for that property; a sender MAY provide the information for that property but is not obliged to do so.</li>
+<li>Deprecated property: a receiver SHOULD be able to process information about instances of that property; a sender SHOULD NOT provide the information about instances of that property.</li>
+</ul>
+
 <table id="table-quickoverview" class="simple" style="width:100%; table-layout: fixed; word-wrap:break-word;">
 	<thead>
-		<tr><th>Class</th><th>Class IRI</th><th>Property Type</th><th>Property</th><th>Property IRI</th></tr>
+		<tr><th>Class</th><th>Class IRI</th><th>Property Type</type><th>Property</th><th>Property IRI</th></tr>
 	</thead>
 	<tbody>
 		{% for entity in classes | sort(attribute=sortattr) %}
@@ -711,9 +812,15 @@ This section provides a condensed tabular overview of the mentioned classes and 
 						<td></td>
 					</tr>
 				{% endif %}
+			</tr>
 		{% endfor %}
-	</tbody>
+	<tbody>
 </table>
+
+   {% block deprecation %}
+   {% endblock %}
+
+
 </section>
 
 <section class="appendix">
@@ -721,11 +828,11 @@ This section provides a condensed tabular overview of the mentioned classes and 
 <h2>Acknowledgments</h2>
 
 The editors gratefully acknowledge the contributions made to this document by all members of the working group.
-
+<p/>
 This work was elaborated by a Working Group under SEMIC by Interoperable Europe.
-Interoperable Europe of the European Commission was represented by Pavlina Fragkou and Seth Van Hooland.
-Natasa Sofou, Makx Dekkers and Bert Van Nuffelen were the editors of the specification.
-
+Interoperable Europe of the European Commission was represented by Georges Lobo and Anastasia Sofou.
+Bert Van Nuffelen, Jakub Klimek, Jitse De Cock and Anastasia Sofou were the editors of the specification.
+<p/>
 Past and current contributors are :
 {% for role, contributors in contributors | groupby("role") %}
 {% if role == "C" %}
@@ -763,6 +870,7 @@ Past and current contributors are :
 {'pref':'spdx:', 'ns': 'http://spdx.org/rdf/terms#'},
 {'pref':'time:', 'ns': 'http://www.w3.org/2006/time#'},
 {'pref':'vcard:', 'ns': 'http://www.w3.org/2006/vcard/ns#'},
+{'pref':'eli:', 'ns' : 'http://data.europa.eu/eli/ontology#'},
 {'pref':'xsd:', 'ns': 'http://www.w3.org/2001/XMLSchema#'}
 				];
 
@@ -783,8 +891,137 @@ Past and current contributors are :
 	                selem.innerHTML = shorturl(selem.innerHTML.trim());
 			}
     </script>
+    
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.6/codemirror.min.css" />
+	<!--    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css"> -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/themes/base/jquery-ui.min.css"> 
+	<!-- <script src="https://code.jquery.com/jquery-3.1.1.min.js" ></script> -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js" ></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.6/codemirror.min.js" ></script>
+    <!--    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js" ></script> -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/jquery-ui.min.js" ></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.6/codemirror.min.js" ></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.6/mode/javascript/javascript.min.js" ></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.6/mode/turtle/turtle.min.js" ></script>
+    <script src="https://codemirror.net/5/mode/javascript/javascript.js" ></script>
+    <script src="https://unpkg.com/n3@1.14.0/browser/n3.min.js"></script>
+	<script src="https://rdf.js.org/comunica-browser/versions/v4/engines/query-sparql/comunica-browser.js"></script>
+    <script src="./html/example.js" ></script>
+	<script type="text/javascript">
+		function elementInView(elem){
+				goesIn = ($(window).height() + $(window).scrollTop()) > $(elem).offset().top;
+				goesOut = ($(window).scrollTop()) > ($(elem).offset().top + $(elem).height());
+				if (goesIn && !goesOut)
+					return 1;
+				else
+					return 0;
+			};
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
-    <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css">
-    <script type="text/javascript" language="javascript" src="https://cdn.datatables.net/1.13.4/js/jquery.dataTables.min.js"></script>
+		$(window).scroll(function(){
+			$('.CodeMirror').each(function(){
+				if (elementInView($(this))){
+					$(this).each(function(i, el){
+						el.CodeMirror.refresh();
+					});
+				}
+			});
+			
+		});
+	</script>
+	<style>
+		.CodeMirror {
+			border: 1px solid #eee;
+			height: auto;
+		}
+		.buttonsample {
+			cursor: pointer;
+			margin-top: 10px;
+			margin-left: 10px;
+			font-weight: 700;
+			border:0 outset buttonface;
+			background: #F5F6F8;
+			background-image: linear-gradient(to bottom,#F5F6F8,#DBDCDE);
+			border-radius:4px;
+			box-shadow:0 1px 3px #666;
+			font-family: Arial;
+			color: grey;
+			font-size: 13px !important;
+			padding: 10px 5px;
+			text-decoration: none;
+			float: right
+		}
+	    .chooseVersion {
+			cursor: pointer;
+			margin-top: 10px;
+			margin-left: 10px;
+			font-weight: 700;
+			border:0 outset buttonface;
+			background: #F5F6F8;
+			background-image: linear-gradient(to bottom,#F5F6F8,#DBDCDE);
+			border-radius:4px;
+			box-shadow:0 1px 3px #666;
+			font-family: Arial;
+			color: grey;
+			font-size: 13px !important;
+			padding: 9px 5px;
+			text-decoration: none;
+			float: right
+		}
+		.infosample {
+			cursor: pointer;
+			margin-top: 10px;
+			font-weight: 700;
+			border:0 outset buttonface;
+			border-radius:4px;
+			font-family: Arial;
+			color: grey;
+			font-size: 14px;
+			padding: 10px 0px;
+			text-decoration: none;
+			float: right
+		}
+		.buttonsample:hover {color:#2a70d3}
+		.tabsstyle {
+			padding: 10px;
+			overflow: hidden;
+		}
+		li.ui-tabs-tab > a:hover {
+			background-color:dodgerblue;
+			color:white;
+		}
+		table.simple {
+			font-size: small;
+			border-spacing:0;
+			border-collapse:collapse;
+			border-bottom:3px solid #005a9c
+		}
+		.simple th{background:#005a9c;color:#fff;padding:3px 5px;text-align:left}
+		.simple th a{color:#fff;padding:3px 5px;text-align:left}
+		.simple th[scope=row]{background:inherit;color:inherit;border-top:1px solid #ddd}
+		.simple td{padding:3px 10px;border-top:1px solid #ddd}
+		.simple tr:nth-child(even){background:#f0f6ff}
+		body.darkmode .simple th{background:#005a9c94;color:#ddd}
+		body.darkmode .simple th a{color:#ddd}
+		body.darkmode .simple tr:nth-child(even){background:#f0f6ff26}
+		body.darkmode :is(h4,h5,h6)+a.self-link::before {
+			color: var(--heading-text);
+		}
+		body.darkmode img {
+			background: none;
+		}
+		body.darkmode section#references :target {
+			background: #04162d;
+		}
+	</style>
+
+	<link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/2.2.2/css/dataTables.dataTables.min.css">
+	<link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/buttons/3.2.2/css/buttons.dataTables.min.css">
+	<script type="text/javascript" language="javascript" src="https://cdn.datatables.net/2.2.2/js/dataTables.min.js"></script>
+	<script type="text/javascript" language="javascript" src="https://cdn.datatables.net/buttons/3.2.2/js/dataTables.buttons.min.js"></script>
+	<script type="text/javascript" language="javascript" src="https://cdn.datatables.net/buttons/3.2.2/js/buttons.dataTables.js"></script>
+	<script type="text/javascript" language="javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+	<script type="text/javascript" language="javascript" src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/pdfmake.min.js"></script>
+	<script type="text/javascript" language="javascript" src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
+	<script type="text/javascript" language="javascript" src="https://cdn.datatables.net/buttons/3.2.0/js/buttons.html5.min.js"></script>
+	<script type="text/javascript" language="javascript" src="https://cdn.datatables.net/buttons/3.2.0/js/buttons.print.min.js"></script>
 </html>
