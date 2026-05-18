@@ -143,7 +143,7 @@
       publishDate: "{{ metadata.issued }}",
       editors: myeditors,
       authors: myauthors,
-      github: "SEMICeu/DCAT-AP",
+      github: "SEMICeu/ADMS",
       shortName: "{{metadata.title}}",
       xref: "web-platform",
       doJsonLd: true,
@@ -207,7 +207,7 @@
 <body>
     {# <div style="min-height:44px;" id="logo">
         <!-- insert your global header here -->
-        <title>SEMIC DCAT-AP</title>
+        <title>SEMIC ADMS</title>
         <i class="logo">SEMIC</i>
         <!-- end global header-->
     </div> #}
@@ -436,12 +436,12 @@
                 <dd>
                     {{ entity.description[language] | safe }}
                 </dd>
-                {% if entity.rawTags['DCAT'] %}
+                {% if entity.rawTags['ADMS'] %}
 		<dt>
 		   Reference in DCAT
 		</dt>
 		    <dd>
-		    <a href="{{ entity.rawTags['DCAT'] }}">Link</a>
+		    <a href="{{ entity.rawTags['ADMS'] }}">Link</a>
 		    </dd>
 		{% endif %}
                 {% if entity.usage[language] %}
@@ -512,9 +512,11 @@
                                 DCAT
                             </th>
 			    -->
+			    <!--
                             <th class="data-table__header-title--sortable" style="width:3%">
 				    <a href="#reuse-column">Reuse</a>
                             </th>
+			    -->
                         </tr>
                     </thead>
                     <tbody class="supertype">
@@ -568,17 +570,19 @@
                                     {% if prop.rawTags['DCAT'] %}<a href="{{ prop.rawTags['DCAT'] }}">Link</a>{% endif %}
                                 </td>
 				-->
+				<!--
                                 <td>
-                                    {% if prop.rawTags['DCAT'] %}
+                                    {% if prop.rawTags['ADMS'] %}
 				       {% if prop.rawTags['reuse'] == "asis"   %}
-				        <a href="{{ prop.rawTags['DCAT'] }}">A</a>
+				        <a href="{{ prop.rawTags['ADMS'] }}">A</a>
                                        {% else %}
-				        <a href="{{ prop.rawTags['DCAT'] }}">E</a>
+				        <a href="{{ prop.rawTags['ADMS'] }}">E</a>
 				       {% endif %}
                                     {% else %}
 				       P
 				    {% endif %}
                                 </td>
+				-->
                             </tr>
                         {% endfor %}
                     </tbody>
