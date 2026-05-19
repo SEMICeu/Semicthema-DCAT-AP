@@ -1,5 +1,6 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
 {% set language = "en" %} {% set sortattr = "sort" %}
+{% set profile = "mini-" %} 
 
 {#
 {% macro shorturl( url ) %}
@@ -373,42 +374,6 @@
 </section>
 {% endblock %}
 
-<section id="specoverview">
-    <h2>Overview</h2>
-    {% block overviewintro %}
-    {% endblock %}
-    <div id="overview">
-                {% if ( ( classes | length > 0)   ) %}
-                        <p>
-                            This document describes the usage of the following main entities for a correct usage of the Application Profile:
-                            <br />
-                            | {%- for class in classes |sort(attribute=sortattr) %} 
-			      {%- if class.rawTags['class-usage-scope'] == "main" %}
-			      <a href="#{{ class.label[language] | replace(" ","") | urlencode }}">{{ class.label[language] }}</a> | {%- endif %}{%- endfor %}
-                        </p>
-                        <p>
-                            The main entities are supported by:
-                            <br />
-                            | {%- for class in classes |sort(attribute=sortattr) %} 
-			      {%- if class.rawTags['class-usage-scope'] != "main" %}
-			      <a href="#{{ class.label[language] | replace(" ","") | urlencode }}">{{ class.label[language] }}</a> | {%- endif %}{%- endfor %}
-                        </p>
-                {% endif %}
-                {% if ( ( datatypes | length ) > 0 ) %}
-                        <p>
-                            And supported by these datatypes:
-                            <br />
-                            | {%- for datatype in datatypes |sort(attribute=sortattr) %} <a href="#{{ datatype.label[language] | replace(" ","") | urlencode }}">{{ datatype.label[language] }}</a> | {%- endfor %}
-                        </p>
-                {% endif %}
-    </div>
-    <div>
-        <a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.jpg"
-           target="_blank">
-            <img src="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.jpg"/>
-        </a>
-    </div>
-</section>
 
 
 <section>
@@ -416,7 +381,7 @@
 
     {% macro renderentity(entity) %}
         <section>
-            <h3 id="{{ entity.label[language]| replace(" ","") |urlencode }}">
+            <h3 id="{{ profile ~ entity.label[language]| replace(" ","") |urlencode }}">
                 <a href="{{ entity.uri }}"
                    data-toggle="tooltip"
                    data-content="{{ entity.uri }}"
@@ -467,7 +432,7 @@
                     </dt>
                     {% if ((entity.properties | length) > 0 ) %}
                         <dd>
-                            For this entity the following properties are defined: {%- for prop in entity['properties'] | sort(attribute=sortattr) %} <a href="#{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }}</a>
+                            For this entity the following properties are defined: {%- for prop in entity['properties'] | sort(attribute=sortattr) %} <a href="#{{ ( profile ~ entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}">{{ prop.label[language] }}</a>
                             {% if not loop.last %},{% endif %}
                         {%- endfor %}.
                     </dd>
@@ -594,6 +559,42 @@
 
 {% endmacro %}
 
+<section id="specoverview">
+    <h2>Overview</h2>
+    {% block overviewintro %}
+    {% endblock %}
+    <div id="overview">
+                {% if ( ( classes | length > 0)   ) %}
+                        <p>
+                        This section describes the usage of the following entities for a recommended usage of the Identifier class:
+                        <br />
+                            | {%- for class in classes |sort(attribute=sortattr) %} 
+			      <a href="#{{ profile ~ class.label[language] | replace(" ","") | urlencode }}">{{ class.label[language] }}</a> | {%- endfor %}
+                        </p>
+                {% endif %}
+                {% if ( ( datatypes | length ) > 0 ) %}
+                        <p>
+                            And supported by these datatypes:
+                            <br />
+                            | {%- for datatype in datatypes |sort(attribute=sortattr) %} <a href="#{{ profile ~ datatype.label[language] | replace(" ","") | urlencode }}">{{ datatype.label[language] }}</a> | {%- endfor %}
+                        </p>
+                {% endif %}
+    </div>
+    <div>
+        <a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.jpg"
+           target="_blank">
+            <img src="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.jpg"/>
+        </a>
+    </div>
+
+   {% for entity in classes | sort(attribute=sortattr) %}
+   {% if entity.rawTags['class-usage-scope'] != "main"   %}
+      {{ renderentity(entity) }}
+   {% endif %}
+   {% endfor %}
+</section>
+
+<!--
 <h2>
    Main Entities
 </h2>
@@ -617,7 +618,9 @@ Therefore it may vary over time when new versions of DCAT-AP are created.
 {% endif %}
 {% endfor %}
 </section>
+-->
 
+<!--
 <section>
 <h2>
    Supportive Entities
@@ -631,6 +634,7 @@ They are included in the Application Profile because they form the range of prop
    {{ renderentity(entity) }}
 {% endif %}
 {% endfor %}
+-->
 
 </section>
 
