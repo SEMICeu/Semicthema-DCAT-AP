@@ -483,7 +483,7 @@
                     </thead>
                     <tbody class="supertype">
                         {% for prop in entity['properties'] | sort(attribute=sortattr) %}
-                            <tr id="{{ (entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}"
+                            <tr id="{{ ( profile ~ entity.label[language] ~ '.' ~ prop.label[language]) | replace(" ","") | urlencode }}"
                                 typeof="rdf:Property"
                                 resource="{{ prop.uri }}"
                                 class="class mandatory">
@@ -504,12 +504,12 @@
                                 <td>
                                     {% for range in prop.scopedrange %}
                                         {% if range['range_uri'] == range['range_puri'] %}
-                                            <a href="#{{ range['range_label'][language] | replace(" ","") | urlencode }}"
+                                            <a href="#{{ profile ~ range['range_label'][language] | replace(" ","") | urlencode }}"
                                                data-toggle="tooltip"
                                                data-content="{{ range['range_puri'] }}"
                                                data-placement="right">{{ range['range_label'][language] }}</a>
                                         {% else %}
-                                            <a href="#{{ range['range_label'][language] | replace(" ","") | urlencode }}" data-placement="right">{{ range['range_label'][language] }}</a>
+                                            <a href="#{{ profile ~ range['range_label'][language] | replace(" ","") | urlencode }}" data-placement="right">{{ range['range_label'][language] }}</a>
                                         {% endif %}
                                     {% endfor %}
                                 </td>
