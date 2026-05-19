@@ -669,14 +669,14 @@ They are included in the Application Profile because they form the range of prop
 			-->
 		<td>
                 {% if entity.scopeduri %}
-                    <div id="{{ entity.label[language] | replace(" ","") | urlencode }}">
+                    <div id="{{ profile ~ entity.label[language] | replace(" ","") | urlencode }}">
                         <a href="{{ entity.scopeduri }}"
                            data-toggle="tooltip"
                            data-content="{{ entity.uri }}"
                            data-placement="right">{{ entity.label[language] }}</a>
                     </div>
                 {% else %}
-                    <div id="{{ entity.label[language] | replace(" ","") | urlencode }}">
+                    <div id="{{ profile ~ entity.label[language] | replace(" ","") | urlencode }}">
                         <a href="{{ entity.uri }}"
                            data-toggle="tooltip"
                            data-content="{{ entity.uri }}"
