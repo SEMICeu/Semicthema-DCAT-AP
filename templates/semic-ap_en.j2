@@ -578,9 +578,9 @@
                 {% endif %}
     </div>
     <div>
-        <a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.jpg"
+	    <a href="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/{{profile}} ~ overview.jpg"
            target="_blank">
-            <img src="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/overview.jpg"/>
+		    <img src="{{ metadata.documentconfig.editorDocumentroot if metadata.documentconfig.editorDocumentroot else documentroot }}/html/{{profilei}} ~ overview.jpg"/>
         </a>
     </div>
 
@@ -615,9 +615,7 @@ Therefore it may vary over time when new versions of DCAT-AP are created.
 {% endif %}
 {% endfor %}
 </section>
--->
 
-<!--
 <section>
 <h2>
    Supportive Entities
@@ -631,6 +629,7 @@ They are included in the Application Profile because they form the range of prop
    {{ renderentity(entity) }}
 {% endif %}
 {% endfor %}
+
 -->
 
 </section>
