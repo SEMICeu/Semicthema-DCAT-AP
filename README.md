@@ -1,3 +1,18 @@
+# Deployment instructions for ADMS
+In ADMS there is a subsection containing a recommended use of the class Identifier.
+This subsection is created as an application profile (a mini profile). 
+A stripped output of that rendering is integrated in the ADMS Vocabulary.
+To avoid doing major editorial changes the connection is made dynamic and rendered at runtime. 
+The rendering steps are thus as follows:
+
+1. render the mini-profile
+2. go to the generated html page at uri.semic.eu-generated
+3. rename the index.html file to identifier.html
+4. cp the file identifier.html file to the ADMS Vocabulary at the uri.semic.eu-generated
+5. remove the sections that are not relevant for the inclusion (one can inspect the existing file for those that are necessary or use git diff)
+6. ensure that the file starts with a h2 header containing the title of the section 
+
+
 # Disclaimer
 
 The views expressed in this report are purely those of the Author(s) and may not, in any circumstances, be interpreted as stating an official position of the European Commission.
