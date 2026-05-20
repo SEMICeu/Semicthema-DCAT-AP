@@ -4,7 +4,7 @@
 
     var respecConfig = {
       edDraftURI: "{{metadata.navigation.self}}",
-      latestVersion: "{{metadata.navigation.self}}",
+      latestVersion: "{{metadata.navigation.prev}}",
       specStatus: "base",
       publishDate: "{{ metadata.issued }}",
       editors: myeditors,
@@ -13,7 +13,15 @@
         {
           key: "Owners:",
           data: myowners
-        }
+        },
+        {
+	  key: "Previous version:",
+	  data: [ { value : "{{metadata.navigation.prev}}", href : "{{metadata.navigation.prev}}" } ]
+	},
+        {
+	  key: "This version:",
+	  data: [ { value : "{{metadata.navigation.self}}", href : "{{metadata.navigation.self}}" } ]
+	}
       ],
       github: "SEMICeu/ADMS",
       shortName: "{{metadata.title}}",
