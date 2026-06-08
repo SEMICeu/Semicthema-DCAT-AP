@@ -49,28 +49,6 @@
 	{% endfor %}
 		]
 
-    var myowners = [
-    {% for role, contributors in contributors | groupby("role") %}
-    {% if role == "O" %}
-        {% set owners = contributors|sort(attribute='last_name') %}
-        {% if owners %}
-            {% for owner in owners %}
-            {
-                name: "{{ owner.first_name }} {{ owner.last_name }}",
-                {% if owner.affiliation.website %}
-                companyURL: "{{ owner.affiliation.website }}",
-                {% endif %}
-                {% if owner.affiliation.name %}
-                company: "{{ owner.affiliation.name }}",
-                {% endif %}
-            }
-        {% if not loop.last %}, {% endif %}
-        {% endfor %}
-            {% endif %}
-        {% endif %}
-    {% endfor %}
-        ]
-
 	var myauthors = [
 	{% for role, contributors in contributors | groupby("role") %}
 	{% if role == "A" %}
@@ -96,6 +74,16 @@
 	{% endfor %}
 		]
 
+    var myowners = [
+            {
+                value: "SEMIC",
+                href: "https://interoperable-europe.ec.europa.eu/collection/semic-support-centre",
+            },
+            {
+                value: "Georges Lobo (DIGIT)",
+            }
+		]
+		
 	function quickreference() {
 		$('#table-quickoverview').DataTable();
 	};
