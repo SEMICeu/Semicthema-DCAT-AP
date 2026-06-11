@@ -4,7 +4,7 @@
 
     var respecConfig = {
       postProcess: [quickreference],
-      edDraftURI: "{{metadata.navigation.self}}",
+      edDraftURI: "{{metadata.navigation.next}}",
       latestVersion: "{{metadata.navigation.prev}}",
       specStatus: "base",
       publishDate: "{{ metadata.issued }}",
@@ -22,7 +22,11 @@
         {
 	  key: "This version:",
 	  data: [ { value : "{{metadata.navigation.self}}", href : "{{metadata.navigation.self}}" } ]
-	}
+	},
+        {
+	  key: "Next version:",
+	  data: [ { value : "{{metadata.navigation.next}}", href : "{{metadata.navigation.next}}" } ]
+	},
       ],
       github: "SEMICeu/DCAT-AP",
       shortName: "{{metadata.title}}",
@@ -209,6 +213,20 @@ DCAT-AP is a DCAT profile for sharing information about Catalogues containing Da
 This Application Profile provides a minimal common basis within Europe to share Datasets and Data Services cross-border and cross-domain.
 </section>
 {% endblock %}
+
+{% block status %}
+<section id="specstatus">
+    <h2>Status</h2>
+        <p>
+	This application profile has the status {{ metadata.documentconfig.statuslabel if metadata.documentconfig.statuslabel else metadata.statuslabel }} published at {{ metadata.issued }}.
+        This document reflect the standstill for the public review.
+        </p>
+        <p>
+            Information about the process and the decisions involved in the creation of this specification are consultable at the <a href="{{ metadata.standaardregisterurl }}">Changelog</a>.
+        </p>
+</section>
+{% endblock %}
+
 
 {% block terminology %}
 <section id="specterminology">
