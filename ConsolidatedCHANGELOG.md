@@ -32,6 +32,8 @@ Clarified and improved the communication on the DCAT-AP releases
         This changes enables publishers perform a single publication effort for supporting catalogues that do not support 
         serialisation conversion between multiple serialisations. 
 
+        TODO: resolve the shapes alignment based on the community feedback.
+
 
 ## **Detailed issue feedback**
 
