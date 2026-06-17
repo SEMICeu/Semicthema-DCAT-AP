@@ -1,3 +1,8 @@
+This branch is the branch in which the latest draft is configured. 
+Changes should happen first in this branch, and then be published from here to the public publication environment.
+When performing a release, the latest can be merged into the 3.0 branch and this branch is then updated to the correct release numbering.
+
+
 # Disclaimer
 
 The views expressed in this report are purely those of the Author(s) and may not, in any circumstances, be interpreted as stating an official position of the European Commission.
@@ -24,8 +29,9 @@ The organisation and meaning of the git branches are documented in this table.
 | ------ | --------- | ---------------- | 
 | main   | DCAT-AP profile 2.x | y |
 | voc    | r5r namespace | y |
-| 3.0    | new major release alignment with DCAT 3.0 | y |
+| 3.0    | released version of DCAT-AP | y |
 | hvd    | annex for HVD | y |
+| 3.X-latest | the latest draft of DCAT-AP | y |
 
 
 ### TODO
