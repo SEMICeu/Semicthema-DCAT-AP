@@ -1,3 +1,4 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
@@ -32,6 +33,7 @@
   shacl:closed false;
   shacl:property 
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/HVDELI>,
+    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/legalInformation>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/HVDCategoryCV>;
   shacl:targetClass dcat:DataService .
 
@@ -44,7 +46,9 @@
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape> a shacl:NodeShape;
   shacl:closed false;
-  shacl:property <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/HVDELI>;
+  shacl:property <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/HVDELI>,
+  <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/legalInformation>,
+  <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/APIorBulk>;
   shacl:targetClass dcat:Distribution .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#vcard:KindShape/union> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#Kind";
@@ -64,6 +68,20 @@
   shacl:severity shacl:Warning ;
   <https://purl.eu/ns/shacl#message> "It is recommended to provide at least either an email or a contact form from e.g. a service desk."@en .
 
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/APIorBulk> a shacl:NodeShape;
+  shacl:description """Distribution either represents an API or a bulk download."""@en;
+  sh:xone (
+    [
+      sh:path dcat:accessService;
+      sh:minCount 1 ;
+    ]
+    [
+      sh:path dcat:downloadURL;
+      sh:minCount 1 ;
+    ]
+  )
+  .
+  
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/legalInformation> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#c3";
   shacl:description """It is mandatory to provide legal information."""@en;
   shacl:or (
