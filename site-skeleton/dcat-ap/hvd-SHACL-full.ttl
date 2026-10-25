@@ -6,6 +6,7 @@
 @prefix shacl: <http://www.w3.org/ns/shacl#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd> rdfs:member <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#eli:LegalResourceShape>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape>,
@@ -728,8 +729,10 @@
   shacl:property <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/38be194870411d44b5dbd112927def902b2138ff>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/5a3b1ca81c6e1076c42731653005614063d29095>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/64de7386a87e39725b217e3da2ff87b85902c34d>,
+    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/6eeb76090ddf8889d5ade597142d1d1880494fcf>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/9cb510b2d387bc93ddecf23bb44d401117404110>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/c2e2e99ee3d739d816472df0fc6bfd51aa14b4aa>,
+    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/77db7a4324686086fb8f3bc73fd9c45c2d2b88dd>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/dbdcada8d8a906e49f12204752eadd74f54fcef5>;
   shacl:targetClass dct:LicenseDocument .
 
@@ -742,14 +745,20 @@
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/5a3b1ca81c6e1076c42731653005614063d29095> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.morepermissivethan>;
   shacl:description "A licence that is less permissive than this licence."@en;
   shacl:name "more permissive than"@en;
-  shacl:nodeKind shacl:BlankNodeOrIRI;
+  shacl:nodeKind shacl:IRI;
   shacl:path skos:narrowMatch .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/64de7386a87e39725b217e3da2ff87b85902c34d> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.aspermissiveas>;
   shacl:description "A licence that is as permissive as this license."@en;
   shacl:name "as permissive as"@en;
-  shacl:nodeKind shacl:BlankNodeOrIRI;
+  shacl:nodeKind shacl:IRI;
   shacl:path skos:exactMatch .
+
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/6eeb76090ddf8889d5ade597142d1d1880494fcf> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.sameas>;
+  shacl:description "A licence that is as permissive as this license."@en;
+  shacl:maxCount 1;
+  shacl:name "same as"@en;
+  shacl:path owl:sameAs .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/9cb510b2d387bc93ddecf23bb44d401117404110> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.aspermissiveas>;
   shacl:description "A licence that is as permissive as this license."@en;
@@ -768,6 +777,13 @@
   shacl:description "A licence that is as permissive as this license."@en;
   shacl:name "as permissive as"@en;
   shacl:path skos:exactMatch .
+
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/77db7a4324686086fb8f3bc73fd9c45c2d2b88dd> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.sameas>;
+  shacl:description "A licence that is as permissive as this license."@en;
+  shacl:name "same as"@en;
+  shacl:class dct:LicenseDocument;
+  shacl:nodeKind shacl:IRI;
+  shacl:path owl:sameAs .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:RightsStatementShape> a shacl:NodeShape;
   shacl:closed false;
@@ -847,6 +863,7 @@
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetSeriesShape>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/legalInformation>,
+    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/APIorBulk>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/legalInformation>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/BulkDownload>.
 
@@ -857,14 +874,17 @@
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/HVDELI>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/HVDCategoryCV>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/EnglishTitle>,
-    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/EnglishDescription>;
+    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/EnglishDescription>,
+    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/BulkDownload>;
   shacl:targetClass dcat:Dataset .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape> a shacl:NodeShape;
   shacl:closed false;
   shacl:property 
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/HVDELI>,
-    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/HVDCategoryCV>;
+    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/HVDCategoryCV>,
+    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/legalInformation>,
+    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/contactPoint>;
   shacl:targetClass dcat:DataService .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetSeriesShape> a shacl:NodeShape;
@@ -879,8 +899,9 @@
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape> a shacl:NodeShape;
   shacl:closed false;
   shacl:property 
-  
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/HVDELI>;
+    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/HVDELI>,
+    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/legalInformation>,
+    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/APIorBulk>;
   shacl:targetClass dcat:Distribution .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#vcard:KindShape/union> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#Kind>;
@@ -916,6 +937,19 @@
   shacl:targetClass dcat:Distribution;
   <https://purl.eu/ns/shacl#message> "It is mandatory to provide legal information."@en .
 
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/APIorBulk> a shacl:NodeShape;
+  shacl:description """Distribution either represents an API or a bulk download."""@en;
+  shacl:xone (
+    [
+      shacl:path dcat:accessService;
+      shacl:minCount 1 ;
+    ]
+    [
+      shacl:path dcat:downloadURL;
+      shacl:minCount 1 ;
+    ]
+  ).
+
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/legalInformation> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#c3>;
   shacl:description """It is mandatory to provide legal information."""@en;
   shacl:or (
@@ -931,6 +965,18 @@
   a shacl:NodeShape ;
   shacl:targetClass dcat:DataService;
   <https://purl.eu/ns/shacl#message> "It is mandatory to provide legal information."@en .
+
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/contactPoint> a shacl:PropertyShape;
+  rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#c6>;
+  shacl:description "A contact point should have either an e-mail address or a contact page."@en;
+  shacl:path dcat:contactPoint;
+  shacl:node [
+    shacl:or (
+      [ shacl:path vcard:hasEmail; shacl:minCount 1 ]
+      [ shacl:path vcard:hasURL; shacl:minCount 1 ]
+    )
+  ];
+  <https://purl.eu/ns/shacl#message> "A contact point should have either an e-mail address (vcard:hasEmail) or a contact page (vcard:hasURL)."@en .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/HVDELI> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#DataService.applicablelegislation>;
   shacl:description "The applicable legislation must be set to the HVD IR ELI."@en;
@@ -959,17 +1005,6 @@
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#SHACL> 
   rdf:type owl:Ontology ;
   owl:imports <http://data.europa.eu/bna/asd487ae75>.
-
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#HVDCategoryRestriction> 
-    a shacl:NodeShape ;
-    rdfs:comment "HVD Category Restriction" ;
-    rdfs:label "HVD Category Restriction" ;
-    shacl:property [
-        shacl:hasValue <http://data.europa.eu/bna/asd487ae75> ;
-        shacl:minCount 1 ;
-        shacl:nodeKind shacl:IRI ;
-        shacl:path skos:inScheme
-    ] .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/HVDCategoryCV> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Dataset.HVDcategory>;
   shacl:description "The HVD category to which this Dataset belongs."@en;
@@ -1007,7 +1042,7 @@
   shacl:path dcat:distribution;
   shacl:nodeKind shacl:BlankNodeOrIRI ; 
   shacl:minCount 1 ;
-  shacl:severity shacl:Violation ;
+  shacl:severity shacl:Warning ;
   <https://purl.eu/ns/shacl#message> "An HVD dataset mostly has a bulk download."@en.
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/permissive> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#assessment-support-for-licences>;
@@ -1037,7 +1072,8 @@
       shacl:languageIn ("en")
     ] ;
     shacl:qualifiedMinCount 1 ;
-    <https://purl.eu/ns/shacl#message> "For HVD reporting, there has to be a title in English."@en .
+      shacl:severity shacl:Warning ;
+      <https://purl.eu/ns/shacl#message> "For HVD reporting, there has to be a title in English. If it is not present, it will be added automatically by the EDP eTranslation service."@en .
     
   <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/EnglishDescription> a shacl:PropertyShape ;
     shacl:path dct:description ;
@@ -1045,7 +1081,8 @@
       shacl:languageIn ("en")
     ] ;
     shacl:qualifiedMinCount 1 ;
-    <https://purl.eu/ns/shacl#message> "For HVD reporting, there has to be a description in English."@en .
+      shacl:severity shacl:Warning ;
+      <https://purl.eu/ns/shacl#message> "For HVD reporting, there has to be a description in English. If it is not present, it will be added automatically by the EDP eTranslation service."@en .
 
   <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetSeriesShape/EnglishTitle> a shacl:PropertyShape ;
     shacl:path dct:title ;
@@ -1053,7 +1090,8 @@
       shacl:languageIn ("en")
     ] ;
     shacl:qualifiedMinCount 1 ;
-    <https://purl.eu/ns/shacl#message> "For HVD reporting, there has to be a title in English."@en .
+      shacl:severity shacl:Warning ;
+      <https://purl.eu/ns/shacl#message> "For HVD reporting, there has to be a title in English. If it is not present, it will be added automatically by the EDP eTranslation service ."@en .
 
   <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetSeriesShape/EnglishDescription> a shacl:PropertyShape ;
     shacl:path dct:description ;
@@ -1061,7 +1099,8 @@
       shacl:languageIn ("en")
     ] ;
     shacl:qualifiedMinCount 1 ;
-    <https://purl.eu/ns/shacl#message> "For HVD reporting, there has to be a description in English."@en .
+      shacl:severity shacl:Warning ;
+      <https://purl.eu/ns/shacl#message> "For HVD reporting, there has to be a description in English. If it is not present, it will be added automatically by the EDP eTranslation service."@en .
 
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
@@ -1075,15 +1114,15 @@
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd> rdfs:member 
           :DatasetShapeCV ,
-          :CatalogShapeCV,
-          :DistributionShapeCV,
-          :DataServiceShapeCVr, 
-          :DatasetSeriesShapeCV .
+          :DataServiceShapeCV,
+          :DatasetSeriesShapeCV,
+          :LicenseDocumentShapeCV,
+          :DatasetLicenceShape .
 
 :HVDCategoryRestriction
     a shacl:NodeShape ;
-    rdfs:comment "HVD Category restriction" ;
-    rdfs:label "HVD Category restriction" ;
+    rdfs:comment "HVD Category restriction"@en ;
+    rdfs:label "HVD Category restriction"@en ;
     shacl:property [
         shacl:hasValue <http://data.europa.eu/bna/asd487ae75> ;
         shacl:minCount 1 ;
@@ -1101,6 +1140,101 @@
         shacl:nodeKind shacl:IRI ;
         shacl:path skos:inScheme
     ] .
+
+:DatasetLicenceShape a shacl:NodeShape;
+    rdfs:comment "HVD reporting licence restriction"@en ;
+    rdfs:label "HVD reporting licence restriction"@en ;
+    shacl:or (
+        [
+            shacl:path (shacl:inversePath dcat:servesDataset) ;
+            shacl:node :ServiceLicenceShape ;
+            shacl:minCount 1 ;
+        ]
+        [
+            shacl:path dcat:distribution;
+            shacl:node :DistributionLicenceShape ;
+            shacl:minCount 1 ;
+        ]
+        [
+            shacl:path (dcat:distribution dcat:accessService);
+            shacl:node :ServiceLicenceShape ;
+            shacl:minCount 1 ;
+        ]
+    );
+    shacl:severity shacl:Warning ;
+    shacl:targetClass dcat:Dataset .
+
+:ServiceLicenceShape a shacl:NodeShape;
+  shacl:or (
+    [
+        shacl:path dct:license;
+        shacl:hasValue <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        shacl:minCount 1 ;
+    ]
+    [
+        shacl:path dct:license;
+        shacl:hasValue <http://publications.europa.eu/resource/authority/licence/CC0> ;
+        shacl:minCount 1 ;
+    ]
+    [
+        shacl:path dct:license;
+        shacl:node :EULicenceMappingRestriction;
+        shacl:minCount 1 ;
+    ]
+  ).
+
+:DistributionLicenceShape a shacl:NodeShape;
+  shacl:or (
+    [
+        shacl:path dct:license;
+        shacl:hasValue <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+        shacl:minCount 1 ;
+    ]
+    [
+        shacl:path dct:license;
+        shacl:hasValue <http://publications.europa.eu/resource/authority/licence/CC0> ;
+        shacl:minCount 1 ;
+    ]
+    [
+        shacl:path dct:license;
+        shacl:node :EULicenceMappingRestriction;
+        shacl:minCount 1 ;
+    ]
+  ).
+
+:EULicenceMappingRestriction a shacl:NodeShape ;
+    shacl:or (
+        [
+            shacl:path skos:exactMatch;
+            shacl:hasValue <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+            shacl:minCount 1 ;
+        ]
+        [
+            shacl:path owl:sameAs;
+            shacl:hasValue <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+            shacl:minCount 1 ;
+        ]
+        [
+            shacl:path skos:narrowMatch;
+            shacl:hasValue <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0>;
+            shacl:minCount 1 ;
+        ]
+        [
+            shacl:path skos:exactMatch;
+            shacl:hasValue <http://publications.europa.eu/resource/authority/licence/CC0>;
+            shacl:minCount 1 ;
+        ]
+        [
+            shacl:path owl:sameAs;
+            shacl:hasValue <http://publications.europa.eu/resource/authority/licence/CC0>;
+            shacl:minCount 1 ;
+        ]
+        [
+            shacl:path skos:narrowMatch;
+            shacl:hasValue <http://publications.europa.eu/resource/authority/licence/CC0>;
+            shacl:minCount 1 ;
+        ]
+    ).
 
 :DatasetShapeCV
     a shacl:NodeShape ;
