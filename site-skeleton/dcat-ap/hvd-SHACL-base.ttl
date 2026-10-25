@@ -183,7 +183,7 @@
   <https://purl.eu/ns/shacl#message> "Maximally 1 values allowed for licence"@en .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/b4c4138f0581e7240ec4dd866004c56407b3705a> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#DataService.rights>;
-  shacl:description "A statement that specifies rights associated with the Distribution."@en;
+  shacl:description "A statement that specifies rights associated with the Data Service."@en;
   shacl:name "rights"@en;
   shacl:nodeKind shacl:BlankNodeOrIRI;
   shacl:path dct:rights;
