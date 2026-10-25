@@ -10,6 +10,7 @@ This Changelog provides an overview of the changes incorporated in DCAT-AP HVD 3
 - Fix examples - syntax, `dcat:downloadURL` in Bulk download
 - Fix links from `DataService.rights` and `DataService.licence` to Article 3.2 instead of 3.3
 - Add a note about validating shapes concerning controlled vocabularies
+- Fix typos
   
 # **Adaptations to the Different Sections**  
    
