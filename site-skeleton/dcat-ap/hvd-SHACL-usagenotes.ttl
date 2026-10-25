@@ -188,19 +188,7 @@
 			shacl:minCount 1 ;
 		]
 		[
-  			shacl:path skos:broadMatch;
-			shacl:minCount 1 ;
-		]
-		[
   			shacl:path skos:narrowMatch;
-			shacl:minCount 1 ;
-		]
-		[
-  			shacl:path skos:closeMatch;
-			shacl:minCount 1 ;
-		]
-		[
-  			shacl:path rdfs:seeAlso;
 			shacl:minCount 1 ;
 		]
 	) ; 
