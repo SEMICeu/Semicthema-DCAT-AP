@@ -118,9 +118,9 @@
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/3bde2663aaca96d953765ac2e525ef64710bf4d6> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#DataService.endpointURL>;
   shacl:description "The root location or primary endpoint of the service (an IRI)."@en;
   shacl:name "endpoint URL"@en;
-  shacl:nodeKind shacl:BlankNodeOrIRI;
+  shacl:nodeKind shacl:IRI;
   shacl:path dcat:endpointURL;
-  <https://purl.eu/ns/shacl#message> "The expected value for endpoint URL is a rdfs:Resource (URI or blank node)"@en .
+  <https://purl.eu/ns/shacl#message> "The expected value for endpoint URL is an IRI."@en .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/60675e8175395481680e343172eea5fcd3f82cd4> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#DataService.HVDcategory>;
   shacl:description "The HVD category to which this Data Service belongs."@en;
@@ -132,9 +132,9 @@
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/63240e11f1eb66f636413d1dbb134f0ff9066a7c> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#DataService.endpointdescription>;
   shacl:description "A description of the services available via the end-points, including their operations, parameters etc."@en;
   shacl:name "endpoint description"@en;
-  shacl:nodeKind shacl:BlankNodeOrIRI;
+  shacl:nodeKind shacl:IRI;
   shacl:path dcat:endpointDescription;
-  <https://purl.eu/ns/shacl#message> "The expected value for endpoint description is a rdfs:Resource (URI or blank node)"@en .
+  <https://purl.eu/ns/shacl#message> "The expected value for endpoint description is an IRI."@en .
 
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/68dc6d1df6d91b2d33990e6db3c5af31b3d51de8> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#DataService.contactpoint>;
@@ -164,9 +164,9 @@
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/998ce689a5bcc3e2764ff84a05255e34d91e8102> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#DataService.documentation>;
   shacl:description "A page that provides additional information about the Data Service."@en;
   shacl:name "documentation"@en;
-  shacl:nodeKind shacl:BlankNodeOrIRI;
+  shacl:nodeKind shacl:IRI;
   shacl:path foaf:page;
-  <https://purl.eu/ns/shacl#message> "The expected value for documentation is a rdfs:Resource (URI or blank node)"@en .
+  <https://purl.eu/ns/shacl#message> "The expected value for documentation is an IRI."@en .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/9adf9f5890592909cf3e67021ae7ab4f895a7745> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#DataService.contactpoint>;
   shacl:description "Contact information that can be used for sending comments about the Data Service."@en;
@@ -493,7 +493,7 @@
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/27ee30c66ff3cd2714f73a4b488a5e0f6b64b7f6> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Distribution.downloadURL>;
   shacl:description "A URL that is a direct link to a downloadable file in a given format."@en;
   shacl:name "download URL"@en;
-  shacl:nodeKind shacl:BlankNodeOrIRI;
+  shacl:nodeKind shacl:IRI;
   shacl:path dcat:downloadURL .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/9eaae476a881de13b9430537ace6e70da7327dbd> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Distribution.licence>;
@@ -506,9 +506,9 @@
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/a490981ff58636ec8601ca500e67bd9c575eaed9> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Distribution.accessURL>;
   shacl:description "A URL that gives access to a Distribution of the Dataset."@en;
   shacl:name "access URL"@en;
-  shacl:nodeKind shacl:BlankNodeOrIRI;
+  shacl:nodeKind shacl:IRI;
   shacl:path dcat:accessURL;
-  <https://purl.eu/ns/shacl#message> "The expected value for access URL is a rdfs:Resource (URI or blank node)"@en .
+  <https://purl.eu/ns/shacl#message> "The expected value for access URL is an IRI."@en .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/b4c4138f0581e7240ec4dd866004c56407b3705a> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Distribution.rights>;
   shacl:description "A statement that specifies rights associated with the Distribution."@en;
@@ -624,16 +624,16 @@
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#vcard:KindShape/9b6ccc41bb0ced6f6b8f28a86e120bd9d73b32fb> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Kind.email>;
   shacl:description """A email address via which contact can be made."""@en;
   shacl:name "email"@en;
-  shacl:nodeKind shacl:BlankNodeOrIRI;
+  shacl:nodeKind shacl:IRI;
   shacl:path vcard:hasEmail;
-  <https://purl.eu/ns/shacl#message> "The expected value for email is a rdfs:Resource (URI or blank node)"@en .
+  <https://purl.eu/ns/shacl#message> "The expected value for email is an IRI."@en .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#vcard:KindShape/a736c4b01ea7557518c0c146f3e311947ce00ccc> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Kind.contactpage>;
   shacl:description "A webpage that either allows to make contact (i.e. a webform) or the information contains how to get into contact."@en;
   shacl:name "contact page"@en;
-  shacl:nodeKind shacl:BlankNodeOrIRI;
+  shacl:nodeKind shacl:IRI;
   shacl:path vcard:hasURL;
-  <https://purl.eu/ns/shacl#message> "The expected value for contact page is a rdfs:Resource (URI or blank node)"@en .
+  <https://purl.eu/ns/shacl#message> "The expected value for contact page is an IRI."@en .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#vcard:KindShape/af064e842c8e058505005f10ba6025ee57ad168b> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Kind.contactpage>;
   shacl:description "A webpage that either allows to make contact (i.e. a webform) or the information contains how to get into contact."@en;
@@ -648,4 +648,3 @@
   shacl:name "email"@en;
   shacl:path vcard:hasEmail;
   <https://purl.eu/ns/shacl#message> "Maximally 1 values allowed for email"@en .
-

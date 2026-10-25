@@ -25,6 +25,7 @@ This Changelog provides an overview of the changes incorporated in DCAT-AP HVD 3
 - Added CV shape explicitly validating for expected licence or licence mapping usage
 - Relaxed bulk download presence check to give Warning, not Violation
 - Removed unnecessary shapes checking for instances of `rdfs:Resource`
+- Tightened validation of URLs (endpoint, download, access, etc.) not to allow blank nodes
 
 ## **Detailed Issue Feedback**  
   

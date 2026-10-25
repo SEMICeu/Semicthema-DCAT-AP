@@ -99,14 +99,15 @@
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/63240e11f1eb66f636413d1dbb134f0ff9066a7c> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#DataService.endpointdescription>;
   shacl:description "A description of the services available via the end-points, including their operations, parameters etc."@en;
   shacl:name "endpoint description"@en;
-  shacl:nodeKind shacl:BlankNodeOrIRI;
+  shacl:nodeKind shacl:IRI;
   shacl:path dcat:endpointDescription;
-  <https://purl.eu/ns/shacl#message> "The expected value for endpoint description is a rdfs:Resource (URI or blank node)"@en .
+  <https://purl.eu/ns/shacl#message> "The expected value for endpoint description is an IRI."@en .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/68388ec47b77212d80036e8a02e9956f5ba0e0f5> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#DataService.documentation>;
   shacl:class foaf:Document;
   shacl:description "A page that provides additional information about the Data Service."@en;
   shacl:name "documentation"@en;
+  shacl:nodeKind shacl:IRI;
   shacl:path foaf:page;
   <https://purl.eu/ns/shacl#message> "The range of documentation must be of type <http://xmlns.com/foaf/0.1/Document>."@en .
 
