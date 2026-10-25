@@ -260,10 +260,6 @@ In DCAT(-AP) there are two routes to relate Data Services with Datasets:
 </ul> 
 As such DCAT-AP HVD has not the intend to change the existing metadata description practices, nevertheless the following observations have to be made.
 <p/>
-In case of a HVD reporting the indirect approach will be transformed into the direct approach. 
-This is a natural consequence from the HVD IR wording: the dataset shall be available for reuse through APIs.
-Technically it corresponds to the following closure: the APIs for a HVD Dataset are the Data Servies that are directly or indirectly connected with the HVD Dataset.
-<p/>
 Data publishers that solely use the indirect approach might face a undesired side effect of their choice: namely that they must encode a HVD Distribution even that is not required nor necessary.
 That is a consequence of the local publishers agreements but it might have policy impacts: namely also that superfluous Distribution becomes subject to the HVD IR.
 <p/>
@@ -282,7 +278,7 @@ Therefore the following approach has been applied in this specification to ensur
 The formal constraints have been relaxed, the usage qualification has been set to recommendation, and additional usage notes 
 including this explanation have been added.
 In addition the SHACL validation rules have been extended with a check to validate if each HVD dataset has a HVD Distribution.
-This check has severity Violation, to force publishers to reconsider in case of missing distributions their provided information.
+This check has severity Warning, to force publishers to consider if they really do not need to provide distributions their provided information.
 <p/>
 Forcing the presence of at least one distribution or data service for a Dataset, is also implicitly the result of the need for providing legal information. 
 As DCAT-AP mandates this to be expressed at the level of Distributions or Data Services, a Dataset will have 

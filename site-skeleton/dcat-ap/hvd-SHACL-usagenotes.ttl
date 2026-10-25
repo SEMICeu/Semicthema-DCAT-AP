@@ -44,9 +44,7 @@
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape> a shacl:NodeShape;
   shacl:closed false;
-  shacl:property 
-  
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/HVDELI>;
+  shacl:property <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/HVDELI>;
   shacl:targetClass dcat:Distribution .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#vcard:KindShape/union> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#Kind";
@@ -173,7 +171,7 @@
   shacl:path dcat:distribution;
   shacl:nodeKind shacl:BlankNodeOrIRI ; 
   shacl:minCount 1 ;
-  shacl:severity shacl:Violation ;
+  shacl:severity shacl:Warning ;
   <https://purl.eu/ns/shacl#message> "An HVD dataset mostly has a bulk download."@en.
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/permissive> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#assessment-support-for-licences";

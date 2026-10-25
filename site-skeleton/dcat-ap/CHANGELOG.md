@@ -22,7 +22,7 @@ This Changelog provides an overview of the changes incorporated in DCAT-AP HVD 3
 
 # **SHACL Validation Changes**  
 - Added CV shape explicitly validating for expected licence or licence mapping usage
-
+- Relaxed bulk download presence check to give Warning, not Violation
 
 ## **Detailed Issue Feedback**  
   
