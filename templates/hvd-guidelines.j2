@@ -33,7 +33,7 @@ That is not provided by the HVD IR and therefore these advises or guidelines are
 <h3 id="c1">In scope of HVD IR</h3>
 
 <p>
-A Dataset is a HVD Dataset if and only if a MS has included it in its reporting. 
+A Dataset is a HVD Dataset if and only if a MS has included it in its reporting.
 The HVD IR defines High-Value Datasets. It may be possible that the same definition applies to multiple entities. 
 In that case, a Member State should select the most appropriate one, according to the rules in the regulation. 
 If the Member State decides to include multiple entities in the reporting, the requirements set out in the HVD IR will apply to all these entities.
@@ -52,7 +52,7 @@ Consequently, the application of DCAT-AP HVD is only necessary if the intention 
 As stated in the introduction, the use of DCAT-AP HVD is not obliged by the HVD IR, but in the case of exchanging DCAT-AP metadata of HVD Datasets this specification should be followed.  
 </p>
 
-<h4>Denoting an HVD Dataset</h4>
+<h4>Denoting a HVD Dataset</h4>
 Each entity (Dataset, Dataset Series, Data Service, Distribution) that is identified by a MS in scope of the HVD IR should provide the European Legislation Identifier (ELI) <code>http://data.europa.eu/eli/reg_impl/2023/138/oj</code> of the HVD IR for the property <a href="http://data.europa.eu/r5r/applicableLegislation">applicable legislation</a>.
 
 <h4>Special cases</h4>
@@ -78,7 +78,7 @@ Nevertheless, it must be noted that the HVD requirements on a Data Service might
 
 <h3 id="c2">HVD data category</h3>
 The HVD IR defines six thematic data categories: geospatial, earth observation and environment, meteorological, statistics, companies and company ownership, and mobility. 
-A new property <a href="http://data.europa.eu/r5r/hvdCategory">HVD category</a> is introduced to indicate the HVD category to which an resource, i.e. a dataset, belongs.
+A new property <a href="http://data.europa.eu/r5r/hvdCategory">HVD category</a> is introduced to indicate the HVD category to which a resource, i.e. a dataset, belongs.
 The controlled vocabulary <a href="https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/high-value-dataset-category">High-value dataset categories</a>, maintained by the Publications Office, contains not only these six categories, but also the complete list of datasets required by the HVD IR.
 The High-Value Datasets and APIs MUST be annotated with the most precise concept.
 A resource may belong to more than one data category.
@@ -218,7 +218,7 @@ From the definition of the <a href="https://www.w3.org/TR/skos-reference/#semant
 
 <div class="h3 examples" id="example-hvd-licences">Encoding a more permissive licence than CC-BY-4.0</div>
 
-Because <code>skos:closeMatch</code> is an indication that one concept is  marginally more general or more precise than the other, it cannot be used to indicate the level op permissiveness.
+Because <code>skos:closeMatch</code> is an indication that one concept is marginally more general or more precise than the other, it cannot be used to indicate the level of permissiveness.
 As described above <code>skos:exactMatch</code> should be used preferably.
 
 <h3 id="c6">Contact Point</h3>
@@ -231,8 +231,8 @@ A contact point is mandatory for HVD Data Services and recommended for HVD Datas
 
 <h3 id="c7">Specific data requirements</h3>
 <p>
-The HVD implementation regulation describes, in its <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0138#anx_1">Annex</a>, precisely the data elements that should be provided for a HVD Dataset. 
-A HVD Dataset must conform to the rules defined in the HVD IR. 
+The HVD implementation regulation describes, in its <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0138#anx_1">Annex</a>, precisely the data elements that should be provided for a HVD Dataset.
+A HVD Dataset must conform to the rules defined in the HVD IR.
 </p><p>
 It is recommended to provide a reference to a public document (for instance: data standards) that describes the internals of the Dataset (or Distribution) using the property conforms to.
 This ensures that the information  is made publicly accessible for re-users.
@@ -256,10 +256,10 @@ In DCAT(-AP) there are two routes to relate Data Services with Datasets:
 </ul> 
 As such DCAT-AP HVD has not the intend to change the existing metadata description practices, nevertheless the following observations have to be made.
 <p/>
-Data publishers that solely use the indirect approach might face a undesired side effect of their choice: namely that they must encode a HVD Distribution even that is not required nor necessary.
+Data publishers that solely use the indirect approach might face an undesired side effect of their choice: namely that they must encode a HVD Distribution even that is not required nor necessary.
 That is a consequence of the local publishers agreements but it might have policy impacts: namely also that superfluous Distribution becomes subject to the HVD IR.
 <p/>
-Having two routes to declare the presence of a API makes the expression of the obligation as a single cardinality in the specification non trivial.
+Having two routes to declare the presence of an API makes the expression of the obligation as a single cardinality in the specification non trivial.
 To ensure that at least an API is present for a HVD Dataset the SHACL validation rules have been extended.
 
 <p/>
