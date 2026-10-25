@@ -235,7 +235,8 @@
       shacl:languageIn ("en")
     ] ;
     shacl:qualifiedMinCount 1 ;
-    <https://purl.eu/ns/shacl#message> "For HVD reporting, there has to be a title in English."@en .
+    shacl:severity shacl:Warning ;
+    <https://purl.eu/ns/shacl#message> "For HVD reporting, there has to be a title in English. If it is not present, it will be added automatically by the EDP eTranslation service."@en .
     
   <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/EnglishDescription> a shacl:PropertyShape ;
     shacl:path dct:description ;
@@ -243,7 +244,8 @@
       shacl:languageIn ("en")
     ] ;
     shacl:qualifiedMinCount 1 ;
-    <https://purl.eu/ns/shacl#message> "For HVD reporting, there has to be a description in English."@en .
+    shacl:severity shacl:Warning ;
+    <https://purl.eu/ns/shacl#message> "For HVD reporting, there has to be a description in English. If it is not present, it will be added automatically by the EDP eTranslation service."@en .
 
   <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetSeriesShape/EnglishTitle> a shacl:PropertyShape ;
     shacl:path dct:title ;
@@ -251,7 +253,8 @@
       shacl:languageIn ("en")
     ] ;
     shacl:qualifiedMinCount 1 ;
-    <https://purl.eu/ns/shacl#message> "For HVD reporting, there has to be a title in English."@en .
+    shacl:severity shacl:Warning ;
+    <https://purl.eu/ns/shacl#message> "For HVD reporting, there has to be a title in English. If it is not present, it will be added automatically by the EDP eTranslation service ."@en .
 
   <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetSeriesShape/EnglishDescription> a shacl:PropertyShape ;
     shacl:path dct:description ;
@@ -259,4 +262,5 @@
       shacl:languageIn ("en")
     ] ;
     shacl:qualifiedMinCount 1 ;
-    <https://purl.eu/ns/shacl#message> "For HVD reporting, there has to be a description in English."@en .
+    shacl:severity shacl:Warning ;
+    <https://purl.eu/ns/shacl#message> "For HVD reporting, there has to be a description in English. If it is not present, it will be added automatically by the EDP eTranslation service."@en .
