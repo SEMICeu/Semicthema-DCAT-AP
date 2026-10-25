@@ -6,6 +6,7 @@
 @prefix shacl: <http://www.w3.org/ns/shacl#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd> rdfs:member <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#eli:LegalResourceShape>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape>,
@@ -520,30 +521,44 @@
   shacl:closed false;
   shacl:property <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/5a3b1ca81c6e1076c42731653005614063d29095>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/64de7386a87e39725b217e3da2ff87b85902c34d>,
+    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/6eeb76090ddf8889d5ade597142d1d1880494fcf>,
+    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/77db7a4324686086fb8f3bc73fd9c45c2d2b88dd>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/9cb510b2d387bc93ddecf23bb44d401117404110>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/c2e2e99ee3d739d816472df0fc6bfd51aa14b4aa>;
   shacl:targetClass dct:LicenseDocument .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/5a3b1ca81c6e1076c42731653005614063d29095> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.morepermissivethan";
-  shacl:description "A less permissive licence."@en;
+  shacl:description "A licence that is less permissive than this licence."@en;
   shacl:name "more permissive than"@en;
   shacl:nodeKind shacl:BlankNodeOrIRI;
   shacl:path skos:narrowMatch .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/64de7386a87e39725b217e3da2ff87b85902c34d> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.aspermissiveas";
-  shacl:description "A licence with the same permissiveness."@en;
+  shacl:description "A licence that is as permissive as this license."@en;
   shacl:name "as permissive as"@en;
   shacl:nodeKind shacl:BlankNodeOrIRI;
   shacl:path skos:exactMatch .
 
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/6eeb76090ddf8889d5ade597142d1d1880494fcf> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.sameas";
+  shacl:description "A licence that is as permissive as this license."@en;
+  shacl:maxCount 1;
+  shacl:name "same as"@en;
+  shacl:path owl:sameAs .
+
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/77db7a4324686086fb8f3bc73fd9c45c2d2b88dd> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.sameas";
+  shacl:description "A licence that is as permissive as this license."@en;
+  shacl:name "same as"@en;
+  shacl:nodeKind shacl:BlankNodeOrIRI;
+  shacl:path owl:sameAs .
+
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/9cb510b2d387bc93ddecf23bb44d401117404110> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.aspermissiveas";
-  shacl:description "A licence with the same permissiveness."@en;
+  shacl:description "A licence that is as permissive as this license."@en;
   shacl:maxCount 1;
   shacl:name "as permissive as"@en;
   shacl:path skos:exactMatch .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/c2e2e99ee3d739d816472df0fc6bfd51aa14b4aa> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.morepermissivethan";
-  shacl:description "A less permissive licence."@en;
+  shacl:description "A licence that is less permissive than this licence."@en;
   shacl:maxCount 1;
   shacl:name "more permissive than"@en;
   shacl:path skos:narrowMatch .
