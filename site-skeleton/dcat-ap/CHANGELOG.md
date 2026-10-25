@@ -34,5 +34,6 @@ This Changelog provides an overview of the changes incorporated in DCAT-AP HVD 3
 - Issue [482](https://github.com/SEMICeu/DCAT-AP/issues/482), `High Value datasets` changed to `High-Value datasets`
 - Issue [487](https://github.com/SEMICeu/DCAT-AP/issues/487), add note about illustrativeness of INSPIRE ELI
 - Issue [492](https://github.com/SEMICeu/DCAT-AP/issues/492), change `DataService.title` reuse qualification to `E`
+- Issue [493](https://github.com/SEMICeu/DCAT-AP/issues/493), better explain the reporting requirement on titles and description in English
 - Issue [494](https://github.com/SEMICeu/DCAT-AP/issues/494), add Dataset Series `title` and `description`
 - Issue [497](https://github.com/SEMICeu/DCAT-AP/issues/497), fix license document `more permissive than` property
