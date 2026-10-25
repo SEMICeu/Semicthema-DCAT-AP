@@ -170,7 +170,7 @@
   shacl:name "applicable legislation"@en;
   shacl:path <http://data.europa.eu/r5r/applicableLegislation> .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetSeriesShape/892bcf3c90199fdd741a47fc4559dc59d5a5b034> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#DatasetSeries.HVDCategory";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetSeriesShape/892bcf3c90199fdd741a47fc4559dc59d5a5b034> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#DatasetSeries.HVDCategory>;
   shacl:class skos:Concept;
   shacl:description "The HVD category to which this Dataset Series belongs."@en;
   shacl:name "HVD Category"@en;
@@ -187,7 +187,7 @@
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/c84f7330b9538a899ebb875c44dc23c9882e74ac>;
   shacl:targetClass dcat:Dataset .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/2ab9813b47309d4af98fdfe34189ea24baecc8cd> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Dataset.datasetdistribution";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/2ab9813b47309d4af98fdfe34189ea24baecc8cd> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Dataset.datasetdistribution>;
   shacl:class dcat:Distribution;
   shacl:description "An available Distribution for the Dataset."@en;
   shacl:name "dataset distribution"@en;
@@ -201,14 +201,14 @@
   shacl:name "in series"@en;
   shacl:path dcat:inSeries .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/73465b7fbd7f991a08ddd1b766c2e46fa9dfc14e> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Dataset.applicablelegislation";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/73465b7fbd7f991a08ddd1b766c2e46fa9dfc14e> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Dataset.applicablelegislation>;
   shacl:class <http://data.europa.eu/eli/ontology#LegalResource>;
   shacl:description "The legislation that mandates the creation or management of the Dataset."@en;
   shacl:name "applicable legislation"@en;
   shacl:path <http://data.europa.eu/r5r/applicableLegislation>;
   <https://purl.eu/ns/shacl#message> "The range of applicable legislation must be of type <http://data.europa.eu/eli/ontology#LegalResource>."@en .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/7b6713c1f4a52e964f5db57eabef294b6d04e90e> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Dataset.contactpoint";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/7b6713c1f4a52e964f5db57eabef294b6d04e90e> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Dataset.contactpoint>;
   shacl:class vcard:Kind;
   shacl:description "Contact information that can be used for sending comments about the Dataset."@en;
   shacl:name "contact point"@en;
@@ -221,7 +221,7 @@
   shacl:nodeKind shacl:BlankNodeOrIRI;
   shacl:path dcat:inSeries .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/892bcf3c90199fdd741a47fc4559dc59d5a5b034> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Dataset.HVDCategory";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/892bcf3c90199fdd741a47fc4559dc59d5a5b034> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Dataset.HVDCategory>;
   shacl:class skos:Concept;
   shacl:description "The HVD category to which this Dataset belongs."@en;
   shacl:name "HVD Category"@en;
@@ -248,7 +248,7 @@
   shacl:targetClass dcat:Distribution .
 
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/226b9cb0511ec6b8da045829e10d2676ddbb8375> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Distribution.linkedschemas";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/226b9cb0511ec6b8da045829e10d2676ddbb8375> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Distribution.linkedschemas>;
   shacl:class dct:Standard;
   shacl:description "An established schema to which the described Distribution conforms."@en;
   shacl:name "linked schemas"@en;
@@ -270,14 +270,14 @@
   shacl:path <http://data.europa.eu/r5r/applicableLegislation>;
   <https://purl.eu/ns/shacl#message> "The range of applicable legislation must be of type <http://data.europa.eu/eli/ontology#LegalResource>."@en .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/7434c99492683a2fb06dcdcf1f238671caf3d462> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Distribution.accessservice";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/7434c99492683a2fb06dcdcf1f238671caf3d462> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Distribution.accessservice>;
   shacl:class dcat:DataService;
   shacl:description "A data service that gives access to the distribution of the dataset"@en;
   shacl:name "access service"@en;
   shacl:path dcat:accessService;
   <https://purl.eu/ns/shacl#message> "The range of access service must be of type <http://www.w3.org/ns/dcat#DataService>."@en .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/99435c17158fbaa12d1d955b8886d5bf935ab016> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Distribution.rights";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/99435c17158fbaa12d1d955b8886d5bf935ab016> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Distribution.rights>;
   shacl:class dct:RightsStatement;
   shacl:description "A statement that specifies rights associated with the Distribution."@en;
   shacl:name "rights"@en;
@@ -290,7 +290,7 @@
   shacl:name "download URL"@en;
   shacl:path dcat:downloadURL .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/dbcf2adef675735c48b532392359af27af5e8b71> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Distribution.licence";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/dbcf2adef675735c48b532392359af27af5e8b71> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Distribution.licence>;
   shacl:class dct:LicenseDocument;
   shacl:description "A licence under which the Distribution is made available."@en;
   shacl:name "licence"@en;
@@ -312,37 +312,37 @@
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/dbdcada8d8a906e49f12204752eadd74f54fcef5>;
   shacl:targetClass dct:LicenseDocument .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/38be194870411d44b5dbd112927def902b2138ff> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.morepermissivethan";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/38be194870411d44b5dbd112927def902b2138ff> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.morepermissivethan>;
   shacl:class skos:Concept;
   shacl:description "A licence that is less permissive than this licence."@en;
   shacl:name "more permissive than"@en;
   shacl:path skos:narrowMatch .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/621bd55ad606a5c75d25ce4a7adc2b2993e564e6> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.sameas";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/621bd55ad606a5c75d25ce4a7adc2b2993e564e6> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.sameas>;
   shacl:class dct:LicenseDocument;
   shacl:description "A licence that is as permissive as this license."@en;
   shacl:name "same as"@en;
   shacl:path owl:sameAs .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/5a3b1ca81c6e1076c42731653005614063d29095> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.morepermissivethan";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/5a3b1ca81c6e1076c42731653005614063d29095> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.morepermissivethan>;
   shacl:description "A licence that is less permissive than this licence."@en;
   shacl:name "more permissive than"@en;
   shacl:nodeKind shacl:IRI;
   shacl:path skos:narrowMatch .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/64de7386a87e39725b217e3da2ff87b85902c34d> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.aspermissiveas";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/64de7386a87e39725b217e3da2ff87b85902c34d> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.aspermissiveas>;
   shacl:description "A licence that is as permissive as this license."@en;
   shacl:name "as permissive as"@en;
   shacl:nodeKind shacl:IRI;
   shacl:path skos:exactMatch .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/77db7a4324686086fb8f3bc73fd9c45c2d2b88dd> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.sameas";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/77db7a4324686086fb8f3bc73fd9c45c2d2b88dd> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.sameas>;
   shacl:description "A licence that is as permissive as this license."@en;
   shacl:name "same as"@en;
   shacl:nodeKind shacl:IRI;
   shacl:path owl:sameAs .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/dbdcada8d8a906e49f12204752eadd74f54fcef5> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.aspermissiveas";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/dbdcada8d8a906e49f12204752eadd74f54fcef5> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#LicenceDocument.aspermissiveas>;
   shacl:class skos:Concept;
   shacl:description "A licence that is as permissive as this license."@en;
   shacl:name "as permissive as"@en;
@@ -382,13 +382,13 @@
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#vcard:KindShape/95cf5318d1604f72f1c5d4d22a360ce268437bf0>;
   shacl:targetClass vcard:Kind .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#vcard:KindShape/8cf3e751730442052d1b2174336d21bb838e4aab> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Kind.email";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#vcard:KindShape/8cf3e751730442052d1b2174336d21bb838e4aab> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Kind.email>;
   shacl:class rdfs:Resource;
   shacl:description """A email address via which contact can be made."""@en;
   shacl:name "email"@en;
   shacl:path vcard:hasEmail .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#vcard:KindShape/95cf5318d1604f72f1c5d4d22a360ce268437bf0> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Kind.contactpage";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#vcard:KindShape/95cf5318d1604f72f1c5d4d22a360ce268437bf0> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Kind.contactpage>;
   shacl:class rdfs:Resource;
   shacl:description "A webpage that either allows to make contact (i.e. a webform) or the information contains how to get into contact."@en;
   shacl:name "contact page"@en;

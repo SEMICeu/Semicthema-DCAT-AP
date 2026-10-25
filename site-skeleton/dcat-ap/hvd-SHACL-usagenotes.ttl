@@ -52,7 +52,7 @@
   <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/APIorBulk>;
   shacl:targetClass dcat:Distribution .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#vcard:KindShape/union> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#Kind";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#vcard:KindShape/union> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#Kind>;
   shacl:description """It is recommended to provide at least either an email or a contact form from e.g. a service desk."""@en;
   shacl:or (
 		[
@@ -83,7 +83,7 @@
   )
   .
   
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/legalInformation> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#c3";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape/legalInformation> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#c3>;
   shacl:description """It is mandatory to provide legal information."""@en;
   shacl:or (
 		[
@@ -99,7 +99,7 @@
   shacl:targetClass dcat:Distribution;
   <https://purl.eu/ns/shacl#message> "It is mandatory to provide legal information."@en .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/legalInformation> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#c3";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/legalInformation> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#c3>;
   shacl:description """It is mandatory to provide legal information."""@en;
   shacl:or (
 		[
@@ -116,7 +116,7 @@
   <https://purl.eu/ns/shacl#message> "It is mandatory to provide legal information."@en .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/contactPoint> a shacl:PropertyShape;
-  rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#c6";
+  rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#c6>;
   shacl:description "A contact point should have either an e-mail address or a contact page."@en;
   shacl:path dcat:contactPoint ;
   shacl:node [
@@ -133,7 +133,7 @@
   shacl:hasValue <http://data.europa.eu/eli/reg_impl/2023/138/oj> ;
   <https://purl.eu/ns/shacl#message> "The applicable legislation must be set to the HVD IR ELI."@en .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/HVDELI> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Dataset.applicablelegislation";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/HVDELI> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Dataset.applicablelegislation>;
   shacl:description "The applicable legislation must be set to the HVD IR ELI."@en;
   shacl:path <http://data.europa.eu/r5r/applicableLegislation> ;
   shacl:hasValue <http://data.europa.eu/eli/reg_impl/2023/138/oj> ;
@@ -166,7 +166,7 @@
         shacl:path skos:inScheme
     ] .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/HVDCategoryCV> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Dataset.HVDcategory";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/HVDCategoryCV> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#Dataset.HVDcategory>;
   shacl:description "The HVD category to which this Dataset belongs."@en;
   shacl:name "HVD category"@en;
   shacl:path <http://data.europa.eu/r5r/hvdCategory>;
@@ -180,14 +180,14 @@
   shacl:node <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#HVDCategoryRestriction> ;
   <https://purl.eu/ns/shacl#message> "The range of HVD category must be in scheme <http://data.europa.eu/bna/asd487ae75>."@en .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetSeriesShape/HVDcategoryCV> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#DatasetSeries.HVDcategory";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetSeriesShape/HVDcategoryCV> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#DatasetSeries.HVDcategory>;
   shacl:description "The HVD category to which this Dataset Series belongs."@en;
   shacl:name "HVD category"@en;
   shacl:path <http://data.europa.eu/r5r/hvdCategory>;
   shacl:node <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#HVDCategoryRestriction> ;
   <https://purl.eu/ns/shacl#message> "The range of HVD category must be in scheme <http://data.europa.eu/bna/asd487ae75>."@en .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/API> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#/#apis-are-mandatory";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/API> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#/#apis-are-mandatory>;
   shacl:description "HVD Datasets are accessible via an API."@en;
   shacl:name "API exists"@en;
   shacl:path [ shacl:alternativePath ( [ shacl:inversePath dcat:servesDataset ]  ( dcat:distribution dcat:accessService ) )];
@@ -196,7 +196,7 @@
   shacl:severity shacl:Violation ;
   <https://purl.eu/ns/shacl#message> "An HVD dataset has an API"@en.
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/BulkDownload> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#Dataset.datasetdistribution";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/BulkDownload> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#Dataset.datasetdistribution>;
   shacl:description "HVD Datasets are accessible via a bulk download."@en;
   shacl:name "Bulk download distribution is strongly recommended"@en;
   shacl:path dcat:distribution;
@@ -205,7 +205,7 @@
   shacl:severity shacl:Warning ;
   <https://purl.eu/ns/shacl#message> "An HVD dataset mostly has a bulk download."@en.
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/permissive> rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#assessment-support-for-licences";
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:LicenseDocumentShape/permissive> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#assessment-support-for-licences>;
   shacl:description """It is recommended to provide an indication how the licence is related with other licences."""@en;
   shacl:or (
 		[
