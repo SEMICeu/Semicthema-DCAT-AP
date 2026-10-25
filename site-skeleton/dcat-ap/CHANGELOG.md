@@ -8,6 +8,7 @@ This Changelog provides an overview of the changes incorporated in DCAT-AP HVD 3
 - Dark mode support.
 - Change overview to SVG.
 - Fix examples - syntax, `dcat:downloadURL` in Bulk download
+- Fix links from `DataService.rights` and `DataService.licence` to Article 3.2 instead of 3.3
   
 # **Adaptations to the Different Sections**  
    
