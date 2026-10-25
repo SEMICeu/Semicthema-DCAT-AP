@@ -917,7 +917,9 @@
   shacl:closed false;
   shacl:property 
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetSeriesShape/HVDELI>,
-    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetSeriesShape/HVDcategoryCV>;
+    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetSeriesShape/HVDcategoryCV>,
+    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetSeriesShape/EnglishTitle>,
+    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetSeriesShape/EnglishDescription>;
   shacl:targetClass dcat:DatasetSeries .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DistributionShape> a shacl:NodeShape;
@@ -1084,6 +1086,22 @@
     <https://purl.eu/ns/shacl#message> "For HVD reporting, there has to be a title in English."@en .
     
   <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetShape/EnglishDescription> a shacl:PropertyShape ;
+    shacl:path dct:description ;
+    shacl:qualifiedValueShape [
+      shacl:languageIn ("en")
+    ] ;
+    shacl:qualifiedMinCount 1 ;
+    <https://purl.eu/ns/shacl#message> "For HVD reporting, there has to be a description in English."@en .
+
+  <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetSeriesShape/EnglishTitle> a shacl:PropertyShape ;
+    shacl:path dct:title ;
+    shacl:qualifiedValueShape [
+      shacl:languageIn ("en")
+    ] ;
+    shacl:qualifiedMinCount 1 ;
+    <https://purl.eu/ns/shacl#message> "For HVD reporting, there has to be a title in English."@en .
+
+  <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetSeriesShape/EnglishDescription> a shacl:PropertyShape ;
     shacl:path dct:description ;
     shacl:qualifiedValueShape [
       shacl:languageIn ("en")
