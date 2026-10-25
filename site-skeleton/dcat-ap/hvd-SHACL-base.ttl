@@ -13,7 +13,6 @@
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:RightsStatementShape>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dct:StandardShape>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#rdf:langStringShape>,
-    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#rdfs:ResourceShape>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#skos:ConceptShape>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#vcard:KindShape>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:CatalogShape>,
@@ -610,10 +609,6 @@
   shacl:closed false;
   shacl:targetClass rdf:langString .
 
-<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#rdfs:ResourceShape> a shacl:NodeShape;
-  shacl:closed false;
-  shacl:targetClass rdfs:Resource .
-
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#skos:ConceptShape> a shacl:NodeShape;
   shacl:closed false;
   shacl:targetClass skos:Concept .
@@ -653,5 +648,4 @@
   shacl:name "email"@en;
   shacl:path vcard:hasEmail;
   <https://purl.eu/ns/shacl#message> "Maximally 1 values allowed for email"@en .
-
 
