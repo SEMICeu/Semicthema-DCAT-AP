@@ -34,7 +34,8 @@
   shacl:property 
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/HVDELI>,
     <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/legalInformation>,
-    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/HVDCategoryCV>;
+    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/HVDCategoryCV>,
+    <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/contactPoint>;
   shacl:targetClass dcat:DataService .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DatasetSeriesShape> a shacl:NodeShape;
@@ -113,6 +114,18 @@
   a shacl:NodeShape ;
   shacl:targetClass dcat:DataService;
   <https://purl.eu/ns/shacl#message> "It is mandatory to provide legal information."@en .
+
+<https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/contactPoint> a shacl:PropertyShape;
+  rdfs:seeAlso "https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/#c6";
+  shacl:description "A contact point should have either an e-mail address or a contact page."@en;
+  shacl:path dcat:contactPoint ;
+  shacl:node [
+    shacl:or (
+      [ shacl:path vcard:hasEmail ; shacl:minCount 1 ]
+      [ shacl:path vcard:hasURL ; shacl:minCount 1 ]
+    )
+  ] ;
+  <https://purl.eu/ns/shacl#message> "A contact point should have either an e-mail address (vcard:hasEmail) or a contact page (vcard:hasURL)."@en .
 
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/HVDELI> rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#DataService.applicablelegislation>;
   shacl:description "The applicable legislation must be set to the HVD IR ELI."@en;
