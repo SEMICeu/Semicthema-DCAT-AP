@@ -36,7 +36,7 @@
     rdfs:label "HVD reporting licence restriction"@en ;
     shacl:or (
         [
-            shacl:path (shacl:inversePath dcat:servesDataset) ;
+            shacl:path [shacl:inversePath dcat:servesDataset] ;
             shacl:node :ServiceLicenceShape ;
             shacl:minCount 1 ;
         ]
