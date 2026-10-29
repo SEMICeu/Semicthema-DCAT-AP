@@ -45,7 +45,7 @@ This Changelog provides an overview of the changes incorporated in DCAT-AP HVD 3
 - Tightened validation of URLs (endpoint, download, access, etc.) not to allow blank nodes
 - Change the prefix used for the Dublin Core Terms namespace from `dc` to `dct`
 - SHACL ShapesGraphs now follow [SHACL 1.2 Profiling Packaging recommendation](https://www.w3.org/TR/shacl12-profiling/#packaging)
-- Added SHACL shape checking that the most granular HVD category is used
+- Added SHACL shape checking that the most granular HVD category is used. It requires the HVD category controlled vocabulary loaded in the data graph.
 - Added SHACL shape enforcing that a Distribution represents either an API (has `dcat:accessService`), or a bulk download (has `dcat:downloadURL`), not both.
 - `DataService.endpointDescription` made mandatory, according to [Article 3.3 of the HVD IR](https://eur-lex.europa.eu/eli/reg_impl/2023/138/oj/eng#003.003)
 
