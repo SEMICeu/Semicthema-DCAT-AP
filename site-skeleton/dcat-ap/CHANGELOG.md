@@ -32,6 +32,7 @@ This Changelog provides an overview of the changes incorporated in DCAT-AP HVD 3
 - Add LicenceDocument `as permissive as` and `more permissive than` properties for mapping to the EU Vocabularies Licences NAL, add the NAL to Controlled Vocabularies
 - Explicitly added `owl:sameAs` as a Licence mapping option
 - Remove the supportive class Literal
+- `DataService.endpointDescription` made mandatory, according to [Article 3.3 of the HVD IR](https://eur-lex.europa.eu/eli/reg_impl/2023/138/oj/eng#003.003)
 
 # **SHACL Validation Changes**  
 - Add English-language title and description checks for Dataset, with severity Warning
@@ -46,6 +47,7 @@ This Changelog provides an overview of the changes incorporated in DCAT-AP HVD 3
 - SHACL ShapesGraphs now follow [SHACL 1.2 Profiling Packaging recommendation](https://www.w3.org/TR/shacl12-profiling/#packaging)
 - Added SHACL shape checking that the most granular HVD category is used
 - Added SHACL shape enforcing that a Distribution represents either an API (has `dcat:accessService`), or a bulk download (has `dcat:downloadURL`), not both.
+- `DataService.endpointDescription` made mandatory, according to [Article 3.3 of the HVD IR](https://eur-lex.europa.eu/eli/reg_impl/2023/138/oj/eng#003.003)
 
 ## **Detailed Issue Feedback**  
   

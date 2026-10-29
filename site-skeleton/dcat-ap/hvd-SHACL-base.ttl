@@ -132,6 +132,7 @@
 <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#dcat:DataServiceShape/63240e11f1eb66f636413d1dbb134f0ff9066a7c> rdfs:isDefinedBy <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd/html/hvd-SHACL-base.ttl> ;
   rdfs:seeAlso <https://semiceu.github.io/DCAT-AP/drafts/3.0.1-hvd#DataService.endpointdescription>;
   shacl:description "A description of the services available via the end-points, including their operations, parameters etc."@en;
+  shacl:minCount 1;
   shacl:name "endpoint description"@en;
   shacl:nodeKind shacl:IRI;
   shacl:path dcat:endpointDescription;
