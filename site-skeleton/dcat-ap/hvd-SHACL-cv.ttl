@@ -50,7 +50,6 @@
             shacl:minCount 1 ;
         ]
     );
-    shacl:severity shacl:Warning ;
     shacl:targetClass dcat:Dataset .
 
 # EU Licence HVD restrictions - CC0, CC BY 4.0, or mapped to them via owl:sameAs,skos:exactMatch or skos:narrowMatch.
