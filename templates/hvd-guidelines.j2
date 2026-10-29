@@ -27,8 +27,8 @@ It means that in case that according to the domain a Dataset Series would be con
 As a Dataset Series is often viewed as a Dataset also the HVD categorisation is imposed.
 More on this identification is found in the next section.
 <p/>
-In this annex, no further advices or guidelines are provided to determine whether a dataset should be considered or represented as a Dataset Series. 
-That is not provided by the HVD IR and therefore these advices or guidelines are to be discussed within the context of the generic DCAT-AP.
+In this annex, no further advice or guidelines are provided to determine whether a dataset should be considered or represented as a Dataset Series. 
+That is not provided by the HVD IR and therefore these advice or guidelines are to be discussed within the context of the generic DCAT-AP.
 
 <h3 id="c1">In scope of HVD IR</h3>
 
@@ -223,7 +223,7 @@ As described above <code>skos:exactMatch</code> should be used preferably.
 
 <h3 id="c6">Contact Point</h3>
 <p>
-The HVD IR request a contact point for APIs. 
+The HVD IR requests a contact point for APIs. 
 </p><p>
 This requirement is implemented as the following recommendation. 
 A contact point is mandatory for HVD Data Services and recommended for HVD Datasets either in the form of a (persistent) email address or a link to a contact form on a webpage, e.g. to contact a service desk. 
@@ -243,7 +243,7 @@ An alternative approach is the use of a <strong>self declaration of conformance<
 In this case the publisher of the HVD Dataset declares itself that it conforms to all data technical details the HVD IR imposes. 
 The INSPIRE community has used this approach before. 
 As the assessment of the validity of such self-declaration is a domain specific activity requiring expert knowledge, DCAT-AP HVD does not propose a general self declaration statement. 
-But leaves the design of such statement to the data experts of the HVD categories to provide an trustable approach.
+But leaves the design of such statement to the data experts of the HVD categories to provide a trustable approach.
 
 </p>
 
@@ -254,7 +254,7 @@ In DCAT(-AP) there are two routes to relate Data Services with Datasets:
    <li>Direct: The Data Service refers with the property <a href="#DataService.servesdataset"><code>serves dataset</code></a> to the Dataset.</li>
    <li>Indirect: The Data Service is referred by the property <a href="#Distribution.accessservice"><code>access service</code></a> from a Distribution to a Dataset.</li>
 </ul> 
-As such DCAT-AP HVD has not the intent to change the existing metadata description practices, nevertheless the following observations have to be made.
+As such DCAT-AP HVD does not intend to change the existing metadata description practices, nevertheless the following observations have to be made.
 <p/>
 Data publishers that solely use the indirect approach might face an undesired side effect of their choice: namely that they must encode a HVD Distribution even that is not required nor necessary.
 That is a consequence of the local publishers agreements but it might have policy impacts: namely also that superfluous Distribution becomes subject to the HVD IR.
@@ -273,7 +273,6 @@ Therefore the following approach has been applied in this specification to ensur
 The formal constraints have been relaxed, the usage qualification has been set to recommendation, and additional usage notes 
 including this explanation have been added.
 In addition the SHACL validation rules have been extended with a check to validate if each HVD dataset has a HVD Distribution.
-This check has severity Warning, to force publishers to consider if they really do not need to provide distributions their provided information.
 An additional check has been put in place to validate, that a Distribution represents either a bulk download via <code>dcat:downloadURL</code>, or an API via <code>dcat:accessService</code>.
 <p/>
 Forcing the presence of at least one distribution or data service for a Dataset, is also implicitly the result of the need for providing legal information. 
