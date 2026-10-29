@@ -15,7 +15,7 @@ This Changelog provides an overview of the changes incorporated in DCAT-AP HVD 3
 - Add the `eli` prefix
 
 # **Adaptations to the Different Sections**  
-- Align the specification with DCAT-AP 3.0.1, previously DCAT-AP 3.0.0, and updated the corresponding references and reuse links
+- Align the specification with DCAT-AP 3.0.1. Update the corresponding references and reuse links. Older DCAT-AP versions are not supported anymore.
 - Change the HVD data category guidance from RECOMMENDED to MUST for annotating datasets and APIs with the most precise applicable HVD category concept. This is a normative change
 - Update the Scope section to mention GeoDCAT-AP and StatDCAT-AP
 - Change the Scope example of a requirement that DCAT-AP cannot verify from licence permissiveness to identifier persistence
