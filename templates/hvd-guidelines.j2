@@ -261,7 +261,6 @@ That is a consequence of the local publishers agreements but it might have polic
 <p/>
 Having two routes to declare the presence of an API makes the expression of the obligation as a single cardinality in the specification non trivial.
 To ensure that at least an API is present for a HVD Dataset the SHACL validation rules have been extended.
-
 <p/>
 A similar request, although less visible, is the possibility of downloading the data in bulk. 
 The <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0138#anx_1">Annex</a> of the HVD IR requests frequently this need.
@@ -275,6 +274,7 @@ The formal constraints have been relaxed, the usage qualification has been set t
 including this explanation have been added.
 In addition the SHACL validation rules have been extended with a check to validate if each HVD dataset has a HVD Distribution.
 This check has severity Warning, to force publishers to consider if they really do not need to provide distributions their provided information.
+An additional check has been put in place to validate, that a Distribution represents either a bulk download via <code>dcat:downloadURL</code>, or an API via <code>dcat:accessService</code>.
 <p/>
 Forcing the presence of at least one distribution or data service for a Dataset, is also implicitly the result of the need for providing legal information. 
 As DCAT-AP mandates this to be expressed at the level of Distributions or Data Services, a Dataset will have 
