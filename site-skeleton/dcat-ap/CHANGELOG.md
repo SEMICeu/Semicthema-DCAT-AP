@@ -45,6 +45,7 @@ This Changelog provides an overview of the changes incorporated in DCAT-AP HVD 3
 - Change the prefix used for the Dublin Core Terms namespace from `dc` to `dct`
 - SHACL ShapesGraphs now follow [SHACL 1.2 Profiling Packaging recommendation](https://www.w3.org/TR/shacl12-profiling/#packaging)
 - Added SHACL shape checking that the most granular HVD category is used
+- Added SHACL shape enforcing that a Distribution represents either an API (has `dcat:accessService`), or a bulk download (has `dcat:downloadURL`), not both.
 
 ## **Detailed Issue Feedback**  
   
