@@ -10,6 +10,8 @@
   "contributors-file": "stakeholders.csv",
   "contributors-column": "DCAT-AP",
   "site": "site-skeleton/dcat-ap",
+  "repourl":"https://github.com/SEMICeu/DCAT-AP/tree/gh-pages/releases/3.1.0-hvd",
+  "versionurl": "https://semiceu.github.io/DCAT-AP/releases/3.1.0-hvd/",
   "feedbackurl": "https://github.com/SEMICeu/DCAT-AP/issues",
   "standaardregisterurl": "CHANGELOG",
   "translation": [
@@ -23,8 +25,8 @@
   ],
   "toolchainversion" : "3",
   "documentconfig": {
-    "editorDocumentroot-old" : "https://semiceu.github.io/uri.semic.eu-generated/DCAT-AP/releases/3.0.1-hvd/",
-    "statuslabel" : "SEMIC Draft"
+    "editorDocumentroot" : "https://semiceu.github.io/DCAT-AP/releases/3.1.0-hvd",
+	  "statuslabel" : "SEMIC Recommendation"
   }
 }
 ]
