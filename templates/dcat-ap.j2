@@ -11,11 +11,18 @@
       specStatus: "base",
       publishDate: "{{ metadata.issued }}",
       editors: myeditors,
-      authors: myauthors,
       otherLinks: [
         {
-          key: "Owners:",
-          data: myowners
+          key: "Stewardship:",
+          data: mystewards
+        },
+        {
+          key: "Chairs:",
+          data: mychairs
+        },
+        {
+          key: "Former editors:",
+          data: myformereditors
         }
         {% if metadata.navigation.prev %}
         ,

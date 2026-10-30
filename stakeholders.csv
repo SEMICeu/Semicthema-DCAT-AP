@@ -1,10 +1,16 @@
 Voornaam;Naam;Affiliatie;E-mail;Website;DCAT-AP
-Bert;Van Nuffelen;Digitaal Vlaanderen;;;A
+Jakub;Klímek;CUIT;;;CHAIR
+Anastasia;Sofou;DIGIT-EXT;;;CHAIR
 Jakub;Klímek;CUIT;;;E
-Anastasia;Sofou;DIGIT-EXT;;;E
+Oscar;Monville;PwC EU Services;;;E
+Jitse;De Cock;PwC EU Services;;;E
+Bert;Van Nuffelen;Digital Vlaanderen;;;FE
+Oscar;Monville;PwC EU Services;;;C
+Jakub;Klímek;CUIT;;;C
+Jitse;De Cock;PwC EU Services;;;C
+Anastasia;Sofou;;;;C
 Bert;Van Nuffelen;;;;C
 Makx;Dekkers;;;;C
-Jitse;De Cock;PwC EU Services;;;E
 Arthur;Schiltz;SEMIC EU;;;C
 Emidio;Stani;;;;C
 Agata;Majchrowska; CODR.PL Research Lab;;;C

@@ -49,9 +49,9 @@
 	{% endfor %}
 		]
 
-	var myauthors = [
+    var myformereditors = [
 	{% for role, contributors in contributors | groupby("role") %}
-	{% if role == "A" %}
+	{% if role == "FE" %}
 	    {% set editors = contributors|sort(attribute='last_name') %}
 	    {% if editors %}
 		{% for editor in editors %}
@@ -73,11 +73,41 @@
         {% endif %}
 	{% endfor %}
 		]
-    var myowners = [
+
+    var mychairs = [
+	{% for role, contributors in contributors | groupby("role") %}
+	{% if role == "CHAIR" %}
+	    {% set editors = contributors|sort(attribute='last_name') %}
+	    {% if editors %}
+		{% for editor in editors %}
+		   {
+		    name: "{{ editor.first_name }} {{ editor.last_name}}",
+		      {% if editor.affiliation.website %}
+		    companyURL: "{{ editor.affiliation.website }}",
+		      {% endif %}
+		      {% if editor.affiliation.name %}
+		    company: "{{ editor.affiliation.name }}",
+		      {% endif %}
+		      {% if editor.email %}
+		    mailto: "{{ editor.email }}"
+		      {% endif %}
+		    }
+		{% if not loop.last %}, {% endif %}
+		{% endfor %}
+             {% endif %}
+        {% endif %}
+	{% endfor %}
+		]
+        
+    var mystewards = [
         {
             value: "SEMIC",
             href: "https://joinup.ec.europa.eu/collection/semic-support-centre",
         },
+	    { 
+            value: "Publications Office of the European Union",
+            href: "https://op.europa.eu"
+	    },
 	    { 
             value: "DG CONNECT",
             href: "https://commission.europa.eu/about-european-commission/departments-and-executive-agencies/communications-networks-content-and-technology_en"
