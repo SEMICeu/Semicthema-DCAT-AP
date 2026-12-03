@@ -8,17 +8,12 @@
 
   <dt>Catalogue</dt>
   <dd>
-    A curated collection of metadata about datasets.
+    A curated collection of metadata about resources, such as datasets and data services [vocab-dcat-3-20240822].
   </dd>
 
   <dt>Catalogue record</dt>
   <dd>
-    A set of statements about the description of a dataset in the catalogue, e.g. providing information about when a dataset was entered in the catalogue or when its description was modified.
-  </dd>
-
-  <dt>Data Cube Vocabulary</dt>
-  <dd>
-    A W3C Recommendation [[vocab-data-cube-20140116]] that specifies an RDF vocabulary designed to facilitate publication of multi-dimensional data, such as statistics, on the Web in such a way that it can be linked to related datasets and concepts.
+    A metadata record in a catalogue, primarily concerning the registration information of a dataset or data service, such as who added it to the catalogue and when [vocab-dcat-3-20240822].
   </dd>
 
   <dt>Data Portal</dt>
@@ -26,9 +21,29 @@
     A Web-based system that contains a data catalogue with descriptions of datasets and provides services enabling discovery and re-use of the datasets.
   </dd>
 
+  <dt>Data service</dt>
+  <dd>
+    A collection of operations that provides access to one or more datasets or data processing functions [vocab-dcat-3-20240822].
+  </dd>
+
+  <dt>Data structure definition</dt>
+  <dd>
+    A set of structural metadata associated with a dataset, which includes information about how concepts are associated with the measures, dimensions and attributes of a data cube, along with information about the representation of data and related descriptive metadata.
+  </dd>
+
+  <dt>Dataflow</dt>
+  <dd>
+    [To be added: definition aligned with the Dataflow class in section X.]
+  </dd>
+
   <dt>Dataset</dt>
   <dd>
-    A collection of data, published or curated by a single source, and available for access or download in one or more formats.
+    A collection of data, published or curated by a single agent, and available for access or download in one or more representations [vocab-dcat-3-20240822].
+  </dd>
+
+  <dt>Dataset series</dt>
+  <dd>
+    A dataset that represents a collection of datasets that are published separately, but share some characteristics that group them [vocab-dcat-3-20240822].
   </dd>
 
   <dt>DCAT – Data Catalog Vocabulary</dt>
@@ -38,7 +53,7 @@
 
   <dt>Distribution</dt>
   <dd>
-    A specific available form of a dataset. If a dataset is published in multiple formats (e.g. Excel, CSV, Data Cube) these are described as separate distributions.
+    A specific representation of a dataset [vocab-dcat-3-20240822]. If a dataset is published in several formats (e.g. CSV, SDMx-ML, RDF Data Cube), each is described as a separate distribution.
   </dd>
 
   <dt>Data Structure Definition</dt>
@@ -46,9 +61,9 @@
     Set of structural metadata associated to a dataset, which includes information about how concepts are associated with the measures, dimensions, and attributes of a data cube, along with information about the representation of data and related descriptive metadata.
   </dd>
 
-  <dt>EU Vocabularies – Metadata Registry</dt>
+  <dt>EU Vocabularies</dt>
   <dd>
-    The EU Vocabularies mini-site (often referred to as “Metadata Registry”) [[EUV]] maintains definition data (metadata elements, named authority lists, schemes, etc.) used by the different European Institutions involved in the legal decision-making process gathered in the Interinstitutional Metadata Maintenance Committee (IMMC). EU Vocabularies is hosted and managed by the Publications Office of the EU.
+    The website of the Publications Office of the European Union [EUV] that maintains and disseminates controlled vocabularies, such as authority tables, thesauri and classification schemes, including those used by the Interinstitutional Metadata Maintenance Committee (IMMC) and the controlled vocabularies recommended in DCAT-AP. It was formerly known as the Metadata Registry (MDR).
   </dd>
 
   <dt>Metadata Structure Definition</dt>
@@ -56,19 +71,24 @@
     Specification of the allowed content of a metadata set in terms of attributes for which content is to be provided and to which type of object the metadata pertain.
   </dd>
 
+  <dt> RDF Data Cube Vocabulary (QB)</dt>
+  <dd>
+    A W3C Recommendation [vocab-data-cube-20140116] that specifies an RDF vocabulary for publishing multi-dimensional data, such as statistics, on the Web, in such a way that it can be linked to related datasets and concepts.
+  </dd>
+
   <dt>Reference metadata</dt>
   <dd>
     Metadata describing the contents and the quality of the statistical data.
   </dd>
 
-  <dt>SDMX</dt>
+  <dt>SDMx</dt>
   <dd>
-    International Standard (ISO 17369:2013) [[SDMX]] that provides an integrated approach to facilitating Statistical Data and Metadata Exchange (SDMX), enabling interoperable implementations within and between systems concerned with the exchange, reporting and dissemination of statistical data and related metadata.
+    The standard for Statistical Data and Metadata (formerly Statistical Data and Metadata eXchange, SDMx) [SDMx], published by ISO as ISO 17369. It provides an information model, data and metadata formats and web services specifications for the exchange, reporting and dissemination of statistical data and related metadata.
   </dd>
 
-  <dt>SDMX cross-domain concepts</dt>
+  <dt>SDMx cross-domain concepts</dt>
   <dd>
-    Set of standard concepts, covering structural and reference metadata, which should be used in several statistical domains wherever possible to enhance possibilities of the exchange of data and metadata between organisations.
+    A set of standard concepts, covering structural and reference metadata, which should be used in several statistical domains wherever possible to improve the exchange of data and metadata between organisations.
   </dd>
 
   <dt>Structural metadata</dt>
@@ -78,12 +98,12 @@
 
   <dt>URI – Uniform Resource Identifier</dt>
   <dd>
-    An Internet Engineering Task Force (IETF) Request for Comments (RFC)  [[rfc3986]] specifying a compact sequence of characters that identifies an abstract or physical resource. URIs on the Web are a subset of URLs and are often called HTTP URIs.
+    A compact sequence of characters that identifies an abstract or physical resource [rfc3986]. HTTP URIs, used on the Web, both identify a resource and provide a means of locating it.
   </dd>
 
   <dt>URL – Uniform Resource Locator</dt>
   <dd>
-    An IETF Request for Comments (RFC) [[rfc1738]] specifying the syntax and semantics of formalized information for location and access of resources via the Internet.
+    A URI that, in addition to identifying a resource, provides a means of locating it, for example its network location [rfc3986].
   </dd>
 </dl>
 
