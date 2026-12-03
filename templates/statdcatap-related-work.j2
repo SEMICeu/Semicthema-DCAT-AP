@@ -14,41 +14,33 @@
         </p>
     </section>
 
-    <section id="SDMX">
+    <section id="SDMx">
     <h3>SDMX</h3>
 
         <p>
-            <a href="https://sdmx.org/">SDMX</a> (Statistical Data and Metadata eXchange) [[SDMX]] is an international standard and initiative that aims to standardise and modernise the mechanisms for exchanging statistical data and metadata between international organisations and their member countries.
+            <a href="https://sdmx.org/">SDMx</a>[[SDMX]], the standard for Statistical Data and Metadata (formerly SDMx, Statistical Data and Metadata eXchange: re-branded in 2026) is sponsored by eight international organisations: the Bank for International Settlements (BIS), the European Central Bank (ECB), Eurostat, the International Labour Organization (ILO), the International Monetary Fund (IMF), the Organisation for Economic Co-operation and Development (OECD), the United Nations (UN), and the World Bank.
+            It is endorsed by the UN Statistical Commission and published by International Organization for Standardization (ISO) as ISO 17369.
+        </p>
+        <p>
+            SDMx (https://sdmx.org) was originally developed to reduce the reporting burden on organisations reporting statistics to international organisations. It is now also used by statistical agencies for the production and dissemination of official statistics. The business case for SDMx is presented at https://sdmx.org/wp-content/uploads/SDMx-Business-Case.pdf.
         </p>
 
         <p>
-            SDMX is jointly sponsored by seven international organisations: the Bank for International Settlements (BIS), the European Central Bank (ECB), Eurostat (the Statistical Office of the European Union), the International Monetary Fund (IMF), the Organisation for Economic Co-operation and Development (OECD), the United Nations Statistics Division (UNSD), and the World Bank.
-            These organisations play a central role at global and regional levels in the production and dissemination of official statistics across a wide range of domains, including economic, financial, social, and environmental statistics.
+            SDMx provides:
         </p>
-
-        <p>
-            Formalised as ISO 17369, SDMX provides a comprehensive framework covering:
-        </p>
-
         <ul>
-            <li>an information model for structuring statistical data and metadata;</li>
-            <li>technical formats for data exchange (e.g. SDMX-ML, SDMX-JSON); and</li>
-            <li>web service guidelines for data access and dissemination.</li>
+            <li>an information model for structuring statistical data, structural metadata, and reference metadata;</li>
+            <li>technical formats for data and metadata exchange (e.g. SDMx-ML, SDMx-JSON, SDMx-CSV);</li>
+            <li>a web services (REST API) specification for data and metadata access and dissemination;</li>
+            <li> content-oriented guidelines (cross-domain concepts, code lists, statistical subject-matter domains).</li>
         </ul>
 
-        <figure id="SDMX-main-components">
-            <a href="html/related-work/SDMX-main-components.svg" target="_blank">
-                <img src="html/related-work/SDMX-main-components.svg"/>
-            </a>
-            <figcaption>
-            SDMX Main Components
-            </figcaption>
-        </figure>
+        <p>
+        A high-level overview of the SDMx information model is given in Section 1 of the SDMx 3.1 technical standards (Framework for SDMx Technical Standards, Figure 1): https://sdmx.org/wp-content/uploads/SDMx_3-1-0_SECTION_1_FINAL.pdf. 
+        </p>
 
         <p>
-            In the context of StatDCAT-AP, SDMX and StatDCAT-AP are complementary specifications.
-            SDMX supports machine-to-machine data exchange and structural metadata definition.
-            StatDCAT-AP provides a framework for describing, publishing, and discovering statistical datasets in RDF-based data catalogues on the Web.
+        Figure 2 below shows a simplified schematic view of its main structural compoents. 
         </p>
 
         <figure id="SDMX-information-model-schematic-view">
@@ -61,8 +53,7 @@
         </figure>
 
         <p>
-            A high-level overview of the SDMX information model is presented in Figure 1.
-            Figure 2 illustrates a simplified schematic view of its main structural components.
+            SDMx and StatDCAT-AP are complementary. SDMx supports machine-to-machine exchange of statistical data and metadata, and the definition of structural metadata. StatDCAT-AP provides a framework for describing, publishing and discovering statistical datasets in RDF-based data catalogues on the Web. StatDCAT-AP does not replicate SDMx structures. It links to them: a StatDCAT Dataset or Dataflow can refer to its SDMx data structure definition, and a StatDCAT Distribution can be published in an SDMx format.
         </p>
     </section>
 
@@ -70,35 +61,35 @@
     <h3>SIMS</h3>
 
         <p>
-            The <a href="https://cros.ec.europa.eu/book-page/sims">Single Integrated Metadata Structure</a> (SIMS) is the reference framework within the European Statistical System (ESS) for describing statistical metadata.
-            It provides a unified and harmonised set of concepts covering both reference metadata and quality information for statistical datasets.
+            The <a href="https://cros.ec.europa.eu/book-page/sims">The Single Integrated Metadata Structure</a> (SIMS) is the inventory and conceptual framework for all quality and reference metadata concepts in the European Statistical System (ESS). 
+            It was endorsed by the European Statistical System Committee (ESSC) and its coordinated and maintained by Eurostat. 
+            Commission Recommendation (EU) 2023/397 of 17 February 2023 on reference metadata and quality reports for the European Statistical System invites Member States to apply the concepts listed in the latest version of SIMS when compiling and exchanging reference metadata and quality reports. 
+            This Recommendation replaces Commission Recommendation 2009/498/EC on reference metadata for the ESS.   
         </p>
 
         <p>
-            SIMS integrates and consolidates two earlier structures that were previously maintained separately within the ESS:
+            SIMS integrates two reporting structures that were first developed separately in the ESS and are now maintained as subsets of SIMS:
         </p>
 
         <ul>
-            <li>the Euro SDMX Metadata Structure (ESMS), which focuses on reference metadata — covering aspects such as statistical concepts, methodology, data sources, and dissemination policies. It was introduced through an ESS Recommendation in 2009 and is formally defined using an SDMX Metadata Structure Definition (MSD). ESMS remains in use, particularly in legacy implementations across Member States.</li>
-            <li>the ESS Standard Quality Report Structure (ESQRS), which focuses on quality metadata — including dimensions such as relevance, accuracy, timeliness, coherence, and comparability. ESQRS is used for the production of structured quality reports within the ESS, providing a standardised basis for quality assessments submitted to Eurostat.</li>
+            <li>the Euro SDMX Metadata Structure (ESMS), which covers the reference metadata needed by users to interpret the data such as statistical presentation, unit of measure, release policy, accessibility and statistical processing. Eurostat uses ESMS for the reference metadata of the datasets it disseminates.</li>
+            <li>the ESS Standard for Quality Reports Structure (ESQRS), which covers detailed quality information such as relevance, accuracy and reliability, timeliness and punctuality, coherence, and comparability. ESQRS is mainly used for quality reports transmitted to Eurostat.</li>
         </ul>
 
         <p>
-            By combining these two perspectives into a single, coherent model, SIMS reduces duplication.
-            It ensures consistency in metadata reporting across statistical domains and organisations within the ESS.
+            By defining these concepts once, in a single structure, SIMS reduces duplication and ensures consistency of metadata reporting across statistical domains and organisations in the ESS.
         </p>
 
         <p>
-            The 19 high-level concepts defined in SIMS are derived from the SDMX cross-domain concepts, as published in the SDMX Glossary.
-            This alignment ensures compatibility with the broader international statistical data and metadata exchange ecosystem.
+            SIMS defines 19 high-level concepts, each with sub-concepts. When the SDMx Metadata Structure Definitions (MSDs) for SIMS, ESMS and ESQRS were created, their concepts were linked, where possible, to the SMDx cross-domain concepts, published in the SDMx Glossary.
+            SIMS-based reports are exchanged and disseminated in SDMx-ML together with their MSD, and as HTML.
         </p>
 
         <p>
-            In the context of StatDCAT-AP, SIMS provides a comprehensive conceptual basis for describing statistical datasets.
-            It encompasses both reference and quality metadata dimensions.
-            StatDCAT-AP does not directly replicate these metadata structures.
-            It provides a framework for documenting and linking them within RDF-based data catalogues.
-            This supports improved interoperability, discoverability, and reuse of statistical metadata on the Web.
+            In the context of StatDCAT-AP, SIMS provides the conceptual basis for documenting statistical datasets with reference and quality metadata.
+            StatDCAT-AP does not replicate SIMS structures.
+            It provides properties to link a Dataset or Dataflow to its reference metadata and quality reports, which are expected to follow SIMS or its derived structures (ESMS, ESQRS).
+            This supports the discoverability and reuse of statistical metadata on the Web.
         </p>
     </section>
 
@@ -106,53 +97,41 @@
     <h3>DDI-CDI</h3>
 
         <p>
-            <a href="https://ddialliance.org/ddi-cdi">DDI-CDI</a>, which stands for Data Documentation Initiative - Cross-Domain Integration, is an initiative of the DDI Alliance.
-            It aims at standardising the description of data and metadata to facilitate their integration across domain and institutional boundaries.
-            Although the DDI Alliance has historically focused on the Social, Behavioural, and Economic sciences, DDI-CDI is designed to be domain-neutral.
-            It serves any scientific or policy domain.
-            Version 1.0 was released in January 2025.
+            DDI (Data Documentation Initiative) is a family of standards for describing research data in the social, demographic, economic and health sciences. 
+            It is maintained by the DDI Alliance (https://ddialliance.org), an international membership organisation. The three main specifications are:
+        </p>
+        <ul>
+            <li> <a href="https://ddialliance.org/ddi-codebook">DDI-Codebook</a>, for documenting a single dataset:<li/>
+            <li> <a href="https://ddialliance.org/ddi-lifecycle">DDI-Lifecycle</a>, for documenting the whole data lifecycle, with reusable concepts, questions, variables and classifications:
+            <li> <a href="https://ddialliance.org/ddi-cdi">DDI-CDI</a>, a domain-neutral specification for describing data structures, semantics and provenance, to support data integration across domains.
+        </ul>
+
+        <p>
+            The elements shared by all DDI products are defined in the DDI Common Core (https://ddialliance.org/ddi-common-core), which is the basis of ISO/PAS 25955:2026. DDI-CDI is model-based, with an XML Schema and an RDF vocabulary.
         </p>
 
         <p>
-            DDI-CDI provides a uniform approach to describing a wide range of data formats.
-            These include Wide, Long, Multi-Dimensional, and Key-Value data.
-            Beyond data structures, it describes variables and their conceptual basis through the variable cascade.
-            This makes data semantics machine-actionable.
-            It also covers provenance and process flows across the data production lifecycle.
-            The specification is model-driven.
-            It is grounded in the Generic Statistical Information Model (GSIM).
-            It produces both XML Schema and OWL/RDF representations.
-            It is designed to interoperate with established standards including DCAT, SDMX, the W3C Data Cube Vocabulary, and PROV-O.
-            It is incorporated into the Integration Profile of the <a href="https://cross-domain-interoperability-framework.github.io/cdifbook/introduction.html#">Cross-Domain Interoperability Framework</a> (CDIF).
+             DDI and StatDCAT-AP are complementary. StatDCAT-AP describes statistical datasets at catalogue level, for discovery. DDI, in particular DDI-CDI, describes the internal structure of data, variables and processes, and can be used to populate StatDCAT-AP descriptions (for example dimensions, attributes, measures and provenance). 
+             DDI-CDI is also used in the Cross-Domain Interoperability Framework (see section 6.6).   
         </p>
 
-        <p>
-            DDI-CDI and StatDCAT-AP operate at complementary levels.
-            StatDCAT-AP addresses dataset-level discovery metadata on open data portals.
-            DDI-CDI operates at the variable level.
-            It describes the internal structure of data and how it was produced.
-            DDI-CDI metadata can directly inform StatDCAT-AP descriptions.
-            Variable-level information such as dimensions, attributes, and measures can be exposed as StatDCAT-AP properties.
-            Process descriptions can be used to populate provenance properties.
-            StatDCAT-AP does not replace DDI-CDI.
-            It provides an additional harmonised RDF representation at the catalogue level.
-            This enables producers to publish discovery metadata on DCAT-AP-conformant portals without abandoning their existing documentation infrastructure.
-        </p>
     </section>
 
     <section id="data-cube-vocabulary">
     <h3>The Data Cube Vocabulary</h3>
         <p>
-            The Data Cube Vocabulary is an RDF vocabulary for representing multi-dimensional "data cubes" in RDF.
+            The RDF Data Cube Vocabulary (QB) [vocab-data-cube-20140116] is a W3C Recommendation, published in January 2014, for publishing multi-dimensional data, such as statistics, on the Web using RDF. It allows such data to be linked to related datasets and concepts.
         </p>
         <p>
-            The Data Cube Vocabulary [[vocab-data-cube-20140116]] is organised around the concept of the <code>qb:DataSet</code>, which is defined as a collection of statistical data that corresponds to a defined structure. The concept of a Dataset in DCAT (and DCAT-AP and StatDCAT-AP) is more generally defined as a collection of data. So, the main distinction is that DCAT is concerned with the overall characteristics of a dataset, while the Data Cube Vocabulary is concerned with the structure of the data itself. The specification of the Data Cube Vocabulary mentions the use of Dublin Core and DCAT terms to describe the overall characteristics of Data Cube datasets.
+            QB is organised around the class <code>qb:DataSet</code>, defined as a collection of statistical data that corresponds to a defined structure. In DCAT, and therefore in DCAT-AP and StatDCAT-AP, a dataset is more generally as a collection of data. 
+            The main distinction is that DCAT describes the overall characteristics of a dataset, while QB describes the structure of the data itself. The QB specification recommends Dublin Core terms for the key metadata of a dataset (such as title, description, publisher and licence), and refers to DCAT for additional dataset metadata.
         </p>
         <p>
-            The Data Cube vocabulary provides a means to publish multi-dimensional data, such as statistics, on the web in such a way that it can be linked to related data sets and concepts using the W3C RDF (Resource Description Framework) standard. The model underpinning the Data Cube vocabulary builds upon the core of the SDMX Information Model with its concepts of dimensions, attributes and measures described in a data structure definition. The Data Cube vocabulary is a core foundation which supports extension vocabularies to enable publication of other aspects of statistical data flows or other multi-dimensional data sets. The Data Cube Vocabulary also recognises the use of SDMX cross-domain concepts and code lists on which several statistical data and metadata structures are being standardised.
+            The model underpinning QB builds on the core of the SDMx Information Model version 2.0, with its concepts of dimensions, attributes and measures described in a data structure definition. QB is designed as a core vocabulary that can be extended to publish other aspects of statistical data flows or other multi-dimensional data. 
+            RDF versions of the SDMx cross-domain concepts and code lists are available for use with QB, but they are not normative part of the specification.
         </p>
         <p>
-            The Data Cube vocabulary was published as a Recommendation by W3C in January 2014.
+            In StatDCAT-AP, the dimension, attribute and measure properties apply to datasets in any distribution format, including SDMx and QB. The Dataset Exchange Working Group (DXWG) of W3C maintains QB under its current charter (2026-2028) and may revise it based on user feature requests.
         </p>
     </section>
 </section>
