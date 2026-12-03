@@ -21,7 +21,6 @@ This changelog provides an overview of the changes incorporated in StatDCAT-AP 3
 - Added Dataflow with properties [#24](https://github.com/SEMICeu/StatDCAT-AP/issues/24)
 - Added Dataset.DataStructureDefinition [#21](https://github.com/SEMICeu/StatDCAT-AP/issues/21)
 - Added Dataset.measure [#19](https://github.com/SEMICeu/StatDCAT-AP/issues/19)
-- Added Dataset series usage guidelines [#13](https://github.com/SEMICeu/StatDCAT-AP/issues/13)
 - Added `Standard.conformsTo` to support indicating the specification a linked schema follows [#25](https://github.com/SEMICeu/StatDCAT-AP/issues/25), added example
 - Added guideline on usage of CSV on the Web for statistical CSV datasets [#17](https://github.com/SEMICeu/StatDCAT-AP/issues/17)
 - Added support for linking Metadata report to Dataset and Dataflow [#28](https://github.com/SEMICeu/StatDCAT-AP/issues/28), included example
