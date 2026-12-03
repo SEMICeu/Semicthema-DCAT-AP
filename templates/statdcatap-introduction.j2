@@ -1,9 +1,9 @@
 <p>
-    This document contains version 3.0.0 of the specification for StatDCAT-AP, an extension of the DCAT application profile for data portals in Europe [[DCAT-AP-3]] for describing statistical datasets, dataset series, and services.
+    This document contains version 3.0.0 of the specification for StatDCAT-AP, an extension of the DCAT application profile for data portals in Europe [[DCAT-AP-3]] for describing statistical datasets, dataset series, and data services.
 </p>
 
 <p>
-    Its purpose is to give producers and maintainers of statistical data and metadata using other standards, such as SDMX, the possibility to achieve more visibility by providing an <em>additional</em> implementation through harmonised RDF syntaxes used in the Open Data community. Conversion rules to RDF would allow Member States to maintain their collections of SDMX-relevant datasets, while at the same time publishing their metadata collections on [[DCAT-AP-3]]-conformant data portals. A conversion to an RDF representation allows additional metadata elements to be displayed on general-purposed open data portals, provided that such data portals are capable of displaying additional elements. Additionally, data portals may be capable of providing machine-to-machine interfaces where additional metadata could be provided.
+    StatDCAT-AP gives producers of statistical data and metadata that use other standards, such as SDMx, a way to make their datasets more visible, by publishing their metadata in the harmonised RDF syntax used by the open data community. With conversion rules to RDF, statistical organisations can keep their collections of SDMx datasets and, at the same time, publish their metadata on [DCAT-AP-3]-conformant data portals. The RDF representation also allows general-purpose open data portals to display additional statistical metadata, where they can display additional elements, and to offer it through machine-to-machine interfaces.
 </p>
 
 <section id="context">
@@ -22,19 +22,19 @@
     </p>
 
     <p>
-        With this regard, the wide range of (open) data portals developed by European public administrations is the result of this mission. These Web-based interfaces allow access to data by providing users means to explore a catalogue of datasets. To facilitate the sharing, discovery and re-use of the data beyond the (open) data portal, common agreements for the exchange of catalogues of datasets are needed. These interoperability agreements enable to connect (open) data catalogues into a pan-european catalogue of datasets.
+        With this regard, the wide range of (open) data portals developed by European public administrations is the result of this mission. These Web-based interfaces allow access to data by providing users means to explore a catalogue of datasets. To facilitate the sharing, discovery and re-use of the data beyond the (open) data portal, common agreements for the exchange of catalogues of datasets are needed. These interoperability agreements enable to connect (open) data catalogues into a pan-European catalogue of datasets.
     </p>
 
     <p>
-        The DCAT application profile specifies the generic agreements for (open) data portals operated by public administrations in Europe. This specification extends DCAT-AP with additional requirements for describing statistical data.
+        DCAT-AP specifies these generic agreements for data portals operated by public administrations in Europe. StatDCAT-AP extends DCAT-AP with additional requirements for describing statistical data.
     </p>
 
     <p>
-        The current document is the result of the major semantic change release process described in the Change and Release Management Policy for DCAT-AP [[DCAT-AP-CRMP]] and was built starting from StatDCAT-AP version 1.0.1 [[StatDCAT-AP-20190528]], with the purpose of aligning it with DCAT-AP version 3.x.x [[DCAT-AP-3]] and with the latest development in statistical metadata standards such as SDMX [[SDMX]].
+        This version follows the major semantic change release process described in the Change and Release Management Policy for DCAT-AP [[DCAT-AP-CRMP]]. It was built from StatDCAT-AP version 1.0.1 [[StatDCAT-AP-20190528]], to align it with DCAT-AP 3.x [[DCAT-AP-3]] and with recent developments in statistical metadata standards, in particular SDMx (https://sdmx.org/).
     </p>
 
     <p>
-        This work has been carried out in the context of the European Commission’s <q>Interoperable Europe</q> initiative [[INTEROPERABLE-EUROPE]].
+        This work was carried out in the context of the European Commission's <q>Interoperable Europe</q> initiative [[INTEROPERABLE-EUROPE]].
     </p>
 
 </section>
@@ -42,16 +42,16 @@
 <section id="background">
     <h3>Background</h3>
     <p>
-        Collecting, compiling, analysing and publishing statistical data is a long-standing method to support decision making. Statistical data is available via high-end quality data publishing platforms as well as in the form of ad hoc created tabular data. It should be noted that the statistical data domain was one of the first data domains that provided open and transparent access to its data.
+        Collecting, compiling, analysing and publishing statistical data has long supported decision-making. Statistical data are published through dedicated dissemination platforms and also as ad hoc tables. The statistical domain was among the first data domains to provide open access to its data.
     </p>
     <p>
-        This value has been recognised: statistical information has been identified as “high-value dataset” in the G8 Open Data Charter [[G8ODC]] and in its EU implementation [[EU-G8ODC]]. This statement was confirmed in the Commission’s notice 2014/C 240/01 [[CN-GUIDELINES]], elaborating the results of the online consultation launched by the Commission in August 2013 on the revision to the PSI (Public Sector Information) Directive [[PSI]]. According to the feedback received, statistical data was identified as one of the thematic dataset categories among those “in highest demand from re-users across the EU”.
+        The value of statistical data for reuse has long been recognised. Statistics were identified as high-value data in the G8 Open Data Charter [[G8ODC]] and its EU implementation [[EU-G8ODC]], and as one of the categories in highest demand from re-users in Commission Notice 2014/C 240/01 [[CN-GUIDELINES]]. Today, statistics is one of the six thematic categories of high-value datasets defined in Commission Implementing Regulation (EU) 2023/138 [HVD-REG], under the Open Data Directive.
     </p>
     <p>
-        At the same time, Open Data Portals (ODPs) are being established throughout Europe by EU Member States. On the European level, the European Data Portal (EDP) [[EDP]] became operational in November 2015. Statistical data is of great interest for all the data categories in such open data portals and therefore it is beneficial for references to statistical datasets to be prominently visible in such data portals.
+        Open data portals have been set up across Europe by EU Member States. At European level, data.europa.eu [DEU], managed by the Publications Office of the European Union, has been the single access point for European open data since 2021, when it replaced the European Data Portal and the EU Open Data Portal. Statistical datasets are relevant to most thematic areas covered by these portals, so references to them should be clearly visible.
     </p>
     <p>
-        Open data portals bring together metadata and descriptions of datasets that are hosted by data providers. The portals harvest the metadata that is publicly exposed by providers from their content management systems in a standard exchange format. This standard metadata exchange format is known as the DCAT (Data Catalog Vocabulary) application profile for data portals in Europe (DCAT-AP) [[DCAT-AP]], developed under the aegis of the European Commission’s Interoperable Europe Programme [[INTEROPERABLE-EUROPE]].
+        Open data portals bring together descriptions of datasets hosted by data providers. They harvest the metadata that providers expose in a standard exchange format: the DCAT Application Profile for data portals in Europe (DCAT-AP) [[DCAT-AP]], developed under the European Commission's Interoperable Europe initiative [[INTEROPERABLE-EUROPE]].
     </p>
 </p>
 </section>
@@ -60,32 +60,28 @@
 
 <h3>Scope of the application profile</h3>
 
-<p>The objective of this work is to produce an updated release of StatDCAT-AP based on requests for change coming from real-world implementations of the specification and an alignment with [[DCAT-AP-3]] and [[SDMX]].</p> 
+<p>The objective of this work is to produce an updated release of StatDCAT-AP as an extension of [[DCAT-AP-3]] for statistical datasets, based on change requests from real-world implementations and aligned with [[DCAT-AP-3]] and SDMx version 3.x[[SDMx]].</p> 
 
-<p>As [[[DCAT-AP-3]]], the application profile specified in this document is based on the specification of the <strong>Data Catalog Vocabulary</strong> (DCAT). DCAT is originally developed under the responsibility of the Government Linked Data Working Group [[GLD]] at W3C, and was significantly revised in 2020 and 2024 by the W3C Dataset Exchange Working Group [[DXWG]]. DCAT is an RDF [[RDF11-CONCEPTS]] vocabulary designed to facilitate interoperability between data catalogues published on the Web.
+<p>Like [[[DCAT-AP-3]]], this application profile is based on the <strong>Data Catalog Vocabulary</strong> (DCAT). DCAT was originally developed by the W3C Government Linked Data Working Group [[GLD]] and was significantly revised in 2020 and 2024 by the W3C Dataset Exchange Working Group [[DXWG]]. DCAT is an RDF [[RDF11-CONCEPTS]] vocabulary designed to facilitate interoperability between data catalogues published on the Web.
 </p> 
 
-<p>The objective of this work is to produce an extension of [[DCAT-AP-3]] for statistical datasets.
-</p>
-
-<p>The work does not cover implementation issues like mechanisms for exchange of data and expected behaviour of systems implementing the application profile other than what is defined in the Conformance Statement in section [[[#conformance]]].
+<p>This specification does not cover implementation issues, such as mechanisms for exchanging data or the expected behaviour of systems implementing the application profile, other than what is defined in section 4 [[[#conformance]]].
 {#The section [[[#validation-of-dcat-ap]]] provides SHACL templates and references to the Interoperability Testbed tool for validating a catalogue for compliance with DCAT-AP.#}
 </p>
 
-<p>The application profile is intended to facilitate data exchange and therefore the classes and properties defined in this document are only relevant for the data to be exchanged; there are no requirements for communicating systems to implement specific technical environments. The only requirement is that the systems can export and import data in RDF in conformance with this application profile.
+<p>The application profile is intended to facilitate data exchange. The classes and properties defined in this document are only relevant for the data to be exchanged; there are no requirements for communicating systems to use specific technical environments. The only requirement is that systems can export and import RDF data that conformas to this application profile.
 </p> 
 
-<p>As mentioned in the context, the prime objective of the application profile is to enhance data findability and promote reusability. 
-To achieve this goal, datasets should be coherently documented. 
-To enable this, the application profile considers several essential aspects, including among others:
+<p>The main objective of the application profile is to improve the findability and reusability of statistical data. 
+This requires datasets to be be documented consistently. 
+The application profile therefore addresses, among other aspects:
 <ul>
-    <li>Understanding the data or service structure, and how to get access to the data</li>
-    <li>Information on scope or purpose of the data</li>
+    <li>The structure of the data or service, and how to access the data</li>
+    <li>The scope or purpose of the data</li>
     <li>Legal information</li>
-    <li>Knowledge on data publishers, and any other agents involved</li>
-    <li>Knowledge of data availability and change policies</li>
+    <li>The data publishers and any other agents involved</li>
+    <li>Data availability and change policies</li>
 </ul>
-These are addressed with the aim to facilitate effective data reuse, allowing users to locate, understand and utilise the available data resources more efficiently.
 </p>
 
 </section>
@@ -127,10 +123,9 @@ To enable this, the application profile considers several essential aspects, inc
     <li>Understanding the data or service structure, and how to get access to the data</li>
     <li>Information on scope or purpose of the data</li>
     <li>Legal information</li>
-    <li>Knowledge on data publishers, and any other agents involved</li>
-    <li>Knowledge of data availability and change policies</li>
+    <li>Knowledge on data publishers and other agents involved</li>
+    <li>Data availability and change policies</li>
 </ul>
-These are addressed with the aim to facilitate effective data reuse, allowing users to locate, understand and utilise the available data resources more efficiently.
 </p> #}
 
 <h3>Revision history</h3>
