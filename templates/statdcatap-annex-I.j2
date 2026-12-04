@@ -1,22 +1,22 @@
 
 <section id="mapping-sdmx-to-statdcat-ap" class="appendix">
 
-  <h2>Mapping SDMX to StatDCAT-AP</h2>
+  <h2>Mapping SDMx to StatDCAT-AP</h2>
 
 	<section id="mapping-sdmx-to-statdcat-ap-scope">
     <h3>Scope</h3>
     <p>
-      The scope of this section is to describe the mapping of StatDCAT-AP to the SDMX Information Model. This is achieved by means of schematic diagrams of the SDMX Information Model and also by a worked example where the SDMX-ML content is mapped to the classes and properties of DCAT-AP.
+      The scope of this section is to describe the mapping of StatDCAT-AP to the SDMx Information Model. This is achieved by means of schematic diagrams of the SDMx Information Model and also by a worked example where the SDMx-ML content is mapped to the classes and properties of DCAT-AP.
     </p>
     <p>
       The intent of this mapping is twofold:
     </p>
     <ol>
       <li>
-        It enables organisations using SDMX to know which metadata structures to use in order to generate DCAT-AP compliant messages directly from their SDMX metadata repositories (such as an SDMX Registry).
+        It enables organisations using SDMx to know which metadata structures to use in order to generate DCAT-AP compliant messages directly from their SDMx metadata repositories (such as an SDMx Registry).
       </li>
       <li>
-        It enables organisations that intend to use SDMX-ML structural metadata as format for the Transformation Mechanism (described in Annex V of this specification) to map SDMX-ML elements or attributes to DCAT-AP classes or properties.
+        It enables organisations that intend to use SDMx-ML structural metadata as format for the Transformation Mechanism (described in Annex V of this specification) to map SDMx-ML elements or attributes to DCAT-AP classes or properties.
       </li>
 	  <!--"Described in section IV" to change-->
     </ol>
@@ -30,34 +30,34 @@
       <img src="html/appendices/annex-I-fig01.png"/>
     </a>
     <figcaption>
-      Schematic map of SDMX Classes to DCAT-AP.
-      This diagram highlights the high-level SDMX classes that provide the metadata required by StatDCAT-AP and their correspondences to DCAT-AP entities.
+      Schematic map of SDMx Classes to DCAT-AP.
+      This diagram highlights the high-level SDMx classes that provide the metadata required by StatDCAT-AP and their correspondences to DCAT-AP entities.
     </figcaption>
   </figure>
 
   <p>
-    This is a schematic diagram of those high level classes in the SDMX Information Model that provide the metadata required by StatDCAT-AP.
+    This is a schematic diagram of those high level classes in the SDMx Information Model that provide the metadata required by StatDCAT-AP.
   </p>
 
   <p>A narrative explanation is:</p>
   <ol>
     <li>
-    The DCAT Catalogue is mapped to an SDMX Category Scheme. The Category can link to any other structural metadata object in SDMX using a Categorisation. The Categorisation provides the link, i.e. the Categorisation references both the object and the Category to which it is linked. Two Categories are present in the Category Scheme representing the DCAT-Catalogue, one for linking the Dataflows, and one for linking the Category Scheme containing the topic themes.  There will be multiple Categorisations, each one linking the object (e.g. Dataflow) to the relevant Category. Therefore, for instance, there will be one Categorisation for each Dataflow, each Categorisation referencing the same Category. In this way all of the Dataflows that are contained in the catalogue are linked to the same Category.
+    The DCAT Catalogue is mapped to an SDMx Category Scheme. The Category can link to any other structural metadata object in SDMx using a Categorisation. The Categorisation provides the link, i.e. the Categorisation references both the object and the Category to which it is linked. Two Categories are present in the Category Scheme representing the DCAT-Catalogue, one for linking the Dataflows, and one for linking the Category Scheme containing the topic themes.  There will be multiple Categorisations, each one linking the object (e.g. Dataflow) to the relevant Category. Therefore, for instance, there will be one Categorisation for each Dataflow, each Categorisation referencing the same Category. In this way all of the Dataflows that are contained in the catalogue are linked to the same Category.
     </li>
     <li>
-    The StatDCAT-AP Dataset maps to the SDMX Dataflow. 
+    The StatDCAT-AP Dataset maps to the SDMx Dataflow. 
     </li>
     <li>
-    Dimension and Attribute in the StatDCAT-AP Dataset map to Dimension and Attribute in the SDMX Data Structure
+    Dimension and Attribute in the StatDCAT-AP Dataset map to Dimension and Attribute in the SDMx Data Structure
     </li>
     <li>
-    The DCAT Category Scheme maps to the SDMX Category Scheme. However, it should be noted that this Category Scheme will be different from the one that contains the DCAT Catalogue. The Categories in this Category Scheme are the topics or themes that categorise the type of data. Each Category links to the Dataflows that are relevant to the topic by means of a Categorisation. A Dataflow may be linked to many such topics (Categories) and a topic (Category) can be linked to many Dataflows.
+    The DCAT-AP Category Scheme (<code>skos:ConceptScheme</code>), referenced from the Catalogue by <code>dcat:themeTaxonomy</code>, maps to an SDMx Category Scheme. This Category Scheme is different from the SDMx Category Scheme that corresponds to the DCAT-AP Catalogue itself. Its Categories are the topics or themes used to classify the data. In SDMx, each Category is linked to the relevant Dataflows by a Categorisation. In DCAT-AP, this link is expressed with dcat:theme, from the Dataset to the Category. A Dataflow can be linked to several Categories, and a Category can be linked to several Dataflows.
     </li>
     <li>
-    The DCAT Distribution maps to the SDMX Provision Agreement which links a Data Provider with a Dataflow. The Data Provider and the Dataflow have a many-to- many association, each one-to-one association is represented as a Provision Agreement. The actual data source for one Data Provider and its linked Dataflow is the Registered Data Source linked to the Provision Agreement. The URL of the Registered Data Source is a link to a data source, which can be a URL that resolves to an actual set of data or it may be a URL to a web service that can be queried for the data. SDMX makes a distinction between the two.
+    The DCAT Distribution maps to the SDMx Provision Agreement which links a Data Provider with a Dataflow. The Data Provider and the Dataflow have a many-to- many association, each one-to-one association is represented as a Provision Agreement. The actual data source for one Data Provider and its linked Dataflow is the Registered Data Source linked to the Provision Agreement. The URL of the Registered Data Source is a link to a data source, which can be a URL that resolves to an actual set of data or it may be a URL to a web service that can be queried for the data. SDMx makes a distinction between the two.
     </li>
     <li>
-    The DCAT Agent maps to the SDMX Agency which is the “Maintenance Agency” for the metadata such as the Dataflow. Note that in SDMX the Maintenance Agency is maintained in a different scheme from the Data Provider. So, the Data Provider is a different construct from the Agency. In SDMX the Data Provider (of the actual data) can be different from the Maintenance Agency of the metadata describing the data (the SDMX Dataflow): they may both have the same Id but are different entities.
+    The DCAT Agent maps to the SDMx Agency which is the “Maintenance Agency” for the metadata such as the Dataflow. Note that in SDMx the Maintenance Agency is maintained in a different scheme from the Data Provider. So, the Data Provider is a different construct from the Agency. In SDMx the Data Provider (of the actual data) can be different from the Maintenance Agency of the metadata describing the data (the SDMx Dataflow): they may both have the same Id but are different entities.
     </li>
   </ol>
 
@@ -66,7 +66,7 @@
       <img src="html/appendices/annex-I-fig02.png"/>
     </a>
     <figcaption>
-      DCAT-AP Model mapped to SDMX Model Classes.
+      DCAT-AP Model mapped to SDMx Model Classes.
       This figure shows the same mapping as Figure&nbsp;1 but from the perspective of the DCAT-AP model.
     </figcaption>
   </figure>
@@ -79,9 +79,9 @@
     <h4>Introduction</h4>
   
     <p>
-      This example shows how the SDMX structural metadata are mapped to the DCAT-AP classes and properties.
-      The mapping shows the XML instances of the structural metadata authored in an SDMX Registry and
-      exported as SDMX‑ML.
+      This example shows how the SDMx structural metadata are mapped to the DCAT-AP classes and properties.
+      The mapping shows the XML instances of the structural metadata authored in an SDMx Registry and
+      exported as SDMx‑ML.
     </p>
 
     <figure id="fig-example-metadata-overview">
@@ -90,24 +90,24 @@
       </a>
       <figcaption>
         Metadata Used in the Mapping Example.
-        This shows the schematic diagram of the high level SDMX classes and the content of these for the instance of these classes used in the examples that follow.
+        This shows the schematic diagram of the high level SDMx classes and the content of these for the instance of these classes used in the examples that follow.
       </figcaption>
     </figure>
 
     <p>A narrative explanation is:</p>
     <ol>
       <li>
-        The SDMX Category Scheme containing the DCAT Catalogue has two Categories:
+        The SDMx Category Scheme containing the DCAT Catalogue has two Categories:
         one called <em>TOPIC_SCHEMES</em>, linking to the DCAT Category Scheme of MDR Themes;
         and one called <em>DATASETS</em>, linking to all the DCAT Datasets
-        (in SDMX this is a Dataflow) listed in the Catalogue.
+        (in SDMx this is a Dataflow) listed in the Catalogue.
       </li>
       <li>
         In the example two Dataflows are present: <code>DF_HC58</code> (Census Hub Hypercube 58)
         and <code>Cens01_neisco</code> (Census data by education and occupation). Both are
         maintained by Eurostat (<code>Agency=ESTAT</code>).
         <code>DF_HC58</code> shows how a Category can link to multiple Dataflows,
-        while <code>Cens01_neisco</code> is used for the detailed mapping of SDMX
+        while <code>Cens01_neisco</code> is used for the detailed mapping of SDMx
         to the StatDCAT‑AP classes - Dataset, Distribution, Category Scheme, Agent.
       </li>
       <li>
@@ -115,7 +115,7 @@
         number of Dimensions including Age, Sex, Geography and one Attribute, Observation Status.
       </li>
       <li>
-        The SDMX Category Scheme containing the statistical themes has the name <em>MDR Themes</em> in the example.
+        The SDMx Category Scheme containing the statistical themes has the name <em>MDR Themes</em> in the example.
       </li>
       <li>
         The Provision Agreement containing the DCAT Distribution in the example is named
@@ -124,7 +124,7 @@
       a web service that can be queried for the data.
       </li>
       <li>
-        The SDMX Agency containing the DCAT Agent is <code>ESTAT</code>. The Data Provider is a
+        The SDMx Agency containing the DCAT Agent is <code>ESTAT</code>. The Data Provider is a
         different construct from the <code>ESTAT</code> Agency, but in this example it is given use the same ID (<code>ESTAT</code>).
       </li>
       <li>
@@ -138,7 +138,7 @@
   <section id="mapping-sdmx-to-statdcat-ap-example-sdmx-annotations">
     <h4>SDMX Annotations</h4>
     <p>
-      SDMX does not support some of the mandatory or recommended properties of DCAT-AP. However, SDMX has an extensibility mechanism called <em>Annotations</em>. Annotations can be added to any SDMX object that can be identified.
+      SDMx does not support some of the mandatory or recommended properties of DCAT-AP. However, SDMx has an extensibility mechanism called <em>Annotations</em>. Annotations can be added to any SDMx object that can be identified.
     </p>
 
     <figure id="fig-sdmx-annotation-schema">
@@ -146,7 +146,7 @@
         <img src="html/appendices/annex-I-fig04.png"/>
       </a>
       <figcaption>
-        SDMX XML schema specification for <code>Annotation</code>.
+        SDMx XML schema specification for <code>Annotation</code>.
       </figcaption>
     </figure>
 
@@ -171,7 +171,7 @@
     <h4>Explanation of the mapping diagrams</h4>
 
     <p>
-      In all cases the mapping is shown between the DCAT-AP property and the location of the property in an SDMX XML message. Table 1 under the mapping diagram maps the DCAT-AP properties to the corresponding SDMX XML elements or attributes. In all cases the SDMX message is a &lt;Structure&gt; message (i.e. the start tag is the &lt;Structure&gt; element) 
+      In all cases the mapping is shown between the DCAT-AP property and the location of the property in an SDMx XML message. Table 1 under the mapping diagram maps the DCAT-AP properties to the corresponding SDMx XML elements or attributes. In all cases the SDMx message is a &lt;Structure&gt; message (i.e. the start tag is the &lt;Structure&gt; element) 
       <br/>e.g.  <a href="html/appendices/annex-I-fig05.png" target="_blank">
         <img src="html/appendices/annex-I-fig05.png"/>
       </a>
@@ -196,16 +196,16 @@
         <img src="html/appendices/annex-I-fig09.png"/>
       </a>
       <figcaption>
-        SDMX-DCAT mapping example for the DCAT Catalogue
+        SDMx-DCAT mapping example for the DCAT Catalogue
       </figcaption>
     </figure>
 
   <table class="simple">
-    <caption>Table 1 DCAT-AP properties mapped to the corresponding SDMX XML elements or attributes</caption>
+    <caption>Table 1 DCAT-AP properties mapped to the corresponding SDMx XML elements or attributes</caption>
     <thead>
       <tr>
         <th>DCAT-AP Property</th>
-        <th>SDMX Element or Element.Attribute</th>
+        <th>SDMx Element or Element.Attribute</th>
       </tr>
     </thead>
     <tbody>
@@ -242,7 +242,7 @@
         <img src="html/appendices/annex-I-fig10.png"/>
       </a>
       <figcaption>
-        Schematic showing links between SDMX Categories and other SDMX objects 
+        Schematic showing links between SDMx Categories and other SDMx objects 
       </figcaption>
     </figure>
 
@@ -260,7 +260,7 @@
       <thead>
         <tr>
           <th>DCAT-AP Property</th>
-          <th>SDMX Element or Element.Attribute</th>
+          <th>SDMx Element or Element.Attribute</th>
         </tr>
       </thead>
       <tbody>
@@ -300,7 +300,7 @@
       <img src="html/appendices/annex-I-fig12.png"/>
     </a>
     <figcaption>
-      SDMX to DCAT mapping example for the StatDCAT-AP Dataset
+      SDMx to DCAT mapping example for the StatDCAT-AP Dataset
     </figcaption>
   </figure>
 
@@ -308,7 +308,7 @@
     <thead>
       <tr>
         <th>DCAT-AP Property</th>
-        <th>SDMX Element or Element.Attribute</th>
+        <th>SDMx Element or Element.Attribute</th>
       </tr>
     </thead>
     <tbody>
@@ -328,19 +328,19 @@
       <img src="html/appendices/annex-I-fig13.png"/>
     </a>
     <figcaption>
-      Linking a Dataflow to the SDMX Category (Topic)
+      Linking a Dataflow to the SDMx Category (Topic)
     </figcaption>
   </figure>
 
   <p>
-    This links the Dataflow cens_01neisco version 1.0 maintained by ESTAT to the Category SOCI in the Category Scheme representing the MDR Themes (MDR_THEMES). This (SDMX) Category is the map to the dcat:theme.
+    This links the Dataflow cens_01neisco version 1.0 maintained by ESTAT to the Category SOCI in the Category Scheme representing the MDR Themes (MDR_THEMES). This (SDMx) Category is the map to the dcat:theme.
 	</p>
 	<p>
     <br/><strong>Property and Attribute Property</strong> 
     <br/>The URL must resolve to a qb:dimension or qb:attribute.</p>
    <p>
 	<br/><strong>Quality Annotation</strong> 
-    <br/>If required as SDMX structural metadata this will be an Annotation in the Dataflow
+    <br/>If required as SDMx structural metadata this will be an Annotation in the Dataflow
   </p>
 
   <figure id="fig-14-annotation-mapping">
@@ -348,7 +348,7 @@
       <img src="html/appendices/annex-I-fig14.png"/>
     </a>
     <figcaption>
-      SDMX to DCAT mapping example for the StatDCAT-AP Annotation
+      SDMx to DCAT mapping example for the StatDCAT-AP Annotation
     </figcaption>
   </figure>
   </section>
@@ -361,7 +361,7 @@
       <img src="html/appendices/annex-I-fig15.png"/>
     </a>
     <figcaption>
-      Linking a Distribution to the SDMX Provision Agreement
+      Linking a Distribution to the SDMx Provision Agreement
     </figcaption>
   </figure>
 
@@ -369,7 +369,7 @@
     <thead>
       <tr>
         <th>DCAT-AP Property</th>
-        <th>SDMX Element or Eelement.Attribute</th>
+        <th>SDMx Element or Eelement.Attribute</th>
       </tr>
     </thead>
     <tbody>
@@ -384,7 +384,7 @@
       <img src="html/appendices/annex-I-fig16.png"/>
     </a>
     <figcaption>
-      Linking a Distribution (accessURL) to the SDMX Provision Agreement
+      Linking a Distribution (accessURL) to the SDMx Provision Agreement
     </figcaption>
   </figure>
 
@@ -392,7 +392,7 @@
     <thead>
       <tr>
         <th>DCAT-AP Property</th>
-        <th>SDMX Element or Element.Attribute</th>
+        <th>SDMx Element or Element.Attribute</th>
       </tr>
     </thead>
     <tbody>
@@ -409,7 +409,7 @@
       <img src="html/appendices/annex-I-fig17.png"/>
     </a>
     <figcaption>
-     Linking an Agent to the SDMX Agency
+     Linking an Agent to the SDMx Agency
     </figcaption>
   </figure>
 
@@ -417,7 +417,7 @@
     <thead>
       <tr>
         <th>DCAT-AP Property</th>
-        <th>SDMX Element or Eelement.Attribute</th>
+        <th>SDMx Element or Eelement.Attribute</th>
       </tr>
     </thead>
     <tbody>
@@ -430,7 +430,7 @@
   <section id="mapping-sdmx-to-statdcat-ap-summary">
     <h4 id="summary">Summary</h4>
     <p>
-      The mapping above is the recommended mapping between SDMX classes and attributes and DCAT-AP classes and properties. Clearly, an organisation is free to use whatever input source(s) it wishes, including a mixture of sources. The use of SDMX Annotations to curate the DCAT-AP properties is a recommendation for those organisations that wish to use 100% SDMX structural metadata for this mapping. In order to achieve interoperability between systems, StatDCAT-AP will specify a controlled vocabulary for the AnnotationTitle (this contains the DCAT-AP property).
+      The mapping above is the recommended mapping between SDMx classes and attributes and DCAT-AP classes and properties. Clearly, an organisation is free to use whatever input source(s) it wishes, including a mixture of sources. The use of SDMx Annotations to curate the DCAT-AP properties is a recommendation for those organisations that wish to use 100% SDMx structural metadata for this mapping. In order to achieve interoperability between systems, StatDCAT-AP will specify a controlled vocabulary for the AnnotationTitle (this contains the DCAT-AP property).
     </p>
   </section>
 </section>
