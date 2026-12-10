@@ -44,7 +44,7 @@ To make this stronger direction towards harmonisation visible in the data exchan
 <li id="cv-d">The property MAY use as range values codes from {codelist} <br/>
 The value space is closed under the codelist, but other values are accepted.
 This expectation is more a hint to be used. 
-As there is no obligation nor strongly suggestion expressed here, the use of other codelists is valid is all cases.
+As there is no obligation or strong recommendation. Other code lists are valid in all cases.
 Therefore validation systems MAY produce warnings but users are free to ignore them.
 No validation in this case is also acceptable.
 </li>
@@ -52,7 +52,7 @@ No validation in this case is also acceptable.
 
 <p>
 The first two (and preferably also the others) SHOULD only be used for requirements that can be verified by a machine.
-If the validation can only be realised with the involvement of humans, then a less strong requirement (RECOMMMENDED or MAY) is used, 
+If the validation can only be realised with the involvement of humans, then a less strong requirement (RECOMMENDED or MAY) is used, 
 even if the intention is to be very strict.
 This is to ensure that the provided SHACL representations correspond closely to all use cases possible. 
 Stronger enforcements are left for implementations as they have control on actual data exchange.
@@ -73,7 +73,7 @@ The tables below show the usage of the codelists with the expected qualification
 		<tr><td>dct:type</td><td><a href="#{{ "Distribution" |  urlencode}}">Distribution</a></td><td><a href="http://publications.europa.eu/resource/dataset/distribution-type">EU Vocabularies Distribution type</a></td><td></td></tr>
 		<tr><td>adms:status</td><td><a href="#{{ "Dataset" | urlencode}}">Dataset</a>, <a href="#{{ "DatasetSeries" | urlencode}}">Dataset Series</a></td><td><a href="http://publications.europa.eu/resource/authority/dataset-status">EU Vocabularies Dataset Status</a></td><td></td></tr>
 		<tr><td>adms:status</td><td><a href="#{{ "Distribution" | urlencode}}">Distribution</a></td><td><a href="http://publications.europa.eu/resource/authority/distribution-status">EU Vocabularies Distribution Status</a></td><td></td></tr>
-		<tr><td>dcatap:availability</td><td><a href="#{{ "Distribution" | urlencode}}">Distribution</a></td><td><a href="http://publications.europa.eu/resource/authority/planned-availability">Distribution availability vocabulary</a></td><td>The list of terms for the avalability levels of a dataset distribution in the DCAT-AP  specification.</td></tr>
+		<tr><td>dcatap:availability</td><td><a href="#{{ "Distribution" | urlencode}}">Distribution</a></td><td><a href="http://publications.europa.eu/resource/authority/planned-availability">Distribution availability vocabulary</a></td><td>The list of terms for the availability levels of a dataset distribution in the DCAT-AP  specification.</td></tr>
 		<tr><td>spdx:algorithm</td><td><a href="#{{ "Checksum" | urlencode}}">Checksum</a></td><td><a href="https://spdx.org/rdf/terms/#d4e2129">Checksum algorithm members</a></td><td>The members listed are considered a controlled vocabulary of supported checksum algorithms.</td></tr>
 		<tr><td><a href="#Distribution.compressionformat">compression format</a></td><td><a href="#{{ "Distribution" | urlencode}}">Distribution</a></td><td><a href="http://www.iana.org/assignments/media-types/media-types.xhtml">IANA Media Types</a></td><td>The members listed are considered a controlled vocabulary of supported compression formats.</td></tr>
 		<tr><td><a href="#Distribution.packagingformat">packaging format</a></td><td><a href="#{{ "Distribution" | urlencode}}">Distribution</a></td><td><a href="http://www.iana.org/assignments/media-types/media-types.xhtml">IANA Media Types</a></td><td>The members listed are considered a controlled vocabulary of supported compression formats.</td></tr>
