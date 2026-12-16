@@ -11,6 +11,10 @@ This changelog provides an overview of the changes incorporated in StatDCAT-AP 3
 - Removed duplicate section in Scope of application profile
 - Updated stakeholders and acknowledgments
 - Issue [DCAT-AP#482](https://github.com/SEMICeu/DCAT-AP/issues/482), `High Value datasets` changed to `High-Value datasets` 
+- Clarified that StatDCAT-AP 3.0.0 extends DCAT-AP 3.0.1 and updated the corresponding reference
+- Updated the SDMx-to-StatDCAT-AP mapping documentation [#33](https://github.com/SEMICeu/StatDCAT-AP/issues/33)
+- Updated the Introduction, Background, Terminology, Related Work, and use cases [34](https://github.com/SEMICeu/StatDCAT-AP/issues/34) to reflect the current statistical data publication and harvesting context
+
   
 ## **Data model adaptations**
 - Updated usage note of `statistical unit of measurement` [#9](https://github.com/SEMICeu/StatDCAT-AP/issues/9)
@@ -25,3 +29,5 @@ This changelog provides an overview of the changes incorporated in StatDCAT-AP 3
 - Added guideline on usage of CSV on the Web for statistical CSV datasets [#17](https://github.com/SEMICeu/StatDCAT-AP/issues/17)
 - Added support for linking Metadata report to Dataset and Dataflow [#28](https://github.com/SEMICeu/StatDCAT-AP/issues/28), included example
 - Added `Dataset.replaces` and `DatasetSeries.replaces` to further support [#26](https://github.com/SEMICeu/StatDCAT-AP/issues/26)
+- Added a recommendation to use one Dataset description for both StatDCAT-AP and DCAT-AP HVD metadata when a statistical dataset qualifies as a High-Value Dataset [#22](https://github.com/SEMICeu/StatDCAT-AP/issues/22)
+- Updated the usage note for Dataset `quality annotation` (dqv:hasQualityAnnotation) [#32](https://github.com/SEMICeu/StatDCAT-AP/issues/32).
