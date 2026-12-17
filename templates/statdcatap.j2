@@ -12,11 +12,20 @@
       maxTocLevel: 3,
       publishDate: "{{ metadata.issued }}",
       editors: myeditors,
-      authors: myauthors,
-      otherLinks: [{
-          key: "Owners:",
-          data: myowners
-        },{
+      otherLinks: [
+           {
+          key: "Stewardship:",
+          data: mystewards
+        },
+        {
+          key: "Chairs:",
+          data: mychairs
+        },
+        {
+          key: "Former editors:",
+          data: myformereditors
+        }
+{
           key: "Links",
           data: [
             {
@@ -24,7 +33,36 @@
               href: "../../s1n/drafts/3.0.0/"
             }
           ]
-      }],
+      }
+        {% if metadata.navigation.prev %}
+        ,
+        { key: " Previous version:",
+          data: [
+            { value: "{{metadata.navigation.prev}}",
+              href: "{{metadata.navigation.prev}}"
+            }
+          ]
+        }
+        {% endif %}
+        ,
+        { key: " This version:",
+          data: [
+            { value: "{{metadata.navigation.self}}",
+              href: "{{metadata.navigation.self}}"
+            }
+          ]
+        }
+        {% if metadata.navigation.next %}
+        ,
+        { key: " Next version:",
+          data: [
+            { value: "{{metadata.navigation.next}}",
+              href: "{{metadata.navigation.next}}"
+            }
+          ]
+        }
+        {% endif %}
+      ],
       github: "SEMICeu/StatDCAT-AP",
       shortName: "{{metadata.title}}",
       xref: "web-platform",
