@@ -1,4 +1,5 @@
 <section id="annex-III-rdf-examples" class="appendix">
+  <section>
   <h2>EXAMPLES OF STATDCAT‑AP DESCRIPTIONS OF DATA CUBE DATASETS</h2>
 
   <section id="annex-III-example-1">
@@ -96,7 +97,6 @@ eg:distribution-le3 a dcat:Distribution ;
 @prefix ns29:     &lt;http://publications.europa.eu/resource/authority/country/&gt; .
 @prefix ns30:     &lt;http://semantic.digital-agenda-data.eu/dataset/digital-agenda-scoreboard-key-indicators/distribution/&gt; .
 @prefix ns31:     &lt;http://publications.europa.eu/resource/authority/data-theme/&gt; .
-@prefix ns33:     &lt;http://purl.org/adms/status/&gt; .
 @prefix ns35:     &lt;http://publications.europa.eu/resource/authority/frequency/&gt; .
 @prefix ns38:     &lt;http://publications.europa.eu/resource/authority/file-type/&gt; .
 @prefix ns39:     &lt;http://publications.europa.eu/resource/authority/distribution-type/&gt; .
@@ -121,10 +121,9 @@ ns22:digital-agenda-scoreboard-key-indicators a dcat:Dataset ;
     dct:spatial       ns29:TUR , ns29:NOR , ns29:ISL , ns29:EUR , ns29:CHE ;
     dcat:keyword      "ebusiness" , "broadband" , "internet" , "ICT research" , "ecommerce" , "digital agenda" , "telecom market" , "ICT skills" , "information-society" ;
     dcat:theme        ns31:SOCI , ns31:TECH , ns31:GOVE ;
-    dct:temporal      [ schema:startDate "2002-01-01+03:00"^^xsd:date ] ;
+    dct:temporal      [ a dct:PeriodOfTime ; dcat:startDate "2002-01-01+03:00"^^xsd:date ] ;
     dcat:distribution ns30:download ;
     dcat:distribution ns30:visualisation ;
-    adms:status       ns33:Completed ;
     dcat:landingPage  &lt;http://digital-agenda-data.eu/&gt; ;
 
 # Contact point
