@@ -87,8 +87,8 @@
 {% block respecconfig %}
     var respecConfig = {
       postProcess: [quickreference],
-      edDraftURI: "https://semiceu.github.io/DCAT-AP/releases/2.2.0-hvd",
-      latestVersion: "https://semiceu.github.io/DCAT-AP/releases/2.2.0-hvd",
+      edDraftURI: "{{metadata.navigation.self}}",
+      latestVersion: "{{metadata.navigation.prev}}",
       specStatus: "unofficial",
       publishDate: "{{ metadata.issued }}",
       editors: myeditors,
