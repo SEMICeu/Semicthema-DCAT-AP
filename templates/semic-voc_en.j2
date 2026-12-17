@@ -49,32 +49,22 @@
 	{% endfor %}
 		]
 
-	var myauthors = [
-	{% for role, contributors in contributors | groupby("role") %}
-	{% if role == "A" %}
-	    {% set editors = contributors|sort(attribute='last_name') %}
-	    {% if editors %}
-		{% for editor in editors %}
-		   {
-		    name: "{{ editor.first_name }} {{ editor.last_name}}",
-		      {% if editor.affiliation.website %}
-		    companyURL: "{{ editor.affiliation.website }}",
-		      {% endif %}
-		      {% if editor.affiliation.name %}
-		    company: "{{ editor.affiliation.name }}",
-		      {% endif %}
-		      {% if editor.email %}
-		    mailto: "{{ editor.email }}"
-		      {% endif %}
-		    }
-		{% if not loop.last %}, {% endif %}
-		{% endfor %}
-             {% endif %}
-        {% endif %}
-	{% endfor %}
+    var myformereditors = [
+        {
+            value: "Bert Van Nuffelen (Digital Vlaanderen)"
+        }
+		]
+
+     var mychairs = [
+        {
+            value: "Jakub Klímek (CUIT)"
+        },
+        {
+            value: "Anastasia Sofou (DIGIT-EXT)"
+        }
 		]
     
-        var myowners = [
+        var mystweards = [
         {
             value: "SEMIC",
             href: "https://interoperable-europe.ec.europa.eu/collection/semic-support-centre",
