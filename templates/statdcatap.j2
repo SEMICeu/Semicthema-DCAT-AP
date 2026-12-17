@@ -52,16 +52,6 @@
             }
           ]
         }
-        {% if metadata.navigation.next %}
-        ,
-        { key: " Next version:",
-          data: [
-            { value: "{{metadata.navigation.next}}",
-              href: "{{metadata.navigation.next}}"
-            }
-          ]
-        }
-        {% endif %}
       ],
       github: "SEMICeu/StatDCAT-AP",
       shortName: "{{metadata.title}}",
@@ -219,7 +209,7 @@
 {% block summary %}
 <section id="abstract">
     <h2>Abstract</h2>
-StatDCAT-AP is an extension of the DCAT application profile for data portals in Europe ([[[DCAT-AP-3]]]), designed to support to exchange of statistical information between data portals in Europe. The specification of the StatDCAT-AP is a joint initiative of Eurostat and the European Commission’s <q>Interoperable Europe</q> initiative [[INTEROPERABLE-EUROPE]].
+StatDCAT-AP is an extension of the DCAT application profile for data portals in Europe ([[[DCAT-AP-3]]]), designed to support the exchange of statistical information between data portals in Europe. The specification of the StatDCAT-AP is a joint initiative of Eurostat and the European Commission’s <q>Interoperable Europe</q> initiative [[INTEROPERABLE-EUROPE]].
 </section>
 {% endblock %}
 
