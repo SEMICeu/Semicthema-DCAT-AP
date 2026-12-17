@@ -53,41 +53,30 @@
         {% endif %}
 	{% endfor %}
 		]
-
-	var myauthors = [
-	{% for role, contributors in contributors | groupby("role") %}
-	{% if role == "A" %}
-	    {% set editors = contributors|sort(attribute='last_name') %}
-	    {% if editors %}
-		{% for editor in editors %}
-		   {
-		    name: "{{ editor.first_name }} {{ editor.last_name}}",
-		      {% if editor.affiliation.website %}
-		    companyURL: "{{ editor.affiliation.website }}",
-		      {% endif %}
-		      {% if editor.affiliation.name %}
-		    company: "{{ editor.affiliation.name }}",
-		      {% endif %}
-		      {% if editor.email %}
-		    mailto: "{{ editor.email }}"
-		      {% endif %}
-		    }
-		{% if not loop.last %}, {% endif %}
-		{% endfor %}
-             {% endif %}
-        {% endif %}
-	{% endfor %}
+    
+    var myformereditors = [
+        {
+            value: "Bert Van Nuffelen (Digital Vlaanderen)"
+        }
 		]
     
-    var myowners = [
+    var mychairs = [
+        {
+            value: "Jakub Klímek (CUIT)"
+        },
+        {
+            value: "Anastasia Sofou (DIGIT-EXT)"
+        }
+		]
+    var mystewards = [
         {
             value: "SEMIC",
             href: "https://interoperable-europe.ec.europa.eu/collection/semic-support-centre",
         },
-        {
+	    { 
             value: "Eurostat",
-            href: "https://ec.europa.eu/eurostat",
-        },
+            href: "https://ec.europa.eu/eurostat"
+	    },
 		]
 
   function quickreference() {
@@ -807,7 +796,7 @@ The properties are grouped under headings <it>mandatory, recommended, optional</
     This work was elaborated by a Working Group under SEMIC by Interoperable Europe and Eurostat.
     Interoperable Europe of the European Commission was represented by Anastasia Sofou.
     Eurostat was represented by Christine Laaboudi and Matthias Flohr.
-    Jakub Klímek, Oscar Monville, Bert Van Nuffelen and Anastasia Sofou were the editors of this specification.
+    Jakub Klímek, Oscar Monville, and Anastasia Sofou were the editors of this specification.
 </p>
 <p>
 Past and current contributors are :
