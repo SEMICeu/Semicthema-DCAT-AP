@@ -22,12 +22,14 @@
 # -- Dataset --------------------------------------------
 
 eg:dataset-le3 a dcat:Dataset ;
+    # The title, description, publisher and issue date are copied from the source metadata.
     dct:title       "Life expectancy"@en ;
     dct:description "Life expectancy within Welsh Unitary authorities - extracted from Stats Wales"@en ;
     dct:publisher   eg:organization ;
     dct:issued      "2010-08-11"^^xsd:date ;
+    dcat:distribution eg:distribution-le3 ;
 
-# These four properties have been copied from the source metadata.
+
 
     dcat:theme
         theme:HEAL , # Health
@@ -63,7 +65,7 @@ eg:dataset-le3 a dcat:Dataset ;
 
 eg:distribution-le3 a dcat:Distribution ;
     dcat:accessURL  &lt;http://example.org/file.rdf&gt; ;
-    dct:format      &lt;http://publications.europa.eu/mdr/authority/file-type/RDF_TURTLE&gt; .
+    dct:format      &lt;http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE&gt; .
 
 # The format is not specified in the source metadata but added here for completeness.
 # The URI for Distribution is declared in the eg: namespace – this was not specified in the 
@@ -85,7 +87,7 @@ eg:distribution-le3 a dcat:Distribution ;
 <details open>
   <summary><strong>Show RDF Example 2</strong></summary>
 
-<pre class="turtle">@prefix adms:     &lt;http://www.w3.org/ns/adms#&gt; .
+<pre class="turtle">
 @prefix dad-prop: &lt;http://semantic.digital-agenda-data.eu/def/property/&gt; .
 @prefix dcat:     &lt;http://www.w3.org/ns/dcat#&gt; .
 @prefix dct:      &lt;http://purl.org/dc/terms/&gt; .
@@ -110,8 +112,8 @@ eg:distribution-le3 a dcat:Distribution ;
 
 ns22:digital-agenda-scoreboard-key-indicators a dcat:Dataset ;
 
-    dct:title         "Digital Agenda Key Indicators" ;
-    dct:description   "European Commission services selected more than 100 indicators..." ;
+    dct:title         "Digital Agenda Key Indicators"@en ;
+    dct:description   "European Commission services selected more than 100 indicators..."@en ;
     dct:identifier    "digital-agenda-scoreboard-key-indicators" ;
     dct:issued        "2011-05-01T00:00:00Z"^^xsd:dateTime ;
     dct:modified      "2016-11-11T10:31:56+02:00"^^xsd:dateTime ;
@@ -119,7 +121,7 @@ ns22:digital-agenda-scoreboard-key-indicators a dcat:Dataset ;
     dct:language      ns27:ENG ;
     dct:accessRights  ns26:PUBLIC ;
     dct:spatial       ns29:TUR , ns29:NOR , ns29:ISL , ns29:EUR , ns29:CHE ;
-    dcat:keyword      "ebusiness" , "broadband" , "internet" , "ICT research" , "ecommerce" , "digital agenda" , "telecom market" , "ICT skills" , "information-society" ;
+    dcat:keyword      "ebusiness"@en , "broadband"@en , "internet"@en , "ICT research"@en , "ecommerce"@en , "digital agenda"@en , "telecom market"@en , "ICT skills"@en , "information-society"@en ;
     dcat:theme        ns31:SOCI , ns31:TECH , ns31:GOVE ;
     dct:temporal      [ a dct:PeriodOfTime ; dcat:startDate "2002-01-01+03:00"^^xsd:date ] ;
     dcat:distribution ns30:download ;
