@@ -106,12 +106,13 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
         &lt;Ref id="CENS_01_NEISCO" package="datastructure" class="DataStructure" agencyID="ESTAT" version="1.0"/&gt;
     &lt;/str:Structure&gt;
 &lt;/str:Dataflow&gt;
-&lt;/str:Dataflow&gt;</pre>
+&lt;/str:Dataflows&gt;</pre>
     </details>
 
     <details open>
       <summary>DCAT Catalogue</summary>
-      <pre class="xml">&lt;str:CategoryScheme id="DCAT_CATALOGUE" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.CategoryScheme=ESTAT:DCAT_CATALOGUE(1.0)" isExternalReference="false" agencyID="ESTAT" isFinal="false" version="1.0"&gt;
+      <pre class="xml">&lt;str:CategorySchemes&gt;
+      &lt;str:CategoryScheme id="DCAT_CATALOGUE" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.CategoryScheme=ESTAT:DCAT_CATALOGUE(1.0)" isExternalReference="false" agencyID="ESTAT" isFinal="false" version="1.0"&gt;
     &lt;com:Annotations&gt;
         &lt;com:Annotation&gt;
             &lt;com:AnnotationTitle&gt; http://www.w3.org/ns/dcat#dataset&lt;/com:AnnotationTitle&gt;
@@ -267,7 +268,7 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
             &lt;/com:Annotation&gt;
         &lt;/com:Annotations&gt;
         &lt;com:Name xml:lang="en"&gt;Census by education and occupation&lt;/com:Name&gt;
-        &lt;com:Description;xml:lang="en"&gt;Census by education and occupation,sex, age (5-year groups)&lt;/com:Description&gt;
+        &lt;com:Description xml:lang="en"&gt;Census by education and occupation, sex, age (5-year groups)&lt;/com:Description&gt;
         &lt;str:StructureUsage&gt;
             &lt;Ref id="cens_01neisco" package="datastructure" class="Dataflow" agencyID="ESTAT" version="1.0"/&gt;
         &lt;/str:StructureUsage&gt;
@@ -293,7 +294,7 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
         <p>Metadata Set - Start </p>
 
         <!-- PART 1: From start to the first image anchor -->
-        <pre class="xml">&lt;mes:MetadataSet structureRef="MDS2" setID="ba70fc24-f95b-4f0f-a2e2-658d993c2078"&gt;
+        <pre class="xml">&lt;mes:MetadataSet xmlns:mes="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" structureRef="MDS2" setID="ba70fc24-f95b-4f0f-a2e2-658d993c2078"&gt;
     &lt;com:Name xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;DCAT_CATALOGUE_1&lt;/com:Name&gt;
     &lt;gen:Report id="StatDCAT_Report" xmlns:gen="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/metadata/generic"&gt;
         &lt;gen:Target id="CategorySchemeTARGET"&gt;
@@ -309,8 +310,9 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
             Followed by the Reported Attributes for the properties of the various DCAT-AP classes
         </p>
 
-        <a href="html/appendices/annex-II-fig01.png"target="_blank">
-        <img src="html/appendices/annex-II-fig01.png"/>
+        <figure>
+        <a href="html/appendices/annex-II-fig01.png" target="_blank">
+        <img src="html/appendices/annex-II-fig01.png" alt="Overview of reported attributes">
         </a>
             <figcaption>Reported Attributes overview.</figcaption>
         </figure>
@@ -321,7 +323,7 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
     &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.categoryscheme.CategoryScheme=ESTAT:DCAT_CATALOGUE(1.0)"&gt;urn:sdmx:org.sdmx.infomodel.categoryscheme.CategoryScheme=ESTAT:DCAT_CATALOGUE(1.0)&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
     &lt;gen:AttributeSet&gt;
         &lt;gen:ReportedAttribute id="DATASET"&gt;
-            &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ESTAT:cens_01neisco(1.0"&gt;urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ESTAT:cens_01neisco(1.0&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
+            &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ESTAT:cens_01neisco(1.0)"&gt;urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ESTAT:cens_01neisco(1.0)&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
         &lt;/gen:ReportedAttribute&gt;
         &lt;gen:ReportedAttribute id="DATASET"&gt;
             &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ESTAT:DF_HC58(1.0)"&gt;urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ESTAT:DF_HC58(1.0)&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
@@ -340,8 +342,9 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
     &lt;/gen:AttributeSet&gt;
 &lt;/gen:ReportedAttribute&gt;</pre>
 
-        <a href="html/appendices/annex-II-fig02.png"target="_blank">
-        <img src="html/appendices/annex-II-fig02.png"/>
+        <figure>
+        <a href="html/appendices/annex-II-fig02.png" target="_blank">
+        <img src="html/appendices/annex-II-fig02.png" alt="Catalogue theme and category scheme mapping">
         </a>
             <figcaption>Category Scheme mapping illustration (Catalogue theme).</figcaption>
         </figure>
@@ -374,15 +377,18 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
             &lt;gen:AttributeSet&gt;
                 &lt;gen:ReportedAttribute id="PREFERRED_LABEL" value="Energy"/&gt;
             &lt;/gen:AttributeSet&gt;
-        &lt;/gen:ReportedAttribute&gt;</pre>
+        &lt;/gen:ReportedAttribute&gt;
+    &lt;/gen:AttributeSet&gt;
+&lt;/gen:ReportedAttribute&gt;</pre>
 
         <p>
             And so on...
         </p>
         
         <!-- IMAGE 3 — after ENER preferred label + “And so on….” -->
-        <a href="html/appendices/annex-II-fig03.png"target="_blank">
-        <img src="html/appendices/annex-II-fig03.png"/>
+        <figure>
+        <a href="html/appendices/annex-II-fig03.png" target="_blank">
+        <img src="html/appendices/annex-II-fig03.png" alt="Energy metadata attribute example">
         </a>
             <figcaption>ENERGY Metadata Attribute example.</figcaption>
         </figure>
@@ -405,7 +411,7 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
         &lt;gen:ReportedAttribute id="KEYWORD" value="Census"/&gt;
         &lt;gen:ReportedAttribute id="DATASET_PUBLISHER" value="ESTAT"/&gt;
         &lt;gen:ReportedAttribute id="DATASET_THEME"&gt;
-            &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="http://urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).SOCI"&gt;http://urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).SOCI&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
+            &lt;com:StructuredText xml:lang="en" xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common"&gt;&amp;lt;p&gt;&amp;lt;a href="urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).SOCI"&gt;urn:sdmx:org.sdmx.infomodel.categoryscheme.Category=ESTAT:MDR_THEMES(1.0).SOCI&amp;lt;/a&gt;&amp;lt;/p&gt;&lt;/com:StructuredText&gt;
         &lt;/gen:ReportedAttribute&gt;
         &lt;gen:ReportedAttribute id="NUM_SERIES" value="110259"/&gt;
         &lt;gen:ReportedAttribute id="STAT_MEASURE"&gt;
@@ -415,8 +421,9 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
 &lt;/gen:ReportedAttribute&gt;</pre>
 
         <!-- IMAGE 4 — after the STAT_MEASURE StructuredText (percentage URL) -->
-        <a href="html/appendices/annex-II-fig04.png"target="_blank">
-        <img src="html/appendices/annex-II-fig04.png"/>
+        <figure>
+        <a href="html/appendices/annex-II-fig04.png "target="_blank">
+        <img src="html/appendices/annex-II-fig04.png" alt="Mapping from a statistical unit to its unit-of-measure URI">
         </a>
             <figcaption>Statistical unit measure mapping (example link to a unit measure URI).</figcaption>
         </figure>
@@ -434,8 +441,9 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
 &lt;/gen:ReportedAttribute&gt;</pre>
 
         <!-- IMAGE 5 — after DISTRIBUTION_FORMAT and DISTRIBUTION_LICENSE -->
-        <a href="html/appendices/annex-II-fig05.png"target="_blank">
-        <img src="html/appendices/annex-II-fig05.png"/>
+        <figure>
+        <a href="html/appendices/annex-II-fig05.png" target="_blank">
+        <img src="html/appendices/annex-II-fig05.png" alt="Mapping of Distribution access URL, format and licence">
         </a>
             <figcaption>Distribution metadata mapping (accessURL, format, license).</figcaption>
         </figure>
@@ -447,10 +455,10 @@ https://registry.sdmx.org/schemas/v2_1/SDMXMessage.xsd"&gt;
         &lt;gen:ReportedAttribute id="AGENT_TYPE" value="Publisher"/&gt;
     &lt;/gen:AttributeSet&gt;
 &lt;/gen:ReportedAttribute&gt;
-End of Metadata Set
         &lt;/gen:AttributeSet&gt;
     &lt;/gen:Report&gt;
 &lt;/mes:MetadataSet&gt;</pre>
+<p>End of Metadata Set</p>
     </section>
   </section>
 </section>
