@@ -353,14 +353,14 @@
             <tr>
                 <td><a href="http://purl.org/dc/terms/title">title</a></td>
                 <td>Literal</td>
-                <td>1..n</td>
+                <td>1..*</td>
                 <td>A human-readable title for the table.</td>
                 <td>Provides a descriptive title for the statistical table. May be repeated for multiple languages (e.g. English, French).</td>
             </tr>
             <tr>
                 <td><a href="http://www.w3.org/ns/dcat#keyword">keyword</a></td>
                 <td>Literal</td>
-                <td>0..n</td>
+                <td>0..*</td>
                 <td>A keyword or tag describing the statistical table.</td>
                 <td>Provides terms to support search and discovery. Recommended values include statistical domain codes, thematic keywords, or SDMx dataflow identifiers.</td>
             </tr>
@@ -397,7 +397,7 @@
             <tr>
                 <td><a href="http://www.w3.org/ns/csvw#columns">columns</a></td>
                 <td>Columns</td>
-                <td>1..n</td>
+                <td>1..*</td>
                 <td>A column node defines metadata for one statistical variable (column) in the CSV file.</td>
                 <td>Each column node describes one statistical variable: a dimension (e.g. geo, TIME_PERIOD, nace_r2), an attribute (e.g. OBS_FLAG, CONF_STATUS), a unit of measure (e.g. unit), or the observation value (OBS_VALUE). Each column must be identified by a fragment URI to allow statistical role annotations to reference it.</td>
             </tr>
@@ -470,14 +470,14 @@
             </tr>
             <tr>
                 <td><a href="http://www.w3.org/ns/csvw#titles">title</a></td>
-                <td>1..n</td>
+                <td>1..*</td>
                 <td>A human-readable label for the statistical variable.</td>
                 <td>Provides a descriptive, language-tagged label for the column.
                     Must exactly match the column header in the CSV file.</td>
             </tr>
             <tr>
                 <td><a href="http://purl.org/dc/terms/description">description</a></td>
-                <td>1..n</td>
+                <td>1..*</td>
                 <td>A textual description of the statistical variable.</td>
                 <td>Explains the meaning of the variable in the statistical context.</td>
             </tr>
