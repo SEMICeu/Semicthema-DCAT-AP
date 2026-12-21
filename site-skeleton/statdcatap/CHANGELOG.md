@@ -34,3 +34,4 @@ This changelog provides an overview of the changes incorporated in StatDCAT-AP 3
 - Added `Dataset.replaces` and `DatasetSeries.replaces` to further support [#26](https://github.com/SEMICeu/StatDCAT-AP/issues/26)
 - Added a recommendation to use one Dataset description for both StatDCAT-AP and DCAT-AP HVD metadata when a statistical dataset qualifies as a High-Value Dataset [#22](https://github.com/SEMICeu/StatDCAT-AP/issues/22)
 - Updated the usage note for Dataset `quality annotation` (dqv:hasQualityAnnotation) to distinguish specific quality statements, certificates and feedback from full reference metadata or quality reports [#32](https://github.com/SEMICeu/StatDCAT-AP/issues/32).
+- Fixed the generated JSON-LD context by removing the xsd: prefix from the display labels for decimal, duration, hexBinary, integer and nonNegativeInteger. [#506](https://github.com/SEMICeu/DCAT-AP/issues/506)
