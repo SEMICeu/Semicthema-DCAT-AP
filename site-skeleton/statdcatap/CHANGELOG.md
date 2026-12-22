@@ -6,6 +6,8 @@ This changelog provides an overview of the changes incorporated in StatDCAT-AP 3
 - Updated statdcatap prefix
 - Added information on working groups
 - Added missing prefixes to the overview and prefix tables
+- Changed SDMX to SDMx
+- Fixed broken URLs [#35](https://github.com/SEMICeu/StatDCAT-AP/issues/35)
 - Updated the Related work section, including the description of SDMx, SIMS, DDI-CDI and RDF Data Cube, and added a subsection on the Cross-Domain Interoperability Framework (CDIF) [#29](https://github.com/SEMICeu/StatDCAT-AP/issues/29)
 - Removed outdated material from StatDCAT-AP 1.0.1, including the objectives and roadmap, the DCAT and DCAT-AP material in Related Work, and parts of background
 - Removed duplicated text in the Scope of the application profile
@@ -13,7 +15,7 @@ This changelog provides an overview of the changes incorporated in StatDCAT-AP 3
 - Issue [DCAT-AP#482](https://github.com/SEMICeu/DCAT-AP/issues/482), `High Value datasets` changed to `High-Value datasets` 
 - Clarified that StatDCAT-AP 3.0.0 extends DCAT-AP 3.0.1 and updated the corresponding reference
 - Updated the SDMx-to-StatDCAT-AP mapping documentation [#33](https://github.com/SEMICeu/StatDCAT-AP/issues/33)
-- Updated the Abstract, Introduction, Background, Terminology, and use cases [34](https://github.com/SEMICeu/StatDCAT-AP/issues/34) to reflect the current statistical data publication and harvesting context
+- Updated the Abstract, Introduction, Background, Terminology, and use cases [#34](https://github.com/SEMICeu/StatDCAT-AP/issues/34) to reflect the current statistical data publication and harvesting context
 - Corrected RDF and XML examples, including resource identifiers, Turtle syntax, language tags, and temporal coverage
 
   
