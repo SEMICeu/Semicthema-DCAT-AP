@@ -376,7 +376,7 @@
             <dt>Definition</dt>
             <dd>A schema is a definition of a tabular format that may be common to multiple tables.</dd>
             <dt>Reference in CSVW</dt>
-            <dd><a href="https://www.w3.org/TR/2015/REC-tabular-metadata-20151217/#schemas">csvw:TableSchema</a></dd>
+            <dd><a href="https://www.w3.org/TR/2015/REC-tabular-metadata-20151217/#schemas">csvw:Schema</a></dd>
         </dl>
 
         <table class="data-table simple">
@@ -391,7 +391,7 @@
         </thead>
         <tbody>
             <tr>
-                <td><a href="http://www.w3.org/ns/csvw#columns">columns</a></td>
+                <td><a href="http://www.w3.org/ns/csvw#column">columns</a></td>
                 <td>Columns</td>
                 <td>1..*</td>
                 <td>A column node defines metadata for one statistical variable (column) in the CSV file.</td>
@@ -407,14 +407,13 @@
         "https://www.w3.org/ns/csvw.jsonld",
         {
         "@language": "en",
-        "@base": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table",
-        "dct": "http://purl.org/dc/terms/"
+        "@base": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table"
         }
     ],
     "@id": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table",
     "@type": "Table",
     "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/ISOC_EB_AIN2?format=SDMX-CSV",
-    "dct:title": "Enterprises using AI technologies - ISOC_EB_AIN2",
+    "dcterms:title": "Enterprises using AI technologies - ISOC_EB_AIN2",
     "dcat:keyword": ["artificial intelligence", "enterprises", "ICT"],
     "tableSchema": {
         "columns": [
@@ -465,7 +464,7 @@
                 <td>The technical name (part of an URI) of the statistical variable.</td>
             </tr>
             <tr>
-                <td><a href="http://www.w3.org/ns/csvw#titles">title</a></td>
+                <td><a href="http://www.w3.org/ns/csvw#title">title</a></td>
                 <td>1..*</td>
                 <td>A human-readable label for the statistical variable.</td>
                 <td>Provides a descriptive, language-tagged label for the column.
@@ -500,7 +499,7 @@
         </p>
 
         <p>
-            StatDCAT-AP addresses this gap by allowing the statistical roles of columns to be declared explicitly, using the properties <code>statdcatap:dimension</code>, <code>statdcatap:statUnitMeasure</code>, and <code>statdcatap:attribute</code>.
+            StatDCAT-AP addresses this gap by allowing the statistical roles of columns to be declared explicitly, using the properties <code>statdcatap:dimension</code>, <code>statdcatap:measure</code>, and <code>statdcatap:attribute</code>.
         </p>
 
         <p>Complete example:</p>
@@ -510,14 +509,13 @@
         "https://www.w3.org/ns/csvw.jsonld",
         {
         "@language": "en",
-        "@base": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table",
-        "dct": "http://purl.org/dc/terms/"
+        "@base": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table"
         }
     ],
   "@id": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table",
   "@type": "Table",
   "url": {"@id": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/ISOC_EB_AIN2?format=SDMX-CSV"},
-  "dct:title": "Enterprises using AI technologies - ISOC_EB_AIN2",
+  "dcterms:title": "Enterprises using AI technologies - ISOC_EB_AIN2",
   "dcat:keyword": [ "artificial intelligence", "enterprises", "ICT" ],
   "http://data.europa.eu/s1n/dimension": [
     { "@id": "#col-freq" },
@@ -542,7 +540,7 @@
             "@type": "Column",
             "name": "freq",
             "titles": "Frequency",
-            "dct:description": "Frequency of data collection. A = Annual.",
+            "dcterms:description": "Frequency of data collection. A = Annual.",
             "datatype": "string"
         },
         {
@@ -550,7 +548,7 @@
             "@type": "Column",
             "name": "size_emp",
             "titles": "Enterprise size class",
-            "dct:description": "Size of enterprise by number of employees. GE10 = 10 or more employees.",
+            "dcterms:description": "Size of enterprise by number of employees. GE10 = 10 or more employees.",
             "datatype": "string"
         },
         {
@@ -558,7 +556,7 @@
             "@type": "Column",
             "name": "nace_r2",
             "titles": "Economic activity (NACE Rev. 2)",
-            "dct:description": "Economic sector of the enterprise per NACE Rev. 2 classification.",
+            "dcterms:description": "Economic sector of the enterprise per NACE Rev. 2 classification.",
             "datatype": "string",
             "propertyUrl": "http://data.europa.eu/ux2/nace2"
         },
@@ -567,7 +565,7 @@
             "@type": "Column",
             "name": "indic_is",
             "titles": "ICT indicator",
-            "dct:description": "Specific ICT/AI statistical indicator being measured.",
+            "dcterms:description": "Specific ICT/AI statistical indicator being measured.",
             "datatype": "string"
         },
         {
@@ -575,7 +573,7 @@
             "@type": "Column",
             "name": "unit",
             "titles": "Unit of measure",
-            "dct:description": "Unit expressing the measurement scale. PC_ENT = percentage of enterprises.",
+            "dcterms:description": "Unit expressing the measurement scale. PC_ENT = percentage of enterprises.",
             "datatype": "string"
         },
         {
@@ -583,7 +581,7 @@
             "@type": "Column",
             "name": "geo",
             "titles": "Geographical area",
-            "dct:description": "Country or geographic aggregate. ISO 3166-1 alpha-2 and Eurostat aggregate codes.",
+            "dcterms:description": "Country or geographic aggregate. ISO 3166-1 alpha-2 and Eurostat aggregate codes.",
             "datatype": "string"
         },
         {
@@ -591,7 +589,7 @@
             "@type": "Column",
             "name": "TIME_PERIOD",
             "titles": "Reference period",
-            "dct:description": "Reference year of the observation. Four-digit year.",
+            "dcterms:description": "Reference year of the observation. Four-digit year.",
             "datatype": "gYear"
         },
         {
@@ -599,7 +597,7 @@
             "@type": "Column",
             "name": "OBS_VALUE",
             "titles": "Observation value",
-            "dct:description": "Percentage of enterprises satisfying the indicator criterion.",
+            "dcterms:description": "Percentage of enterprises satisfying the indicator criterion.",
             "datatype": "decimal"
         },
         {
@@ -607,7 +605,7 @@
             "@type": "Column",
             "name": "OBS_FLAG",
             "titles": "Observation flag",
-            "dct:description": "Flag qualifying the observation: b=break in series, e=estimated, p=provisional, u=unreliable.",
+            "dcterms:description": "Flag qualifying the observation: b=break in series, e=estimated, p=provisional, u=unreliable.",
             "datatype": "string"
         },
         {
@@ -615,7 +613,7 @@
             "@type": "Column",
             "name": "CONF_STATUS",
             "titles": "Confidentiality status",
-            "dct:description": "Confidentiality restriction on the observation. Empty = not confidential.",
+            "dcterms:description": "Confidentiality restriction on the observation. Empty = not confidential.",
             "datatype": "string"
         }
     ]
