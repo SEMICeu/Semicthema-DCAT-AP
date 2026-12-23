@@ -112,6 +112,7 @@
 
                 <p>
                     Eurostat's <a href="https://ec.europa.eu/eurostat/data/database?node_code=lfsi_emp_a">Employment and activity - LFS adjusted series - annual data</a> (<code>lfsi_emp_a</code>) is described as a <code>dcat:DatasetSeries</code>, grouping its individual annual dataset releases as members via <code>dcat:seriesMember</code>.
+                    Each member links back to the series via <code>dcat:inSeries</code>.
                     All members share the same institutional mandate, legal basis, and harmonised methodology, which justifies their grouping into a single series.
                 </p>
 
@@ -133,6 +134,18 @@
                     &lt;http://data.europa.eu/88u/dataset/5yljwbs2esj48pxuutow&gt; ,
                     &lt;http://data.europa.eu/88u/dataset/jaziwgz3wgoopsvtcod7qg&gt; ;
     dct:relation &lt;https://www.data.gouv.fr/datasets/activite-emploi-et-chomage-enquete-emploi-en-continu&gt; .
+
+&lt;http://data.europa.eu/88u/dataset/ynsrmoharmcpoxxwdhvvea&gt;
+    a dcat:Dataset ;
+    dcat:inSeries &lt;http://data.europa.eu/88u/datasetseries/lfsi_emp_a&gt; .
+
+&lt;http://data.europa.eu/88u/dataset/5yljwbs2esj48pxuutow&gt;
+    a dcat:Dataset ;
+    dcat:inSeries &lt;http://data.europa.eu/88u/datasetseries/lfsi_emp_a&gt; .
+
+&lt;http://data.europa.eu/88u/dataset/jaziwgz3wgoopsvtcod7qg&gt;
+    a dcat:Dataset ;
+    dcat:inSeries &lt;http://data.europa.eu/88u/datasetseries/lfsi_emp_a&gt; .
 </pre>
             </section>
         </section>
