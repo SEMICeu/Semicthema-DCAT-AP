@@ -348,7 +348,7 @@
             <tr>
                 <td><a href="http://www.w3.org/ns/csvw#url">url</a></td>
                 <td>IRI</td>
-                <td>0..1</td>
+                <td>1</td>
                 <td>The URL of the CSV file to which this table refers.</td>
                 <td>Should point to the downloadable CSV file that this CSVW description documents. For Eurostat datasets, this is typically the downloadURL of the dcat:Distribution.</td>
             </tr>
@@ -410,7 +410,7 @@
 
         <pre class="json">{
     "@context": [
-        "https://www.w3.org/ns/csvw.jsonld",
+        "https://www.w3.org/ns/csvw",
         {
         "@language": "en",
         "@base": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table"
@@ -512,7 +512,7 @@
 
         <pre class="json">{
   "@context": [
-        "https://www.w3.org/ns/csvw.jsonld",
+        "https://www.w3.org/ns/csvw",
         {
         "@language": "en",
         "@base": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table"
@@ -520,7 +520,7 @@
     ],
   "@id": "https://ec.europa.eu/eurostat/csvw/isoc_eb_ain2/table",
   "@type": "Table",
-  "url": {"@id": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/ISOC_EB_AIN2?format=SDMX-CSV"},
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/ISOC_EB_AIN2?format=SDMX-CSV",
   "dcterms:title": "Enterprises using AI technologies - ISOC_EB_AIN2",
   "dcat:keyword": [ "artificial intelligence", "enterprises", "ICT" ],
   "http://data.europa.eu/s1n/dimension": [
