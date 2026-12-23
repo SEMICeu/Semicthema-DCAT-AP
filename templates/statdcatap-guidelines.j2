@@ -173,6 +173,9 @@
             <p>New series — EU-LFS historical employment data covering from 2021 onwards:</p>
 
 <pre class="turtle">
+@prefix dcat:     &lt;http://www.w3.org/ns/dcat#&gt; .
+@prefix dct:      &lt;http://purl.org/dc/terms/&gt; .
+
 &lt;http://data.europa.eu/88u/datasetseries/lfsi_emp&gt;
     a dcat:DatasetSeries ;
     dct:title "Employment and activity - LFS adjusted series"@en ;
@@ -199,7 +202,7 @@
                     This pattern is appropriate when each child series has its own coherent structure and release schedule.
                 </p>
 
-                <p>Nested Serie - Level 1 (object of dcat:seriesMember = dcat:DatasetSeries):</p>
+                <p>Nested Series - Level 1 (object of dcat:seriesMember = dcat:DatasetSeries):</p>
 
 <pre class="turtle">
 @prefix dcat:     &lt;http://www.w3.org/ns/dcat#&gt; .
@@ -213,9 +216,12 @@
         &lt;http://data.europa.eu/88u/datasetseries/eq_pop1&gt;,
         &lt;http://data.europa.eu/88u/datasetseries/eq_pop2&gt;.
 </pre>
-                <p>Nested Serie - Level 2 (object of dcat:seriesMember = dcat:Dataset):</p>
+                <p>Nested Series - Level 2 (object of dcat:seriesMember = dcat:Dataset):</p>
 
 <pre class="turtle" >
+@prefix dcat:     &lt;http://www.w3.org/ns/dcat#&gt; .
+@prefix dct:      &lt;http://purl.org/dc/terms/&gt; .
+
 &lt;http://data.europa.eu/88u/datasetseries/eq_pop1&gt;
     a dcat:DatasetSeries ;
     dct:title "Population by age and sex"@en ;
@@ -256,7 +262,7 @@
 
 &lt;http://data.europa.eu/88u/dataset/demo_poppcctz&gt;
     a dcat:Dataset ;
-    dct:title "Proportion of population by age group, sex and citizenship (demo_poppcctz)"@en .
+    dct:title "Proportion of population by age group, sex and citizenship (demo_poppcctz)"@en ;
     dcat:inSeries &lt;http://data.europa.eu/88u/datasetseries/eq_pop2&gt; .
 
 &lt;http://data.europa.eu/88u/dataset/demo_popmdctz&gt;
